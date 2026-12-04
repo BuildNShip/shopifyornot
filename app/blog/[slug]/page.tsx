@@ -68,6 +68,7 @@ export async function generateMetadata({ params }: BlogPageProps): Promise<Metad
         description,
         authors: author ? [{ name: author, url: author === editorialTeam.name ? editorialTeam.path : undefined }] : [],
         keywords: [],
+        robots: { index: true, follow: true, "max-image-preview": "large" },
         alternates: { canonical: path },
         openGraph: {
             title,

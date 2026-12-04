@@ -6,6 +6,9 @@ author: "Team ShopifyOrNot"
 readingTime: "5 min read"
 category: "Shopify Updates"
 tags: ["Shopify Protect", "Shopify Payments", "Fraud Prevention", "Chargebacks"]
+cover:
+    url: "/blog/shopify-protect-fraud-chargebacks.webp"
+    alt: "A contactless card reader and payment card beside a shield marked with a check."
 ---
 
 A fraudulent order can cost you the merchandise, the shipping, and the time you spend responding to the dispute. Shopify’s Fall ’26 Edition grouped its fraud and dispute tools under **Shopify Protect**. The change makes it especially important to separate three decisions: whether Shopify stops the payment, whether your team should fulfill an order, and whether Shopify will reimburse a chargeback. [Shopify’s Fall ’26 Edition](https://www.shopify.com/editions/fall2026)

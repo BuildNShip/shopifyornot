@@ -16,6 +16,10 @@ Shopify Bundles is Shopify's free app for fixed bundles and multipacks, availabl
 
 Build one representative bundle and run a test order. Shopify's documentation says orders list the component SKUs and use individual item weights for the weight calculation. Check the order record, picking process, shipping charge, and returns options against your own requirements. [Shopify Bundles limitations](https://help.shopify.com/en/manual/products/bundles/shopify-bundles)
 
+## Pick the simplest setup that passes your test
+
+Use one preset kit to check the customer’s choices, the component stock, and what the warehouse sees. Then run the [bundle launch checklist](/blog/test-shopify-bundle-before-launch) with a mixed cart and a return scenario. If customers need to choose their own components, use the [bundle app evaluation guide](/blog/choose-shopify-bundle-app) to compare that workflow across vendors.
+
 ## FAQs
 
 ### Is the Shopify Bundles app free?

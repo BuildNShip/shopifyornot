@@ -16,6 +16,10 @@ Diptyque launched a cross-border European Shopify storefront in November 2025 be
 
 Choose a recurring job such as launching a collection or updating product detail pages. Time it from brief to published page. Record handoffs, required integrations, and fixes separately. Have the person who actually does the job run the test so you can see whether the new setup helps their normal workflow.
 
+## Make the pilot comparable
+
+Give both workflows the same brief, products, languages, and acceptance criteria. Record hands-on work separately from time spent waiting for approvals. Capture any broken redirects or missing storefront features before expanding the pilot. For the next rollout decision, see [how Creative Cables staged its market migration](/blog/creative-cables-shopify-market-rollout).
+
 ## FAQs
 
 ### Did Diptyque test Shopify before moving all markets?

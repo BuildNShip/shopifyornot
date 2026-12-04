@@ -16,6 +16,10 @@ Creative Cables began its Shopify rollout in Italy, using that store to test arc
 
 Build a checklist for catalog, currency, language, payments, shipping, returns, and support. Mark which decisions can be reused and which require local input. Before repeating the launch, review one completed order, one fulfillment exception, and one return with the people who will handle those jobs.
 
+## Set a gate for the next market
+
+Have the people responsible for payments, shipping, and returns each sign off on a representative order and exception. Record which settings can be reused and which must be checked again locally. Use the [Shopify Payments rollout checklist](/blog/shopify-payments-alongside-third-party-provider) for checkout and the [market-level returns guide](/blog/shopify-self-serve-returns-by-market) for customer accounts.
+
 ## FAQs
 
 ### Which market moved first?

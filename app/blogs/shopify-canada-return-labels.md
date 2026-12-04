@@ -18,6 +18,10 @@ Open an order with at least one fulfilled item, start a return, and select an av
 
 Make a short support reply that explains which package to use and where to drop it off. Include the deadline to save the link when you send a UPS label. Before updating your standard instructions, run through one eligible return from the support and customer sides.
 
+## Check the label before updating support templates
+
+Use one eligible domestic order to confirm the carrier option appears and that the recipient can open the link. Keep a separate support path for cross-border orders or orders that don’t show a carrier option. If shoppers also need to initiate their own requests, verify that workflow in the [market-level self-serve returns guide](/blog/shopify-self-serve-returns-by-market).
+
 ## FAQs
 
 ### Can a Canadian store use this for a US customer?
@@ -28,3 +32,7 @@ Shopify says Canada Post labels do not expire. UPS labels expire after six month
 
 ### When do I pay for an eligible label?
 Shopify says you pay when the carrier scans the return package.
+
+### What should I check if the Canadian carrier option doesn’t appear?
+
+Check that the order has a fulfilled item and that both the fulfillment location and shipping address are in Canada. If the option still isn’t available, route the return through your existing support workflow.

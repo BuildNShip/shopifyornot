@@ -51,6 +51,10 @@ A negative detector response means the check found no Shopify signals. A headles
 
 Run the Zap with a known Shopify storefront, a known non-Shopify storefront, and a missing or unreachable URL. Confirm each test reaches the intended branch and that the review branch leaves existing bookings alone. Keep automatic cancellations disabled until you have verified those outcomes using test bookings.
 
+## Review the first batch with a person
+
+Start with a review-only rollout. For each queued case, record the URL, the platform evidence, and the reviewer’s decision. Include a duplicate booking and a repeat submission in your tests so you can confirm the Zap won’t send multiple cancellation messages. The [detector comparison](/blog/9-best-shopify-stores) shows why weak signals deserve a review branch. [Zapier’s webhook setup guide](https://help.zapier.com/hc/en-us/articles/8496326446989-Send-webhooks-in-Zaps)
+
 ## FAQs
 
 ### Can I qualify a storefront before the demo is booked?

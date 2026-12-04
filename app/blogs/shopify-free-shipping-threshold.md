@@ -18,6 +18,10 @@ In an illustrative example, the typical basket is $52 and the proposed threshold
 
 Shopify lets you configure a minimum order amount for free shipping. Test around the threshold in the market you intend to change, including a mixed cart if you use multiple profiles. [Shopify shipping setup](https://help.shopify.com/en/manual/fulfillment/setup/shipping-rates/setting-up-shipping-rates)
 
+## Measure the subsidy you take on
+
+Use recent orders to count baskets that already qualify under the proposed threshold. Estimate the shipping revenue you would give up on those orders, then track contribution per order and checkout completion after launch. If you sell bundles, use the [bundle launch checklist](/blog/test-shopify-bundle-before-launch) to test discounted bundles and mixed carts against the same threshold.
+
 ## FAQs
 
 ### Should I use the same threshold in every market?
@@ -28,3 +32,7 @@ Track both, but use contribution after variable costs to decide whether the offe
 
 ### How do I check that the rate behaves correctly?
 Test a basket below the threshold, one at or above it, and a mixed-profile cart using a representative shipping address.
+
+### How do I test what happens when a discount changes the subtotal?
+
+Apply the actual promotion to a basket near the threshold and check the shipping options at checkout. Repeat with a representative address and with products from each shipping profile you use.

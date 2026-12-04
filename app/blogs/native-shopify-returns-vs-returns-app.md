@@ -16,6 +16,10 @@ Shopify's market-level controls give merchants a way to offer self-serve returns
 
 Test an eligible return, an out-of-policy request, and an exception that needs human help. Record what the customer sees, which staff member handles the case, and how many steps occur outside Shopify. If you offer exchanges, run one separately from start to finish. Only evaluate an extra app against requirements left uncovered by those tests.
 
+## Compare the work each option leaves to your team
+
+For every test, log who approves the request, who sends the label, who updates inventory, and who issues the refund or exchange. Compare recurring app costs with the staff work that remains. Use the [self-serve returns setup guide](/blog/shopify-self-serve-returns-by-market) to test market rules and the [Canadian return labels guide](/blog/shopify-canada-return-labels) if domestic Canada is in scope.
+
 ## FAQs
 
 ### Can I keep different self-serve settings for different countries?

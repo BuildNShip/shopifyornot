@@ -19,6 +19,10 @@ Shopify announced on November 30, 2026 that eligible stores can activate Shopify
 3. Test the customer checkout and document the refund and payout workflows for both providers. Use your provider's supported testing procedure.
 4. Compare which methods shoppers select, along with failed payments and checkout completion. Keep other checkout changes separate if you want a useful comparison.
 
+## Give support and finance the same test record
+
+For each test order, note the selected payment method, the processor shown on the transaction, and where support should look for a refund or dispute. Keep the record beside your payout reconciliation notes. Review [Shopify Protect’s order-level eligibility rules](/blog/shopify-protect-fraud-chargebacks) before counting on reimbursement, and revisit your checkout checklist when [rolling out another market](/blog/creative-cables-shopify-market-rollout).
+
 ## FAQs
 
 ### Do I have to remove my current processor?
@@ -29,3 +33,7 @@ The arrangement is limited to eligible stores in supported countries. Check the 
 
 ### Will conversion improve?
 Shopify describes capabilities this setup can add. Your own results depend on payment behavior, fees, and your checkout baseline.
+
+### Does adding Shopify Payments make every order eligible for Shopify Protect?
+
+Check the protection status on each order and the rules for the program it falls under. Adding Shopify Payments alone doesn’t establish coverage.

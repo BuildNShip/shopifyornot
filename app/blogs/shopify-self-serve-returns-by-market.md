@@ -18,6 +18,10 @@ In Shopify admin, open **Settings → Customer accounts → Order actions → Ma
 
 Before you save, compare the market's return rules, public returns policy, and operations team's instructions. Run one eligible return and one edge case through a customer account. Shopify says a market with self-serve returns enabled and no configured rules can accept requests without a time limit. [Shopify announcement and setup instructions](https://changelog.shopify.com/posts/configure-self-serve-returns-and-cancellations-for-each-market-you-sell-in)
 
+## Test the customer account in each market you change
+
+Use a representative order to check whether the eligible customer sees the expected return and cancellation actions. Repeat with an out-of-policy request and document what support should do when a button is unavailable. Use the [native returns versus app comparison](/blog/native-shopify-returns-vs-returns-app) if an exchange or warehouse step still needs separate tooling.
+
 ## FAQs
 
 ### Do existing settings need to be restored?

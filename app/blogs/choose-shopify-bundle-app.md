@@ -19,6 +19,10 @@ A build-your-own kit can look polished in an app demo and still behave poorly wi
 3. Inspect how the order appears to your fulfillment team. Ask the vendor to demonstrate a refund or exchange and confirm which features are included in the plan you would buy.
 4. Record the result and the date for each vendor. Use Shopify's documented bundle considerations to set a baseline for inventory, shipping, and order behavior. [Shopify bundle considerations](https://help.shopify.com/en/manual/products/bundles/eligibility-and-considerations)
 
+## Decide what earns a pass
+
+For the starter-box example, require the cart to show the edited choices, the order to identify every component, and the warehouse to know exactly what to ship. Treat unclear inventory or refunds as launch blockers. Use the [bundle launch rehearsal](/blog/test-shopify-bundle-before-launch) to repeat the winning demo with your own catalog. If customers never select components, start with the [fixed-bundle decision guide](/blog/when-to-use-shopify-bundles).
+
 ## FAQs
 
 ### Should I compare vendors using their demo stores?

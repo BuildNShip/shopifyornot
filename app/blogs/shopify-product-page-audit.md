@@ -19,6 +19,10 @@ Pick a product page that already gets traffic and open it on a phone. This is a 
 2. **Choose a variant.** Switch among colors or sizes. Check that the image, availability, and price follow the selection. Try an unavailable option and check whether you can recover without starting over.
 3. **Follow it to checkout.** Add the item, confirm the right quantity and variant, and find the delivery and returns information. Use Shopify's recommended procedure if you need to complete a test order. [Shopify test order guidance](https://help.shopify.com/en/manual/checkout-settings/test-orders)
 
+## Give each finding an acceptance test
+
+For example, record the device, variant selected, expected cart item, and what actually appeared. After the fix, repeat the same steps before closing the issue. Check the [free-shipping threshold guide](/blog/shopify-free-shipping-threshold) if the product page promises free delivery, and use the [bundle launch rehearsal](/blog/test-shopify-bundle-before-launch) for products made of several SKUs.
+
 ## FAQs
 
 ### Which page should I audit first?

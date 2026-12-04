@@ -55,6 +55,10 @@ The same Edition announced seven local payment methods: Alipay, WeChat Pay, MB W
 
 If you already use a third-party processor, see our [guide to using Shopify Payments alongside an existing provider](/blog/shopify-payments-alongside-third-party-provider).
 
+## Make the order decision explicit
+
+In your review queue, record the fraud recommendation, the separate protection status, the action taken, and the person who cleared the order. For merchandise disputes, make sure the product details shown at purchase are easy to retrieve. Our [mobile product page audit](/blog/shopify-product-page-audit) covers variant selection and the delivery and returns information a buyer can see.
+
 ## FAQs
 
 ### Does Shopify Protect reimburse every Shopify Payments chargeback?

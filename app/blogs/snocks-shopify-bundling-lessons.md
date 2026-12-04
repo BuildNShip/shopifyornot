@@ -18,6 +18,10 @@ Socks are often bought in multiples. If your order history shows the same kind o
 
 Start with one set. Compare it with the items sold individually using contribution margin, packing time, and stock availability. The case study describes a historical Shopify Scripts setup. Choose a currently supported bundling option for your own store.
 
+## Compare the bundle with what customers already buy
+
+Compare the set with a typical multi-item order after discounts, pick-and-pack costs, and shipping. During the pilot, track whether the set sells additional units or mostly discounts items people already bought together. Use the [Shopify Bundles guide](/blog/when-to-use-shopify-bundles) to choose a fixed kit or multipack and the [launch rehearsal](/blog/test-shopify-bundle-before-launch) to test it with real catalog data.
+
 ## FAQs
 
 ### Is this based on a new interview with SNOCKS?

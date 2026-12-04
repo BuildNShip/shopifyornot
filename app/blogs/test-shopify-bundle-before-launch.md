@@ -19,6 +19,10 @@ Run a bundle through the same workflow your customers and warehouse will use. Re
 - **Discounts and shipping.** Try the actual launch code and one mixed cart with standalone products. Check the item totals and shipping price.
 - **Operations.** Ask the fulfillment team to identify what ships from the order record. Rehearse a return for one item to check your support instructions.
 
+## Decide what blocks launch
+
+Record the test cart, discount, destination, and expected fulfillment result. Hold launch if the buyer can order unavailable stock, the warehouse can’t identify a component, or the customer sees a different shipping charge than the one promised. If your setup fails a required workflow, use the [bundle app evaluation guide](/blog/choose-shopify-bundle-app) to give vendors that exact test.
+
 ## FAQs
 
 ### Should I test bundles and individual items in the same cart?

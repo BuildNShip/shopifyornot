@@ -44,6 +44,10 @@ ShopifyOrNot’s scores describe the evidence its detector found. A score of 0.5
 
 Open the final storefront after redirects, review the signals, and check a second source. For a lead you plan to contact, record the domain, check date, strongest evidence, and follow-up needed. Our [step-by-step Shopify detection guide](/blog/how-to-check-if-website-is-shopify) explains the manual checks.
 
+## Put the results to work
+
+If you’re choosing a detector for sales intake, use a small set of leads with platforms you’ve already confirmed. Log the evidence, timeouts, and cases a person still needs to review. Then use the [demo booking workflow](/blog/how-to-filter-out-non-shopify-demos) to decide which results can change a booking.
+
 ## FAQs
 
 ### Was this an accuracy benchmark?
@@ -57,3 +61,7 @@ It means the lookup did not expose a usable result in this check.
 ### Can I use the same detector to identify a theme?
 
 Platform identification and theme identification are different jobs. Evaluate theme tools on a storefront where the theme is known.
+
+### What should I compare before automating lead routing?
+
+Track how often each tool gives enough evidence to make a decision, how often someone must review the case, and whether any known Shopify lead would be screened out.

@@ -48,6 +48,10 @@ This is especially useful for headless storefronts, where a custom frontend may 
 
 Record the domain, check date, and strongest signal. Send timeouts and ambiguous responses to a review queue before you rule out the lead. If you qualify demo requests at scale, see the [Shopify lead routing playbook](/blog/how-to-filter-out-non-shopify-demos).
 
+## Record what supports your conclusion
+
+For a store that redirects, record the original URL and the final storefront. Add one line for each independent signal and mark whether it points to the final storefront or merely to a third-party asset. If your only evidence is a CDN reference, record the result as inconclusive.
+
 ## FAQs
 
 ### Does one Shopify CDN link prove the store uses Shopify?
@@ -61,3 +65,7 @@ A custom frontend can expose fewer familiar signals. Review the merchant’s doc
 ### What should I record when the check is unclear?
 
 Record the URL, check date, strongest signal, and what you still need to verify.
+
+### Does detecting Shopify tell me which plan a store uses?
+
+A storefront signal can identify the platform. Confirm a specific plan using merchant or Shopify documentation, and record the date of the confirmation.

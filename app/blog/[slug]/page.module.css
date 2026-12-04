@@ -114,7 +114,7 @@
     width: 100%;
     max-width: 46rem;
     font-size: clamp(1rem, 2vw, 1.125rem);
-    line-height: 1.68;
+    line-height: 1.7;
     overflow-wrap: anywhere;
 }
 
@@ -153,7 +153,9 @@
 
 .article ul { list-style: disc; }
 .article ol { list-style: decimal; }
-.article li + li { margin-top: 0.375rem; }
+.article li + li { margin-top: 0.5rem; }
+
+.article li > p:last-child { margin-bottom: 0; }
 
 .article blockquote {
     border-inline-start: 4px solid var(--brand-primary);
@@ -178,6 +180,7 @@
 
 .article pre {
     overflow: auto;
+    max-width: 100%;
     padding: 1rem;
     font-size: 0.85em;
 }
@@ -190,7 +193,7 @@
 
 .tableWrap table {
     width: 100%;
-    min-width: 36rem;
+    min-width: 29rem;
     border-collapse: collapse;
     font-size: 0.875rem;
     line-height: 1.5;

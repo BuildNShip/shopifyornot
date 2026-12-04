@@ -2,6 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { blogPath, editorialTeam } from "../lib/blog-seo";
 
+import JsonLd from "../components/JsonLd";
+import { organizationId, pageSchema } from "../lib/site-schema";
+
 const title = "The Story Behind ShopifyOrNot";
 const description = "Meet the team behind ShopifyOrNot and learn why we built a checker for Shopify storefronts.";
 
@@ -16,6 +19,11 @@ export const metadata: Metadata = {
 export default function TheStoryPage() {
     return (
         <section className="py-12 md:py-20 bg-white">
+            <JsonLd graph={[{
+                "@type": "AboutPage",
+                ...pageSchema(editorialTeam.path, title, description),
+                about: { "@id": organizationId },
+            }]} />
             <div className="max-w-2xl mx-auto px-4 sm:px-6 lg:px-8">
                 <header className="mb-10">
                     <p className="text-xs uppercase tracking-[0.2em] text-[#999999] mb-2">

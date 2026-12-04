@@ -8,6 +8,8 @@ import LightRaysBackground from "./components/LightRaysBackground";
 import ShopifyHero from "./components/ShopifyHero";
 import ErrorAlert from "./components/ErrorAlert";
 import MarketingCopy from "./components/MarketingCopy";
+import JsonLd from "./components/JsonLd";
+import { organizationId, pageSchema } from "./lib/site-schema";
 import DetectionMethods from "./components/DetectionMethods";
 
 export default function HomePage() {
@@ -25,6 +27,21 @@ export default function HomePage() {
 
     return (
         <>
+            <JsonLd graph={[{
+                "@type": "WebPage",
+                ...pageSchema("/", "ShopifyOrNot", "Check whether a website uses Shopify."),
+                mainEntity: { "@id": "https://shopifyornot.in/#checker" },
+            }, {
+                "@type": "WebApplication",
+                "@id": "https://shopifyornot.in/#checker",
+                url: "https://shopifyornot.in/",
+                name: "ShopifyOrNot",
+                description: "Check whether a website uses Shopify.",
+                applicationCategory: "UtilitiesApplication",
+                operatingSystem: "Any",
+                isAccessibleForFree: true,
+                publisher: { "@id": organizationId },
+            }]} />
             {/* Light Rays Background */}
             <LightRaysBackground />
 

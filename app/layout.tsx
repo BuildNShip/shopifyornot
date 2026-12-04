@@ -3,6 +3,8 @@ import Script from "next/script";
 import "./globals.css";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
+import JsonLd from "./components/JsonLd";
+import { siteGraph } from "./lib/site-schema";
 
 export const metadata: Metadata = {
     metadataBase: new URL("https://shopifyornot.in"),
@@ -108,6 +110,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         style={{ display: "none", visibility: "hidden" }}
                     />
                 </noscript>
+                <JsonLd graph={siteGraph} />
                 <Navbar />
                 <main className="flex-1">{children}</main>
                 <Footer />

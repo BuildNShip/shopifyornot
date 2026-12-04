@@ -5,9 +5,11 @@ import { notFound } from "next/navigation";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import {
-    blogImage, blogPath, blogPostPath, editorialTeam, formatBlogDate, serializeJsonLd, siteUrl,
+    blogImage, blogPath, blogPostPath, editorialTeam, formatBlogDate, siteUrl,
 } from "../../lib/blog-seo";
 import { getAllBlogPosts, getBlogPost, getBlogSlugs } from "../../lib/blogs";
+import JsonLd from "../../components/JsonLd";
+import { organizationId, pageSchema } from "../../lib/site-schema";
 import styles from "./page.module.css";
 
 function getArticleSections(markdown: string) {
@@ -101,39 +103,43 @@ export default async function BlogPage({ params }: BlogPageProps) {
         { name: "Blog", path: blogPath },
         { name: title, path: blogPostPath(slug) },
     ];
-    const publisher = {
-        "@type": "Organization",
-        name: "ShopifyOrNot",
-        url: siteUrl,
-        logo: { "@type": "ImageObject", url: `${siteUrl}/logo.png` },
-    };
-    const structuredData = {
-        "@context": "https://schema.org",
-        "@graph": [
-            {
-                "@type": "BlogPosting",
-                headline: title,
-                description,
-                author: author === editorialTeam.name
-                    ? { "@type": "Organization", name: author, url: new URL(editorialTeam.path, siteUrl).href }
-                    : author ? { "@type": "Person", name: author } : undefined,
-                datePublished: date,
-                dateModified: updated,
-                articleSection: category,
-                mainEntityOfPage: { "@type": "WebPage", "@id": canonicalUrl },
-                publisher,
-            },
-            {
-                "@type": "BreadcrumbList",
-                itemListElement: breadcrumbs.map(({ name, path }, index) => ({
-                    "@type": "ListItem",
-                    position: index + 1,
-                    name,
-                    item: new URL(path, siteUrl).href,
-                })),
-            },
-        ],
-    };
+    const articlePage = pageSchema(blogPostPath(slug), title, description ?? title);
+    const breadcrumbsId = `${canonicalUrl}#breadcrumb`;
+    const articleId = `${canonicalUrl}#article`;
+    const structuredData = [
+        {
+            "@type": "WebPage",
+            ...articlePage,
+            breadcrumb: { "@id": breadcrumbsId },
+            mainEntity: { "@id": articleId },
+        },
+        {
+            "@type": "BlogPosting",
+            "@id": articleId,
+            url: canonicalUrl,
+            headline: title,
+            description,
+            author: author === editorialTeam.name
+                ? { "@type": "Organization", name: author, url: new URL(editorialTeam.path, siteUrl).href }
+                : author ? { "@type": "Person", name: author } : undefined,
+            datePublished: date,
+            dateModified: updated,
+            articleSection: category,
+            mainEntityOfPage: { "@id": articlePage["@id"] },
+            publisher: { "@id": organizationId },
+            inLanguage: "en",
+        },
+        {
+            "@type": "BreadcrumbList",
+            "@id": breadcrumbsId,
+            itemListElement: breadcrumbs.map(({ name, path }, index) => ({
+                "@type": "ListItem",
+                position: index + 1,
+                name,
+                item: new URL(path, siteUrl).href,
+            })),
+        },
+    ];
     const sections = getArticleSections(post.content);
     const sectionIds = new Map(sections.map(({ line, id }) => [line, id]));
     const relatedPosts = (await getAllBlogPosts()).filter((entry) => entry.slug !== slug).slice(0, 3);
@@ -186,6 +192,7 @@ export default async function BlogPage({ params }: BlogPageProps) {
                                 h2: ({ node, ...props }) => (
                                     <h2 {...props} id={sectionIds.get(node?.position?.start.line ?? 0)} />
                                 ),
+                                th: ({ children, style }) => <th scope="col" style={style}>{children}</th>,
                                 table: ({ children }) => (
                                     <div className={styles.tableWrap} tabIndex={0} role="region" aria-label="Comparison table">
                                         <table>{children}</table>
@@ -210,10 +217,7 @@ export default async function BlogPage({ params }: BlogPageProps) {
                     </ul>
                 </aside>
             )}
-            <script
-                type="application/ld+json"
-                dangerouslySetInnerHTML={{ __html: serializeJsonLd(structuredData) }}
-            />
+            <JsonLd graph={structuredData} />
         </div>
     );
 }

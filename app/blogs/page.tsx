@@ -2,9 +2,11 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowUpRight, BookOpen, ScanSearch, Workflow } from "lucide-react";
 import {
-    blogDescription, blogImage, blogPath, blogPostPath, blogTitle, formatBlogDate,
+    blogDescription, blogImage, blogPath, blogPostPath, blogTitle, formatBlogDate, siteUrl,
 } from "../lib/blog-seo";
 import { getAllBlogPosts, type BlogPost } from "../lib/blogs";
+import JsonLd from "../components/JsonLd";
+import { pageSchema, organizationId } from "../lib/site-schema";
 import styles from "./page.module.css";
 
 const title = `${blogTitle} | ShopifyOrNot Blog`;
@@ -60,8 +62,24 @@ export default async function BlogsPage() {
     const featured = posts.find(({ frontmatter }) => frontmatter.featured);
     const remainingPosts = posts.filter((post) => post !== featured);
 
+    const orderedPosts = featured ? [featured, ...remainingPosts] : remainingPosts;
+
     return (
         <div className={styles.page}>
+            <JsonLd graph={[{
+                "@type": "CollectionPage",
+                ...pageSchema(blogPath, blogTitle, blogDescription),
+                publisher: { "@id": organizationId },
+                mainEntity: {
+                    "@type": "ItemList",
+                    itemListElement: orderedPosts.map((post, index) => ({
+                        "@type": "ListItem",
+                        position: index + 1,
+                        name: post.frontmatter.title,
+                        url: new URL(blogPostPath(post.slug), siteUrl).href,
+                    })),
+                },
+            }]} />
             <header className={styles.header}>
                 <p className={styles.eyebrow}>ShopifyOrNot Blog</p>
                 <h1>{blogTitle}</h1>

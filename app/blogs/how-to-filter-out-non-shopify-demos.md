@@ -1,227 +1,48 @@
 ---
 title: "How to Filter Out Non-Shopify Demo Bookings"
-description: "Automation playbook to filter out non-Shopify demo bookings so your calendar stays open for real Shopify leads."
+description: "Use Zapier and ShopifyOrNot to check storefronts, route Shopify leads, and review uncertain results before cancelling a demo."
+updated: "2026-12-05"
 author: "Team ShopifyOrNot"
 category: "Sales workflows"
+readingTime: "3 min read"
 ---
 
-# How to Filter Out Non-Shopify Demo Bookings
+If your app only works with Shopify, ask for the prospect’s storefront URL and check it as soon as they request a demo. Keep clear Shopify matches on the calendar. Send missing URLs and uncertain results to manual review before cancelling anything.
 
-If you’re building a **Shopify app or plugin**, then your _only_ ICP is **Shopify stores**.
+## Choose when to check the storefront
 
-But here’s the painful truth:
+A **pre-booking check** runs on an intake form before you show the calendar link. Use this approach if your form can send confirmed Shopify leads to the calendar and offer a separate path for anyone who needs help.
 
-> Your calendar is probably filled with demo calls from **non-Shopify stores** — WooCommerce, Wix, Magento, custom-coded shops…  
-> **None of them can ever convert.**
+A **post-booking check** runs after an event is created. Use it if your scheduler already collects a website URL and its Zapier integration exposes that answer. The event stays on the calendar until you confirm it should be cancelled.
 
-While it may _look_ like your campaigns are working (“Wow, 30 demos booked today!”), the reality is:
+## Set up the workflow in Zapier
 
-🔥 70% of those demos are noise — and they steal time, energy, and real revenue opportunities.
+1. **Collect the storefront URL.** Add a required field named **Storefront URL** and ask for the public site the prospect wants to use with your product.
+2. **Trigger the Zap.** Select the new form submission or booking event. Run a sample through the trigger and confirm the storefront URL appears in its output.
+3. **Call ShopifyOrNot.** Add a GET request in Webhooks by Zapier. Use the endpoint and query parameters below.
+4. **Route the response.** Keep or invite confirmed Shopify leads. Send ambiguous responses and failed requests to a review queue.
+5. **Handle confirmed non-Shopify leads.** For a pre-booking workflow, send them to your alternative contact path. For an existing booking, use your scheduler’s supported cancellation action after confirming the platform.
 
-Let’s break down the _actual_ pain this causes, and how to automate the entire filtering process.
+### Configure the GET request
 
----
+Use the endpoint below and let Zapier encode the query parameters. Map the submitted storefront address to `url`. Set `source` to a short label such as `demo-booking`.
 
-## ❌ The Real Pain: Why Non-Shopify Demos Are a Hidden Revenue Leak
-
-There are **two massive problems** that most Shopify app companies ignore:
-
----
-
-## 1️⃣ Non-Shopify demos waste hours every week
-
-Here’s what your sales rep actually does when a non-Shopify demo gets booked:
-
-1. Open the website
-2. Wait for the site to load
-3. Open a Shopify-detection plugin
-4. Wait for plugin to load
-5. Manually verify the site
-6. Realize it's **not** Shopify
-7. Switch context to calendar
-8. Cancel the demo
-9. Write a message replying to the lead
-10. Update CRM
-
-Now multiply this by **50–100 demo bookings per week**.
-
-💀 That’s hours of wasted manual effort.
-
-Just website loading + plugin loading + context switching easily takes **40–60 seconds per lead**.
-
--   100 leads → **1–1.5 hours wasted weekly**
--   400 leads → **5–6 hours wasted monthly**
-
-And all of this time is spent on leads that were **never** going to convert.
-
----
-
-## 2️⃣ Non-Shopify demos block your calendar for real, high-intent Shopify merchants
-
-This is the **bigger** hidden problem.
-
-When a non-Shopify store books a slot:
-
--   They **block time** on your calendar
--   A real Shopify merchant arrives later…
--   …but sees **no available slots for 2–3 days**
--   High-intent leads don’t wait
--   They go to your competitor who had an open slot
--   You lose a customer you _should have closed first_
-
-### ⚠️ Delayed Shopify demos → lower conversion
-
-### ⚠️ Being late to demo → competitors win
-
-### ⚠️ A packed calendar of wrong leads → real ones drop off
-
-This can cost you **thousands in lost ARR every month**.
-
----
-
-## ✅ The Fix: Auto-Reject Non-Shopify Demo Bookings (Before They Hit Your Calendar)
-
-Instead of manually checking leads _after_ they book, you should **stop non-Shopify leads at the time of booking**.
-
-And it's only a **1-step automation**.
-
-Here’s how to do it.
-
----
-
-## 🔄 Step-by-Step: Automatically Reject Non-Shopify Demo Bookings Using Zapier
-
-This works with any calendar tool:
-
--   Google Calendar
--   Calendly
--   TidyCal
--   HubSpot Meetings
--   Cal.com
--   SavvyCal
-
-Just ensure your booking form **collects the website URL**.
-
----
-
-### Step 1 — Make sure your demo booking form includes: “Website URL”
-
-This is important.
-
-On Calendly or any booking app, add a required field:
-
-> **“Please enter your website URL”**
-
-Because ShopifyOrNot must evaluate the website before allowing the booking through.
-
----
-
-### Step 2 — Send new calendar bookings to Zapier
-
-In Zapier:
-
--   Trigger: **“New Event Scheduled”** (Calendly / Google Calendar / HubSpot Meetings etc.)
--   This pulls the meeting details including the **website field**.
-
----
-
-### Step 3 — Call ShopifyOrNot API to check if the site is Shopify
-
-Add a Webhook GET request:
-
-```
-https://api.shopifyornot.in/check?url={{Website}}&source=YOURAPPNAME
+```text
+https://api.shopifyornot.in/check
 ```
 
-Zapier will receive:
+See the [API documentation](/api-docs) for response fields and an example request.
 
-```json
-{
-    "is_shopify": false,
-    "confidence": 0.05,
-    "shop_domain": null
-}
-```
+## Decide what to do with each result
 
----
+| Result | Action |
+| --- | --- |
+| Shopify detected with clear storefront evidence | Keep the booking or send the calendar link. Record the storefront URL in your CRM. |
+| Weak or conflicting signals, missing URL, or request failure | Keep any existing booking and send the case to manual review. |
+| Another platform confirmed | Route the lead to the alternative contact path or cancel the existing demo and send a short explanation. |
 
-### Step 4 — Add a filter: Only continue if `is_shopify = true`
+A negative detector response means the check found no Shopify signals. A headless storefront or blocked request can hide those signals. Use the [manual Shopify detection guide](/blog/how-to-check-if-website-is-shopify) when a result needs confirmation.
 
-If it's NOT Shopify:
+## Test before enabling cancellations
 
--   Reject booking
--   Free up your calendar
--   Notify the person politely
-
-If it IS Shopify:
-
--   Let the meeting stay
--   Optionally send a welcome flow
--   Create/update in CRM
-
----
-
-### Step 5 — Auto-Reject Non-Shopify Demos
-
-In Zapier:
-
--   Add step: **Cancel Event** (Calendly / Google Calendar)
--   Send automated email:
-
-```
-Hi! Thanks for showing interest in our product.
-
-Unfortunately, our product is exclusively built for Shopify stores,
-so we may not be the best fit for your business right now.
-
-Wishing you the best,
-<Your Company>
-```
-
-Done.  
-Your calendar now stays clean, uncluttered, and focused only on **qualified Shopify demos**.
-
----
-
-## ⭐ Why This Automation Is a Game-Changer
-
-### ⏱️ Saves 1–5 hours per week
-
-(previously wasted manually checking websites)
-
-### 📅 Opens calendar slots instantly
-
-for real Shopify prospects
-
-### ⚡ Faster demos = higher conversions
-
-### 🧠 Eliminates context switching
-
-for your sales team
-
-### 🏆 Always be the first to demo → win more deals
-
-This is one of the simplest automations you can implement — yet it directly impacts pipeline quality, revenue, and sales efficiency.
-
----
-
-## 🎯 Final Thought
-
-If non-Shopify leads sneak into your calendar, the cost is not just **time wasted**.
-
-It's the **opportunity you lose** when a real Shopify merchant can’t find a fast demo slot.
-
-A tiny automation using **ShopifyOrNot API** ensures:
-
--   Your calendar stays **clean**,
--   Your SDRs stay **focused**,
--   And your Shopify leads get **instant demo availability** — before your competitors steal them.
-
----
-
-## 👉 Want to set this up right now?
-
-Follow the step-by-step guide:  
-**[How to check whether a website is Shopify or not in Zapier → /integrations/zapier]**
-
-Or try it instantly on our homepage. Just paste any website → see if it's Shopify.
+Run the Zap with a known Shopify storefront, a known non-Shopify storefront, and a missing or unreachable URL. Confirm each test reaches the intended branch and that the review branch leaves existing bookings alone. Keep automatic cancellations disabled until you have verified those outcomes using test bookings.

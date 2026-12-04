@@ -11,7 +11,7 @@ export default function ApiDocsPage() {
     const [copiedExample, setCopiedExample] = useState(false);
 
     const apiEndpoint = "https://api.shopifyornot.in/check?url={website}";
-    const exampleCurl = `curl -X GET "https://shopifyornot.in/check?url=carencurepharmacy.com"`;
+    const exampleCurl = `curl -X GET "https://api.shopifyornot.in/check?url=carencurepharmacy.com"`;
 
     const handleCopy = (text: string, type: "endpoint" | "example") => {
         navigator.clipboard.writeText(text);

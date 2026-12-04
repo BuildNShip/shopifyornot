@@ -8,6 +8,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     return [
         { url: new URL("/", siteUrl).href },
         { url: new URL(blogPath, siteUrl).href },
+        { url: new URL("/api-docs", siteUrl).href },
         { url: new URL(editorialTeam.path, siteUrl).href },
         ...posts.map(({ slug, frontmatter }) => ({
             url: new URL(blogPostPath(slug), siteUrl).href,

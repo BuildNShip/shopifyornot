@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
-import { ArrowUpRight, BookOpen, ScanSearch, Workflow } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 import {
     blogDescription, blogImage, blogPath, blogPostPath, blogTitle, formatBlogDate, siteUrl,
 } from "../lib/blog-seo";
@@ -40,25 +41,38 @@ export const metadata: Metadata = {
 };
 
 function PostCard({ post, featured = false }: { post: BlogPost; featured?: boolean }) {
-    const { author, category, date, description, title, updated } = post.frontmatter;
+    const { author, category, cover, date, description, title, updated } = post.frontmatter;
     const Heading = featured ? "h2" : "h3";
-    const Icon = featured ? ScanSearch : category === "Sales workflows" ? Workflow : BookOpen;
     const displayDate = updated ?? date;
 
     return (
         <article className={featured ? styles.featured : styles.card}>
-            <div className={styles.cardTop}>
-                <span className={styles.icon}><Icon aria-hidden="true" size={22} /></span>
-                <ArrowUpRight aria-hidden="true" size={21} />
-            </div>
-            <p className={styles.label}>{featured ? "Featured guide" : category}</p>
-            <Heading className={styles.cardTitle}>
-                <Link href={blogPostPath(post.slug)}>{title}</Link>
-            </Heading>
-            {description && <p className={styles.description}>{description}</p>}
-            <div className={styles.meta}>
-                {author && <span>{author}</span>}
-                {displayDate && <span>{updated && "Updated "}<time dateTime={displayDate}>{formatBlogDate(displayDate)}</time></span>}
+            {cover && (
+                <div className={styles.cover}>
+                    <Image
+                        src={cover.url}
+                        alt={cover.alt}
+                        fill
+                        loading={featured ? "eager" : "lazy"}
+                        sizes={featured
+                            ? "(max-width: 640px) calc(100vw - 32px), (max-width: 900px) calc(100vw - 48px), (max-width: 1199px) 50vw, 600px"
+                            : "(max-width: 640px) calc(100vw - 32px), (max-width: 790px) calc(100vw - 48px), (max-width: 1143px) 50vw, 370px"}
+                    />
+                </div>
+            )}
+            <div className={styles.cardContent}>
+                <div className={styles.cardTop}>
+                    <p className={styles.label}>{featured ? "Featured guide" : category}</p>
+                    <ArrowUpRight aria-hidden="true" size={20} />
+                </div>
+                <Heading className={styles.cardTitle}>
+                    <Link href={blogPostPath(post.slug)}>{title}</Link>
+                </Heading>
+                {description && <p className={styles.description}>{description}</p>}
+                <div className={styles.meta}>
+                    {author && <span>{author}</span>}
+                    {displayDate && <span>{updated && "Updated "}<time dateTime={displayDate}>{formatBlogDate(displayDate)}</time></span>}
+                </div>
             </div>
         </article>
     );
@@ -103,8 +117,6 @@ export default async function BlogsPage() {
                 <p className={styles.description}>{blogDescription}</p>
             </header>
 
-            {featured && <PostCard post={featured} featured />}
-
             <nav className={styles.categories} aria-label="Blog categories">
                 <ul>
                     {groups.map(({ id, title }) => (
@@ -112,6 +124,9 @@ export default async function BlogsPage() {
                     ))}
                 </ul>
             </nav>
+
+            {featured && <PostCard post={featured} featured />}
+
             {groups.map(({ id, title, posts }) => (
                 <section key={id} aria-labelledby={id} className={styles.articles}>
                     <h2 id={id}>{title}</h2>

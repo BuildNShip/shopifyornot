@@ -9,7 +9,14 @@ import JsonLd from "../components/JsonLd";
 import { pageSchema, organizationId } from "../lib/site-schema";
 import styles from "./page.module.css";
 
-const title = `${blogTitle} | ShopifyOrNot Blog`;
+const title = `${blogTitle} | ShopifyOrNot`;
+
+const categorySections = [
+    { id: "shopify-updates", title: "Shopify Updates" },
+    { id: "store-playbooks", title: "Store Playbooks" },
+    { id: "merchant-stories", title: "Merchant Stories" },
+    { id: "apps-and-builders", title: "Apps & Builders" },
+];
 
 export const metadata: Metadata = {
     title,
@@ -62,7 +69,17 @@ export default async function BlogsPage() {
     const featured = posts.find(({ frontmatter }) => frontmatter.featured);
     const remainingPosts = posts.filter((post) => post !== featured);
 
-    const orderedPosts = featured ? [featured, ...remainingPosts] : remainingPosts;
+    const groups = categorySections.map((section) => ({
+        ...section,
+        posts: remainingPosts.filter(({ frontmatter }) => frontmatter.category === section.title),
+    })).filter((section) => section.posts.length);
+    const otherPosts = remainingPosts.filter(({ frontmatter }) =>
+        !categorySections.some(({ title }) => title === frontmatter.category));
+    if (otherPosts.length) {
+        groups.push({ id: "more-articles", title: "More articles", posts: otherPosts });
+    }
+    const listedPosts = groups.flatMap((group) => group.posts);
+    const orderedPosts = featured ? [featured, ...listedPosts] : listedPosts;
 
     return (
         <div className={styles.page}>
@@ -88,14 +105,21 @@ export default async function BlogsPage() {
 
             {featured && <PostCard post={featured} featured />}
 
-            <section aria-labelledby="articles-heading" className={styles.articles}>
-                <h2 id="articles-heading">{featured ? "More articles" : "Articles"}</h2>
-                {remainingPosts.length ? (
+            <nav className={styles.categories} aria-label="Blog categories">
+                <ul>
+                    {groups.map(({ id, title }) => (
+                        <li key={id}><a href={`#${id}`}>{title}</a></li>
+                    ))}
+                </ul>
+            </nav>
+            {groups.map(({ id, title, posts }) => (
+                <section key={id} aria-labelledby={id} className={styles.articles}>
+                    <h2 id={id}>{title}</h2>
                     <div className={styles.grid}>
-                        {remainingPosts.map((post) => <PostCard key={post.slug} post={post} />)}
+                        {posts.map((post) => <PostCard key={post.slug} post={post} />)}
                     </div>
-                ) : <p>No additional articles yet.</p>}
-            </section>
+                </section>
+            ))}
         </div>
     );
 }

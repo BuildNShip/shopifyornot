@@ -4,7 +4,8 @@ description: "See what ShopifyOrNot and BuiltWith reported for three public doma
 date: "2025-11-30"
 updated: "2026-12-05"
 author: "Team ShopifyOrNot"
-category: "Tool comparisons"
+category: "Apps & Builders"
+tags: ["Shopify Detection", "Shopify Apps", "Storefronts"]
 readingTime: "4 min read"
 cover:
     url: "/blog/detector-comparison.webp"
@@ -42,3 +43,17 @@ ShopifyOrNot’s scores describe the evidence its detector found. A score of 0.5
 ## How to handle conflicting results
 
 Open the final storefront after redirects, review the signals, and check a second source. For a lead you plan to contact, record the domain, check date, strongest evidence, and follow-up needed. Our [step-by-step Shopify detection guide](/blog/how-to-check-if-website-is-shopify) explains the manual checks.
+
+## FAQs
+
+### Was this an accuracy benchmark?
+
+It was a three-domain spot check. The sample is too small to establish relative accuracy.
+
+### Does an unavailable lookup mean the site is not on Shopify?
+
+It means the lookup did not expose a usable result in this check.
+
+### Can I use the same detector to identify a theme?
+
+Platform identification and theme identification are different jobs. Evaluate theme tools on a storefront where the theme is known.

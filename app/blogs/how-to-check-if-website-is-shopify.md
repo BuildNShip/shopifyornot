@@ -4,9 +4,9 @@ description: "Check a storefront for Shopify with five practical methods. Learn 
 date: "2025-11-30"
 updated: "2026-12-05"
 author: "Team ShopifyOrNot"
-category: "Shopify detection"
+category: "Apps & Builders"
+tags: ["Shopify Detection", "Storefronts", "Shopify Apps"]
 readingTime: "4 min read"
-featured: true
 cover:
     url: "/blog/storefront-detection.webp"
     alt: "A magnifying glass over a storefront displayed on a laptop, beside a shopping bag."
@@ -47,3 +47,17 @@ This is especially useful for headless storefronts, where a custom frontend may 
 ## Use the result to qualify a lead
 
 Record the domain, check date, and strongest signal. Send timeouts and ambiguous responses to a review queue before you rule out the lead. If you qualify demo requests at scale, see the [Shopify lead routing playbook](/blog/how-to-filter-out-non-shopify-demos).
+
+## FAQs
+
+### Does one Shopify CDN link prove the store uses Shopify?
+
+Use it as a clue and look for independent evidence tied to the same storefront.
+
+### Can a headless Shopify site hide common signals?
+
+A custom frontend can expose fewer familiar signals. Review the merchant’s documentation or a second source.
+
+### What should I record when the check is unclear?
+
+Record the URL, check date, strongest signal, and what you still need to verify.

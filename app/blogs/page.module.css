@@ -142,3 +142,27 @@
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
     gap: 1.5rem;
 }
+
+.categories ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 1.5rem;
+}
+
+.categories a {
+    display: block;
+    padding: 0.625rem 0.875rem;
+    border: 1px solid var(--neutral-border);
+    border-radius: var(--radius-md);
+    color: var(--brand-dark);
+    font-weight: 600;
+}
+
+.categories a:hover {
+    background: var(--accent-mint);
+}
+
+.articles > h2 {
+    scroll-margin-top: 1.5rem;
+}

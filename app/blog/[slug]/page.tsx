@@ -97,7 +97,7 @@ export default async function BlogPage({ params }: BlogPageProps) {
         notFound();
     }
 
-    const { author, category, cover, date, description, readingTime, title, updated } = post.frontmatter;
+    const { author, category, cover, date, description, readingTime, tags, title, updated } = post.frontmatter;
     const canonicalUrl = new URL(blogPostPath(slug), siteUrl).href;
     const breadcrumbs = [
         { name: "Home", path: "/" },
@@ -127,6 +127,7 @@ export default async function BlogPage({ params }: BlogPageProps) {
             datePublished: date,
             dateModified: updated,
             articleSection: category,
+            keywords: tags,
             mainEntityOfPage: { "@id": articlePage["@id"] },
             publisher: { "@id": organizationId },
             inLanguage: "en",
@@ -144,7 +145,17 @@ export default async function BlogPage({ params }: BlogPageProps) {
     ];
     const sections = getArticleSections(post.content);
     const sectionIds = new Map(sections.map(({ line, id }) => [line, id]));
-    const relatedPosts = (await getAllBlogPosts()).filter((entry) => entry.slug !== slug).slice(0, 3);
+    const sharedTags = new Set(tags);
+    const relatedPosts = (await getAllBlogPosts())
+        .filter((entry) => entry.slug !== slug)
+        .map((entry) => ({
+            entry,
+            score: (entry.frontmatter.category === category ? 1 : 0)
+                + (entry.frontmatter.tags?.filter((tag) => sharedTags.has(tag)).length ?? 0),
+        }))
+        .sort((a, b) => b.score - a.score)
+        .slice(0, 3)
+        .map(({ entry }) => entry);
 
     return (
         <div className={styles.blogPage}>
@@ -173,6 +184,11 @@ export default async function BlogPage({ params }: BlogPageProps) {
                         {updated && <span>Updated <time dateTime={updated}>{formatBlogDate(updated)}</time></span>}
                         {readingTime && <span>{readingTime}</span>}
                     </div>
+                    {!!tags?.length && (
+                        <ul className={styles.tags} aria-label="Article tags">
+                            {tags.map((tag) => <li key={tag}>{tag}</li>)}
+                        </ul>
+                    )}
                 </header>
                 {cover && (
                     <div className={styles.cover}>

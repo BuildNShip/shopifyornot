@@ -114,6 +114,15 @@ export default function TheStoryPage() {
                         {editorialTeam.name}
                     </p>
                 </article>
+                <section className="mb-6" aria-labelledby="editorial-standards">
+                    <h2 id="editorial-standards" className="text-xl font-semibold">How we cover Shopify D2C</h2>
+                    <p className="mt-2">
+                        Team ShopifyOrNot publishes articles about running Shopify storefronts. We link to original
+                        announcements for platform updates, attribute merchant results to their sources, and distinguish
+                        hands-on checks from proposed tests and worked examples. We operate the ShopifyOrNot detector
+                        and disclose that relationship when we compare it with other tools.
+                    </p>
+                </section>
                 <Link href={blogPath} className="inline-block text-[#003E2F] underline underline-offset-4">
                     Read our Shopify guides
                 </Link>

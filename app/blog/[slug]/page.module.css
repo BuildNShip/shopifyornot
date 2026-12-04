@@ -339,3 +339,19 @@
         overflow: auto;
     }
 }
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 0.875rem;
+}
+
+.tags li {
+    padding: 0.25rem 0.625rem;
+    border: 1px solid var(--neutral-border);
+    border-radius: var(--radius-full);
+    background: var(--neutral-white);
+    color: var(--brand-dark);
+    font-size: 0.875rem;
+}

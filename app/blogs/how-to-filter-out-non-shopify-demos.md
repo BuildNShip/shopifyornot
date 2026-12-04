@@ -3,7 +3,8 @@ title: "How to Filter Out Non-Shopify Demo Bookings"
 description: "Use Zapier and ShopifyOrNot to check storefronts, route Shopify leads, and review uncertain results before cancelling a demo."
 updated: "2026-12-05"
 author: "Team ShopifyOrNot"
-category: "Sales workflows"
+category: "Apps & Builders"
+tags: ["Shopify Detection", "Automation", "Shopify Apps"]
 readingTime: "3 min read"
 cover:
     url: "/blog/demo-booking-workflow.webp"
@@ -49,3 +50,17 @@ A negative detector response means the check found no Shopify signals. A headles
 ## Test before enabling cancellations
 
 Run the Zap with a known Shopify storefront, a known non-Shopify storefront, and a missing or unreachable URL. Confirm each test reaches the intended branch and that the review branch leaves existing bookings alone. Keep automatic cancellations disabled until you have verified those outcomes using test bookings.
+
+## FAQs
+
+### Can I qualify a storefront before the demo is booked?
+
+Yes, if your intake form can run the check before sharing the scheduling link.
+
+### What happens when the check times out?
+
+Keep any existing booking in place and send the lead to review.
+
+### Should I automatically cancel after a negative result?
+
+Confirm the store uses another platform before cancelling. Inconclusive results belong in a review queue.

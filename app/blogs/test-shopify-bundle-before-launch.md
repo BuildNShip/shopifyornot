@@ -1,0 +1,28 @@
+---
+title: "How to Test a Shopify Bundle Before Launch"
+description: "Run one Shopify bundle through mobile checkout, inventory, fulfillment, and returns before promoting it."
+date: "2026-12-05"
+author: "Team ShopifyOrNot"
+category: "Store Playbooks"
+tags: ["Bundles", "Inventory", "Fulfillment"]
+---
+
+Run a bundle through the same workflow your customers and warehouse will use. Record the expected result and actual result for every step so you can make a clear launch decision.
+
+## Complete one end-to-end rehearsal
+
+- **Mobile product page.** Check that the buyer can identify every item, available variation, and total price.
+- **Inventory.** Put one component close to running out and check the bundle's displayed availability. For supported Shopify bundles, component quantities and available inventory affect the number of bundles you can sell. [Shopify bundle eligibility and inventory](https://help.shopify.com/en/manual/products/bundles/eligibility-and-considerations)
+- **Discounts and shipping.** Try the actual launch code and one mixed cart with standalone products. Check the item totals and shipping price.
+- **Operations.** Ask the fulfillment team to identify what ships from the order record. Rehearse a return for one item to check your support instructions.
+
+## FAQs
+
+### Should I test bundles and individual items in the same cart?
+Yes. Mixed carts can expose differences in shipping or promotions that an all-bundle cart won't reveal.
+
+### What if a component sells separately?
+Check the bundle again after the component's stock changes. Record what shoppers see when one component becomes unavailable.
+
+### When should I repeat the test?
+Repeat it after changing the bundle contents, offer, shipping profiles, fulfillment workflow, or returns policy.

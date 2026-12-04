@@ -1,5 +1,7 @@
 export const siteUrl = "https://shopifyornot.in";
 export const blogPath = "/blogs";
+export const whatsappCommerceHubId = "shopify-whatsapp-commerce";
+export const tipsCategory = "Tips & Tricks";
 export const editorialTeam = { name: "Team ShopifyOrNot", path: "/the-story" };
 export const blogTitle = "Shopify D2C Blog";
 export const blogDescription =

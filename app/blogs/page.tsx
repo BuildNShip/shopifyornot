@@ -3,7 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import {
-    blogDescription, blogImage, blogPath, blogPostPath, blogTitle, formatBlogDate, siteUrl,
+    blogDescription, blogImage, blogPath, blogPostPath, blogTitle, formatBlogDate, siteUrl, tipsCategory, whatsappCommerceHubId,
 } from "../lib/blog-seo";
 import { getAllBlogPosts, type BlogPost } from "../lib/blogs";
 import JsonLd from "../components/JsonLd";
@@ -13,6 +13,7 @@ import styles from "./page.module.css";
 const title = `${blogTitle} | ShopifyOrNot`;
 
 const categorySections = [
+    { id: "tips-and-tricks", title: tipsCategory },
     { id: "shopify-updates", title: "Shopify Updates" },
     { id: "store-playbooks", title: "Store Playbooks" },
     { id: "merchant-stories", title: "Merchant Stories" },
@@ -40,9 +41,11 @@ export const metadata: Metadata = {
     },
 };
 
-function PostCard({ post, featured = false }: { post: BlogPost; featured?: boolean }) {
+function PostCard({
+    post, featured = false, nested = false,
+}: { post: BlogPost; featured?: boolean; nested?: boolean }) {
     const { author, category, cover, date, description, title, updated } = post.frontmatter;
-    const Heading = featured ? "h2" : "h3";
+    const Heading = featured ? "h2" : nested ? "h4" : "h3";
     const displayDate = updated ?? date;
 
     return (
@@ -127,14 +130,27 @@ export default async function BlogsPage() {
 
             {featured && <PostCard post={featured} featured />}
 
-            {groups.map(({ id, title, posts }) => (
-                <section key={id} aria-labelledby={id} className={styles.articles}>
-                    <h2 id={id}>{title}</h2>
-                    <div className={styles.grid}>
-                        {posts.map((post) => <PostCard key={post.slug} post={post} />)}
-                    </div>
-                </section>
-            ))}
+            {groups.map(({ id, title, posts }) => {
+                const isWhatsAppHub = title === tipsCategory;
+                return (
+                    <section key={id} aria-labelledby={id} className={styles.articles}>
+                        <h2 id={id}>{title}</h2>
+                        {isWhatsAppHub && (
+                            <header className={styles.hubHeader}>
+                                <h3 id={whatsappCommerceHubId}>Shopify WhatsApp Commerce</h3>
+                                <p className={styles.description}>
+                                    Set up customer opt-in, recover checkouts, confirm COD orders, share tracking,
+                                    and measure sales from WhatsApp.
+                                </p>
+                                <Link href={blogPostPath("shopify-whatsapp-opt-in")}>Start with WhatsApp opt-in</Link>
+                            </header>
+                        )}
+                        <div className={styles.grid}>
+                            {posts.map((post) => <PostCard key={post.slug} post={post} nested={isWhatsAppHub} />)}
+                        </div>
+                    </section>
+                );
+            })}
         </div>
     );
 }

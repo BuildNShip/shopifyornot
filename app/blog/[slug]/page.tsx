@@ -6,7 +6,7 @@ import { notFound } from "next/navigation";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import {
-    blogImage, blogPath, blogPostPath, editorialTeam, formatBlogDate, siteUrl,
+    blogImage, blogPath, blogPostPath, editorialTeam, formatBlogDate, siteUrl, tipsCategory, whatsappCommerceHubId,
 } from "../../lib/blog-seo";
 import { getAllBlogPosts, getBlogPost, getBlogSlugs } from "../../lib/blogs";
 import JsonLd from "../../components/JsonLd";
@@ -169,7 +169,13 @@ export default async function BlogPage({ params }: BlogPageProps) {
             </nav>
             <article>
                 <header className={styles.header}>
-                    {category && <p className={styles.kicker}>{category}</p>}
+                    {category && (
+                        <p className={styles.kicker}>
+                            {category === tipsCategory
+                                ? <Link href={`${blogPath}#${whatsappCommerceHubId}`}>Shopify WhatsApp Commerce</Link>
+                                : category}
+                        </p>
+                    )}
                     <h1 className={styles.title}>{title}</h1>
                     {description && <p className={styles.description}>{description}</p>}
                     <div className={styles.metaRow}>

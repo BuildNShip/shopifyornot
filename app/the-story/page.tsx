@@ -1,4 +1,17 @@
-import React from "react";
+import type { Metadata } from "next";
+import Link from "next/link";
+import { blogPath, editorialTeam } from "../lib/blog-seo";
+
+const title = "The Story Behind ShopifyOrNot";
+const description = "Meet the team behind ShopifyOrNot and learn why we built a checker for Shopify storefronts.";
+
+export const metadata: Metadata = {
+    title,
+    description,
+    alternates: { canonical: editorialTeam.path },
+    openGraph: { type: "website", title, description, url: editorialTeam.path },
+    twitter: { card: "summary", title, description },
+};
 
 export default function TheStoryPage() {
     return (
@@ -90,9 +103,12 @@ export default function TheStoryPage() {
                     </p>
 
                     <p className="text-[#666666]">
-                        - Team ShopifyOrNot
+                        {editorialTeam.name}
                     </p>
                 </article>
+                <Link href={blogPath} className="inline-block text-[#003E2F] underline underline-offset-4">
+                    Read our Shopify guides
+                </Link>
             </div>
         </section>
     );

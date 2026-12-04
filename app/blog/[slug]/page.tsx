@@ -1,200 +1,219 @@
 import type { Metadata } from "next";
+import Link from "next/link";
+import { ArrowUpRight } from "lucide-react";
 import { notFound } from "next/navigation";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
-import { getBlogPost, getBlogSlugs } from "../../lib/blogs";
+import {
+    blogImage, blogPath, blogPostPath, editorialTeam, formatBlogDate, serializeJsonLd, siteUrl,
+} from "../../lib/blog-seo";
+import { getAllBlogPosts, getBlogPost, getBlogSlugs } from "../../lib/blogs";
 import styles from "./page.module.css";
 
-type BlogPageParams = { slug: string };
-const siteUrl = "https://shopifyornot.in";
-const defaultOgImage = `${siteUrl}/meta-image.png`;
-const fallbackDescription =
-    "ShopifyOrNot blog post with tips, stories, and Shopify detection benchmarks.";
-const fallbackKeywords = ["Shopify detector tips", "Shopify outbound", "Shopify API"];
+function getArticleSections(markdown: string) {
+    const sections: { line: number; id: string; label: string }[] = [];
+    let fence: string | undefined;
+    const ids = new Set<string>();
 
-function formatDate(dateString?: string) {
-    if (!dateString) {
-        return null;
-    }
+    markdown.split(/\r?\n/).forEach((line, index) => {
+        const fenceStart = line.match(/^\s{0,3}(`{3,}|~{3,})(.*)$/);
+        if (fenceStart) {
+            if (!fence) {
+                fence = fenceStart[1];
+            } else if (fenceStart[1].startsWith(fence) && !fenceStart[2].trim()) {
+                fence = undefined;
+            }
+            return;
+        }
 
-    const parsedDate = new Date(dateString);
+        const heading = !fence && line.match(/^ {0,3}##[ \t]+(.+?)\s*#*\s*$/);
+        if (!heading) {
+            return;
+        }
 
-    if (Number.isNaN(parsedDate.getTime())) {
-        return dateString;
-    }
+        const label = heading[1].replace(/[*_`]/g, "").trim();
+        const base = label.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "section";
+        let id = base;
+        for (let suffix = 2; ids.has(id); suffix++) {
+            id = `${base}-${suffix}`;
+        }
+        ids.add(id);
+        sections.push({ line: index + 1, id, label });
+    });
 
-    return new Intl.DateTimeFormat("en-US", {
-        year: "numeric",
-        month: "long",
-        day: "numeric",
-    }).format(parsedDate);
+    return sections;
 }
+
+type BlogPageProps = { params: Promise<{ slug: string }> };
 
 export async function generateStaticParams() {
-    const slugs = await getBlogSlugs();
-    return slugs.map((slug) => ({ slug }));
+    return (await getBlogSlugs()).map((slug) => ({ slug }));
 }
 
-export async function generateMetadata({
-    params,
-}: {
-    params: Promise<BlogPageParams> | BlogPageParams;
-}): Promise<Metadata> {
+export async function generateMetadata({ params }: BlogPageProps): Promise<Metadata> {
     const { slug } = await params;
     const post = await getBlogPost(slug);
-
-    if (!post) {
-        return {
-            title: "Blog post not found | ShopifyOrNot",
-        };
-    }
-
-    const { frontmatter } = post;
-    const description = frontmatter.description ?? fallbackDescription;
-    const keywords = frontmatter.keywords?.length ? frontmatter.keywords : fallbackKeywords;
-    const canonicalUrl = `${siteUrl}/blog/${slug}`;
-
-    return {
-        title: `${frontmatter.title} | ShopifyOrNot Blog`,
-        description,
-        keywords,
-        alternates: {
-            canonical: canonicalUrl,
-        },
-        robots: {
-            index: true,
-            follow: true,
-        },
-        openGraph: {
-            title: frontmatter.title,
-            description,
-            type: "article",
-            url: canonicalUrl,
-            siteName: "ShopifyOrNot.in",
-            publishedTime: frontmatter.date,
-            modifiedTime: frontmatter.date,
-            authors: frontmatter.author ? [frontmatter.author] : undefined,
-            tags: keywords,
-            images: [
-                {
-                    url: defaultOgImage,
-                    width: 1200,
-                    height: 630,
-                    alt: frontmatter.title,
-                },
-            ],
-        },
-        twitter: {
-            card: "summary_large_image",
-            title: frontmatter.title,
-            description,
-            images: [defaultOgImage],
-            site: "@shopifyornot",
-            creator: frontmatter.author,
-        },
-    };
-}
-
-export default async function BlogPage({
-    params,
-}: {
-    params: Promise<BlogPageParams> | BlogPageParams;
-}) {
-    const { slug } = await params;
-    const post = await getBlogPost(slug);
-
     if (!post) {
         notFound();
     }
 
-    const { frontmatter, content } = post;
-    const formattedDate = formatDate(frontmatter.date);
-    const metaDescription = frontmatter.description ?? fallbackDescription;
-    const canonicalUrl = `${siteUrl}/blog/${slug}`;
-    const jsonLd = {
-        "@context": "https://schema.org",
-        "@type": "Article",
-        headline: frontmatter.title,
-        description: metaDescription,
-        author: frontmatter.author
-            ? { "@type": "Person", name: frontmatter.author }
-            : { "@type": "Organization", name: "ShopifyOrNot.in" },
-        datePublished: frontmatter.date,
-        dateModified: frontmatter.date,
-        mainEntityOfPage: canonicalUrl,
-        image: [defaultOgImage],
-        keywords: frontmatter.keywords ?? fallbackKeywords,
-        publisher: {
-            "@type": "Organization",
-            name: "ShopifyOrNot.in",
-            logo: {
-                "@type": "ImageObject",
-                url: defaultOgImage,
-            },
+    const { author, category, date, description, title, updated } = post.frontmatter;
+    const path = blogPostPath(slug);
+
+    return {
+        title: `${title} | ShopifyOrNot`,
+        description,
+        authors: author ? [{ name: author, url: author === editorialTeam.name ? editorialTeam.path : undefined }] : [],
+        keywords: [],
+        alternates: { canonical: path },
+        openGraph: {
+            title,
+            description,
+            type: "article",
+            url: path,
+            siteName: "ShopifyOrNot",
+            publishedTime: date,
+            modifiedTime: updated,
+            authors: author ? [author] : undefined,
+            section: category,
+            images: [blogImage],
+        },
+        twitter: {
+            card: "summary_large_image",
+            title,
+            description,
+            images: [blogImage.url],
         },
     };
-    const breadcrumbJsonLd = {
+}
+
+export default async function BlogPage({ params }: BlogPageProps) {
+    const { slug } = await params;
+    const post = await getBlogPost(slug);
+    if (!post) {
+        notFound();
+    }
+
+    const { author, category, date, description, readingTime, title, updated } = post.frontmatter;
+    const canonicalUrl = new URL(blogPostPath(slug), siteUrl).href;
+    const breadcrumbs = [
+        { name: "Home", path: "/" },
+        { name: "Blog", path: blogPath },
+        { name: title, path: blogPostPath(slug) },
+    ];
+    const publisher = {
+        "@type": "Organization",
+        name: "ShopifyOrNot",
+        url: siteUrl,
+        logo: { "@type": "ImageObject", url: `${siteUrl}/logo.png` },
+    };
+    const structuredData = {
         "@context": "https://schema.org",
-        "@type": "BreadcrumbList",
-        itemListElement: [
+        "@graph": [
             {
-                "@type": "ListItem",
-                position: 1,
-                name: "Home",
-                item: siteUrl,
+                "@type": "BlogPosting",
+                headline: title,
+                description,
+                author: author === editorialTeam.name
+                    ? { "@type": "Organization", name: author, url: new URL(editorialTeam.path, siteUrl).href }
+                    : author ? { "@type": "Person", name: author } : undefined,
+                datePublished: date,
+                dateModified: updated,
+                articleSection: category,
+                mainEntityOfPage: { "@type": "WebPage", "@id": canonicalUrl },
+                publisher,
             },
             {
-                "@type": "ListItem",
-                position: 2,
-                name: "Blog",
-                item: `${siteUrl}/blogs`,
-            },
-            {
-                "@type": "ListItem",
-                position: 3,
-                name: frontmatter.title,
-                item: canonicalUrl,
+                "@type": "BreadcrumbList",
+                itemListElement: breadcrumbs.map(({ name, path }, index) => ({
+                    "@type": "ListItem",
+                    position: index + 1,
+                    name,
+                    item: new URL(path, siteUrl).href,
+                })),
             },
         ],
     };
+    const sections = getArticleSections(post.content);
+    const sectionIds = new Map(sections.map(({ line, id }) => [line, id]));
+    const relatedPosts = (await getAllBlogPosts()).filter((entry) => entry.slug !== slug).slice(0, 3);
 
     return (
-        <section className={styles.blogPage}>
-            <header className={styles.header}>
-                <p className={styles.kicker}>ShopifyOrNot Blog</p>
-                <h1 className={styles.title}>{frontmatter.title}</h1>
-                {frontmatter.description && (
-                    <p className={styles.description}>{frontmatter.description}</p>
-                )}
-                <div className={styles.metaRow}>
-                    {frontmatter.author && <span className={styles.metaItem}>{frontmatter.author}</span>}
-                    {formattedDate && <span className={styles.metaItem}>{formattedDate}</span>}
-                    {frontmatter.readingTime && (
-                        <span className={styles.metaItem}>{frontmatter.readingTime}</span>
-                    )}
-                </div>
-                {frontmatter.keywords?.length ? (
-                    <div className={styles.tags} aria-label="Keywords">
-                        {frontmatter.keywords.map((keyword) => (
-                            <span key={keyword} className={styles.tag}>
-                                {keyword}
+        <div className={styles.blogPage}>
+            <nav aria-label="Breadcrumb" className={styles.breadcrumbs}>
+                <ol>
+                    {breadcrumbs.slice(0, -1).map(({ name, path }) => (
+                        <li key={path}><Link href={path}>{name}</Link></li>
+                    ))}
+                    <li aria-current="page">{title}</li>
+                </ol>
+            </nav>
+            <article>
+                <header className={styles.header}>
+                    {category && <p className={styles.kicker}>{category}</p>}
+                    <h1 className={styles.title}>{title}</h1>
+                    {description && <p className={styles.description}>{description}</p>}
+                    <div className={styles.metaRow}>
+                        {author && (
+                            <span className={styles.byline}>
+                                By {author === editorialTeam.name
+                                    ? <Link href={editorialTeam.path} rel="author">{author}</Link>
+                                    : author}
                             </span>
-                        ))}
+                        )}
+                        {date && <span>Published <time dateTime={date}>{formatBlogDate(date)}</time></span>}
+                        {updated && <span>Updated <time dateTime={updated}>{formatBlogDate(updated)}</time></span>}
+                        {readingTime && <span>{readingTime}</span>}
                     </div>
-                ) : null}
-            </header>
-
-            <article className={styles.article}>
-                <ReactMarkdown remarkPlugins={[remarkGfm]}>{content}</ReactMarkdown>
+                </header>
+                <div className={styles.readingLayout}>
+                    {sections.length > 0 && (
+                        <nav className={styles.contents} aria-label="On this page">
+                            <details open>
+                                <summary>On this page</summary>
+                                <ol>
+                                    {sections.map(({ id, label }) => (
+                                        <li key={id}><a href={`#${id}`}>{label}</a></li>
+                                    ))}
+                                </ol>
+                            </details>
+                        </nav>
+                    )}
+                    <div className={styles.article}>
+                        <ReactMarkdown
+                            remarkPlugins={[remarkGfm]}
+                            components={{
+                                h2: ({ node, ...props }) => (
+                                    <h2 {...props} id={sectionIds.get(node?.position?.start.line ?? 0)} />
+                                ),
+                                table: ({ children }) => (
+                                    <div className={styles.tableWrap} tabIndex={0} role="region" aria-label="Comparison table">
+                                        <table>{children}</table>
+                                    </div>
+                                ),
+                            }}
+                        >
+                            {post.content}
+                        </ReactMarkdown>
+                    </div>
+                </div>
             </article>
+            {relatedPosts.length > 0 && (
+                <aside className={styles.related} aria-labelledby="related-heading">
+                    <h2 id="related-heading">Related articles</h2>
+                    <ul>
+                        {relatedPosts.map((entry) => (
+                            <li key={entry.slug}>
+                                <Link href={blogPostPath(entry.slug)}>{entry.frontmatter.title}<ArrowUpRight aria-hidden="true" size={18} /></Link>
+                            </li>
+                        ))}
+                    </ul>
+                </aside>
+            )}
             <script
                 type="application/ld+json"
-                dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+                dangerouslySetInnerHTML={{ __html: serializeJsonLd(structuredData) }}
             />
-            <script
-                type="application/ld+json"
-                dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
-            />
-        </section>
+        </div>
     );
 }

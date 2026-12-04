@@ -1,10 +1,11 @@
 ---
-title: "How to Get Rid of Non-Shopify Demos From Your Calendar (and Never Miss a Real Shopify Lead Again)"
+title: "How to Filter Out Non-Shopify Demo Bookings"
 description: "Automation playbook to filter out non-Shopify demo bookings so your calendar stays open for real Shopify leads."
-author: "Team ShopifyOrNot.in"
+author: "Team ShopifyOrNot"
+category: "Sales workflows"
 ---
 
-# How to Get Rid of Non-Shopify Demos From Your Calendar (and Never Miss a Real Shopify Lead Again)
+# How to Filter Out Non-Shopify Demo Bookings
 
 If you’re building a **Shopify app or plugin**, then your _only_ ICP is **Shopify stores**.
 
@@ -15,7 +16,7 @@ But here’s the painful truth:
 
 While it may _look_ like your campaigns are working (“Wow, 30 demos booked today!”), the reality is:
 
-### 🔥 70% of those demos are noise — and they steal time, energy, and real revenue opportunities.
+🔥 70% of those demos are noise — and they steal time, energy, and real revenue opportunities.
 
 Let’s break down the _actual_ pain this causes, and how to automate the entire filtering process.
 
@@ -78,7 +79,7 @@ This can cost you **thousands in lost ARR every month**.
 
 ---
 
-# ✅ The Fix: Auto-Reject Non-Shopify Demo Bookings (Before They Hit Your Calendar)
+## ✅ The Fix: Auto-Reject Non-Shopify Demo Bookings (Before They Hit Your Calendar)
 
 Instead of manually checking leads _after_ they book, you should **stop non-Shopify leads at the time of booking**.
 
@@ -103,7 +104,7 @@ Just ensure your booking form **collects the website URL**.
 
 ---
 
-## Step 1 — Make sure your demo booking form includes: “Website URL”
+### Step 1 — Make sure your demo booking form includes: “Website URL”
 
 This is important.
 
@@ -115,7 +116,7 @@ Because ShopifyOrNot must evaluate the website before allowing the booking throu
 
 ---
 
-## Step 2 — Send new calendar bookings to Zapier
+### Step 2 — Send new calendar bookings to Zapier
 
 In Zapier:
 
@@ -124,7 +125,7 @@ In Zapier:
 
 ---
 
-## Step 3 — Call ShopifyOrNot API to check if the site is Shopify
+### Step 3 — Call ShopifyOrNot API to check if the site is Shopify
 
 Add a Webhook GET request:
 
@@ -144,7 +145,7 @@ Zapier will receive:
 
 ---
 
-## Step 4 — Add a filter: Only continue if `is_shopify = true`
+### Step 4 — Add a filter: Only continue if `is_shopify = true`
 
 If it's NOT Shopify:
 
@@ -160,7 +161,7 @@ If it IS Shopify:
 
 ---
 
-## Step 5 — Auto-Reject Non-Shopify Demos
+### Step 5 — Auto-Reject Non-Shopify Demos
 
 In Zapier:
 
@@ -182,7 +183,7 @@ Your calendar now stays clean, uncluttered, and focused only on **qualified Shop
 
 ---
 
-# ⭐ Why This Automation Is a Game-Changer
+## ⭐ Why This Automation Is a Game-Changer
 
 ### ⏱️ Saves 1–5 hours per week
 

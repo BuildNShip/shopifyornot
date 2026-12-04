@@ -1,188 +1,46 @@
 ---
-title: "How to Check If a Website Is Built on Shopify in 2025 (5 Free Methods + Real Examples)"
-description: "Learn 5 accurate and free ways to check if any website is built on Shopify in 2025. Includes real examples like Gymshark, Allbirds, Heatonist, Fashion Nova, and more."
+title: "How to Check If a Website Uses Shopify in 2026"
+description: "Check a storefront for Shopify with five practical methods. Learn how to read store domains, page-source signals, and cart responses, including on headless sites."
 date: "2025-11-30"
-author: "Team ShopifyOrNot.in"
-keywords: ["check shopify website", "shopify detector 2025", "is site built on shopify", "shopify tech stack checker"]
+updated: "2026-12-05"
+author: "Team ShopifyOrNot"
+category: "Shopify detection"
+readingTime: "4 min read"
+featured: true
 ---
 
-# How to Check If a Website Is Built on Shopify in 2025 (5 Free Methods + Real Examples)
+Paste the storefront URL into a [Shopify detector](/) and review the evidence. A `myshopify.com` domain paired with Shopify storefront code is stronger evidence than a single image or script hosted on Shopify’s CDN. If the first check is unclear, try one of the independent checks below.
 
-If you work in **ecommerce**, **sales**, **lead qualification**, or **agency services**, you often need to verify:
+## 1. Run a Shopify detector
 
-> **Is this store built on Shopify?**
+Enter the public storefront URL. Check the final URL after redirects, then review the score and individual signals. A redirect can land on a different shop or a localized storefront, so record the exact domain you checked.
 
-As of 2025, Shopify powers over 2 million stores globally — including top brands like Gymshark, Allbirds, Kylie Cosmetics, and Fashion Nova.
+In our December 2026 spot check, Allbirds returned several Shopify markers and the shop domain `weareallbirds.myshopify.com`. Gymshark returned only a Shopify CDN marker, even though [Shopify documents its move to Shopify Plus](https://www.shopify.com/dk/case-studies/gymshark). See the [2026 detector comparison](/blog/9-best-shopify-stores) for the inputs and results.
 
-Good news: checking if a website uses Shopify is now extremely fast and accurate.
+## 2. Check for a myshopify.com domain
 
-Below are **5 free methods**, supported with **real examples** and **live URLs** you can test immediately.
+Shopify assigns stores a `myshopify.com` address. If you find a store-specific address in the page source or a detector response, compare it with the shop you actually visited. An existing store address can redirect to the custom primary domain, as described in [Shopify’s domain documentation](https://help.shopify.com/en/manual/domains/domain-type/change-primary-domain).
 
----
+Guessing the address from the brand name is unreliable. The store may have registered a different name.
 
-## ⚡ Method 1: Use ShopifyOrNot.in (Instant Check in <2 Seconds)
+## 3. Look for Shopify code in the page source
 
-The fastest and simplest method:
+Open a product page and choose **View Page Source** in your browser. Search for `myshopify.com`, `window.Shopify`, `Shopify.theme`, or `cdn.shopify.com`. Several signals connected to the current shop carry more weight than a lone CDN asset.
 
-👉 **https://shopifyornot.in**
+Some Shopify theme assets are served from paths such as `/cdn/shop/` on the storefront’s own domain. [Shopify’s platform documentation](https://shopify.dev/docs/storefronts/themes/best-practices/performance/platform) describes this behavior.
 
-### Try these live examples:
+## 4. Check the storefront’s public cart response
 
-- https://shopifyornot.in/gymshark.com → ✔️ Shopify
-- https://shopifyornot.in/allbirds.com → ✔️ Shopify
-- https://shopifyornot.in/tesla.com → ❌ Not Shopify
-- https://shopifyornot.in/fashionnova.com → ✔️ Shopify Plus
-- https://shopifyornot.in/heatonist.com → ✔️ Shopify
-- https://shopifyornot.in/amazon.com → ❌ Not Shopify
+Shopify-hosted themes can expose a read-only `cart.js` response. A localized storefront that starts at `example.com/en-ca` may serve it at `/en-ca/cart.js`. You can inspect the response without adding products to the cart or entering payment details.
 
-**Why this is the best method:**
+[Shopify’s Ajax API documentation](https://shopify.dev/docs/api/ajax) explains locale handling and says the API is unavailable on custom storefronts. A missing cart response leaves the platform uncertain.
 
-- No extension
-- No login
-- Fastest detection
-- Accurate for Shopify + Shopify Plus + headless setups
+## 5. Compare with a technology profile
 
-For daily checks, use this method first.
+Look up the domain in a technology profiler or check whether the merchant or a platform partner documents the implementation. Pay attention to the date and whether the source describes a current observation or a historical migration.
 
----
+This is especially useful for headless storefronts, where a custom frontend may expose fewer Shopify signals. If you still have only weak evidence, mark the website **unknown** and review it manually.
 
-## 🔍 Method 2: The “myshopify.com” Redirect Trick (Works 98% of the Time)
+## Use the result to qualify a lead
 
-Every Shopify store has a secret base domain:
-
-`brandname.myshopify.com`
-
-Open this in your browser.
-
-The result reveals everything.
-
-### Example tests (you can try now):
-
-| Test URL | Result |
-|----------|--------|
-| gymshark.myshopify.com | Shopify login → ✔️ |
-| allbirds.myshopify.com | Login page → ✔️ |
-| fashionnova.myshopify.com | Active → ✔️ Shopify Plus |
-| colourpop.myshopify.com | Login → ✔️ Shopify Plus |
-| tesla.myshopify.com | 404 → ❌ Not Shopify |
-| apple.myshopify.com | 404 → ❌ Not Shopify |
-
-**How to read results:**
-
-- **Redirect or login page** → Definitely Shopify
-- **404** → Not Shopify (*or extremely rare Plus firewall block*)
-
-Still reliable in 2025.
-
----
-
-## 🧑‍💻 Method 3: View Page Source (Search for Shopify Code)
-
-Right-click → **View Page Source**  
-Press **Ctrl+F** to search these terms:
-
-- `Shopify.theme`
-- `Shopify.design_mode`
-- `cdn.shopify.com`
-- `checkout.shopify.com`
-- `myshopify.com`
-
-### Real-world examples:
-
-#### Gymshark.com  
-Search: `Shopify.theme`  
-Found:  
-`Shopify.theme = {"name":"Gymshark - Turbo v11"...}`  
-→ Shopify confirmed.
-
-#### KylieCosmetics.com  
-Search: `checkout.shopify.com`  
-Found dozens of matches → Shopify Plus.
-
-#### FashionNova.com  
-Search: `myshopify.com`  
-Hidden but present → Shopify Plus.
-
-#### Tesla.com  
-Search: `Shopify`  
-0 results → Not Shopify.
-
-This method works even on **headless** stores.
-
----
-
-## 🛒 Method 4: Check Cart or Checkout URL (Always Revealing)
-
-Shopify checkout URLs follow a predictable signature.
-
-Test these:
-
-- https://gymshark.com/cart → Shopify
-- https://allbirds.com/checkouts → Shopify checkout
-- https://heatonist.com/password → Shopify password page
-- https://fashionnova.com/checkouts/... → Shopify Plus checkout
-- https://tesla.com/cart → Custom → Not Shopify
-
-**Note:**  
-Shopify Plus stores can heavily customize the frontend, but **checkout cannot be fully hidden**.
-
----
-
-## 🧰 Method 5: Use Extensions & Paid Tools (Verified on 30 Nov 2025)
-
-Tool comparison:
-
-| Store | ShopifyOrNot.in | Wappalyzer | Koala Inspector | BuiltWith |
-|--------|----------------|------------|------------------|-----------|
-| Gymshark | ✔️ | ✔️ | ✔️ | ✔️ |
-| Fashion Nova | ✔️ | ✔️ | ✔️ (41 apps) | ✔️ |
-| Tesla | ❌ | ❌ | ❌ | ❌ |
-| Reign Body Fuel | ✔️ | ✔️ | ✔️ | ✔️ |
-| Glossier (custom after 2024) | ❌ | ❌ | ❌ | ❌ |
-
-**Takeaway:**  
-- ShopifyOrNot.in → Fastest  
-- Koala Inspector → Most detailed  
-- Wappalyzer → Good for quick browser checks  
-- BuiltWith → Great for enterprise research
-
----
-
-# 🧭 Which Method Should You Use?
-
-### For daily single checks  
-→ **https://shopifyornot.in**
-
-### For checking 50–100 leads  
-→ Use ShopifyOrNot.in **bulk paste** or **API**
-
-### For highest accuracy  
-→ Combine **Method 1 + Method 2**
-
-### For sales teams qualifying DTC brands  
-→ Bookmark the tool & share across your workflow.
-
----
-
-# 🎯 Final Thoughts
-
-In 2025, verifying a Shopify store takes less than a second.  
-Whether you're:
-
-- Prospecting  
-- Qualifying ecommerce leads  
-- Auditing competitor websites  
-- Building a data pipeline  
-
-These 5 methods ensure you get accurate results every time.
-
-Try it on your own store now:  
-👉 **https://shopifyornot.in/yourstore.com**
-
----
-
-# 📘 Bonus for Developers & SDR Teams  
-You can integrate the **FREE ShopifyOrNot API** into your CRM, enrichment workflow, or lead scraping tools.
-
-API Docs:  
-👉 https://shopifyornot.in/api-docs
+Record the domain, check date, and strongest signal. Send timeouts and ambiguous responses to a review queue before you rule out the lead. If you qualify demo requests at scale, see the [Shopify lead routing playbook](/blog/how-to-filter-out-non-shopify-demos).

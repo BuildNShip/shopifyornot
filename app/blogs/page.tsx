@@ -1,164 +1,83 @@
-import Link from "next/link";
 import type { Metadata } from "next";
-import { getAllBlogPosts } from "../lib/blogs";
+import Link from "next/link";
+import { ArrowUpRight, BookOpen, ScanSearch, Workflow } from "lucide-react";
+import {
+    blogDescription, blogImage, blogPath, blogPostPath, blogTitle, formatBlogDate,
+} from "../lib/blog-seo";
+import { getAllBlogPosts, type BlogPost } from "../lib/blogs";
 import styles from "./page.module.css";
 
+const title = `${blogTitle} | ShopifyOrNot Blog`;
+
 export const metadata: Metadata = {
-    title: "ShopifyOrNot Blog | Shopify Detection Guides & Updates",
-    description:
-        "Concise Shopify detection guides, outbound playbooks, and product updates from the ShopifyOrNot team.",
-    keywords: [
-        "ShopifyOrNot blog",
-        "Shopify detector guides",
-        "Shopify outbound tips",
-        "Shopify API updates",
-        "Shopify store checker",
-    ],
-    alternates: {
-        canonical: "/blogs",
-    },
-    robots: {
-        index: true,
-        follow: true,
-    },
+    title,
+    description: blogDescription,
+    keywords: [],
+    alternates: { canonical: blogPath },
     openGraph: {
         type: "website",
-        url: "https://shopifyornot.in/blogs",
-        title: "ShopifyOrNot Blog | Shopify Detection Guides & Updates",
-        description:
-            "Shopify detection best practices, outbound workflows, and product updates from ShopifyOrNot.",
-        siteName: "ShopifyOrNot.in",
-        images: [
-            {
-                url: "https://shopifyornot.in/meta-image.png",
-                width: 1200,
-                height: 630,
-                alt: "ShopifyOrNot Blog preview",
-            },
-        ],
+        url: blogPath,
+        title,
+        description: blogDescription,
+        siteName: "ShopifyOrNot",
+        images: [blogImage],
     },
     twitter: {
         card: "summary_large_image",
-        title: "ShopifyOrNot Blog | Shopify Detection Guides & Updates",
-        description:
-            "Shopify detection best practices, outbound workflows, and product updates from ShopifyOrNot.",
-        images: ["https://shopifyornot.in/meta-image.png"],
-        site: "@shopifyornot",
+        title,
+        description: blogDescription,
+        images: [blogImage.url],
     },
 };
 
-function formatDate(dateString?: string) {
-    if (!dateString) {
-        return null;
-    }
+function PostCard({ post, featured = false }: { post: BlogPost; featured?: boolean }) {
+    const { author, category, date, description, title, updated } = post.frontmatter;
+    const Heading = featured ? "h2" : "h3";
+    const Icon = featured ? ScanSearch : category === "Sales workflows" ? Workflow : BookOpen;
+    const displayDate = updated ?? date;
 
-    const parsedDate = new Date(dateString);
-    if (Number.isNaN(parsedDate.getTime())) {
-        return dateString;
-    }
-
-    return new Intl.DateTimeFormat("en-US", {
-        month: "short",
-        day: "numeric",
-        year: "numeric",
-    }).format(parsedDate);
+    return (
+        <article className={featured ? styles.featured : styles.card}>
+            <div className={styles.cardTop}>
+                <span className={styles.icon}><Icon aria-hidden="true" size={22} /></span>
+                <ArrowUpRight aria-hidden="true" size={21} />
+            </div>
+            <p className={styles.label}>{featured ? "Featured guide" : category}</p>
+            <Heading className={styles.cardTitle}>
+                <Link href={blogPostPath(post.slug)}>{title}</Link>
+            </Heading>
+            {description && <p className={styles.description}>{description}</p>}
+            <div className={styles.meta}>
+                {author && <span>{author}</span>}
+                {displayDate && <span>{updated && "Updated "}<time dateTime={displayDate}>{formatBlogDate(displayDate)}</time></span>}
+            </div>
+        </article>
+    );
 }
 
 export default async function BlogsPage() {
     const posts = await getAllBlogPosts();
-    const [featured, ...rest] = posts;
-    const blogJsonLd = {
-        "@context": "https://schema.org",
-        "@type": "Blog",
-        name: "ShopifyOrNot Blog",
-        url: "https://shopifyornot.in/blogs",
-        description:
-            "Shopify detection guides, outbound playbooks, and product updates from ShopifyOrNot.",
-        publisher: {
-            "@type": "Organization",
-            name: "ShopifyOrNot.in",
-            url: "https://shopifyornot.in",
-        },
-    };
+    const featured = posts.find(({ frontmatter }) => frontmatter.featured);
+    const remainingPosts = posts.filter((post) => post !== featured);
 
     return (
-        <section className={styles.page}>
-            <div className={styles.hero}>
-                <div className={styles.heroContent}>
-                    <p className={styles.kicker}>ShopifyOrNot Blog</p>
-                    <h1 className={styles.title}>Guides, Benchmarks, and Stories</h1>
-                    <p className={styles.subtitle}>
-                        Deep-dives on Shopify detection, outbound workflows, and how we build ShopifyOrNot.
-                    </p>
-                    <div className={styles.heroMeta}>
-                        <span className={styles.heroStat}>{posts.length} articles</span>
-                        <span className={styles.heroDot} />
-                        <span className={styles.heroStat}>Built for sales and product teams</span>
-                    </div>
-                </div>
-                <div className={styles.heroBadge}>
-                    <span className={styles.heroBadgeGlow} />
-                    <span className={styles.heroBadgeText}>Updated regularly</span>
-                </div>
-            </div>
+        <div className={styles.page}>
+            <header className={styles.header}>
+                <p className={styles.eyebrow}>ShopifyOrNot Blog</p>
+                <h1>{blogTitle}</h1>
+                <p className={styles.description}>{blogDescription}</p>
+            </header>
 
-            {featured && (
-                <Link href={`/blog/${featured.slug}`} className={styles.featuredCard}>
-                    <div className={styles.featuredEyebrow}>Featured</div>
-                    <h2 className={styles.featuredTitle}>{featured.frontmatter.title}</h2>
-                    {featured.frontmatter.description && (
-                        <p className={styles.featuredDescription}>{featured.frontmatter.description}</p>
-                    )}
-                    <div className={styles.meta}>
-                        {featured.frontmatter.author && <span>{featured.frontmatter.author}</span>}
-                        {featured.frontmatter.date && <span>• {formatDate(featured.frontmatter.date)}</span>}
-                        {featured.frontmatter.readingTime && (
-                            <span className={styles.pill}>{featured.frontmatter.readingTime}</span>
-                        )}
-                    </div>
-                    {featured.frontmatter.keywords?.length ? (
-                        <div className={styles.tagRow} aria-label="Keywords">
-                            {featured.frontmatter.keywords.slice(0, 4).map((keyword) => (
-                                <span key={keyword} className={styles.tag}>
-                                    {keyword}
-                                </span>
-                            ))}
-                        </div>
-                    ) : null}
-                </Link>
-            )}
+            {featured && <PostCard post={featured} featured />}
 
-            <div className={styles.grid}>
-                {rest.map((post) => (
-                    <Link key={post.slug} href={`/blog/${post.slug}`} className={styles.card}>
-                        <div className={styles.cardEyebrow}>Article</div>
-                        <h3 className={styles.cardTitle}>{post.frontmatter.title}</h3>
-                        {post.frontmatter.description && (
-                            <p className={styles.cardDescription}>{post.frontmatter.description}</p>
-                        )}
-                        <div className={styles.meta}>
-                            {post.frontmatter.author && <span>{post.frontmatter.author}</span>}
-                            {post.frontmatter.date && <span>• {formatDate(post.frontmatter.date)}</span>}
-                            {post.frontmatter.readingTime && (
-                                <span className={styles.pill}>{post.frontmatter.readingTime}</span>
-                            )}
-                        </div>
-                        {post.frontmatter.keywords?.length ? (
-                            <div className={styles.tagRow} aria-label="Keywords">
-                                {post.frontmatter.keywords.slice(0, 3).map((keyword) => (
-                                    <span key={keyword} className={styles.tag}>
-                                        {keyword}
-                                    </span>
-                                ))}
-                            </div>
-                        ) : null}
-                    </Link>
-                ))}
-            </div>
-            <script
-                type="application/ld+json"
-                dangerouslySetInnerHTML={{ __html: JSON.stringify(blogJsonLd) }}
-            />
-        </section>
+            <section aria-labelledby="articles-heading" className={styles.articles}>
+                <h2 id="articles-heading">{featured ? "More articles" : "Articles"}</h2>
+                {remainingPosts.length ? (
+                    <div className={styles.grid}>
+                        {remainingPosts.map((post) => <PostCard key={post.slug} post={post} />)}
+                    </div>
+                ) : <p>No additional articles yet.</p>}
+            </section>
+        </div>
     );
 }

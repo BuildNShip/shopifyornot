@@ -6,9 +6,11 @@ export type BlogFrontmatter = {
     title: string;
     description?: string;
     date?: string;
+    updated?: string;
     author?: string;
     readingTime?: string;
-    keywords?: string[];
+    category?: string;
+    featured?: boolean;
 };
 
 export type BlogPost = {
@@ -32,7 +34,7 @@ function stripLeadingHeading(markdown: string) {
     }
 
     const firstLine = lines[firstNonEmptyIndex].trim();
-    if (!firstLine.startsWith("#")) {
+    if (!firstLine.startsWith("# ")) {
         return markdown;
     }
 
@@ -58,7 +60,20 @@ export async function getBlogSlugs(): Promise<string[]> {
         .map((file) => file.replace(/\.md$/, ""));
 }
 
+function toIsoDate(value: unknown) {
+    if (typeof value !== "string" && !(value instanceof Date)) {
+        return undefined;
+    }
+
+    const date = new Date(value);
+    return Number.isNaN(date.getTime()) ? undefined : date.toISOString().slice(0, 10);
+}
+
 export async function getBlogPost(slug: string): Promise<BlogPost | null> {
+    if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)) {
+        return null;
+    }
+
     const markdownPath = path.join(blogsDirectory, `${slug}.md`);
 
     try {
@@ -68,10 +83,12 @@ export async function getBlogPost(slug: string): Promise<BlogPost | null> {
         const frontmatter: BlogFrontmatter = {
             title: data.title ?? slug,
             description: data.description,
-            date: data.date,
+            date: toIsoDate(data.date),
+            updated: toIsoDate(data.updated),
             author: data.author,
             readingTime: data.readingTime,
-            keywords: Array.isArray(data.keywords) ? data.keywords : undefined,
+            category: data.category,
+            featured: data.featured === true,
         };
 
         return {
@@ -90,8 +107,8 @@ export async function getAllBlogPosts(): Promise<BlogPost[]> {
     return posts
         .filter((post): post is BlogPost => Boolean(post))
         .sort((a, b) => {
-            const dateA = a.frontmatter.date ? new Date(a.frontmatter.date).getTime() : 0;
-            const dateB = b.frontmatter.date ? new Date(b.frontmatter.date).getTime() : 0;
+            const dateA = Date.parse(a.frontmatter.updated ?? a.frontmatter.date ?? "1970-01-01");
+            const dateB = Date.parse(b.frontmatter.updated ?? b.frontmatter.date ?? "1970-01-01");
             return dateB - dateA;
         });
 }

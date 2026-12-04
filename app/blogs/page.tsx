@@ -139,8 +139,8 @@ export default async function BlogsPage() {
                             <header className={styles.hubHeader}>
                                 <h3 id={whatsappCommerceHubId}>Shopify WhatsApp Commerce</h3>
                                 <p className={styles.description}>
-                                    Get Shopify playbooks for opt-in, product catalogs, checkout, and order support.
-                                    Learn what to test before sending restock alerts or win-back campaigns, and how to measure sales.
+                                    Get Shopify playbooks for opt-in, checkout, and order support.
+                                    Learn how to troubleshoot sends, hand off chats, and measure ads that open WhatsApp.
                                 </p>
                                 <Link href={blogPostPath("shopify-whatsapp-opt-in")}>Start with WhatsApp opt-in</Link>
                             </header>

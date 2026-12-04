@@ -5,6 +5,9 @@ date: "2026-12-05"
 author: "Team ShopifyOrNot"
 category: "Apps & Builders"
 tags: ["Shopify Apps", "Bundles", "Inventory"]
+cover:
+    url: "/blog/when-to-use-shopify-bundles.webp"
+    alt: "A tube, pump bottle, and jar packed together in a fitted skincare gift tray."
 ---
 
 Shopify Bundles is Shopify's free app for fixed bundles and multipacks, available across Shopify plans. A preset skincare starter kit is a useful starting point. A gift box where shoppers choose items from several groups needs a separate evaluation of the selection and inventory rules. [Shopify Bundles documentation](https://help.shopify.com/en/manual/products/bundles/shopify-bundles)

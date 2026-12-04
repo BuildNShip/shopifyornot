@@ -5,6 +5,9 @@ date: "2026-12-05"
 author: "Team ShopifyOrNot"
 category: "Store Playbooks"
 tags: ["Bundles", "Inventory", "Fulfillment"]
+cover:
+    url: "/blog/test-shopify-bundle-before-launch.webp"
+    alt: "An open box of three products beside a digital scale and a packing checklist."
 ---
 
 Run a bundle through the same workflow your customers and warehouse will use. Record the expected result and actual result for every step so you can make a clear launch decision.

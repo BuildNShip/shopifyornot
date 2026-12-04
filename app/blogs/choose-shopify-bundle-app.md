@@ -5,6 +5,9 @@ date: "2026-12-05"
 author: "Team ShopifyOrNot"
 category: "Apps & Builders"
 tags: ["Shopify Apps", "Bundles", "Fulfillment"]
+cover:
+    url: "/blog/choose-shopify-bundle-app.webp"
+    alt: "An open box with three empty compartments surrounded by small accessories."
 ---
 
 A build-your-own kit can look polished in an app demo and still behave poorly with your own products. Choose one realistic use case before you book demos. For example, ask for a starter box in which a shopper chooses three items and one low-stock component can sell separately. The example is a proposed test, not a vendor result.

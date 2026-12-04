@@ -5,6 +5,9 @@ date: "2026-12-05"
 author: "Team ShopifyOrNot"
 category: "Shopify Updates"
 tags: ["Returns", "Shopify Markets", "Customer Accounts"]
+cover:
+    url: "/blog/shopify-self-serve-returns-by-market.webp"
+    alt: "Three parcels with return-arrow tags arranged beside a world map."
 ---
 
 On November 10, 2026, Shopify announced that merchants can choose where to offer self-serve returns and cancellations by market. Existing settings carried over. This matters if you can handle customer-initiated returns in one market but need a support-led process in another. [Shopify announcement](https://changelog.shopify.com/posts/configure-self-serve-returns-and-cancellations-for-each-market-you-sell-in)

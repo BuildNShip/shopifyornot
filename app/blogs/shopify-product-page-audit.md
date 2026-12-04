@@ -6,6 +6,9 @@ author: "Team ShopifyOrNot"
 category: "Store Playbooks"
 tags: ["Product Pages", "Mobile Commerce", "Checkout"]
 featured: true
+cover:
+    url: "/blog/shopify-product-page-audit.webp"
+    alt: "A phone displaying a mug product page beside a handwritten-style checklist."
 ---
 
 Pick a product page that already gets traffic and open it on a phone. This is a usability checklist. Record what you observe on your own store so a later improvement can be tied to a specific change.

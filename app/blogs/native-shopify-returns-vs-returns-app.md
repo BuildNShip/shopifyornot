@@ -5,6 +5,9 @@ date: "2026-12-05"
 author: "Team ShopifyOrNot"
 category: "Apps & Builders"
 tags: ["Shopify Apps", "Returns", "Customer Accounts"]
+cover:
+    url: "/blog/native-shopify-returns-vs-returns-app.webp"
+    alt: "Two labeled parcels flanking a tablet with a three-step workflow diagram."
 ---
 
 Shopify's market-level controls give merchants a way to offer self-serve returns in selected markets. That can be enough if your team mainly needs to control where customers can initiate a request. More involved exchange, warehouse, or customer-service requirements deserve a comparison with your existing workflow. This is a decision guide based on the documented controls. [Shopify announcement](https://changelog.shopify.com/posts/configure-self-serve-returns-and-cancellations-for-each-market-you-sell-in)

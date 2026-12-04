@@ -5,6 +5,9 @@ date: "2026-12-05"
 author: "Team ShopifyOrNot"
 category: "Store Playbooks"
 tags: ["Shipping", "Checkout", "Store Economics"]
+cover:
+    url: "/blog/shopify-free-shipping-threshold.webp"
+    alt: "A parcel balanced against a stack of coins on a green scale."
 ---
 
 Pull a recent set of domestic orders and note the item subtotal, product cost, and your shipping cost. Look for a threshold customers can reach with a useful extra item and that your contribution margin can support.

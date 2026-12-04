@@ -5,6 +5,9 @@ date: "2026-12-05"
 author: "Team ShopifyOrNot"
 category: "Shopify Updates"
 tags: ["Returns", "Shipping", "Canada"]
+cover:
+    url: "/blog/shopify-canada-return-labels.webp"
+    alt: "A labeled parcel with a red maple leaf next to a printer dispensing a shipping label."
 ---
 
 On November 24, 2026, Shopify announced domestic Canadian return labels through Canada Post and UPS. The fulfillment location and the customer's shipping address both need to be in Canada. [Shopify announcement](https://changelog.shopify.com/posts/create-canada-post-and-ups-return-labels-in-shopify)

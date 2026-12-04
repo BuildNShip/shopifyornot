@@ -6,6 +6,9 @@ updated: "2026-12-05"
 author: "Team ShopifyOrNot"
 category: "Tool comparisons"
 readingTime: "4 min read"
+cover:
+    url: "/blog/detector-comparison.webp"
+    alt: "Three side-by-side storefront report cards with green checkmarks and a magnifying glass."
 ---
 
 For a quick platform check, use a detector that gives you its evidence. For a broader technology inventory, open a profiler such as BuiltWith. If you need a theme name or a list of apps, use a tool built for Shopify store research.

@@ -5,6 +5,9 @@ updated: "2026-12-05"
 author: "Team ShopifyOrNot"
 category: "Sales workflows"
 readingTime: "3 min read"
+cover:
+    url: "/blog/demo-booking-workflow.webp"
+    alt: "A desk calendar with a marked appointment beside a green funnel."
 ---
 
 If your app only works with Shopify, ask for the prospect’s storefront URL and check it as soon as they request a demo. Keep clear Shopify matches on the calendar. Send missing URLs and uncertain results to manual review before cancelling anything.

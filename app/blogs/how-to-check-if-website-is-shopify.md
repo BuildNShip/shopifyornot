@@ -7,6 +7,9 @@ author: "Team ShopifyOrNot"
 category: "Shopify detection"
 readingTime: "4 min read"
 featured: true
+cover:
+    url: "/blog/storefront-detection.webp"
+    alt: "A magnifying glass over a storefront displayed on a laptop, beside a shopping bag."
 ---
 
 Paste the storefront URL into a [Shopify detector](/) and review the evidence. A `myshopify.com` domain paired with Shopify storefront code is stronger evidence than a single image or script hosted on Shopify’s CDN. If the first check is unclear, try one of the independent checks below.

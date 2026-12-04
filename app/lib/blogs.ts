@@ -11,6 +11,7 @@ export type BlogFrontmatter = {
     readingTime?: string;
     category?: string;
     featured?: boolean;
+    cover?: { url: string; alt: string };
 };
 
 export type BlogPost = {
@@ -89,6 +90,9 @@ export async function getBlogPost(slug: string): Promise<BlogPost | null> {
             readingTime: data.readingTime,
             category: data.category,
             featured: data.featured === true,
+            cover: typeof data.cover?.url === "string" && typeof data.cover.alt === "string"
+                ? { url: data.cover.url, alt: data.cover.alt }
+                : undefined,
         };
 
         return {

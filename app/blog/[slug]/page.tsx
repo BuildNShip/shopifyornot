@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { notFound } from "next/navigation";
@@ -59,7 +60,7 @@ export async function generateMetadata({ params }: BlogPageProps): Promise<Metad
         notFound();
     }
 
-    const { author, category, date, description, title, updated } = post.frontmatter;
+    const { author, category, cover, date, description, title, updated } = post.frontmatter;
     const path = blogPostPath(slug);
 
     return {
@@ -78,13 +79,13 @@ export async function generateMetadata({ params }: BlogPageProps): Promise<Metad
             modifiedTime: updated,
             authors: author ? [author] : undefined,
             section: category,
-            images: [blogImage],
+            images: [cover ? { ...cover, width: 1200, height: 630 } : blogImage],
         },
         twitter: {
             card: "summary_large_image",
             title,
             description,
-            images: [blogImage.url],
+            images: [cover ?? blogImage],
         },
     };
 }
@@ -96,7 +97,7 @@ export default async function BlogPage({ params }: BlogPageProps) {
         notFound();
     }
 
-    const { author, category, date, description, readingTime, title, updated } = post.frontmatter;
+    const { author, category, cover, date, description, readingTime, title, updated } = post.frontmatter;
     const canonicalUrl = new URL(blogPostPath(slug), siteUrl).href;
     const breadcrumbs = [
         { name: "Home", path: "/" },
@@ -119,6 +120,7 @@ export default async function BlogPage({ params }: BlogPageProps) {
             url: canonicalUrl,
             headline: title,
             description,
+            image: cover ? [new URL(cover.url, siteUrl).href] : undefined,
             author: author === editorialTeam.name
                 ? { "@type": "Organization", name: author, url: new URL(editorialTeam.path, siteUrl).href }
                 : author ? { "@type": "Person", name: author } : undefined,
@@ -172,6 +174,16 @@ export default async function BlogPage({ params }: BlogPageProps) {
                         {readingTime && <span>{readingTime}</span>}
                     </div>
                 </header>
+                {cover && (
+                    <div className={styles.cover}>
+                        <Image
+                            src={cover.url}
+                            alt={cover.alt}
+                            fill
+                            sizes="(max-width: 640px) calc(100vw - 32px), (max-width: 1199px) calc(100vw - 48px), 1152px"
+                        />
+                    </div>
+                )}
                 <div className={styles.readingLayout}>
                     {sections.length > 0 && (
                         <nav className={styles.contents} aria-label="On this page">
@@ -194,8 +206,11 @@ export default async function BlogPage({ params }: BlogPageProps) {
                                 ),
                                 th: ({ children, style }) => <th scope="col" style={style}>{children}</th>,
                                 table: ({ children }) => (
-                                    <div className={styles.tableWrap} tabIndex={0} role="region" aria-label="Comparison table">
-                                        <table>{children}</table>
+                                    <div className={styles.tableBlock}>
+                                        <p className={styles.tableHint}>Scroll the table to see all columns.</p>
+                                        <div className={styles.tableWrap} tabIndex={0} role="region" aria-label="Article table">
+                                            <table>{children}</table>
+                                        </div>
                                     </div>
                                 ),
                             }}

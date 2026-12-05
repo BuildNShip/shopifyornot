@@ -6,6 +6,9 @@ author: "Team ShopifyOrNot"
 category: "Apps & Builders"
 tags: ["Shopify Apps", "GST", "Invoices", "India", "App Review"]
 readingTime: "11 min read"
+cover:
+    url: "/blog/gst-pro-shopify-app-review.webp"
+    alt: "A printed invoice with a QR code on a marble counter beside a parcel, a stack of coins, and a brass calculator."
 ---
 
 > **Disclosure: we build GST Pro.** This is our own app, and we earn money when you choose a paid plan. We have written this review the way we would want to read one about someone else’s app: what it does, what it does not do yet, what it costs, and when a cheaper alternative is the better choice. Weigh it accordingly.

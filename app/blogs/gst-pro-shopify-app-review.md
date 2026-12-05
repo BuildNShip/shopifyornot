@@ -20,9 +20,9 @@ GST Pro is one of those apps. It has been on the Shopify App Store since Novembe
 
 | | Summary |
 | --- | --- |
-| **What it does** | Generates a GST invoice for every Shopify order, splits CGST+SGST or IGST by place of supply, prints HSN codes, collects buyer GSTINs, and produces GSTR-1 and GSTR-3B reports |
+| **What it does** | Generates a GST invoice for every Shopify order, splits CGST+SGST or IGST by place of supply, prints HSN codes, collects buyer GSTINs, handles e-invoices and e-way bills, and produces GSTR-1 and GSTR-3B reports |
 | **Best for** | Indian D2C stores that want invoices and GST returns handled in one app, and stores with B2B buyers or e-invoicing obligations |
-| **Not for** | Stores that need e-way bills generated from Shopify, or that want the cheapest possible invoice for low volumes |
+| **Not for** | Stores that only need a basic invoice at the lowest possible price, or that want an app to file returns for them |
 | **Price** | Free up to 50 orders a month; paid plans from ₹925.53 a month |
 
 ## What Shopify gives you, and the gap
@@ -83,6 +83,10 @@ Also from the Business plan. E-invoicing is mandatory for businesses whose aggre
 
 There is a deadline to keep in mind. Since April 1, 2025, businesses with turnover of ₹10 crore or more cannot report e-invoices more than 30 days old, per the [GSTN advisory](https://www.gst.gov.in/newsandupdates/read/543). Generating the IRN from the order, rather than in a monthly batch, is the safest way to stay inside that window.
 
+### E-way bills
+
+Moving goods worth more than ₹50,000 in one consignment needs an e-way bill under [Rule 138](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter16/rule138_v1.00.html), and e-commerce shipments are not exempt. The value counts tax and leaves out exempt goods. GST Pro generates e-way bills from the order, so high-value and bulk B2B shipments do not need a separate trip to the e-way bill portal.
+
 ### Several locations, several GSTINs
 
 A business registered in more than one state has a separate GSTIN in each. On the Business plan, each Shopify location can carry its own GSTIN.
@@ -95,16 +99,16 @@ Returns and refunds need credit notes, under [section 34 of the CGST Act](https:
 
 Invoices can be emailed automatically through your own SMTP account, such as Gmail. You can add an invoice link to Shopify’s order emails, and customers can download invoices from their account.
 
+Invoices can also go out on WhatsApp through Wavy, a separate WhatsApp app that connects to GST Pro. Wavy is its own install with its own plan, so count it in the cost if you want WhatsApp delivery. WhatsApp’s rules on consent and templates still apply; see our guide to [WhatsApp order updates on Shopify](/blog/whatsapp-order-updates-shopify).
+
 ### Integrations
 
-GST Pro works with Shopify POS and Shopify Flow. The App Store listing also names Order Printer, Shopflo, and Tally.
+GST Pro works with Shopify POS, Shopify Flow, Order Printer, and Shopflo. It also connects to Tally, so invoices reach your books without re-keying. Tally is one of the integrations merchants mention most in our App Store reviews.
 
-## What it does not do yet
+## What it does not do
 
 We would rather you hear this from us than find it after installing:
 
-- **No e-way bills.** Moving goods worth more than ₹50,000 in one consignment needs an e-way bill under [Rule 138](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter16/rule138_v1.00.html), and e-commerce shipments are not exempt. GST Pro does not generate them; you would use the e-way bill portal or your courier.
-- **No WhatsApp delivery yet.** Sending invoices on WhatsApp is on our roadmap, not in the app. Until then, see our guide to [WhatsApp order updates on Shopify](/blog/whatsapp-order-updates-shopify) for what other tools can do.
 - **English only in the app.** Invoice text can be translated, but the app interface is in English.
 - **It does not file your returns.** GST Pro prepares the reports. You or your accountant still file them on the GST portal.
 
@@ -114,7 +118,7 @@ As listed on the [App Store](https://apps.shopify.com/gst-invoice-pro) for an In
 
 | Plan | Monthly | Yearly | Orders a month | Adds |
 | --- | --- | --- | --- | --- |
-| Free | ₹0 | – | 50 | Automatic invoices, tax by address |
+| Free | ₹0 | – | 50 | Automatic invoices, multiple templates, tax by address |
 | Startup | ₹925.53 | ₹6,543.20 | 300 | Bulk printing, automatic invoice emails, GST reports |
 | Business | ₹1,867.88 | ₹18,604.04 | 2,500 | GSTIN capture, several locations, integrations, e-invoicing |
 | Advanced | ₹6,542.27 | ₹51,418.21 | Unlimited | POS printing, priority WhatsApp and phone support |
@@ -179,7 +183,15 @@ Yes, on the Business plan and above. E-invoicing is required once aggregate turn
 
 ### Does GST Pro generate e-way bills?
 
-No. E-way bills are needed for consignments above ₹50,000 and are generated on the e-way bill portal.
+Yes. E-way bills are needed for consignments above ₹50,000, and GST Pro generates them from the order.
+
+### Can GST Pro send invoices on WhatsApp?
+
+Yes, through Wavy, a separate WhatsApp app that connects to GST Pro. Without it, invoices go by email and customers can download them from their account.
+
+### Does GST Pro work with Tally?
+
+Yes. GST Pro connects to Tally, so invoices reach your accounts without re-entering them.
 
 ### Can customers add their GSTIN at checkout?
 

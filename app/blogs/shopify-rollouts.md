@@ -1,6 +1,6 @@
 ---
-title: "What Is Shopify Rollouts? A Guide to Launches, Events and A/B Tests"
-description: "Learn how to schedule theme changes, run flash sales, and A/B test your Shopify store with Rollouts. Includes plan limits and a launch checklist."
+title: "Shopify Rollouts: Launches, Events and A/B Tests"
+description: "What Shopify Rollouts is and how we would use it to schedule theme changes, run a weekend sale, and A/B test a store. With plan limits and a checklist."
 date: "2026-12-05"
 readingTime: "8 min read"
 author: "Team ShopifyOrNot"
@@ -15,7 +15,7 @@ Shopify Rollouts lets you schedule changes to your online store, run a temporary
 
 Think of a weekend sale. You want a new homepage banner and an eligible discount to start at the same time, then the banner to come down on Sunday night. An Event lets you schedule those changes together. If your question is whether clearer delivery information helps more shoppers buy, use an Experiment to compare versions with live traffic.
 
-**Shopify documentation checked December 5, 2026.** The examples below are illustrative merchant workflows. They’re based on Shopify’s documentation and contain no measured conversion results.
+**Shopify documentation checked December 5, 2026.** We run a Shopify store and work with merchants on theirs, and this guide is how we would approach Rollouts based on Shopify’s documentation. The examples are illustrative workflows. They contain no measured conversion results.
 
 ## What problem does Shopify Rollouts solve?
 
@@ -31,7 +31,7 @@ That matters if you’ve ever had to ask one person to update the homepage, anot
 | **Event** | You want a change to apply for a fixed window and roll back when it ends. | Show a weekend sale banner and activate a related discount. |
 | **Experiment** | You want to compare your current experience with a new version using live traffic. | Test whether moving the delivery estimate closer to the buy button helps shoppers complete a purchase. |
 
-A Launch merges changes permanently at the scheduled time. Shopify says you can’t use Rollouts to revert it after it ends. Keep a known-good version and agree on how your team would restore it before publishing a major redesign. [Shopify’s rollout setup and scheduling guidance](https://help.shopify.com/en/manual/markets/rollouts/create-a-rollout)
+The row we would read twice is Launch. A Launch merges changes permanently at the scheduled time. Shopify says you can’t use Rollouts to revert it after it ends. Keep a known-good version and agree on how your team would restore it before publishing a major redesign. [Shopify’s rollout setup and scheduling guidance](https://help.shopify.com/en/manual/markets/rollouts/create-a-rollout)
 
 ## Who can use Shopify Rollouts?
 
@@ -48,7 +48,7 @@ If you sell internationally, check the **Eligibility** shown in the rollout. The
 5. **Preview the buyer’s journey.** On a phone, visit the storefront, add the qualifying product, and check the discount, shipping, and order total. Test a cart that should be ineligible too. If you changed a product template, use this [mobile Shopify product page audit](/blog/shopify-product-page-audit).
 6. **Assign someone to check it live.** Have a teammate verify the actual storefront at the start and end of the rollout. Give them the plan for handling a missing discount, an incorrect price, or a checkout problem. [Shopify’s full rollout setup instructions](https://help.shopify.com/en/manual/markets/rollouts/create-a-rollout)
 
-**A discount can have two schedules.** Shopify says a discount keeps its own active dates independently of a rollout. If those dates extend beyond the Event, the offer can still be active after the banner rolls back. Check both schedules before making a promise in an ad or email. If the offer involves free shipping, test addresses and mixed carts using the [Shopify free-shipping threshold guide](/blog/shopify-free-shipping-threshold). [Shopify rollout discount considerations](https://help.shopify.com/en/manual/markets/rollouts/requirements-and-considerations)
+**A discount can have two schedules.** This is the detail we would check first on any sale. Shopify says a discount keeps its own active dates independently of a rollout. If those dates extend beyond the Event, the offer can still be active after the banner rolls back. Check both schedules before making a promise in an ad or email. If the offer involves free shipping, test addresses and mixed carts using the [Shopify free-shipping threshold guide](/blog/shopify-free-shipping-threshold). [Shopify rollout discount considerations](https://help.shopify.com/en/manual/markets/rollouts/requirements-and-considerations)
 
 ## A weekend sale plan you can copy
 
@@ -77,7 +77,7 @@ Suppose support keeps getting asked whether a mug will arrive before customers n
 
 ### What an early lead can look like
 
-Suppose 20 out of 1,000 sessions buy in the control and 24 out of 1,000 buy in the treatment. The treatment shows **2.4% conversion versus 2.0%**. That’s a **20% relative lift**, but the displayed gap comes from just four additional orders. Review Shopify’s confidence interval before deciding whether the result is consistent with a real improvement. If your store rarely gets enough orders for a useful test, start by fixing clear problems you can reproduce, such as shipping information that’s hidden on mobile.
+Suppose 20 out of 1,000 sessions buy in the control and 24 out of 1,000 buy in the treatment. The treatment shows **2.4% conversion versus 2.0%**. That’s a **20% relative lift**, but the displayed gap comes from just four additional orders. Review Shopify’s confidence interval before deciding whether the result is consistent with a real improvement. Our own rule for a low-volume store: if it rarely gets enough orders for a useful test, start by fixing clear problems you can reproduce, such as shipping information that’s hidden on mobile.
 
 ## When to use Rollouts and when to evaluate an app
 
@@ -103,19 +103,19 @@ Consider a specialist tool if you need to **assign the test only to mobile visit
 
 ### Do I need Shopify Plus to use Rollouts?
 
-Shopify documents Launches and Events for Basic and higher plans. Experiments require Grow or higher. Check the requirements of the feature you’re changing too. Access to Rollouts doesn’t unlock checkout customizations that your plan doesn’t otherwise support.
+No. Shopify documents Launches and Events for Basic and higher plans. Experiments require Grow or higher. Check the requirements of the feature you’re changing too. Access to Rollouts doesn’t unlock checkout customizations that your plan doesn’t otherwise support.
 
 ### Can I schedule a Shopify theme to publish and switch back automatically?
 
-Use an **Event** for a temporary theme change and set an end time. Use a **Launch** for a permanent switch. Check the end behavior shown in admin before you schedule.
+Yes. Use an **Event** for a temporary theme change and set an end time. Use a **Launch** for a permanent switch. Check the end behavior shown in admin before you schedule.
 
 ### Can I run a gradual rollout to a small group of shoppers?
 
-You can assign a percentage of eligible traffic. Shopify requires a start and end time when allocation is below 100%. For a permanent release after that trial, review the outcome and use a Launch when you’re ready.
+Yes. You can assign a percentage of eligible traffic. Shopify requires a start and end time when allocation is below 100%. For a permanent release after that trial, review the outcome and use a Launch when you’re ready.
 
 ### Can I run Shopify Rollouts without knowing statistics?
 
-You can schedule a Launch or Event without interpreting experiment results. For an A/B test, start with a clear question, choose a metric in advance, and check whether the result is precise enough to guide a decision. Low traffic can leave the answer uncertain.
+Yes. You can schedule a Launch or Event without interpreting experiment results. For an A/B test, start with a clear question, choose a metric in advance, and check whether the result is precise enough to guide a decision. Low traffic can leave the answer uncertain.
 
 ### What should I check for SEO before a theme rollout?
 

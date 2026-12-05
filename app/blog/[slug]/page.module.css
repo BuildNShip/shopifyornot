@@ -355,3 +355,12 @@
     color: var(--brand-dark);
     font-size: 0.875rem;
 }
+
+.authorNote {
+    margin-top: 2.5rem;
+    padding: 1rem 1.25rem;
+    border: 1px solid var(--neutral-border);
+    border-radius: var(--radius-lg);
+    color: var(--neutral-dark-gray);
+    font-size: 0.9375rem;
+}

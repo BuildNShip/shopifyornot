@@ -1,38 +1,84 @@
 ---
 title: "How to Choose a Free-Shipping Threshold for Shopify"
-description: "Use order data and a worked example to decide whether a free-shipping threshold is worth testing."
+description: "A free-shipping threshold only works if the extra item pays for the shipping. Here is the margin calculation we would run, with a worked $52 basket example."
 date: "2026-12-05"
 author: "Team ShopifyOrNot"
 category: "Store Playbooks"
 tags: ["Shipping", "Checkout", "Store Economics"]
+readingTime: "4 min read"
 cover:
     url: "/blog/shopify-free-shipping-threshold.webp"
     alt: "A parcel balanced against a stack of coins on a green scale."
 ---
 
-Pull a recent set of domestic orders and note the item subtotal, product cost, and your shipping cost. Look for a threshold customers can reach with a useful extra item and that your contribution margin can support.
+A good free-shipping threshold is one that customers can reach by adding a useful extra item, and that your contribution margin can afford. A common rule of thumb is to set it a bit above your average order value. As people who run a store and pay the carrier invoices, we think that skips the part that matters: whether the extra item pays for the shipping you are giving away.
 
-## Work through one realistic basket
+Here is the calculation we would run before testing a threshold.
 
-In an illustrative example, the typical basket is $52 and the proposed threshold is $65. The extra $13 of merchandise produces $7.80 in gross profit at a 60% margin. If free shipping newly costs the store $7, the incremental contribution is only $0.80 before other variable costs. Also account for orders already above $65 that will now receive a subsidy.
+## Step 1: Pull the numbers from recent orders
 
-Shopify lets you set a minimum order amount for free shipping on an existing shipping option. If that option has price or weight tiers, confirm that the order still fits an active tier. Test around the threshold in the market you intend to change, including a mixed cart if you use multiple profiles. [Shopify shipping setup](https://help.shopify.com/en/manual/fulfillment/setup/shipping-rates/setting-up-shipping-rates)
+Take a recent set of domestic orders and note three things for each:
 
-## Measure the subsidy you take on
+- the item subtotal,
+- the product cost,
+- what shipping cost you.
 
-Use recent orders to count baskets that already qualify under the proposed threshold. Estimate the shipping revenue you would give up on those orders, then track contribution per order and checkout completion after launch. If you sell bundles, use the [bundle launch checklist](/blog/test-shopify-bundle-before-launch) to test discounted bundles and mixed carts against the same threshold.
+Keep it to one market. Carrier rates and typical baskets differ between markets, and mixing them hides the answer.
+
+## Step 2: Work through one realistic basket
+
+This example is illustrative, not from a real store.
+
+| | Amount |
+| --- | --- |
+| Typical basket | $52 |
+| Proposed threshold | $65 |
+| Extra merchandise needed | $13 |
+| Gross profit on that $13 at a 60% margin | $7.80 |
+| New cost of free shipping to the store | $7.00 |
+| **Incremental contribution** | **$0.80** |
+
+So the customer spends $13 more, average order value goes up, and the store is 80 cents better off before any other variable costs. That is the trap: the order value looks better while the profit barely moves. With a lower margin or a higher shipping cost, the same threshold loses money on every order it “wins”.
+
+## Step 3: Count the orders that already qualify
+
+This is the cost people forget. Every order that was already above $65 used to pay for shipping and now will not. Go back to your recent orders, count the baskets that already clear the proposed threshold, and estimate the shipping revenue you would give up on them.
+
+If a large share of your orders already sit above the threshold, you are mostly paying for behaviour you already had. In that case we would test a higher threshold.
+
+## Step 4: Set it up and test it in Shopify
+
+Shopify lets you set a minimum order amount for free shipping on an existing shipping option, as described in [Shopify’s shipping rate setup](https://help.shopify.com/en/manual/fulfillment/setup/shipping-rates/setting-up-shipping-rates). If that option has price or weight tiers, confirm the order still fits an active tier.
+
+Then test around the threshold in the market you are changing:
+
+- a basket just below the threshold,
+- a basket at or above it,
+- a mixed cart, if you use more than one shipping profile,
+- a basket near the threshold with your actual promotion applied.
+
+The last one catches a common surprise. A discount can change the subtotal, so check what shipping options appear at checkout once the promotion is applied.
+
+## Step 5: Measure profit, not just order value
+
+After launch, track contribution per order and checkout completion. Average order value is worth watching, but it is not the test. A threshold can raise order value and lower profit at the same time, as the example above shows.
+
+If you sell bundles, test discounted bundles and mixed carts against the same threshold with the [bundle launch checklist](/blog/test-shopify-bundle-before-launch).
 
 ## FAQs
 
-### Should I use the same threshold in every market?
-Run the calculation separately if carrier rates, product margins, or typical baskets differ.
+### Should I use the same free-shipping threshold in every market?
+
+Not automatically. Run the calculation separately wherever carrier rates, product margins, or typical baskets differ.
 
 ### Should I measure average order value or profit?
-Track both, but use contribution after variable costs to decide whether the offer can pay for itself.
 
-### How do I check that the rate behaves correctly?
-Test a basket below the threshold, one at or above it, and a mixed-profile cart using a representative shipping address.
+Both, but decide on profit. Use contribution after variable costs to judge whether the offer pays for itself.
 
-### How do I test what happens when a discount changes the subtotal?
+### How do I check that the free-shipping rate behaves correctly?
 
-Apply the actual promotion to a basket near the threshold and check the shipping options at checkout. Repeat with a representative address and with products from each shipping profile you use.
+Test a basket below the threshold, one at or above it, and a mixed-profile cart, using a representative shipping address.
+
+### What happens when a discount changes the subtotal?
+
+Test it. Apply the actual promotion to a basket near the threshold and check the shipping options at checkout. Repeat with a representative address and with products from each shipping profile you use.

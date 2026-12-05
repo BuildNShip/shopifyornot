@@ -77,7 +77,7 @@ export async function generateMetadata({ params }: BlogPageProps): Promise<Metad
             url: path,
             siteName: "ShopifyOrNot",
             publishedTime: date,
-            modifiedTime: updated,
+            modifiedTime: updated ?? date,
             authors: author ? [author] : undefined,
             section: category,
             images: [cover ? { ...cover, width: 1200, height: 630 } : blogImage],
@@ -126,7 +126,7 @@ export default async function BlogPage({ params }: BlogPageProps) {
                 ? { "@type": "Organization", name: author, url: new URL(editorialTeam.path, siteUrl).href }
                 : author ? { "@type": "Person", name: author } : undefined,
             datePublished: date,
-            dateModified: updated,
+            dateModified: updated ?? date,
             articleSection: category,
             keywords: tags,
             mainEntityOfPage: { "@id": articlePage["@id"] },
@@ -234,6 +234,12 @@ export default async function BlogPage({ params }: BlogPageProps) {
                         >
                             {post.content}
                         </ReactMarkdown>
+                        {author === editorialTeam.name && (
+                            <p className={styles.authorNote}>
+                                <strong>About the authors.</strong> {editorialTeam.bio}{" "}
+                                <Link href={editorialTeam.path}>Read our story</Link>.
+                            </p>
+                        )}
                     </div>
                 </div>
             </article>

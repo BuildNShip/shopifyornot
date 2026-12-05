@@ -1,5 +1,5 @@
 ---
-title: "Why Google Ads and Meta Aren’t Recording Shopify Purchases"
+title: "Google Ads or Meta Not Recording Shopify Purchases?"
 description: "Shopify shows orders but Google Ads or Meta shows zero purchases? Test the purchase event, fix account mappings, and check campaign attribution."
 date: "2026-12-05"
 author: "Team ShopifyOrNot"
@@ -13,7 +13,9 @@ cover:
 
 If Shopify shows paid orders but Google Ads or Meta shows zero purchases, start with one recent online checkout. Confirm Shopify created the order, then check whether the right advertising account received a purchase event. If it did, move on to campaign attribution. That distinction can save you from reinstalling a pixel when the issue is a reporting column or campaign goal.
 
-**Documentation checked December 5, 2026.** This troubleshooting workflow is based on official Shopify, Google, and Meta documentation. The examples are illustrative. Use your own store’s test results to identify the cause.
+We build Shopify apps and work with merchants on their stores, and the order of checks below is the one we would follow: find the first place the purchase goes missing before changing anything.
+
+**Documentation checked December 5, 2026.** This workflow is based on official Shopify, Google, and Meta documentation. The examples are illustrative, not results from a specific store. Use your own store’s test results to identify the cause.
 
 ## Find where the purchase goes missing
 
@@ -72,9 +74,9 @@ Test with a fresh browser session and make a deliberate choice on the consent ba
 
 ## When events appear but campaign reports still look wrong
 
-Compare the same date range, reporting time zone, and attribution settings before treating the difference as lost tracking. Check the campaign was eligible to receive credit for that sale. Google also notes new Shopify conversion setups can take time to start showing conversions. Keep the original test timestamp and check again before reinstalling tags. [Google’s Shopify conversion troubleshooting](https://support.google.com/merchants/answer/17255853?hl=en-KE) · [Meta’s reporting discrepancy guide](https://business.secure.facebook.com/business/shopping/blog/Troubleshoot-differences-in-Ads-Manager-and-third-party-reporting)
+Compare the same date range, reporting time zone, and attribution settings before treating the difference as lost tracking. Check the campaign was eligible to receive credit for that sale. Google also notes new Shopify conversion setups can take time to start showing conversions. Keep the original test timestamp and check again before reinstalling tags. [Google’s Shopify conversion troubleshooting](https://support.google.com/merchants/answer/17255853?hl=en) · [Meta’s reporting discrepancy guide](https://business.secure.facebook.com/business/shopping/blog/Troubleshoot-differences-in-Ads-Manager-and-third-party-reporting)
 
-A useful handoff to your developer or agency includes one representative order reference, the checkout path, expected amount and currency, the Google Ads customer ID and conversion action or Meta data-source ID, and the first tool where the purchase disappears. If this started after a theme or checkout release, note what changed and when. Use the [Shopify Rollouts guide](/blog/shopify-rollouts) to plan future changes with a clear verification window.
+A useful handoff to your developer or agency, and the one we would want to receive ourselves, includes one representative order reference, the checkout path, expected amount and currency, the Google Ads customer ID and conversion action or Meta data-source ID, and the first tool where the purchase disappears. If this started after a theme or checkout release, note what changed and when. Use the [Shopify Rollouts guide](/blog/shopify-rollouts) to plan future changes with a clear verification window.
 
 ## FAQs
 
@@ -88,15 +90,15 @@ Add to Cart is usually recorded before payment. Purchase depends on the checkout
 
 ### Should I install another pixel if purchases are missing?
 
-Find the first place the event is missing before installing anything. A second integration can create duplicates while leaving the original account, consent, or attribution problem unresolved.
+No, not yet. Find the first place the event is missing before installing anything. A second integration can create duplicates while leaving the original account, consent, or attribution problem unresolved.
 
 ### Why does Meta show a browser Purchase and a server Purchase?
 
-Both can represent one checkout. Verify that the events are deduplicated. If you maintain a custom integration, check that the browser and server copies use the same event name and ID for that purchase.
+Because both can represent one checkout. Verify that the events are deduplicated. If you maintain a custom integration, check that the browser and server copies use the same event name and ID for that purchase.
 
 ### Can I use GA4 purchases and the Shopify Google app purchase action together?
 
-You can keep both for comparison. Check the campaign’s purchase goals and avoid using two actions that count the same sale as separate primary bidding signals.
+Yes, you can keep both for comparison. Check the campaign’s purchase goals and avoid using two actions that count the same sale as separate primary bidding signals.
 
 ### Why is the purchase value different from the Shopify order?
 

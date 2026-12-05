@@ -1,5 +1,5 @@
 ---
-title: "Shopify Protect: Fraud Prevention and Chargeback Coverage"
+title: "Shopify Protect: Fraud Checks and Chargeback Coverage"
 description: "Learn what Shopify Protect blocks, which fraud chargebacks qualify for reimbursement, and how to review AI dispute evidence and test Rule Builder."
 date: "2026-12-05"
 author: "Team ShopifyOrNot"
@@ -11,9 +11,9 @@ cover:
     alt: "A contactless card reader and payment card beside a shield marked with a check."
 ---
 
-A fraudulent order can cost you the merchandise, the shipping, and the time you spend responding to the dispute. Shopify’s Fall ’26 Edition grouped its fraud and dispute tools under **Shopify Protect**. The change makes it especially important to separate three decisions: whether Shopify stops the payment, whether your team should fulfill an order, and whether Shopify will reimburse a chargeback. [Shopify’s Fall ’26 Edition](https://www.shopify.com/editions/fall2026)
+A fraudulent order can cost you the merchandise, the shipping, and the time you spend responding to the dispute. Shopify’s Fall ’26 Edition grouped its fraud and dispute tools under **Shopify Protect**. We think the new name makes it easy to assume more is covered than actually is, so we separate three decisions: whether Shopify stops the payment, whether your team should fulfill an order, and whether Shopify will reimburse a chargeback. [Shopify’s Fall ’26 Edition](https://www.shopify.com/editions/fall2026)
 
-**Checked December 5, 2026.** This guide uses Shopify’s announcement, current Help Center documentation, and the Rule Builder app listing. Check the protection status and dispute details on the individual order before making a fulfillment or reimbursement decision.
+**Checked December 5, 2026.** We run a Shopify store and work with merchants on theirs. This guide is our reading of Shopify’s announcement, its current Help Center documentation, and the Rule Builder app listing, plus how we would act on them. Check the protection status and dispute details on the individual order before making a fulfillment or reimbursement decision.
 
 ## What Shopify Protect does before and after an order
 
@@ -37,6 +37,8 @@ Shopify says its checkout defenses use signals gathered across its network and t
 ## How to test a fraud rule before blocking orders
 
 **Shopify Protect: Rule Builder** can block a payment, request 3D Secure authentication, or hold an order for review. Shopify’s launch post links to a waitlist. Check the app listing and your Shopify admin for your store’s access. The App Store lists it as free to install with a charge of **US$0.07 per screened transaction** as of December 5. Confirm billing in your store before enabling it. [Shopify’s Rule Builder announcement](https://www.shopify.com/blog/introducing-shopify-protect) · [Rule Builder App Store listing](https://apps.shopify.com/shopify-protect)
+
+We would not let a new rule block orders on day one. Our order of work:
 
 1. **Start with one rule and one decision.** If you’re unsure how many legitimate orders a rule will affect, consider a review hold and assign a person to clear the queue before fulfillment.
 2. **Preview it against the past 90 days of orders.** Pull a sample of orders the rule would have caught, including orders your team fulfilled successfully. Count good orders flagged for review alongside the fraud cases it would have caught.
@@ -63,11 +65,11 @@ In your review queue, record the fraud recommendation, the separate protection s
 
 ### Does Shopify Protect reimburse every Shopify Payments chargeback?
 
-Reimbursement depends on the order’s protection status and the chargeback reason. Check the order itself and the eligibility rules for the program that applies to it.
+No. Reimbursement depends on the order’s protection status and the chargeback reason. Check the order itself and the eligibility rules for the program that applies to it.
 
 ### Is Shopify Protect: Rule Builder free?
 
-It’s free to install. The Shopify App Store listed a US$0.07 fee per screened transaction when we checked on December 5, 2026. [Rule Builder App Store listing](https://apps.shopify.com/shopify-protect)
+It’s free to install, but not free to use. The Shopify App Store listed a US$0.07 fee per screened transaction when we checked on December 5, 2026. [Rule Builder App Store listing](https://apps.shopify.com/shopify-protect)
 
 ### What should I do when Shopify flags an order as high risk?
 
@@ -75,4 +77,4 @@ Review the indicators and put the order through your fraud review process before
 
 ### Can AI dispute help guarantee that I win a chargeback?
 
-Shopify helps prepare evidence and a response. The cardholder’s bank decides the dispute. Review the response for accuracy and add evidence specific to the claim before the deadline. [Shopify chargeback process](https://help.shopify.com/en/manual/payments/chargebacks/chargeback-process)
+No. Shopify helps prepare evidence and a response, but the cardholder’s bank decides the dispute. Review the response for accuracy and add evidence specific to the claim before the deadline. [Shopify chargeback process](https://help.shopify.com/en/manual/payments/chargebacks/chargeback-process)

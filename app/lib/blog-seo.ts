@@ -1,6 +1,10 @@
 export const siteUrl = "https://shopifyornot.in";
 export const blogPath = "/blogs";
-export const editorialTeam = { name: "Team ShopifyOrNot", path: "/the-story" };
+export const editorialTeam = {
+    name: "Team ShopifyOrNot",
+    path: "/the-story",
+    bio: "We build Shopify apps, run a Shopify store of our own, and work with merchants on theirs. We also built the ShopifyOrNot detector.",
+};
 export const blogTitle = "Shopify D2C Blog";
 export const blogDescription =
     "Shopify updates, store playbooks, merchant stories, and practical app guides for direct-to-consumer brands.";

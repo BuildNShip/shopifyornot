@@ -1,0 +1,200 @@
+---
+title: "GST Pro Review: Our GST Invoice App for Shopify India"
+description: "An honest maker’s review of GST Pro, the GST invoice app we build for Shopify India: features, use cases, pricing by plan, what it lacks, and the alternatives."
+date: "2026-12-05"
+author: "Team ShopifyOrNot"
+category: "Apps & Builders"
+tags: ["Shopify Apps", "GST", "Invoices", "India", "App Review"]
+readingTime: "11 min read"
+---
+
+> **Disclosure: we build GST Pro.** This is our own app, and we earn money when you choose a paid plan. We have written this review the way we would want to read one about someone else’s app: what it does, what it does not do yet, what it costs, and when a cheaper alternative is the better choice. Weigh it accordingly.
+
+Every Indian Shopify store that is registered for GST has to give customers a GST invoice, and Shopify does not produce one. Shopify says so itself: its [India GST guide](https://help.shopify.com/en/manual/taxes/india-gst) states that it does not generate a GST-compliant bill and points merchants to third-party invoicing apps. Shopify calculates tax at checkout; it does not file or remit it.
+
+GST Pro is one of those apps. It has been on the Shopify App Store since November 2020 as [GST Pro: GST Invoice India](https://apps.shopify.com/gst-invoice-pro). It carries the Built for Shopify badge and, when we checked, had a 5.0 rating from 272 reviews.
+
+**Listing, pricing, and law checked December 5, 2026.** Prices change; the App Store listing is the source of truth for what you will be billed.
+
+## The short version
+
+| | Summary |
+| --- | --- |
+| **What it does** | Generates a GST invoice for every Shopify order, splits CGST+SGST or IGST by place of supply, prints HSN codes, collects buyer GSTINs, and produces GSTR-1 and GSTR-3B reports |
+| **Best for** | Indian D2C stores that want invoices and GST returns handled in one app, and stores with B2B buyers or e-invoicing obligations |
+| **Not for** | Stores that need e-way bills generated from Shopify, or that want the cheapest possible invoice for low volumes |
+| **Price** | Free up to 50 orders a month; paid plans from ₹925.53 a month |
+
+## What Shopify gives you, and the gap
+
+Shopify’s India setup is manual and limited, per its [India GST guide](https://help.shopify.com/en/manual/taxes/india-gst):
+
+- **One tax line only.** In-state sales need CGST and SGST, but Shopify can show only one tax line, so you enter the two as one combined rate.
+- **Different rates need workarounds.** Products at 5% and 18% are handled with hidden collections and collection overrides.
+- **HSN codes have a home, with a catch.** The product’s HS tariff code field needs at least 6 digits. For 4-digit HSN codes, Shopify suggests metafields or tags.
+- **No GST invoice.** The order document templates under **Settings → Shipping and delivery** can be edited with Liquid, but Shopify does not describe them as GST-compliant. Both Order Printer apps are closed to new installs, per its [order printing guide](https://help.shopify.com/en/manual/fulfillment/managing-orders/printing-orders).
+
+Building a compliant invoice yourself in Liquid is possible. Keeping it compliant across rate changes, refunds, interstate orders, and B2B buyers is the part that takes the time.
+
+## What a GST invoice has to contain
+
+This is the bar any invoice app, ours included, has to clear. [Rule 46 of the CGST Rules](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter6/rule46_v1.00.html) lists the contents. The ones that trip up Shopify stores:
+
+- a consecutive serial number of up to 16 characters, unique for the financial year;
+- your GSTIN, and the buyer’s if they are registered;
+- the HSN code for each item;
+- taxable value after discount, then each tax rate and amount;
+- the place of supply with the state name, for interstate sales;
+- for an unregistered buyer with a taxable value of ₹50,000 or more, their name, address, delivery address, and state name and code.
+
+HSN length depends on turnover. From April 1, 2021, a business above ₹5 crore needs 6 digits on all invoices, and a business up to ₹5 crore needs 4 digits on B2B invoices, per the [CBIC press release](https://cbic-gst.gov.in/pdf/press-release/Press-release-HSN-code-SAC-issue.pdf) on Notification 78/2020-CT.
+
+Which tax applies depends on where the goods end up. Under [section 10 of the IGST Act](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_IGST_Act/active/chapterv/section10_v1.00.html), the place of supply is where delivery ends. An order shipped to another state is charged IGST; one delivered in your own state is charged CGST plus SGST.
+
+Composition dealers and sellers of exempt goods issue a bill of supply instead of a tax invoice, under section 31(3)(c) of the CGST Act. If that is you, check the app’s templates support it before anything else.
+
+## Features
+
+### Invoices on every order
+
+GST Pro creates an invoice automatically for each Shopify order, with your own numbering format. It also produces packing slips. Invoices can carry a UPI QR code, a “PAID” watermark, and product or variant metafields, and they can print on label printers.
+
+### Tax split and rates
+
+It splits tax into CGST+SGST or IGST according to the delivery address, which is the part Shopify’s single tax line cannot show. It handles tax-inclusive prices, GST on shipping, 0% GST on exports, and rates that depend on the selling price. It was updated for the GST rate changes that took effect on September 22, 2025.
+
+### HSN codes
+
+You set an HSN code and GST rate per product, edit them in bulk, or sync them from the HS codes already in Shopify. The HSN summary feeds into the GSTR-1 report.
+
+### GSTR reports
+
+GSTR-1 covers B2B, B2C, HSN, and document summaries, with a CSV for offline orders. There is also a GSTR-3B report. Reports run on custom date ranges and export to Excel or PDF.
+
+This matters more since May 2025. GSTR-1 Table 12 is now split into B2B and B2C tabs, and HSN codes must be picked from a dropdown, per the [GSTN advisory](https://tutorial.gst.gov.in/downloads/news/updated_advisory_hsn_table12_25042025.pdf). An HSN summary already separated by B2B and B2C saves a step at filing time.
+
+### B2B buyers and GSTIN capture
+
+On the Business plan and above, GST Pro collects a buyer’s GSTIN and company name at checkout, in customer accounts, and on Shopify POS, so the invoice shows the recipient details Rule 46 requires and the buyer can claim input tax credit.
+
+### E-invoicing (IRN)
+
+Also from the Business plan. E-invoicing is mandatory for businesses whose aggregate turnover has exceeded ₹5 crore in any financial year since 2017-18, from August 1, 2023, per the [GST e-invoice overview](https://tutorial.gst.gov.in/downloads/news/pamphlet_e_invoice_overview_updated_on_17_08_2023_approved_final.pdf). It covers B2B invoices, exports, and SEZ supplies, not B2C.
+
+There is a deadline to keep in mind. Since April 1, 2025, businesses with turnover of ₹10 crore or more cannot report e-invoices more than 30 days old, per the [GSTN advisory](https://www.gst.gov.in/newsandupdates/read/543). Generating the IRN from the order, rather than in a monthly batch, is the safest way to stay inside that window.
+
+### Several locations, several GSTINs
+
+A business registered in more than one state has a separate GSTIN in each. On the Business plan, each Shopify location can carry its own GSTIN.
+
+### Credit notes
+
+Returns and refunds need credit notes, under [section 34 of the CGST Act](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter7/section34_v1.00.html). GST Pro has credit note templates and reports. A credit note must be declared by November 30 after the end of the financial year, or by the annual return date if earlier, so issue them as refunds happen.
+
+### Delivery to customers
+
+Invoices can be emailed automatically through your own SMTP account, such as Gmail. You can add an invoice link to Shopify’s order emails, and customers can download invoices from their account.
+
+### Integrations
+
+GST Pro works with Shopify POS and Shopify Flow. The App Store listing also names Order Printer, Shopflo, and Tally.
+
+## What it does not do yet
+
+We would rather you hear this from us than find it after installing:
+
+- **No e-way bills.** Moving goods worth more than ₹50,000 in one consignment needs an e-way bill under [Rule 138](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter16/rule138_v1.00.html), and e-commerce shipments are not exempt. GST Pro does not generate them; you would use the e-way bill portal or your courier.
+- **No WhatsApp delivery yet.** Sending invoices on WhatsApp is on our roadmap, not in the app. Until then, see our guide to [WhatsApp order updates on Shopify](/blog/whatsapp-order-updates-shopify) for what other tools can do.
+- **English only in the app.** Invoice text can be translated, but the app interface is in English.
+- **It does not file your returns.** GST Pro prepares the reports. You or your accountant still file them on the GST portal.
+
+## Pricing
+
+As listed on the [App Store](https://apps.shopify.com/gst-invoice-pro) for an Indian store, billed in your store’s currency every 30 days. Order limits are based on the previous month’s orders. Every paid plan has a 7-day free trial.
+
+| Plan | Monthly | Yearly | Orders a month | Adds |
+| --- | --- | --- | --- | --- |
+| Free | ₹0 | – | 50 | Automatic invoices, tax by address |
+| Startup | ₹925.53 | ₹6,543.20 | 300 | Bulk printing, automatic invoice emails, GST reports |
+| Business | ₹1,867.88 | ₹18,604.04 | 2,500 | GSTIN capture, several locations, integrations, e-invoicing |
+| Advanced | ₹6,542.27 | ₹51,418.21 | Unlimited | POS printing, priority WhatsApp and phone support |
+
+Paid yearly, the plans work out to about ₹545, ₹1,550, and ₹4,285 a month.
+
+## Is the price justified?
+
+It depends on what you need, so here is how we would think about it, including where we lose.
+
+**Cost per order.** At full use, Startup costs about ₹3.09 per order (₹925.53 for 300) and Business about ₹0.75 (₹1,867.88 for 2,500). For a store averaging even ₹800 an order, that is well under half a percent of revenue at Startup, and under 0.1% at Business.
+
+**What it replaces.** The realistic alternative is your accountant or a team member building GSTR-1 from Shopify exports each month: splitting B2B from B2C, matching HSN codes, and checking which orders were interstate. One afternoon of that work a month is worth more than a Startup subscription. If a mistake leads to a mismatch in a buyer’s input tax credit, the cost is a strained B2B relationship, not just time.
+
+**Where Business earns its price.** E-invoicing, GSTIN capture, and several GSTINs all sit on Business. If your turnover is above ₹5 crore, or you sell to registered businesses, those features are the reason to pay. Some competitors charge for e-invoicing separately.
+
+**Where we are not the cheapest.** These are the starting paid plans of three other GST invoice apps, as listed on December 5, 2026:
+
+| App | Rating | Cheapest paid plan | Notes |
+| --- | --- | --- | --- |
+| [GST Invoice India](https://apps.shopify.com/gst-invoice-india) by WebPlanex | 5.0 (504 reviews), since 2017 | ₹466.50 a month for 100 orders | E-invoice submission is an extra $9.90 on all plans |
+| [GST india : GST Invoice](https://apps.shopify.com/gst-advanced-pro) by drilly | 5.0 (29 reviews), since May 2026 | ₹279.53 a month for 500 orders | Free plan up to 50 orders |
+| [Indian GST Invoice](https://apps.shopify.com/indian-gst-invoice) by Delhi Digital Co. | 5.0 (4 reviews), since November 2024 | ₹653.48 a month for 500 orders | Free plan up to 50 orders, 3-day trial |
+
+If you sell only to consumers, are well under ₹5 crore, and need invoices between 50 and 500 orders a month, a cheaper app may be all you need. Check that its GSTR-1 report matches the current Table 12 format before you rely on it.
+
+WebPlanex has the longest track record of the group. GST Pro’s case rests on the reports, e-invoicing included in Business, and support.
+
+**Support.** The recurring theme in our App Store reviews is responsive, hands-on help during setup and filing season. That is the part of the price we care most about keeping.
+
+## Who should use which plan
+
+- **A new store under 50 orders a month.** Free. You get compliant invoices without paying.
+- **A growing D2C brand selling to consumers.** Startup, for GST reports and automatic invoice emails.
+- **A brand with wholesale or corporate buyers.** Business, so buyers’ GSTINs land on the invoice.
+- **A business above ₹5 crore turnover.** Business, for e-invoicing.
+- **Registered in more than one state.** Business, for a GSTIN per location.
+- **Online and retail stores on Shopify POS.** Advanced, for POS printing and priority support.
+
+## How we would set it up
+
+1. **Check your Shopify tax settings first.** Follow [Shopify’s India GST guide](https://help.shopify.com/en/manual/taxes/india-gst) and review its default rates rather than accepting them.
+2. **Fill in HSN codes for every product,** at the length your turnover requires, and sync them into GST Pro.
+3. **Pick a numbering format** that will stay unique for the whole financial year.
+4. **Place a test order to your own state and one to another state,** and check the invoice shows CGST+SGST on the first and IGST on the second.
+5. **Run a refund** and check the credit note.
+6. **Export a GSTR-1 report** for the test period and walk through it with your accountant before the first real filing.
+
+## FAQ
+
+### Does Shopify generate GST invoices for India?
+
+No. Shopify’s India GST guide says it does not generate a GST-compliant bill and points merchants to third-party apps.
+
+### Is GST Pro free?
+
+There is a free plan for up to 50 orders a month. Paid plans start at ₹925.53 a month, with a 7-day free trial.
+
+### Does GST Pro support e-invoicing?
+
+Yes, on the Business plan and above. E-invoicing is required once aggregate turnover has exceeded ₹5 crore in any financial year since 2017-18, and it applies to B2B invoices, not B2C.
+
+### Does GST Pro generate e-way bills?
+
+No. E-way bills are needed for consignments above ₹50,000 and are generated on the e-way bill portal.
+
+### Can customers add their GSTIN at checkout?
+
+Yes, on the Business plan and above, at checkout, in customer accounts, and on Shopify POS.
+
+### Does GST Pro file my GST returns?
+
+No. It prepares GSTR-1 and GSTR-3B reports. Filing is done on the GST portal by you or your accountant.
+
+### Do I need 4-digit or 6-digit HSN codes?
+
+Six digits on all invoices if your turnover in the previous financial year was above ₹5 crore. Up to ₹5 crore, 4 digits are mandatory on B2B invoices.
+
+### Does my own Shopify store need to collect TCS?
+
+No. TCS under section 52 applies to marketplaces collecting payment for other sellers’ goods. A store selling its own products charges normal GST, according to the [CBIC e-commerce FAQ](https://cbic-gst.gov.in/hindi/sectoral-faq.html).
+
+This review is not tax advice. Confirm your obligations with your chartered accountant.

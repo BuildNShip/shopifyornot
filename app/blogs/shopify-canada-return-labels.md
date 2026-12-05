@@ -14,7 +14,7 @@ On November 24, 2026, Shopify announced domestic Canadian return labels through 
 
 ## Set up your support workflow
 
-Open an order with at least one fulfilled item, start a return, and select an available carrier service. Share the label with the customer by email or link, or print it as needed. Shopify says the charge occurs when the carrier scans the package. [Shopify announcement and carrier details](https://changelog.shopify.com/posts/create-canada-post-and-ups-return-labels-in-shopify)
+Open an order with at least one fulfilled item, start a return, and select an available carrier service. Share the label with the customer by email or link, or print it as needed. Shopify says the charge occurs when the carrier scans the package. [Shopify’s return-label requirements and carrier details](https://help.shopify.com/en/manual/fulfillment/fulfilling-orders/shipping-labels/buying-labels/return-labels)
 
 Make a short support reply that explains which package to use and where to drop it off. Include the deadline to save the link when you send a UPS label. Before updating your standard instructions, run through one eligible return from the support and customer sides.
 
@@ -35,4 +35,4 @@ Shopify says you pay when the carrier scans the return package.
 
 ### What should I check if the Canadian carrier option doesn’t appear?
 
-Check that the order has a fulfilled item and that both the fulfillment location and shipping address are in Canada. If the option still isn’t available, route the return through your existing support workflow.
+Check that the order has a fulfilled item and that both the fulfillment location and shipping address are in Canada. Shopify also says its Canada Post return labels are unavailable if you’ve connected your own Canada Post account. If the option still isn’t available, route the return through your existing support workflow. [Shopify’s carrier requirements](https://help.shopify.com/en/manual/fulfillment/fulfilling-orders/shipping-labels/buying-labels/return-labels)

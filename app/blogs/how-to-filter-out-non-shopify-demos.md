@@ -23,13 +23,13 @@ A **post-booking check** runs after an event is created. Use it if your schedule
 
 1. **Collect the storefront URL.** Add a required field named **Storefront URL** and ask for the public site the prospect wants to use with your product.
 2. **Trigger the Zap.** Select the new form submission or booking event. Run a sample through the trigger and confirm the storefront URL appears in its output.
-3. **Call ShopifyOrNot.** Add a GET request in Webhooks by Zapier. Use the endpoint and query parameters below.
+3. **Call ShopifyOrNot.** If your Zapier plan includes Webhooks by Zapier, add its GET action. Use the endpoint and query parameters below.
 4. **Route the response.** Keep or invite confirmed Shopify leads. Send ambiguous responses and failed requests to a review queue.
 5. **Handle confirmed non-Shopify leads.** For a pre-booking workflow, send them to your alternative contact path. For an existing booking, use your scheduler’s supported cancellation action after confirming the platform.
 
 ### Configure the GET request
 
-Use the endpoint below and let Zapier encode the query parameters. Map the submitted storefront address to `url`. Set `source` to a short label such as `demo-booking`.
+Use the endpoint below and let Zapier encode the query parameters. Map the submitted storefront address to `url`.
 
 ```text
 https://api.shopifyornot.in/check
@@ -53,7 +53,7 @@ Run the Zap with a known Shopify storefront, a known non-Shopify storefront, and
 
 ## Review the first batch with a person
 
-Start with a review-only rollout. For each queued case, record the URL, the platform evidence, and the reviewer’s decision. Include a duplicate booking and a repeat submission in your tests so you can confirm the Zap won’t send multiple cancellation messages. The [detector comparison](/blog/9-best-shopify-stores) shows why weak signals deserve a review branch. [Zapier’s webhook setup guide](https://help.zapier.com/hc/en-us/articles/8496326446989-Send-webhooks-in-Zaps)
+Start with a review-only rollout. For each queued case, record the URL, the platform evidence, and the reviewer’s decision. Include a duplicate booking and a repeat submission in your tests so you can confirm the Zap won’t send multiple cancellation messages. The [detector comparison](/blog/9-best-shopify-stores) shows why weak signals deserve a review branch. [Zapier’s webhook setup guide](https://help.zapier.com/hc/en-us/articles/8496326446989-Send-webhooks-in-Classic-Zaps)
 
 ## FAQs
 

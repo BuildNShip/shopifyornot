@@ -17,7 +17,7 @@ A build-your-own kit can look polished in an app demo and still behave poorly wi
 1. Ask for the shopper's full mobile flow, including editing one choice after it reaches the cart.
 2. Make a component unavailable and check what happens to the kit, the standalone product, and inventory after checkout.
 3. Inspect how the order appears to your fulfillment team. Ask the vendor to demonstrate a refund or exchange and confirm which features are included in the plan you would buy.
-4. Record the result and the date for each vendor. Use Shopify's documented bundle considerations to set a baseline for inventory, shipping, and order behavior. [Shopify bundle considerations](https://help.shopify.com/en/manual/products/bundles/eligibility-and-considerations)
+4. Record the result and the date for each vendor. Use Shopify’s documented bundle considerations to set a baseline. Shopify’s first-party app doesn’t offer mix-and-match selection, so ask vendors to demonstrate that requirement in the exact app and plan you’re considering. [Shopify bundle considerations](https://help.shopify.com/en/manual/products/bundles/eligibility-and-considerations)
 
 ## Decide what earns a pass
 

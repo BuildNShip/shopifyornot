@@ -10,11 +10,11 @@ cover:
     alt: "A tube, pump bottle, and jar packed together in a fitted skincare gift tray."
 ---
 
-Shopify Bundles is Shopify's free app for fixed bundles and multipacks, available across Shopify plans. A preset skincare starter kit is a useful starting point. A gift box where shoppers choose items from several groups needs a separate evaluation of the selection and inventory rules. [Shopify Bundles documentation](https://help.shopify.com/en/manual/products/bundles/shopify-bundles)
+Shopify Bundles is Shopify's free app for fixed bundles and multipacks, available across Shopify plans. A preset skincare starter kit is a useful starting point. The first-party app doesn’t support mix-and-match bundles, so a gift box where shoppers choose items from several groups needs another solution. [Shopify Bundles documentation](https://help.shopify.com/en/manual/products/bundles/shopify-bundles)
 
 ## Test the order your team will actually pack
 
-Build one representative bundle and run a test order. Shopify's documentation says orders list the component SKUs and use individual item weights for the weight calculation. Check the order record, picking process, shipping charge, and returns options against your own requirements. [Shopify Bundles limitations](https://help.shopify.com/en/manual/products/bundles/shopify-bundles)
+Build one representative bundle and run a test order. Shopify's documentation says orders list the component SKUs and use individual item weights for the weight calculation. Check the order record, picking process, shipping charge, and returns options against your own requirements. Shopify calculates bundle shipping from the component products’ shipping profiles and excludes bundles from exchanges. [Shopify’s shipping and exchange considerations](https://help.shopify.com/en/manual/products/bundles/eligibility-and-considerations) [Shopify Bundles limitations](https://help.shopify.com/en/manual/products/bundles/shopify-bundles)
 
 ## Pick the simplest setup that passes your test
 

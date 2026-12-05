@@ -16,7 +16,7 @@ SNOCKS began by selling socks on Amazon before expanding into direct-to-consumer
 
 Socks are often bought in multiples. If your order history shows the same kind of behavior, test one bundle around it. A starter set or multipack should answer a question shoppers already have, such as how many items they need for a week, and make the choices straightforward on mobile.
 
-Start with one set. Compare it with the items sold individually using contribution margin, packing time, and stock availability. The case study describes a historical Shopify Scripts setup. Choose a currently supported bundling option for your own store.
+Start with one set. Compare it with the items sold individually using contribution margin, packing time, and stock availability. The case study describes a historical Shopify Scripts setup. Shopify’s developer changelog lists June 30, 2026 as the date Scripts stopped running and points to Shopify Functions or public apps for replacements. Choose a supported bundle option for your store. [Shopify Scripts deprecation notice](https://shopify.dev/changelog/posts/shopify-scripts-will-be-deprecated-on-june-30-2026)
 
 ## Compare the bundle with what customers already buy
 

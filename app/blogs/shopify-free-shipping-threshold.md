@@ -16,7 +16,7 @@ Pull a recent set of domestic orders and note the item subtotal, product cost, a
 
 In an illustrative example, the typical basket is $52 and the proposed threshold is $65. The extra $13 of merchandise produces $7.80 in gross profit at a 60% margin. If free shipping newly costs the store $7, the incremental contribution is only $0.80 before other variable costs. Also account for orders already above $65 that will now receive a subsidy.
 
-Shopify lets you configure a minimum order amount for free shipping. Test around the threshold in the market you intend to change, including a mixed cart if you use multiple profiles. [Shopify shipping setup](https://help.shopify.com/en/manual/fulfillment/setup/shipping-rates/setting-up-shipping-rates)
+Shopify lets you set a minimum order amount for free shipping on an existing shipping option. If that option has price or weight tiers, confirm that the order still fits an active tier. Test around the threshold in the market you intend to change, including a mixed cart if you use multiple profiles. [Shopify shipping setup](https://help.shopify.com/en/manual/fulfillment/setup/shipping-rates/setting-up-shipping-rates)
 
 ## Measure the subsidy you take on
 

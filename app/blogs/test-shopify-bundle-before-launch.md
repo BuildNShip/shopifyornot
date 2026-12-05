@@ -15,9 +15,9 @@ Run a bundle through the same workflow your customers and warehouse will use. Re
 ## Complete one end-to-end rehearsal
 
 - **Mobile product page.** Check that the buyer can identify every item, available variation, and total price.
-- **Inventory.** Put one component close to running out and check the bundle's displayed availability. For supported Shopify bundles, component quantities and available inventory affect the number of bundles you can sell. [Shopify bundle eligibility and inventory](https://help.shopify.com/en/manual/products/bundles/eligibility-and-considerations)
+- **Inventory.** Put one component close to running out and check the bundle's displayed availability. For Shopify bundles, available stock and the required quantity of each tracked component determine how many complete bundles you can sell. Shopify excludes components whose inventory is untracked or set to continue selling when out of stock. [Shopify bundle eligibility and inventory](https://help.shopify.com/en/manual/products/bundles/eligibility-and-considerations)
 - **Discounts and shipping.** Try the actual launch code and one mixed cart with standalone products. Check the item totals and shipping price.
-- **Operations.** Ask the fulfillment team to identify what ships from the order record. Rehearse a return for one item to check your support instructions.
+- **Operations.** Ask the fulfillment team to identify what ships from the order record. Rehearse a return for one eligible item. Document a separate support path for exchanges because Shopify says bundles can’t be used in an exchange, even for an identical bundle. [Shopify’s returns and exchange considerations](https://help.shopify.com/en/manual/products/bundles/eligibility-and-considerations)
 
 ## Decide what blocks launch
 

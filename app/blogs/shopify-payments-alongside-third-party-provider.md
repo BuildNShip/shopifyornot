@@ -12,6 +12,10 @@ cover:
 
 Shopify announced on November 30, 2026 that eligible stores can activate Shopify Payments alongside an active direct third-party payment provider. Your existing provider remains the primary processor for credit and debit cards. Shopify Payments can add Shop Pay, digital wallets, and local payment methods, and can retry eligible failed card transactions. Availability depends on your store and whether Shopify Payments is supported in your country. [Shopify announcement](https://changelog.shopify.com/posts/add-shopify-payments-alongside-your-third-party-payment-provider)
 
+## Check eligibility, routing, and fees
+
+Shopify’s Help Center excludes multi-entity setups and limits the arrangement to one active direct third-party provider. Contracted Plus merchants also need eligible payment terms. Payment recovery applies to eligible card transactions and excludes recurring subscription payments, wallet payments, and local payment methods. Shopify currently documents a 1.25% premium on top of its standard rates for transactions it processes under this arrangement, including recovered card payments. Third-party transaction fees still apply to payments processed by the third-party provider, based on your Shopify plan. [Shopify’s eligibility, routing, and fee documentation](https://help.shopify.com/en/manual/payments/shopify-payments/using-shopify-payments-with-a-third-party-provider)
+
 ## What to check before enabling it
 
 1. Open **Settings → Payments** and look for the activation option. Verify your store's eligibility before changing an existing integration.
@@ -29,7 +33,7 @@ For each test order, note the selected payment method, the processor shown on th
 Eligible stores can keep their direct third-party provider as the primary card processor.
 
 ### Can every Shopify store use both providers?
-The arrangement is limited to eligible stores in supported countries. Check the options shown in your own Shopify admin.
+Check that your store is in a supported country, has an active direct provider, and uses a single-entity setup. If you have a Shopify Plus contract or custom payment rates, confirm the terms with Shopify.
 
 ### Will conversion improve?
 Shopify describes capabilities this setup can add. Your own results depend on payment behavior, fees, and your checkout baseline.

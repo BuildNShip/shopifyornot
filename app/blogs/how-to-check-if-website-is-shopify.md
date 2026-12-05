@@ -18,7 +18,7 @@ Paste the storefront URL into a [Shopify detector](/) and review the evidence. A
 
 Enter the public storefront URL. Check the final URL after redirects, then review the score and individual signals. A redirect can land on a different shop or a localized storefront, so record the exact domain you checked.
 
-In our December 2026 spot check, Allbirds returned several Shopify markers and the shop domain `weareallbirds.myshopify.com`. Gymshark returned only a Shopify CDN marker, even though [Shopify documents its move to Shopify Plus](https://www.shopify.com/dk/case-studies/gymshark). See the [2026 detector comparison](/blog/9-best-shopify-stores) for the inputs and results.
+In our December 2026 spot check, Allbirds returned several Shopify markers and the shop domain `weareallbirds.myshopify.com`. Gymshark returned only a Shopify CDN marker, even though [Shopify documents its move to Shopify Plus](https://www.shopify.com/case-studies/gymshark). See the [2026 detector comparison](/blog/9-best-shopify-stores) for the inputs and results.
 
 ## 2. Check for a myshopify.com domain
 

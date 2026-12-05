@@ -18,10 +18,10 @@ ShopifyOrNot publishes this comparison and operates one of the tools covered her
 
 ## How we checked
 
-On December 5, 2026, we submitted three public domains to the ShopifyOrNot API. We then reviewed the public BuiltWith technology profiles and opened the equivalent Wappalyzer lookup pages. BuiltWith’s profiles may reflect earlier crawls. We did not run the Wappalyzer browser extension or authenticated API.
+On December 5, 2026, we submitted three public domains to the ShopifyOrNot API. We then reviewed the public BuiltWith technology profiles and opened the equivalent Wappalyzer lookup pages. BuiltWith’s profiles may reflect earlier crawls. During our source review the profile URLs returned an interstitial to an automated request, although the listings were visible in indexed copies. The table preserves the original spot-check results. We did not run the Wappalyzer browser extension or authenticated API.
 
 - **Allbirds** provided a storefront with several visible Shopify signals.
-- **Gymshark** provided a harder example. [Shopify’s Gymshark case study](https://www.shopify.com/dk/case-studies/gymshark) confirms the migration to Shopify Plus. The storefront returned only one signal to our detector.
+- **Gymshark** provided a harder example. [Shopify’s Gymshark case study](https://www.shopify.com/case-studies/gymshark) confirms the migration to Shopify Plus. The storefront returned only one signal to our detector.
 - **WooCommerce.com** served as the comparison domain. [WooCommerce](https://woocommerce.com/about/) publishes its own ecommerce platform, and its BuiltWith profile lists WooCommerce checkout technology.
 
 ## Results by domain

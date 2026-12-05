@@ -10,7 +10,7 @@ cover:
     alt: "A laptop showing two storefront previews beside an unbranded candle and perfume bottle."
 ---
 
-Diptyque launched a cross-border European Shopify storefront in November 2025 before moving its markets to Shopify in July 2026. The pilot let the team compare work on the two systems while both were operating. Shopify's case study describes one listing-page design taking about a month on Shopify, compared with roughly three and a half to four months on the previous setup. Different teams and workflows contributed to those timelines. [Shopify’s Diptyque case study](https://www.shopify.com/in-ta/case-studies/diptyque)
+Diptyque launched a cross-border European Shopify storefront in November 2025 before moving every market to Shopify in a single launch in July 2026. The pilot let the team compare work on the two systems while both were operating. Shopify's case study describes one listing-page design taking about a month on Shopify, compared with roughly three and a half to four months on the previous setup. Different teams and workflows contributed to those timelines. [Shopify’s Diptyque case study](https://www.shopify.com/in-ta/case-studies/diptyque)
 
 ## Run a smaller version of the test
 

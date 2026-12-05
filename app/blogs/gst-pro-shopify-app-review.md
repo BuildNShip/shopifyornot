@@ -11,7 +11,7 @@ cover:
     alt: "A printed invoice with a QR code on a marble counter beside a parcel, a stack of coins, and a brass calculator."
 ---
 
-> **Disclosure: we build GST Pro.** This is our own app, and we earn money when you choose a paid plan. We have written this review the way we would want to read one about someone else’s app: what it does, what it does not do yet, what it costs, and when a cheaper alternative is the better choice. Weigh it accordingly.
+We build GST Pro, and this is our honest look at what it does, what it costs, and when a cheaper app is the better choice.
 
 Every Indian Shopify store that is registered for GST has to give customers a GST invoice, and Shopify does not produce one. Shopify says so itself: its [India GST guide](https://help.shopify.com/en/manual/taxes/india-gst) states that it does not generate a GST-compliant bill and points merchants to third-party invoicing apps. Shopify calculates tax at checkout; it does not file or remit it.
 

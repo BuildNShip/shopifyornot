@@ -1,7 +1,7 @@
 ---
 title: "How to Prioritize Shopify Conversion Work"
 description: "When ad costs are high, fix the leak closest to the sale first. Here is how we would read Shopify’s conversion funnel and rank what to work on."
-date: "2026-12-05"
+date: "2026-11-13"
 author: "Team ShopifyOrNot"
 category: "Store Playbooks"
 tags: ["Conversion Optimization", "Shopify Analytics", "Checkout", "Store Economics"]

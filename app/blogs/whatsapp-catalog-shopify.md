@@ -1,7 +1,7 @@
 ---
 title: "WhatsApp Product Catalogs for Shopify Stores"
 description: "How to show Shopify products inside WhatsApp: the Business app catalog, Meta catalogs on the API, product messages, and how Shopify’s Meta channel fits in."
-date: "2026-12-05"
+date: "2026-11-30"
 author: "Team ShopifyOrNot"
 category: "WhatsApp Commerce"
 tags: ["WhatsApp", "Product Catalog", "Meta Commerce Manager", "Shopify Apps"]

@@ -1,7 +1,7 @@
 ---
 title: "Shopify Protect: Fraud Checks and Chargeback Coverage"
 description: "Learn what Shopify Protect blocks, which fraud chargebacks qualify for reimbursement, and how to review AI dispute evidence and test Rule Builder."
-date: "2026-12-05"
+date: "2026-12-03"
 author: "Team ShopifyOrNot"
 readingTime: "5 min read"
 category: "Shopify Updates"

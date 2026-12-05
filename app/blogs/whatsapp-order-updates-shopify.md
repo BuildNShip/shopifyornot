@@ -1,7 +1,7 @@
 ---
 title: "WhatsApp Order and Shipping Updates for Shopify"
 description: "Shopify sends order updates by email and limited SMS, not WhatsApp. Here is what Shopify sends natively, what WhatsApp updates need, and how we would set them up."
-date: "2026-12-05"
+date: "2026-11-27"
 author: "Team ShopifyOrNot"
 category: "WhatsApp Commerce"
 tags: ["WhatsApp", "Order Notifications", "Shipping", "Shopify Apps"]

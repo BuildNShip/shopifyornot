@@ -1,7 +1,7 @@
 ---
 title: "How to Test a Shopify Bundle Before Launch"
 description: "The pre-launch rehearsal we would run on a Shopify bundle: mobile product page, low-stock inventory, discounts, mixed carts, fulfillment, and a return."
-date: "2026-12-05"
+date: "2026-11-05"
 author: "Team ShopifyOrNot"
 category: "Store Playbooks"
 tags: ["Bundles", "Inventory", "Fulfillment"]

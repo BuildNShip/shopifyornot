@@ -1,7 +1,7 @@
 ---
 title: "What Shopify Merchants Can Learn From SNOCKS’ Bundles"
 description: "Our read of Shopify’s SNOCKS case study: what the bundling story does and does not prove, and the one bundle test a smaller Shopify store can borrow."
-date: "2026-12-05"
+date: "2026-11-12"
 author: "Team ShopifyOrNot"
 category: "Merchant Stories"
 tags: ["Bundles", "Apparel", "Merchandising"]

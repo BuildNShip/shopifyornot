@@ -1,7 +1,7 @@
 ---
 title: "What Diptyque Tested Before Its Shopify Migration"
 description: "Diptyque piloted a European Shopify storefront before migrating every market in July 2026. Our read of the case study, and a smaller pilot you can run."
-date: "2026-12-05"
+date: "2026-11-23"
 author: "Team ShopifyOrNot"
 category: "Merchant Stories"
 tags: ["Shopify Markets", "Migrations", "Product Pages"]

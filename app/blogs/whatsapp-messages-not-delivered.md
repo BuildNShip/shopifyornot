@@ -1,7 +1,7 @@
 ---
 title: "Why WhatsApp Business Messages Are Not Delivered"
 description: "The common reasons WhatsApp business messages fail, from the closed 24-hour window to US marketing blocks, with Meta’s error codes and what we would check first."
-date: "2026-12-05"
+date: "2026-11-25"
 author: "Team ShopifyOrNot"
 category: "WhatsApp Commerce"
 tags: ["WhatsApp", "Deliverability", "Error Codes", "WhatsApp Business API"]

@@ -1,7 +1,7 @@
 ---
 title: "How Shopify Self-Serve Returns Work by Market"
 description: "Since November 10, 2026, Shopify lets you offer self-serve returns and cancellations per market. Here is who can use it and what we would test first."
-date: "2026-12-05"
+date: "2026-11-11"
 author: "Team ShopifyOrNot"
 category: "Shopify Updates"
 tags: ["Returns", "Shopify Markets", "Customer Accounts"]

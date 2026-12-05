@@ -1,7 +1,7 @@
 ---
 title: "Click-to-WhatsApp Ads for Shopify Stores"
 description: "Click-to-WhatsApp ads open a chat instead of a product page. Here is how they work, the free messaging window they open, and when we would use them for a store."
-date: "2026-12-05"
+date: "2026-12-04"
 author: "Team ShopifyOrNot"
 category: "WhatsApp Commerce"
 tags: ["WhatsApp", "Meta Ads", "Click-to-WhatsApp", "Customer Acquisition"]

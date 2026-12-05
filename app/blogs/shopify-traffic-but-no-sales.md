@@ -1,7 +1,7 @@
 ---
 title: "Shopify Store Has Traffic but No Sales? Start Here"
 description: "Visitors but no orders on Shopify? Work through these checks in order: is the traffic real, can people buy, where do they leave, and is the offer clear."
-date: "2026-12-05"
+date: "2026-11-09"
 author: "Team ShopifyOrNot"
 category: "Store Playbooks"
 tags: ["Conversion Optimization", "Shopify Analytics", "Product Pages", "Checkout"]

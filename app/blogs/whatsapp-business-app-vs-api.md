@@ -1,7 +1,7 @@
 ---
 title: "WhatsApp Business App vs API: Which a Store Needs"
 description: "The free WhatsApp Business app suits a founder replying by hand; the Business Platform API suits automation. Here is the comparison we would use for a Shopify store."
-date: "2026-12-05"
+date: "2026-11-06"
 author: "Team ShopifyOrNot"
 category: "WhatsApp Commerce"
 tags: ["WhatsApp", "WhatsApp Business API", "Cloud API", "Shopify Apps"]

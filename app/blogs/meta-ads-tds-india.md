@@ -1,7 +1,7 @@
 ---
 title: "TDS on Meta Ads in India: Prepaid vs Monthly Invoicing"
 description: "How we would reconcile TDS on Meta Ads for an Indian Shopify store across prepaid top-ups, automatic card payments, and monthly invoices under the 2026 rules."
-date: "2026-12-05"
+date: "2026-11-30"
 author: "Team ShopifyOrNot"
 readingTime: "6 min read"
 category: "Store Playbooks"

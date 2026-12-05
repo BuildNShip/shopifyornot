@@ -1,7 +1,7 @@
 ---
 title: "How to Choose a Shopify Bundle App for Custom Kits"
 description: "Choosing a Shopify bundle app for a build-your-own kit? Give every vendor the same test basket and compare mobile selection, inventory, and order handling."
-date: "2026-12-05"
+date: "2026-11-09"
 author: "Team ShopifyOrNot"
 category: "Apps & Builders"
 tags: ["Shopify Apps", "Bundles", "Fulfillment"]

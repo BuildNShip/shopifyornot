@@ -1,7 +1,7 @@
 ---
 title: "Shopify vs GA4 vs Meta: Why Order Numbers Differ"
 description: "Shopify, GA4, and Meta Ads count different things, so their order numbers never match. Here is what each one measures and which number we would trust for what."
-date: "2026-12-05"
+date: "2026-11-18"
 author: "Team ShopifyOrNot"
 category: "Store Playbooks"
 tags: ["Shopify Analytics", "GA4", "Meta Ads", "Attribution", "Conversion Tracking"]

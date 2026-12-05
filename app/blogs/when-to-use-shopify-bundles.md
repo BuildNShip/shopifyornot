@@ -1,7 +1,7 @@
 ---
 title: "Is Shopify Bundles Enough for Your First Bundle?"
 description: "Shopify’s free Bundles app handles fixed kits and multipacks but not mix-and-match. Here is how we decide whether it is enough before paying for another app."
-date: "2026-12-05"
+date: "2026-11-02"
 author: "Team ShopifyOrNot"
 category: "Apps & Builders"
 tags: ["Shopify Apps", "Bundles", "Inventory"]

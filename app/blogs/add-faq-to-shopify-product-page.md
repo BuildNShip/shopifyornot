@@ -1,7 +1,7 @@
 ---
 title: "How to Add an FAQ to a Shopify Product Page"
 description: "Add product FAQs in Shopify with collapsible rows and metafields, so each product shows its own answers. Plus what Google no longer does with FAQ markup."
-date: "2026-12-05"
+date: "2026-12-03"
 author: "Team ShopifyOrNot"
 category: "Store Playbooks"
 tags: ["Product Pages", "Metafields", "Shopify Themes", "SEO"]

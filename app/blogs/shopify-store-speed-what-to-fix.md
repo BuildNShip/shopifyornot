@@ -1,7 +1,7 @@
 ---
 title: "Shopify Store Speed: What to Fix and What to Ignore"
 description: "Shopify already handles hosting, CDN, and compression. Here is how we would read the web performance reports and which speed fixes are actually yours to make."
-date: "2026-12-05"
+date: "2026-11-21"
 author: "Team ShopifyOrNot"
 category: "Store Playbooks"
 tags: ["Store Speed", "Core Web Vitals", "Shopify Themes", "Shopify Apps"]

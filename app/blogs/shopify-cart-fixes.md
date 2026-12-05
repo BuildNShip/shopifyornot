@@ -1,7 +1,7 @@
 ---
 title: "Shopify Cart Fixes to Make Before a Redesign"
 description: "Half the cart is a theme setting. Here are the Shopify cart checks we would run first: cart type, discounts shown per line, shipping surprises, and recovery."
-date: "2026-12-05"
+date: "2026-11-28"
 author: "Team ShopifyOrNot"
 category: "Store Playbooks"
 tags: ["Cart", "Checkout", "Shopify Themes", "Conversion Optimization"]

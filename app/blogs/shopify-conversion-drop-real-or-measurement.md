@@ -1,7 +1,7 @@
 ---
 title: "Shopify Conversion Rate Dropped? Check This First"
 description: "Shopify changed how it counts sessions in September 2026. Before you fix a conversion or traffic drop, here is how we would check whether it is real."
-date: "2026-12-05"
+date: "2026-11-19"
 author: "Team ShopifyOrNot"
 category: "Store Playbooks"
 tags: ["Shopify Analytics", "Conversion Rate", "Sessions", "Bot Traffic"]

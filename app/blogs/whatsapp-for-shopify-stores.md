@@ -1,7 +1,7 @@
 ---
 title: "WhatsApp for Shopify Stores: Where to Start"
 description: "What a Shopify store can do with WhatsApp in 2026, what Shopify now does natively, what still needs an app, and the order we would set things up in."
-date: "2026-12-05"
+date: "2026-11-03"
 author: "Team ShopifyOrNot"
 category: "WhatsApp Commerce"
 tags: ["WhatsApp", "Shopify Messaging", "Shopify Apps", "Conversational Commerce"]

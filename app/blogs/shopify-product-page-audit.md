@@ -1,7 +1,7 @@
 ---
 title: "A 30-Minute Shopify Product Page Audit"
 description: "A three-pass Shopify product page audit you run on a phone: can a shopper understand the item, choose a variant, and reach checkout? With an acceptance test per fix."
-date: "2026-12-05"
+date: "2026-11-01"
 author: "Team ShopifyOrNot"
 category: "Store Playbooks"
 tags: ["Product Pages", "Mobile Commerce", "Checkout"]

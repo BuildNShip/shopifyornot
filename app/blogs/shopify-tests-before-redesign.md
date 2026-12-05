@@ -1,7 +1,7 @@
 ---
 title: "Shopify Tests to Run Before You Redesign Your Store"
 description: "Before paying for a Shopify redesign, test the specific changes it is supposed to deliver. Here are the tests we would run with Rollouts, and how to read them."
-date: "2026-12-05"
+date: "2026-11-24"
 author: "Team ShopifyOrNot"
 category: "Store Playbooks"
 tags: ["A/B Testing", "Shopify Rollouts", "Product Pages", "Conversion Optimization"]

@@ -1,7 +1,7 @@
 ---
 title: "WhatsApp Message Templates: Approval and Rejections"
 description: "How WhatsApp templates are categorised, reviewed, paced, and paused, why they get rejected, and how we would write Shopify order and marketing templates that pass."
-date: "2026-12-05"
+date: "2026-11-20"
 author: "Team ShopifyOrNot"
 category: "WhatsApp Commerce"
 tags: ["WhatsApp", "Message Templates", "WhatsApp Business API", "Shopify Messaging"]

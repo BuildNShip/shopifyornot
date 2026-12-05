@@ -1,7 +1,7 @@
 ---
 title: "Shopify Returns: Built-In Workflow or a Returns App?"
 description: "Shopify’s built-in self-serve returns take return requests but not exchanges. Here are the three test returns we would run before deciding a store needs an app."
-date: "2026-12-05"
+date: "2026-11-16"
 author: "Team ShopifyOrNot"
 category: "Apps & Builders"
 tags: ["Shopify Apps", "Returns", "Customer Accounts"]

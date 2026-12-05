@@ -1,7 +1,7 @@
 ---
 title: "Use Support Questions to Fix Your Shopify Pages"
 description: "Every repeated support question is something a page failed to say. Here is how we would turn Shopify Inbox topics and search reports into a page fix list."
-date: "2026-12-05"
+date: "2026-12-02"
 author: "Team ShopifyOrNot"
 category: "Store Playbooks"
 tags: ["Customer Support", "Product Pages", "Shopify Inbox", "Conversion Optimization"]

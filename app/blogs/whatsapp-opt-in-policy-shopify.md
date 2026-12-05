@@ -1,7 +1,7 @@
 ---
 title: "WhatsApp Opt-In Rules for Shopify Stores"
 description: "Before a Shopify store messages anyone on WhatsApp, it needs their opt-in. Here is what WhatsApp’s policy requires, what it bans, and where Shopify stores consent."
-date: "2026-12-05"
+date: "2026-11-14"
 author: "Team ShopifyOrNot"
 category: "WhatsApp Commerce"
 tags: ["WhatsApp", "Marketing Consent", "Shopify Messaging", "Policy"]

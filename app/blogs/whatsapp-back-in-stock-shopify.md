@@ -1,7 +1,7 @@
 ---
 title: "WhatsApp Back-in-Stock Alerts for Shopify Stores"
 description: "Shopify has back-in-stock triggers but no native waitlist. Here is how WhatsApp restock alerts work on Shopify, the consent they need, and what we would check."
-date: "2026-12-05"
+date: "2026-12-02"
 author: "Team ShopifyOrNot"
 category: "WhatsApp Commerce"
 tags: ["WhatsApp", "Inventory", "Back in Stock", "Shopify Flow"]

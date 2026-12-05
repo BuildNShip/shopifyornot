@@ -1,7 +1,7 @@
 ---
 title: "WhatsApp Abandoned Checkout Recovery on Shopify"
 description: "Shopify Messaging can now send abandoned checkout reminders on WhatsApp. Here is how it works, who it can reach, and the consent gap we would check first."
-date: "2026-12-05"
+date: "2026-12-01"
 author: "Team ShopifyOrNot"
 category: "WhatsApp Commerce"
 tags: ["WhatsApp", "Abandoned Checkout", "Shopify Messaging", "Cart Recovery"]

@@ -1,7 +1,7 @@
 ---
 title: "Shopify Rollouts: Launches, Events and A/B Tests"
 description: "What Shopify Rollouts is and how we would use it to schedule theme changes, run a weekend sale, and A/B test a store. With plan limits and a checklist."
-date: "2026-12-05"
+date: "2026-11-10"
 readingTime: "8 min read"
 author: "Team ShopifyOrNot"
 category: "Shopify Updates"

@@ -1,7 +1,7 @@
 ---
 title: "How WhatsApp Business Pricing Works in 2026"
 description: "WhatsApp now charges per delivered message, and service replies stopped being free on October 1, 2026. Here is how pricing works and how we would budget for it."
-date: "2026-12-05"
+date: "2026-11-18"
 author: "Team ShopifyOrNot"
 category: "WhatsApp Commerce"
 tags: ["WhatsApp", "WhatsApp Pricing", "WhatsApp Business API", "Store Economics"]

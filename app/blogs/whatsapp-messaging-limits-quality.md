@@ -1,7 +1,7 @@
 ---
 title: "WhatsApp Messaging Limits and Quality Explained"
 description: "How many people a store can message on WhatsApp per day, how the limit grows, what changed in October 2025, and how we would protect a new number’s quality."
-date: "2026-12-05"
+date: "2026-11-23"
 author: "Team ShopifyOrNot"
 category: "WhatsApp Commerce"
 tags: ["WhatsApp", "Messaging Limits", "WhatsApp Business API", "Deliverability"]

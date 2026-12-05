@@ -1,7 +1,7 @@
 ---
 title: "How to Create Canadian Return Labels in Shopify"
 description: "Shopify now creates Canada Post and UPS return labels for domestic Canadian orders. See which orders qualify, how to send a label, and when you pay."
-date: "2026-12-05"
+date: "2026-11-25"
 author: "Team ShopifyOrNot"
 category: "Shopify Updates"
 tags: ["Returns", "Shipping", "Canada"]

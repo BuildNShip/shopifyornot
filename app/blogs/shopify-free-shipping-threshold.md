@@ -1,7 +1,7 @@
 ---
 title: "How to Choose a Free-Shipping Threshold for Shopify"
 description: "A free-shipping threshold only works if the extra item pays for the shipping. Here is the margin calculation we would run, with a worked $52 basket example."
-date: "2026-12-05"
+date: "2026-11-04"
 author: "Team ShopifyOrNot"
 category: "Store Playbooks"
 tags: ["Shipping", "Checkout", "Store Economics"]

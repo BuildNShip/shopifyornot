@@ -1,7 +1,7 @@
 ---
 title: "WhatsApp Business Platform Setup for Shopify Stores"
 description: "What a Shopify store needs to get onto the WhatsApp Business Platform: a Meta business portfolio, a number, a display name, and when business verification matters."
-date: "2026-12-05"
+date: "2026-11-11"
 author: "Team ShopifyOrNot"
 category: "WhatsApp Commerce"
 tags: ["WhatsApp", "WhatsApp Business API", "Business Verification", "Shopify Messaging"]

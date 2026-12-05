@@ -1,7 +1,7 @@
 ---
 title: "WhatsApp Coexistence: Using the App and API Together"
 description: "Coexistence lets one WhatsApp number run on the Business app and the API at once. Here is how it works, what switches off, and when we would use it."
-date: "2026-12-05"
+date: "2026-11-16"
 author: "Team ShopifyOrNot"
 category: "WhatsApp Commerce"
 tags: ["WhatsApp", "WhatsApp Business API", "Coexistence", "Shopify Apps"]

@@ -1,7 +1,7 @@
 ---
 title: "Shopify Payments Alongside a Third-Party Provider"
 description: "Since November 30, 2026, eligible stores can run Shopify Payments next to their existing provider. Here are the eligibility rules, the 1.25% fee, and our checks."
-date: "2026-12-05"
+date: "2026-12-01"
 author: "Team ShopifyOrNot"
 category: "Shopify Updates"
 tags: ["Payments", "Checkout", "Shopify Markets"]

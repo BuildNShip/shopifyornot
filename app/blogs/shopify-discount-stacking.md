@@ -1,7 +1,7 @@
 ---
 title: "Shopify Discount Stacking: Rules, Limits, and Margin"
 description: "Which Shopify discounts combine, in what order they are calculated, and the limits that apply. Plus the worst-case basket check we would run before a sale."
-date: "2026-12-05"
+date: "2026-11-26"
 author: "Team ShopifyOrNot"
 category: "Store Playbooks"
 tags: ["Discounts", "Checkout", "Store Economics", "Shopify Plus"]

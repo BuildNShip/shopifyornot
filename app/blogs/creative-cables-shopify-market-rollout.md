@@ -1,7 +1,7 @@
 ---
 title: "Creative Cables’ Market-by-Market Shopify Migration"
 description: "Creative Cables moved to Shopify one market at a time, starting with Italy. Our read of the case study, and the launch gate we would set between markets."
-date: "2026-12-05"
+date: "2026-11-19"
 author: "Team ShopifyOrNot"
 category: "Merchant Stories"
 tags: ["Shopify Markets", "Migrations", "Payments"]

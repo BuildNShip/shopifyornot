@@ -1,5 +1,5 @@
 ---
-title: "Google Ads or Meta Not Recording Shopify Purchases?"
+title: "Shopify Purchases Missing in Google Ads or Meta"
 description: "Shopify shows orders but Google Ads or Meta shows zero purchases? Test the purchase event, fix account mappings, and check campaign attribution."
 date: "2026-12-05"
 author: "Team ShopifyOrNot"

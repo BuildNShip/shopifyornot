@@ -15,6 +15,14 @@ We’re a Shopify agency running stores for Indian brands, and GST Pro is the GS
 
 **Steps checked against the [GST Pro documentation](https://docs.gstproindia.com/) on December 7, 2026.** This is part 3 of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify). Confirm your products’ classification with your CA.
 
+## A typical case
+
+*A typical case, not a single client: this is a composite of a situation we see often on Indian Shopify stores.*
+
+A kurta brand sells most pieces between ₹1,800 and ₹3,200, and runs a festive sale that takes several ₹2,800 pieces down to ₹2,400. Before September 22, 2025 its products were set to one rate each. After the change, two things go wrong at once: pieces above ₹2,500 are still invoiced at the old 12%, and sale items that dropped under ₹2,500 are invoiced at the full-price rate.
+
+What we do in a case like this: turn on the clothing and footwear setting, set 18% as GST and 5% as Min GST on every apparel product with a bulk edit, and set the threshold just above ₹2,500. Then we place two test orders, one at exactly ₹2,500 and one at ₹2,501, and check both invoices before the next sale goes live.
+
 ## The rule since September 22, 2025
 
 The GST rate changes that took effect on September 22, 2025 set these slabs, per the [government’s factsheet](https://pib.gov.in/FactsheetDetails.aspx?Id=150293):

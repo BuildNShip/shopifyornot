@@ -15,6 +15,14 @@ We’re a Shopify agency running stores for Indian brands, and GST Pro is the GS
 
 **Steps checked against the [GST Pro documentation](https://docs.gstproindia.com/) on December 7, 2026.** This is part 8 of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify).
 
+## A typical case
+
+*A typical case, not a single client: this is a composite of a situation we see often on Indian Shopify stores.*
+
+A brand crosses ₹5 crore turnover and its B2B orders now need e-invoices. It sells from two warehouses in different states, with a GSTIN for each. The first e-invoice attempts fail at the IRP, even though the credentials validated.
+
+What we do in a case like this: start with the two settings people skip: multiple locations with the right GSTIN on each, and **Use supplier address from Shopify**. Most first failures come from supplier details, not credentials. Then we clear the errors GST Pro highlights in the preview, usually a missing HSN code or a buyer GSTIN with a typo, and set a rule to generate e-invoices daily rather than at month-end.
+
 ## Who needs e-invoicing
 
 Per the [GST e-invoice overview](https://tutorial.gst.gov.in/downloads/news/pamphlet_e_invoice_overview_updated_on_17_08_2023_approved_final.pdf):

@@ -17,6 +17,14 @@ We’re a Shopify agency running stores for Indian brands, and GST Pro is the GS
 
 **Checked December 7, 2026.** Part of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify).
 
+## A typical case
+
+*A typical case, not a single client: this is a composite of a situation we see often on Indian Shopify stores.*
+
+A store moves to GST Pro in October after six months on another invoice app. The old app has issued invoices up to a number in the 500s, with its own prefix. The worry is a second series appearing halfway through the year, or a gap the CA has to explain.
+
+What we do in a case like this: note the last invoice number and the order it belonged to, copy the old prefix exactly, and work out the starting number with the formula below so the first GST Pro invoice is the next number in line. We keep the old app installed until refunds on its invoices are done, and give the CA both reports for the switching month.
+
 ## The rule you are protecting
 
 [Rule 46 of the CGST Rules](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter6/rule46_v1.00.html) needs invoice numbers that are consecutive and unique for the financial year, up to 16 characters.

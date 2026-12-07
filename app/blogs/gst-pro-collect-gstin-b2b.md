@@ -17,6 +17,14 @@ We’re a Shopify agency running stores for Indian brands, and GST Pro is the GS
 
 Under [Rule 46](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter6/rule46_v1.00.html), an invoice to a registered recipient must show their name, address, and GSTIN.
 
+## A typical case
+
+*A typical case, not a single client: this is a composite of a situation we see often on Indian Shopify stores.*
+
+A home-décor store sells mostly to consumers, but about one order in ten comes from interior designers and small offices. Those buyers email after delivery asking for an invoice with their GSTIN, and the team edits invoices by hand at month-end. Some never get corrected, and the buyers cannot claim input tax credit.
+
+What we do in a case like this: check whether the theme uses a cart page or a drawer, then pick the method that fits. For a drawer theme we often start with the checkout company field, because it needs no code. We change its label so buyers know to enter company and GSTIN together, and use **Add B2B Customer** for the stragglers who still email afterwards.
+
 ## Which method to use
 
 | Method | Use it when |

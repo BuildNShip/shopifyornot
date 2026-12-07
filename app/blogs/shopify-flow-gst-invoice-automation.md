@@ -17,6 +17,14 @@ We’re a Shopify agency running stores for Indian brands, and GST Pro is the GS
 
 **Checked December 7, 2026.** Part of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify).
 
+## A typical case
+
+*A typical case, not a single client: this is a composite of a situation we see often on Indian Shopify stores.*
+
+A brand with a wholesale arm creates draft orders for retailers, then sends quotes and invoices by hand from a shared inbox. Its accounts team learns about B2B orders only when someone forwards them.
+
+What we do in a case like this: build two workflows. Draft order created sends the retailer an estimate PDF. Order paid, for customers tagged “B2B”, sends the invoice to the buyer with the accounts team in BCC. Both are tested with our own email first, and we check that GST Pro’s automatic email is not sending a duplicate.
+
 ## How a workflow is built
 
 Every Flow workflow has three parts, described in [Shopify’s Flow guide](https://help.shopify.com/en/manual/shopify-flow):

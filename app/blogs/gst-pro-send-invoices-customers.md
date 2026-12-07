@@ -23,6 +23,14 @@ We’re a Shopify agency running stores for Indian brands, and GST Pro is the GS
 | Shopify Flow | Rules such as “email B2B invoices to accounts@” |
 | Bulk print | Packing invoices with shipments |
 
+## A typical case
+
+*A typical case, not a single client: this is a composite of a situation we see often on Indian Shopify stores.*
+
+A store gets a steady stream of “please send my invoice” emails, mostly at month-end from business buyers closing their books. Invoices exist, but only in the admin.
+
+What we do in a case like this: turn on automatic invoice emails from the store’s own address, add the invoice link to Shopify’s order confirmation, and add the download button to customer accounts. The emails cover new orders; the button covers everything a customer comes back for later.
+
 ## 1. Email invoices from your own address
 
 GST Pro sends invoice emails through your own mail account using SMTP, so customers see your address, not ours.

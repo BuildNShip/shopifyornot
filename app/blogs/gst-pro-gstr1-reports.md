@@ -17,6 +17,14 @@ We’re a Shopify agency running stores for Indian brands, and GST Pro is the GS
 
 GST Pro prepares the reports. Filing still happens on the [GST portal](https://www.gst.gov.in), by you or your CA.
 
+## A typical case
+
+*A typical case, not a single client: this is a composite of a situation we see often on Indian Shopify stores.*
+
+A store’s CA builds GSTR-1 each month from Shopify order exports: sorting B2B from B2C, matching HSN codes by hand, and working out which orders were interstate. Refunds from the previous month are easy to miss.
+
+What we do in a case like this: generate the GSTR-1 Full Report and Summary for last month and send it to the CA alongside their usual working, so they can compare the two once before switching. If they want extra columns, such as order ID or payment gateway, we duplicate the GSTR-1 report with those fields added at the end.
+
 ## The preset reports
 
 Go to **Reports** in GST Pro. Four presets are ready:

@@ -17,6 +17,14 @@ We’re a Shopify agency running stores for Indian brands, and GST Pro is the GS
 
 **Checked December 7, 2026.** Part of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify).
 
+## A typical case
+
+*A typical case, not a single client: this is a composite of a situation we see often on Indian Shopify stores.*
+
+A store sells 5% apparel and 18% accessories, and charges a flat delivery fee. Its invoices show shipping at 5% on some orders and 18% on others, depending on which product the team’s old setup picked up first.
+
+What we do in a case like this: agree the method with the CA first. Most choose the highest rate in the order, so we set Shipping GST to Automatic. Then we place one order with only apparel and one with apparel plus an accessory, and check the shipping line on both.
+
 ## Why shipping takes the rate of the goods
 
 When you sell goods and deliver them as one supply, GST treats the bundle as one transaction. [Section 8 of the CGST Act](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter3/section8_v1.00.html) sets two rules:

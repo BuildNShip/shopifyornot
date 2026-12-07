@@ -15,6 +15,14 @@ We’re a Shopify agency running stores for Indian brands, and GST Pro is the GS
 
 **Checked December 7, 2026.** Part of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify).
 
+## A typical case
+
+*A typical case, not a single client: this is a composite of a situation we see often on Indian Shopify stores.*
+
+A gourmet food store with tea, spices, and dry fruits fills in HSN codes in Excel for a catalogue of several hundred products and uploads the CSV. The next invoices show codes like `902` and `910`: Excel has dropped the leading zero from tea (0902) and spices (0910).
+
+What we do in a case like this: re-download the CSV, import it into Excel with the HSN column set to Text, fix the codes, and upload again. Then we filter GST Pro’s Products page for missing HSN and spot-check one product from each chapter that starts with zero.
+
 ## Step 1: Get the CSV
 
 1. Go to **GST Pro → Products**.

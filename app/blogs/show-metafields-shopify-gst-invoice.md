@@ -17,6 +17,14 @@ We’re a Shopify agency running stores for Indian brands, and GST Pro is the GS
 
 **Checked December 7, 2026.** Part of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify).
 
+## A typical case
+
+*A typical case, not a single client: this is a composite of a situation we see often on Indian Shopify stores.*
+
+A jewellery store needs purity and net weight on every invoice line, because customers ask for them for insurance and resale. The details are in product descriptions, not on the invoice.
+
+What we do in a case like this: create variant metafields for purity and net weight in Shopify, fill them with a bulk edit, and add `Purity | custom.purity, Net weight | custom.net_weight` under variant metafields in the template. Then we open an invoice with several variants to check each line picks up its own values.
+
 ## What a metafield is
 
 A metafield is a custom field with three parts:

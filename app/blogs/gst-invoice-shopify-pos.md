@@ -17,6 +17,14 @@ We’re a Shopify agency running stores for Indian brands, and GST Pro is the GS
 
 **Checked December 7, 2026.** Part of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify).
 
+## A typical case
+
+*A typical case, not a single client: this is a composite of a situation we see often on Indian Shopify stores.*
+
+A footwear brand opens a store alongside its website and uses Shopify POS at the counter. Business customers ask for bills with their GSTIN, and staff write them by hand or promise to email them later.
+
+What we do in a case like this: add GST Pro’s Smart Grid tile, so entering a GSTIN and company name is one tap during the sale, and show staff the three steps to print: **Print with GST Pro**, **Generate invoice**, print. We also remind them that over-the-counter sales take CGST and SGST even when the customer is from another state.
+
 ## What the rules say about retail invoices
 
 From [Rule 46 of the CGST Rules](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter6/rule46_v1.00.html):

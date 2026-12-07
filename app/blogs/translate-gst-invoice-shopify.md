@@ -15,6 +15,14 @@ We’re a Shopify agency running stores for Indian brands, and GST Pro is the GS
 
 **Checked December 7, 2026.** Part of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify).
 
+## A typical case
+
+*A typical case, not a single client: this is a composite of a situation we see often on Indian Shopify stores.*
+
+A store selling to small retailers across Gujarat finds buyers prefer Gujarati on paper bills. The CA still needs tax terms they can read at a glance.
+
+What we do in a case like this: make the labels bilingual under Translations, such as “Invoice / ઇન્વૉઇસ”, and leave GSTIN, HSN, CGST, SGST, and IGST exactly as they are.
+
 ## What you can change
 
 Translations in GST Pro cover the **labels** on the invoice: headings like “Invoice”, “Bill to”, “Qty”, “Rate”, and “Total”. They do not change your data, such as product names or addresses, which come from Shopify.

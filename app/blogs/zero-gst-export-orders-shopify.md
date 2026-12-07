@@ -17,6 +17,14 @@ We’re a Shopify agency running stores for Indian brands, and GST Pro is the GS
 
 **Checked December 7, 2026.** Part of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify).
 
+## A typical case
+
+*A typical case, not a single client: this is a composite of a situation we see often on Indian Shopify stores.*
+
+A handicrafts store starts getting orders from the US and UK. Its invoices for those orders still show IGST, because the products carry their Indian rate.
+
+What we do in a case like this: confirm with the store’s CA that it exports under an LUT, turn on zero GST for international orders, and add the LUT statement the CA wants to the template. Then we check Shopify’s checkout is not charging Indian GST to overseas customers, so the invoice and the payment match.
+
 ## What zero-rated means
 
 Under [section 16 of the IGST Act](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_IGST_Act/active/chaptervii/section16_v1.00.html), exports are zero-rated supplies. You can still claim input tax credit on what you bought to make or sell them. There are two ways to export:

@@ -17,6 +17,14 @@ We’re a Shopify agency running stores for Indian brands, and GST Pro is the GS
 
 **Checked December 7, 2026.** Part of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify).
 
+## A typical case
+
+*A typical case, not a single client: this is a composite of a situation we see often on Indian Shopify stores.*
+
+A wholesale supplier sells to retailers on 15-day credit. Payments arrive by bank transfer with vague references, and matching them to invoices takes hours each week.
+
+What we do in a case like this: create a separate B2B template with a dynamic UPI QR code that carries the amount and the invoice number in the note. We test it by scanning it and paying a small amount, and keep it off the consumer template, where orders are already paid at checkout.
+
 ## Static and dynamic UPI QR codes
 
 | Type | What it contains | Best for |

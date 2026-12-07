@@ -25,6 +25,7 @@ const categorySections = [
     { id: "customer-retention-guides", title: "Customer Retention Guides" },
     { id: "size-chart-guides", title: "Size Chart Guides" },
     { id: "preorder-restock-guides", title: "Pre-order & Restock Guides" },
+    { id: "countdown-timer-guides", title: "Countdown Timer Guides" },
     { id: "whatsapp-commerce", title: "WhatsApp Commerce" },
 ];
 

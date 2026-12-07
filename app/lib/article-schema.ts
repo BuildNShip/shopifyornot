@@ -105,6 +105,20 @@ export const notifyMeApp = {
     sameAs: ["https://notify-me.io/"],
 };
 
+export const essentialCountdownAppId = `${siteUrl}/#essential-countdown-timer-app`;
+
+export const essentialCountdownApp = {
+    "@type": "SoftwareApplication",
+    "@id": essentialCountdownAppId,
+    name: "Essential Countdown Timer Bar",
+    alternateName: ["Essential Countdown Timer"],
+    applicationCategory: "BusinessApplication",
+    applicationSubCategory: "Shopify countdown timers",
+    operatingSystem: "Web, Shopify",
+    url: "https://apps.shopify.com/essential-countdown-timer",
+    sameAs: ["https://essential-apps.com/countdown-timer"],
+};
+
 function toPlainText(markdown: string) {
     return markdown
         .replace(/```[\s\S]*?```/g, " ")

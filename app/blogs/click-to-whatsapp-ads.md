@@ -6,6 +6,9 @@ author: "Team ShopifyOrNot"
 category: "WhatsApp Commerce"
 tags: ["WhatsApp", "Meta Ads", "Click-to-WhatsApp", "Customer Acquisition"]
 readingTime: "5 min read"
+cover:
+    url: "/blog/click-to-whatsapp-ads.webp"
+    alt: "Poster-style cover: a sponsored ad with a Send message button that opens a WhatsApp chat"
 ---
 
 A click-to-WhatsApp ad sends people into a WhatsApp chat with your business instead of to your website. It runs on Facebook, Instagram, and Messenger, and the shopper starts the conversation, which means you can reply freely and, under Meta’s pricing rules, message them for free for a while afterwards.

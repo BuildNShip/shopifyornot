@@ -6,6 +6,9 @@ author: "Team ShopifyOrNot"
 category: "Store Playbooks"
 tags: ["Store Speed", "Core Web Vitals", "Shopify Themes", "Shopify Apps"]
 readingTime: "6 min read"
+cover:
+    url: "/blog/shopify-store-speed-what-to-fix.webp"
+    alt: "Poster-style cover: store speed items sorted into fix, ignore and maybe"
 ---
 
 Most speed advice on the internet was written for people who run their own servers. On Shopify, a large part of it does not apply. Shopify’s own [guide to improving web performance](https://help.shopify.com/en/manual/online-store/web-performance/improving-web-performance) says the platform already handles hosting, the CDN, browser caching, compression, image optimisation, and minifying CSS and JavaScript.

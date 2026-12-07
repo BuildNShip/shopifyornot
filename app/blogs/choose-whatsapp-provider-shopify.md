@@ -5,7 +5,10 @@ date: "2026-12-05"
 author: "Team ShopifyOrNot"
 category: "WhatsApp Commerce"
 tags: ["WhatsApp", "Shopify Apps", "WhatsApp Business API", "Shopify Messaging"]
-readingTime: "7 min read"
+readingTime: "5 min read"
+cover:
+    url: "/blog/choose-whatsapp-provider-shopify.webp"
+    alt: "Poster-style cover: a WhatsApp provider checklist covering pricing, Shopify sync, templates and support"
 ---
 
 There are dozens of WhatsApp tools for Shopify, and most “best provider” lists are written by one of them. We will not rank vendors we have not tested side by side. Instead, this is the set of questions we would put to any provider, including Shopify’s own option, before a store signs up.

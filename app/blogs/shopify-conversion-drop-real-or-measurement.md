@@ -6,6 +6,9 @@ author: "Team ShopifyOrNot"
 category: "Store Playbooks"
 tags: ["Shopify Analytics", "Conversion Rate", "Sessions", "Bot Traffic"]
 readingTime: "6 min read"
+cover:
+    url: "/blog/shopify-conversion-drop-real-or-measurement.webp"
+    alt: "Poster-style cover: a bar chart with one sudden low bar, asking whether tracking broke or sales fell"
 ---
 
 If your Shopify sessions or conversion rate moved sharply in late 2026, check the measurement before you touch the store. Shopify changed how sessions are counted in September 2026 and tightened bot detection again in November. A conversion rate is orders divided by sessions, so when the way sessions are counted changes, the rate moves even if nothing about your store did.

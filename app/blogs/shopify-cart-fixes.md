@@ -6,6 +6,9 @@ author: "Team ShopifyOrNot"
 category: "Store Playbooks"
 tags: ["Cart", "Checkout", "Shopify Themes", "Conversion Optimization"]
 readingTime: "5 min read"
+cover:
+    url: "/blog/shopify-cart-fixes.webp"
+    alt: "Poster-style cover: a Shopify cart showing shipping up front and a working discount code"
 ---
 
 The cart is the last page you control before Shopify’s checkout takes over. A shopper who reaches it has chosen a product and decided to buy. When they leave here, we would look first at what the cart told them that they did not expect, or failed to tell them that they needed.

@@ -122,6 +122,16 @@ export default async function BlogPage({ params }: BlogPageProps) {
     const mentionsNotifyMe = Boolean(tags?.includes("Notify Me"));
     const mentionsEssentialCountdown = Boolean(tags?.includes("Essential Countdown Timer"));
     const articleKeywords = [...new Set([...(keywords ?? []), ...(tags ?? [])])];
+    const aboutApps = [
+        [mentionsGstPro, gstProAppId],
+        [mentionsPixi, pixiAppId],
+        [mentionsHype, hypeDiscountsAppId],
+        [mentionsFlowSend, flowSendAppId],
+        [mentionsFlits, flitsAppId],
+        [mentionsJotly, jotlyAppId],
+        [mentionsNotifyMe, notifyMeAppId],
+        [mentionsEssentialCountdown, essentialCountdownAppId],
+    ].filter(([mentioned]) => mentioned).map(([, id]) => ({ "@id": id as string }));
     const structuredData = [
         {
             "@type": "WebPage",
@@ -136,7 +146,7 @@ export default async function BlogPage({ params }: BlogPageProps) {
             url: canonicalUrl,
             headline: title,
             description,
-            image: cover ? [new URL(cover.url, siteUrl).href] : undefined,
+            image: [new URL(cover?.url ?? blogImage.url, siteUrl).href],
             author: author === editorialTeam.name
                 ? { "@type": "Organization", name: author, url: new URL(editorialTeam.path, siteUrl).href }
                 : author ? { "@type": "Person", name: author } : undefined,
@@ -146,14 +156,7 @@ export default async function BlogPage({ params }: BlogPageProps) {
             keywords: articleKeywords.length ? articleKeywords : undefined,
             wordCount: countWords(post.content),
             timeRequired: readingTimeToIso(readingTime),
-            ...(mentionsGstPro ? { about: { "@id": gstProAppId } } : {}),
-            ...(mentionsPixi ? { about: { "@id": pixiAppId } } : {}),
-            ...(mentionsHype ? { about: { "@id": hypeDiscountsAppId } } : {}),
-            ...(mentionsFlowSend ? { about: { "@id": flowSendAppId } } : {}),
-            ...(mentionsFlits ? { about: { "@id": flitsAppId } } : {}),
-            ...(mentionsJotly ? { about: { "@id": jotlyAppId } } : {}),
-            ...(mentionsNotifyMe ? { about: { "@id": notifyMeAppId } } : {}),
-            ...(mentionsEssentialCountdown ? { about: { "@id": essentialCountdownAppId } } : {}),
+            ...(aboutApps.length ? { about: aboutApps.length === 1 ? aboutApps[0] : aboutApps } : {}),
             mainEntityOfPage: { "@id": articlePage["@id"] },
             publisher: { "@id": organizationId },
             inLanguage: "en",

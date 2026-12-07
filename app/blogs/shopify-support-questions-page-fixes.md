@@ -6,6 +6,9 @@ author: "Team ShopifyOrNot"
 category: "Store Playbooks"
 tags: ["Customer Support", "Product Pages", "Shopify Inbox", "Conversion Optimization"]
 readingTime: "5 min read"
+cover:
+    url: "/blog/shopify-support-questions-page-fixes.webp"
+    alt: "Poster-style cover: customer questions turned into product page and shipping page fixes"
 ---
 
 When a customer writes in to ask whether a product fits, when it will arrive, or whether it can be returned, they are telling you what your page did not make clear. One question is a customer. The same question twenty times is a missing sentence on a product page.

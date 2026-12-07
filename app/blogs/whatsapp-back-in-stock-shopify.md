@@ -6,6 +6,9 @@ author: "Team ShopifyOrNot"
 category: "WhatsApp Commerce"
 tags: ["WhatsApp", "Inventory", "Back in Stock", "Shopify Flow"]
 readingTime: "5 min read"
+cover:
+    url: "/blog/whatsapp-back-in-stock-shopify.webp"
+    alt: "Poster-style cover: a WhatsApp chat announcing a size is back in stock"
 ---
 
 A back-in-stock alert is one of the few marketing messages a customer has explicitly asked for. They saw the product, found it sold out, and left their number to hear when it returns. That makes it a good fit for WhatsApp: high intent, one product, one link.

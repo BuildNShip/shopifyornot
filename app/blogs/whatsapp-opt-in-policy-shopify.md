@@ -6,6 +6,9 @@ author: "Team ShopifyOrNot"
 category: "WhatsApp Commerce"
 tags: ["WhatsApp", "Marketing Consent", "Shopify Messaging", "Policy"]
 readingTime: "6 min read"
+cover:
+    url: "/blog/whatsapp-opt-in-policy-shopify.webp"
+    alt: "Poster-style cover: a checkout with a WhatsApp updates opt-in checkbox"
 ---
 
 You can only message someone on WhatsApp if they gave you their number and agreed to hear from you. That is the core rule of WhatsApp’s [Business Messaging Policy](https://whatsappbusiness.com/policy/), and it is the one that decides whether a WhatsApp channel helps a Shopify store or gets it restricted.

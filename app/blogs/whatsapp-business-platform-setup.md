@@ -6,6 +6,9 @@ author: "Team ShopifyOrNot"
 category: "WhatsApp Commerce"
 tags: ["WhatsApp", "WhatsApp Business API", "Business Verification", "Shopify Messaging"]
 readingTime: "6 min read"
+cover:
+    url: "/blog/whatsapp-business-platform-setup.webp"
+    alt: "Poster-style cover: four steps to set up the WhatsApp Business Platform for Shopify"
 ---
 
 To use WhatsApp from Shopify, whether through Shopify Messaging or an app, your store needs an account on Meta’s WhatsApp Business Platform. The setup takes a few pieces: a Meta business portfolio, a phone number, and a display name. Business verification is optional to start, but we would do it early, because it decides how many people you can message.

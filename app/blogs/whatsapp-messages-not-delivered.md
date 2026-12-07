@@ -6,6 +6,9 @@ author: "Team ShopifyOrNot"
 category: "WhatsApp Commerce"
 tags: ["WhatsApp", "Deliverability", "Error Codes", "WhatsApp Business API"]
 readingTime: "6 min read"
+cover:
+    url: "/blog/whatsapp-messages-not-delivered.webp"
+    alt: "Poster-style cover: a checklist for undelivered WhatsApp messages"
 ---
 
 When a WhatsApp message from your store does not arrive, Meta returns an error code that usually says why. The most common causes for a Shopify store are a closed 24-hour window, a marketing message to a US number, the per-person marketing limit, and a paused template.

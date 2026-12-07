@@ -6,6 +6,9 @@ author: "Team ShopifyOrNot"
 category: "WhatsApp Commerce"
 tags: ["WhatsApp", "Messaging Limits", "WhatsApp Business API", "Deliverability"]
 readingTime: "5 min read"
+cover:
+    url: "/blog/whatsapp-messaging-limits-quality.webp"
+    alt: "Poster-style cover: a WhatsApp quality rating bar and messaging limit note"
 ---
 
 A new business on the WhatsApp Business Platform can start conversations with 250 unique people in a rolling 24 hours. That limit grows to 2,000, 10,000, 100,000, and then unlimited, depending on verification and how people react to your messages.

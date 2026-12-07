@@ -5,7 +5,10 @@ date: "2026-11-03"
 author: "Team ShopifyOrNot"
 category: "WhatsApp Commerce"
 tags: ["WhatsApp", "Shopify Messaging", "Shopify Apps", "Conversational Commerce"]
-readingTime: "7 min read"
+readingTime: "5 min read"
+cover:
+    url: "/blog/whatsapp-for-shopify-stores.webp"
+    alt: "Poster-style cover: a WhatsApp chat between a shopper and a Shopify store"
 ---
 
 In many markets, WhatsApp is where shoppers already message businesses. For a Shopify store, it can carry order updates, answer pre-sale questions, recover abandoned checkouts, and send offers to people who asked for them.

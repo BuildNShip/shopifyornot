@@ -6,6 +6,9 @@ author: "Team ShopifyOrNot"
 category: "Store Playbooks"
 tags: ["Discounts", "Checkout", "Store Economics", "Shopify Plus"]
 readingTime: "6 min read"
+cover:
+    url: "/blog/shopify-discount-stacking.webp"
+    alt: "Poster-style cover: product, order and shipping discounts listed with a margin check"
 ---
 
 On Shopify, discounts do not stack unless you tell them to. Every discount has a Combinations setting, and two discounts only apply together when each one is set to allow the other’s type. That default protects you. The risk starts when you switch combinations on for one promotion and forget which older discounts are still active.

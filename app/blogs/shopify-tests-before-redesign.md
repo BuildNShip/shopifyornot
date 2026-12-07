@@ -6,6 +6,9 @@ author: "Team ShopifyOrNot"
 category: "Store Playbooks"
 tags: ["A/B Testing", "Shopify Rollouts", "Product Pages", "Conversion Optimization"]
 readingTime: "6 min read"
+cover:
+    url: "/blog/shopify-tests-before-redesign.webp"
+    alt: "Poster-style cover: small tests to run on headlines, shipping notes and photos before a full redesign"
 ---
 
 A redesign changes everything at once. If sales go up afterwards, you do not know which change did it. If they go down, you do not know what to undo. We work with merchants on their stores, and our advice before any redesign is the same: first test the handful of specific changes the redesign is meant to deliver.

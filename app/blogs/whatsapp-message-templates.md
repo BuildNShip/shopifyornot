@@ -6,6 +6,9 @@ author: "Team ShopifyOrNot"
 category: "WhatsApp Commerce"
 tags: ["WhatsApp", "Message Templates", "WhatsApp Business API", "Shopify Messaging"]
 readingTime: "7 min read"
+cover:
+    url: "/blog/whatsapp-message-templates.webp"
+    alt: "Poster-style cover: WhatsApp message templates marked approved or rejected"
 ---
 
 Every message a Shopify store sends on WhatsApp outside a customer conversation is a template: a message format approved by Meta in advance, with blanks for details like the order number. Order updates, abandoned checkout reminders, and campaigns are all templates.

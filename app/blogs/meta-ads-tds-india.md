@@ -4,6 +4,9 @@ description: "How we would reconcile TDS on Meta Ads for an Indian Shopify store
 date: "2026-11-30"
 author: "Team ShopifyOrNot"
 readingTime: "6 min read"
+cover:
+    url: "/blog/meta-ads-tds-india.webp"
+    alt: "Poster-style cover: prepaid and monthly Meta ads billing compared, with TDS and GST notes"
 category: "Store Playbooks"
 tags: ["Meta Ads", "TDS in India", "Shopify Finance", "Ad Billing", "Monthly Invoicing"]
 ---

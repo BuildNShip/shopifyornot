@@ -5,7 +5,7 @@ date: "2026-12-07"
 author: "Team ShopifyOrNot"
 category: "Size Chart Guides"
 tags: ["Jotly", "Size Chart", "Button Placement", "Tutorial"]
-keywords: ["shopify size chart popup", "how to add size chart in shopify product page", "shopify size chart button", "Jotly button placement"]
+keywords: ["how to add size chart in shopify product page", "shopify size chart button", "shopify size chart placement", "Jotly button placement"]
 readingTime: "7 min read"
 cover:
     url: "/blog/shopify-size-chart-button-placement.webp"

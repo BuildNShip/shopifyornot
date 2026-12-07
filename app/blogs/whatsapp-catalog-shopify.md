@@ -6,6 +6,9 @@ author: "Team ShopifyOrNot"
 category: "WhatsApp Commerce"
 tags: ["WhatsApp", "Product Catalog", "Meta Commerce Manager", "Shopify Apps"]
 readingTime: "6 min read"
+cover:
+    url: "/blog/whatsapp-catalog-shopify.webp"
+    alt: "Poster-style cover: Shopify products shown as a WhatsApp catalog"
 ---
 
 A WhatsApp catalog lets customers browse your products inside a chat instead of being sent to a link. There are two ways to have one, depending on whether you use the free WhatsApp Business app or the WhatsApp Business Platform. For a Shopify store with more than a handful of products, the Platform route through a Meta catalog is the one that stays in sync.

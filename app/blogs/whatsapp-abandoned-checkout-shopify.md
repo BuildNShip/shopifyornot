@@ -6,6 +6,9 @@ author: "Team ShopifyOrNot"
 category: "WhatsApp Commerce"
 tags: ["WhatsApp", "Abandoned Checkout", "Shopify Messaging", "Cart Recovery"]
 readingTime: "6 min read"
+cover:
+    url: "/blog/whatsapp-abandoned-checkout-shopify.webp"
+    alt: "Poster-style cover: a WhatsApp cart reminder sent to a shopper who opted in"
 ---
 
 Since October 28, 2026, you can send abandoned checkout reminders on WhatsApp from inside Shopify. [Shopify’s changelog](https://changelog.shopify.com/posts/create-whatsapp-marketing-automations-in-shopify-messaging) announced WhatsApp automations in Shopify Messaging for abandoned browse, abandoned cart, and abandoned checkout. Before that, a WhatsApp reminder meant installing a third-party app.

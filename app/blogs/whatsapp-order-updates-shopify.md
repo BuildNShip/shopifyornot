@@ -6,6 +6,9 @@ author: "Team ShopifyOrNot"
 category: "WhatsApp Commerce"
 tags: ["WhatsApp", "Order Notifications", "Shipping", "Shopify Apps"]
 readingTime: "6 min read"
+cover:
+    url: "/blog/whatsapp-order-updates-shopify.webp"
+    alt: "Poster-style cover: WhatsApp order confirmation, shipping and delivery updates"
 ---
 
 Order confirmations and shipping updates are the WhatsApp messages customers are most likely to welcome. They asked for the order, and they want to know where it is. They are also messages Shopify does not send on WhatsApp by itself.

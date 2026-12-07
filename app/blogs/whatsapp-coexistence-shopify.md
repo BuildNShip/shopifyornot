@@ -6,6 +6,9 @@ author: "Team ShopifyOrNot"
 category: "WhatsApp Commerce"
 tags: ["WhatsApp", "WhatsApp Business API", "Coexistence", "Shopify Apps"]
 readingTime: "5 min read"
+cover:
+    url: "/blog/whatsapp-coexistence-shopify.webp"
+    alt: "Poster-style cover: the WhatsApp phone app and API sharing one number"
 ---
 
 Coexistence lets a business keep using the WhatsApp Business app on its phone while software sends messages from the same number through the API. For a Shopify store, that means the founder can keep chatting with customers by hand while an app sends order updates automatically.

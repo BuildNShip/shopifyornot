@@ -6,6 +6,9 @@ author: "Team ShopifyOrNot"
 category: "WhatsApp Commerce"
 tags: ["WhatsApp", "WhatsApp Business API", "Cloud API", "Shopify Apps"]
 readingTime: "6 min read"
+cover:
+    url: "/blog/whatsapp-business-app-vs-api.webp"
+    alt: "Poster-style cover: the WhatsApp Business app and API compared"
 ---
 
 If you answer customers yourself from your phone and send the occasional update, the free WhatsApp Business app is enough. If you want order updates sent automatically, several staff answering, or campaigns from Shopify, you need the WhatsApp Business Platform, which most people call the WhatsApp Business API.

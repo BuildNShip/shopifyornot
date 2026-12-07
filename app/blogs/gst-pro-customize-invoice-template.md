@@ -7,7 +7,7 @@ author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["GST Pro", "Invoice Template", "Metafields", "UPI", "Tutorial"]
 keywords: ["GST Pro invoice template", "Shopify GST invoice template", "customize Shopify invoice"]
-readingTime: "7 min read"
+readingTime: "4 min read"
 cover:
     url: "/blog/gst-pro-customize-invoice-template.webp"
     alt: "A blank letterhead with a gold border, a fountain pen, a wax seal stamp, and fabric swatches."

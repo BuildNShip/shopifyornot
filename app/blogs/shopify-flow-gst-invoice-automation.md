@@ -7,7 +7,7 @@ author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["Shopify Flow", "Automation", "GST Pro", "Invoices"]
 keywords: ["GST Pro invoice Shopify Flow", "Shopify Flow invoice", "automate GST invoice Shopify"]
-readingTime: "7 min read"
+readingTime: "5 min read"
 cover:
     url: "/blog/shopify-flow-gst-invoice-automation.webp"
     alt: "A wooden marble run guiding a brass ball beside interlocking brass gears."

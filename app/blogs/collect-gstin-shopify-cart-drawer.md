@@ -7,7 +7,7 @@ author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["GSTIN", "Cart Drawer", "Liquid", "B2B", "GST Pro"]
 keywords: ["GST Pro invoice cart drawer", "Shopify cart drawer GSTIN", "Shopify cart attributes GST"]
-readingTime: "7 min read"
+readingTime: "4 min read"
 cover:
     url: "/blog/collect-gstin-shopify-cart-drawer.webp"
     alt: "An open oak drawer holding a small woven basket, a folded scarf, and blank business cards."

@@ -5,7 +5,10 @@ date: "2026-11-18"
 author: "Team ShopifyOrNot"
 category: "WhatsApp Commerce"
 tags: ["WhatsApp", "WhatsApp Pricing", "WhatsApp Business API", "Store Economics"]
-readingTime: "7 min read"
+readingTime: "5 min read"
+cover:
+    url: "/blog/whatsapp-business-pricing.webp"
+    alt: "Poster-style cover: WhatsApp marketing, utility and service message pricing explained"
 ---
 
 WhatsApp Business Platform pricing is per delivered message. The price depends on two things: the category of the message and the country of the person receiving it. Messages customers send you are free.

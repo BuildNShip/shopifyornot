@@ -6,6 +6,9 @@ author: "Team ShopifyOrNot"
 category: "Store Playbooks"
 tags: ["Conversion Optimization", "Shopify Analytics", "Checkout", "Store Economics"]
 readingTime: "5 min read"
+cover:
+    url: "/blog/prioritize-shopify-conversion-work.webp"
+    alt: "Poster-style cover: a ranked list of conversion fixes from checkout errors to a new theme"
 ---
 
 When every visitor costs money, the order in which you fix things matters as much as what you fix. Our rule is simple: work backwards from the sale. Fix what is broken at checkout before the cart, the cart before the product page, and the product page before the homepage.

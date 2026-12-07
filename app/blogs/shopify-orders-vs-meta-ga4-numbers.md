@@ -6,6 +6,9 @@ author: "Team ShopifyOrNot"
 category: "Store Playbooks"
 tags: ["Shopify Analytics", "GA4", "Meta Ads", "Attribution", "Conversion Tracking"]
 readingTime: "7 min read"
+cover:
+    url: "/blog/shopify-orders-vs-meta-ga4-numbers.webp"
+    alt: "Poster-style cover: Shopify orders, GA4 purchase events and Meta attributed purchases side by side"
 ---
 
 Shopify says 100 orders. GA4 says 87. Meta Ads Manager says 64, and Google Ads claims 40 of its own. None of these is necessarily wrong. They are answers to three different questions, and the mistake is expecting them to agree.

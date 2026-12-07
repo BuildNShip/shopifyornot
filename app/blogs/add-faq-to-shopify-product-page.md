@@ -6,6 +6,9 @@ author: "Team ShopifyOrNot"
 category: "Store Playbooks"
 tags: ["Product Pages", "Metafields", "Shopify Themes", "SEO"]
 readingTime: "5 min read"
+cover:
+    url: "/blog/add-faq-to-shopify-product-page.webp"
+    alt: "Poster-style cover: product page questions on fit, shipping, returns and care, each marked answered"
 ---
 
 You can add an FAQ to a Shopify product page without an app. The theme editor has a collapsible row block for the layout, and product metafields let each product show its own answers. The work is not in the setup. It is in choosing questions customers actually ask.

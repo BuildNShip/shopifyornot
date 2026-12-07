@@ -6,6 +6,9 @@ author: "Team ShopifyOrNot"
 category: "Store Playbooks"
 tags: ["Conversion Optimization", "Shopify Analytics", "Product Pages", "Checkout"]
 readingTime: "6 min read"
+cover:
+    url: "/blog/shopify-traffic-but-no-sales.webp"
+    alt: "Poster-style cover: a funnel from plenty of visitors to almost no orders"
 ---
 
 A store with visitors and no orders has one of four problems: the traffic is not real buyers, something stops people from buying, the pages do not answer their doubts, or the offer is not good enough. Those are in order of how cheap they are to check, and that is the order to work through them.

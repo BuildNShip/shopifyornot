@@ -19,6 +19,7 @@ const categorySections = [
     { id: "apps-and-builders", title: "Apps & Builders" },
     { id: "gst-pro-guides", title: "GST Pro Guides" },
     { id: "pixi-guides", title: "Pixi Guides" },
+    { id: "bfcm-guides", title: "BFCM Guides" },
     { id: "whatsapp-commerce", title: "WhatsApp Commerce" },
 ];
 

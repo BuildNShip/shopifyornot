@@ -35,6 +35,21 @@ export const pixiApp = {
     sameAs: ["https://pixi.rldocs.com/"],
 };
 
+export const hypeDiscountsAppId = `${siteUrl}/#hype-discounts-app`;
+
+export const hypeDiscountsApp = {
+    "@type": "SoftwareApplication",
+    "@id": hypeDiscountsAppId,
+    name: "Hype Discounts Free Gift BOGO",
+    alternateName: ["Hype Discounts"],
+    applicationCategory: "BusinessApplication",
+    applicationSubCategory: "Discount campaigns for Shopify",
+    operatingSystem: "Web, Shopify",
+    url: "https://apps.shopify.com/hype-discounts",
+    sameAs: ["https://discount-docs.usehype.com/"],
+    publisher: { "@type": "Organization", name: "Hype" },
+};
+
 function toPlainText(markdown: string) {
     return markdown
         .replace(/```[\s\S]*?```/g, " ")

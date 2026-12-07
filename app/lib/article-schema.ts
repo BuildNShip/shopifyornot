@@ -77,6 +77,20 @@ export const flitsApp = {
     sameAs: ["https://www.getflits.com/"],
 };
 
+export const jotlyAppId = `${siteUrl}/#jotly-app`;
+
+export const jotlyApp = {
+    "@type": "SoftwareApplication",
+    "@id": jotlyAppId,
+    name: "Jotly Size Chart & Size Guide",
+    alternateName: ["Jotly"],
+    applicationCategory: "BusinessApplication",
+    applicationSubCategory: "Shopify size charts",
+    operatingSystem: "Web, Shopify",
+    url: "https://apps.shopify.com/size-chart-guide-by-jotly",
+    sameAs: ["https://jotlyapps.com/"],
+};
+
 function toPlainText(markdown: string) {
     return markdown
         .replace(/```[\s\S]*?```/g, " ")

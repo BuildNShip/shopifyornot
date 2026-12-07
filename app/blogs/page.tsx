@@ -23,6 +23,7 @@ const categorySections = [
     { id: "shopify-flow-email-guides", title: "Shopify Flow Email Guides" },
     { id: "loyalty-program-guides", title: "Loyalty Program Guides" },
     { id: "customer-retention-guides", title: "Customer Retention Guides" },
+    { id: "size-chart-guides", title: "Size Chart Guides" },
     { id: "whatsapp-commerce", title: "WhatsApp Commerce" },
 ];
 

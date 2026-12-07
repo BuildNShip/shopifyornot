@@ -11,7 +11,7 @@ import {
 import { getAllBlogPosts, getBlogPost, getBlogSlugs } from "../../lib/blogs";
 import JsonLd from "../../components/JsonLd";
 import {
-    countWords, extractFaqs, gstProApp, gstProAppId, hypeDiscountsApp, hypeDiscountsAppId, pixiApp, pixiAppId, readingTimeToIso,
+    countWords, extractFaqs, flowSendApp, flowSendAppId, gstProApp, gstProAppId, hypeDiscountsApp, hypeDiscountsAppId, pixiApp, pixiAppId, readingTimeToIso,
 } from "../../lib/article-schema";
 import { organizationId, pageSchema } from "../../lib/site-schema";
 import styles from "./page.module.css";
@@ -116,6 +116,7 @@ export default async function BlogPage({ params }: BlogPageProps) {
     const mentionsGstPro = Boolean(tags?.includes("GST Pro") || category === "GST Pro Guides");
     const mentionsPixi = Boolean(tags?.includes("Pixi") || category === "Pixi Guides");
     const mentionsHype = Boolean(tags?.includes("Hype Discounts"));
+    const mentionsFlowSend = Boolean(tags?.includes("FlowSend"));
     const articleKeywords = [...new Set([...(keywords ?? []), ...(tags ?? [])])];
     const structuredData = [
         {
@@ -144,6 +145,7 @@ export default async function BlogPage({ params }: BlogPageProps) {
             ...(mentionsGstPro ? { about: { "@id": gstProAppId } } : {}),
             ...(mentionsPixi ? { about: { "@id": pixiAppId } } : {}),
             ...(mentionsHype ? { about: { "@id": hypeDiscountsAppId } } : {}),
+            ...(mentionsFlowSend ? { about: { "@id": flowSendAppId } } : {}),
             mainEntityOfPage: { "@id": articlePage["@id"] },
             publisher: { "@id": organizationId },
             inLanguage: "en",
@@ -173,6 +175,7 @@ export default async function BlogPage({ params }: BlogPageProps) {
         ...(mentionsGstPro ? [gstProApp] : []),
         ...(mentionsPixi ? [pixiApp] : []),
         ...(mentionsHype ? [hypeDiscountsApp] : []),
+        ...(mentionsFlowSend ? [flowSendApp] : []),
     ];
     const sections = getArticleSections(post.content);
     const sectionIds = new Map(sections.map(({ line, id }) => [line, id]));

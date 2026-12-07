@@ -49,6 +49,20 @@ export const hypeDiscountsApp = {
     sameAs: ["https://discount-docs.usehype.com/"],
 };
 
+export const flowSendAppId = `${siteUrl}/#flowsend-app`;
+
+export const flowSendApp = {
+    "@type": "SoftwareApplication",
+    "@id": flowSendAppId,
+    name: "FlowSend ‑ Flow Mail App",
+    alternateName: ["FlowSend"],
+    applicationCategory: "BusinessApplication",
+    applicationSubCategory: "Shopify Flow email sending",
+    operatingSystem: "Web, Shopify",
+    url: "https://apps.shopify.com/flowsend",
+    sameAs: ["https://flowsend.co/"],
+};
+
 function toPlainText(markdown: string) {
     return markdown
         .replace(/```[\s\S]*?```/g, " ")

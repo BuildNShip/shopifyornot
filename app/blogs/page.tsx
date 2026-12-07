@@ -20,6 +20,7 @@ const categorySections = [
     { id: "gst-pro-guides", title: "GST Pro Guides" },
     { id: "pixi-guides", title: "Pixi Guides" },
     { id: "bfcm-guides", title: "BFCM Guides" },
+    { id: "shopify-flow-email-guides", title: "Shopify Flow Email Guides" },
     { id: "whatsapp-commerce", title: "WhatsApp Commerce" },
 ];
 

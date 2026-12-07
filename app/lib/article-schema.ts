@@ -119,6 +119,20 @@ export const essentialCountdownApp = {
     sameAs: ["https://essential-apps.com/countdown-timer"],
 };
 
+export const cookieYesAppId = `${siteUrl}/#cookieyes-app`;
+
+export const cookieYesApp = {
+    "@type": "SoftwareApplication",
+    "@id": cookieYesAppId,
+    name: "CookieYes GDPR Cookie Consent",
+    alternateName: ["CookieYes"],
+    applicationCategory: "BusinessApplication",
+    applicationSubCategory: "Shopify cookie consent",
+    operatingSystem: "Web, Shopify",
+    url: "https://apps.shopify.com/cookieyes",
+    sameAs: ["https://www.cookieyes.com/"],
+};
+
 function toPlainText(markdown: string) {
     return markdown
         .replace(/```[\s\S]*?```/g, " ")

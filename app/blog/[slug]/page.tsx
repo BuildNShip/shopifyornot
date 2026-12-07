@@ -11,7 +11,7 @@ import {
 import { getAllBlogPosts, getBlogPost, getBlogSlugs } from "../../lib/blogs";
 import JsonLd from "../../components/JsonLd";
 import {
-    countWords, extractFaqs, flitsApp, flitsAppId, jotlyApp, jotlyAppId, notifyMeApp, notifyMeAppId, essentialCountdownApp, essentialCountdownAppId, flowSendApp, flowSendAppId, gstProApp, gstProAppId, hypeDiscountsApp, hypeDiscountsAppId, pixiApp, pixiAppId, readingTimeToIso,
+    countWords, extractFaqs, flitsApp, flitsAppId, jotlyApp, jotlyAppId, notifyMeApp, notifyMeAppId, essentialCountdownApp, essentialCountdownAppId, cookieYesApp, cookieYesAppId, flowSendApp, flowSendAppId, gstProApp, gstProAppId, hypeDiscountsApp, hypeDiscountsAppId, pixiApp, pixiAppId, readingTimeToIso,
 } from "../../lib/article-schema";
 import { organizationId, pageSchema } from "../../lib/site-schema";
 import styles from "./page.module.css";
@@ -121,6 +121,7 @@ export default async function BlogPage({ params }: BlogPageProps) {
     const mentionsJotly = Boolean(tags?.includes("Jotly"));
     const mentionsNotifyMe = Boolean(tags?.includes("Notify Me"));
     const mentionsEssentialCountdown = Boolean(tags?.includes("Essential Countdown Timer"));
+    const mentionsCookieYes = Boolean(tags?.includes("CookieYes"));
     const articleKeywords = [...new Set([...(keywords ?? []), ...(tags ?? [])])];
     const aboutApps = [
         [mentionsGstPro, gstProAppId],
@@ -131,6 +132,7 @@ export default async function BlogPage({ params }: BlogPageProps) {
         [mentionsJotly, jotlyAppId],
         [mentionsNotifyMe, notifyMeAppId],
         [mentionsEssentialCountdown, essentialCountdownAppId],
+        [mentionsCookieYes, cookieYesAppId],
     ].filter(([mentioned]) => mentioned).map(([, id]) => ({ "@id": id as string }));
     const structuredData = [
         {
@@ -191,6 +193,7 @@ export default async function BlogPage({ params }: BlogPageProps) {
         ...(mentionsJotly ? [jotlyApp] : []),
         ...(mentionsNotifyMe ? [notifyMeApp] : []),
         ...(mentionsEssentialCountdown ? [essentialCountdownApp] : []),
+        ...(mentionsCookieYes ? [cookieYesApp] : []),
     ];
     const sections = getArticleSections(post.content);
     const sectionIds = new Map(sections.map(({ line, id }) => [line, id]));

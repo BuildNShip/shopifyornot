@@ -63,6 +63,20 @@ export const flowSendApp = {
     sameAs: ["https://flowsend.co/"],
 };
 
+export const flitsAppId = `${siteUrl}/#flits-app`;
+
+export const flitsApp = {
+    "@type": "SoftwareApplication",
+    "@id": flitsAppId,
+    name: "Flits Loyalty Rewards Program",
+    alternateName: ["Flits"],
+    applicationCategory: "BusinessApplication",
+    applicationSubCategory: "Shopify loyalty and rewards",
+    operatingSystem: "Web, Shopify",
+    url: "https://apps.shopify.com/flits",
+    sameAs: ["https://www.getflits.com/"],
+};
+
 function toPlainText(markdown: string) {
     return markdown
         .replace(/```[\s\S]*?```/g, " ")

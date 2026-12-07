@@ -21,6 +21,8 @@ const categorySections = [
     { id: "pixi-guides", title: "Pixi Guides" },
     { id: "bfcm-guides", title: "BFCM Guides" },
     { id: "shopify-flow-email-guides", title: "Shopify Flow Email Guides" },
+    { id: "loyalty-program-guides", title: "Loyalty Program Guides" },
+    { id: "customer-retention-guides", title: "Customer Retention Guides" },
     { id: "whatsapp-commerce", title: "WhatsApp Commerce" },
 ];
 

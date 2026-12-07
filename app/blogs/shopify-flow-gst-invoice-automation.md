@@ -13,6 +13,8 @@ Shopify Flow is Shopify’s free automation app: when something happens in your 
 
 This needs GST Pro’s Business plan or above.
 
+We’re a Shopify agency running stores for Indian brands, and GST Pro is the GST invoice app we build and use across them. The steps below are the ones we follow on our clients’ stores.
+
 **Checked December 7, 2026.** Part of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify).
 
 ## How a workflow is built

@@ -11,6 +11,8 @@ readingTime: "7 min read"
 
 Monthly GST filing is where a Shopify store’s data either drops straight into the return or turns into an afternoon of spreadsheet work. GST Pro, the app we build, turns Shopify orders and refunds into the reports your CA files from. Reports are on the Startup plan and above.
 
+We’re a Shopify agency running stores for Indian brands, and GST Pro is the GST invoice app we build and use across them. The steps below are the ones we follow on our clients’ stores.
+
 **Steps checked against the [GST Pro documentation](https://docs.gstproindia.com/) on December 7, 2026.** This is the last part of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify).
 
 GST Pro prepares the reports. Filing still happens on the [GST portal](https://www.gst.gov.in), by you or your CA.

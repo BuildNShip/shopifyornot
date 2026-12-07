@@ -13,6 +13,8 @@ Selling in person brings two GST questions online stores rarely face. A business
 
 GST Pro, the app we build, works inside Shopify POS: it adds a tile for GSTIN and company name, and prints invoices from the POS order. This guide covers the setup, the counter workflow, and what the rules say.
 
+We’re a Shopify agency running stores for Indian brands, and GST Pro is the GST invoice app we build and use across them. The steps below are the ones we follow on our clients’ stores.
+
 **Checked December 7, 2026.** Part of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify).
 
 ## What the rules say about retail invoices

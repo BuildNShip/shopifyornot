@@ -11,6 +11,8 @@ readingTime: "6 min read"
 
 For a catalogue of a few hundred products with different HSN codes and rates, a spreadsheet is the fastest route. GST Pro, the app we build, lets you download every product as a CSV, fill in HSN codes and GST rates, and upload it back. The process is simple. The mistakes happen in the spreadsheet, so most of this guide is about those.
 
+We’re a Shopify agency running stores for Indian brands, and GST Pro is the GST invoice app we build and use across them. The steps below are the ones we follow on our clients’ stores.
+
 **Checked December 7, 2026.** Part of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify).
 
 ## Step 1: Get the CSV

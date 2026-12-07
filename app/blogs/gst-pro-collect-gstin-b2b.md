@@ -11,6 +11,8 @@ readingTime: "7 min read"
 
 A business buyer can only claim input tax credit if your invoice shows their GSTIN. Shopify’s checkout has no GSTIN field of its own, so GST Pro, the app we build, adds ways to collect it. Once captured, the GSTIN and company name print on the invoice automatically. This needs GST Pro’s Business plan or above.
 
+We’re a Shopify agency running stores for Indian brands, and GST Pro is the GST invoice app we build and use across them. The steps below are the ones we follow on our clients’ stores.
+
 **Steps checked against the [GST Pro documentation](https://docs.gstproindia.com/) on December 7, 2026.** This is part 7 of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify).
 
 Under [Rule 46](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter6/rule46_v1.00.html), an invoice to a registered recipient must show their name, address, and GSTIN.

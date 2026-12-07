@@ -11,6 +11,8 @@ readingTime: "5 min read"
 
 An invoice is read by your customer, your customer’s accountant, and occasionally a tax officer. Sometimes the default labels do not suit any of them. A Gujarati wholesale buyer may prefer Gujarati. Your CA may want “Taxable value” where the template says something else. GST Pro, the app we build, lets you replace every label on the invoice with your own text.
 
+We’re a Shopify agency running stores for Indian brands, and GST Pro is the GST invoice app we build and use across them. The steps below are the ones we follow on our clients’ stores.
+
 **Checked December 7, 2026.** Part of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify).
 
 ## What you can change

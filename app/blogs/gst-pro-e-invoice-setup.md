@@ -11,6 +11,8 @@ readingTime: "7 min read"
 
 E-invoicing means reporting each B2B invoice to the government’s Invoice Registration Portal (IRP), which returns an Invoice Reference Number (IRN) and a signed QR code for the invoice. GST Pro, the app we build, connects to the IRP so you can do this from Shopify orders. E-invoicing is on the Business plan and above.
 
+We’re a Shopify agency running stores for Indian brands, and GST Pro is the GST invoice app we build and use across them. The steps below are the ones we follow on our clients’ stores.
+
 **Steps checked against the [GST Pro documentation](https://docs.gstproindia.com/) on December 7, 2026.** This is part 8 of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify).
 
 ## Who needs e-invoicing

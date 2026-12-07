@@ -13,6 +13,8 @@ If you charge customers for delivery, that delivery fee is part of what you sell
 
 We build GST Pro, the GST invoice app for Shopify India, and this guide explains the rule and how to set it in the app. Agree the approach with your CA; it changes the tax on every order with a shipping fee.
 
+We’re a Shopify agency running stores for Indian brands, and GST Pro is the GST invoice app we build and use across them. The steps below are the ones we follow on our clients’ stores.
+
 **Checked December 7, 2026.** Part of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify).
 
 ## Why shipping takes the rate of the goods

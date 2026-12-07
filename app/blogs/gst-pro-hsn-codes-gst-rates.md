@@ -11,6 +11,8 @@ readingTime: "6 min read"
 
 Every line on a GST invoice needs an HSN code and a GST rate, and GST Pro takes both from the product. This guide shows the five ways to fill them in, from a single product to a catalogue of thousands. We build GST Pro, so these are the routes we point merchants to most.
 
+We’re a Shopify agency running stores for Indian brands, and GST Pro is the GST invoice app we build and use across them. The steps below are the ones we follow on our clients’ stores.
+
 **Steps checked against the [GST Pro documentation](https://docs.gstproindia.com/) on December 7, 2026.** This is part 2 of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify).
 
 ## How many HSN digits you need

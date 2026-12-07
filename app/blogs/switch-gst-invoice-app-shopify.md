@@ -13,6 +13,8 @@ Switching GST invoice apps in the middle of a financial year worries merchants f
 
 We build GST Pro, so we see stores switching to it at every point in the year. This guide covers how to continue your series cleanly, and what happens to the invoices your old app already issued.
 
+We’re a Shopify agency running stores for Indian brands, and GST Pro is the GST invoice app we build and use across them. The steps below are the ones we follow on our clients’ stores.
+
 **Checked December 7, 2026.** Part of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify).
 
 ## The rule you are protecting

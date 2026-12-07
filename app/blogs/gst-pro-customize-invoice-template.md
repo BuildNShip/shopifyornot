@@ -11,6 +11,8 @@ readingTime: "7 min read"
 
 Once the tax settings are right, the invoice itself is where a store shows its brand and saves its support team questions. This guide covers the template changes merchants ask us about most. We build GST Pro, and every change below happens under **Templates → Customize**.
 
+We’re a Shopify agency running stores for Indian brands, and GST Pro is the GST invoice app we build and use across them. The steps below are the ones we follow on our clients’ stores.
+
 **Steps checked against the [GST Pro documentation](https://docs.gstproindia.com/) on December 7, 2026.** This is part 5 of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify).
 
 Whatever you change, keep the fields GST law requires. [Rule 46](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter6/rule46_v1.00.html) lists them, including your GSTIN, HSN codes, taxable value, tax rates and amounts, and place of supply for interstate sales.

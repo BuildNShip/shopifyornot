@@ -11,6 +11,8 @@ readingTime: "7 min read"
 
 GST Pro, the app we build, has a one-click app embed that adds GSTIN and company name fields to a Shopify cart page. Many modern themes skip the cart page and open a cart drawer instead, and the embed cannot always place fields inside a drawer. This guide shows how to add them by hand. It is written for developers and merchants comfortable editing theme code.
 
+We’re a Shopify agency running stores for Indian brands, and GST Pro is the GST invoice app we build and use across them. The steps below are the ones we follow on our clients’ stores.
+
 **Checked December 7, 2026.** Part of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify). Collecting GSTIN is on GST Pro’s Business plan and above.
 
 **Before editing:** duplicate your theme under **Online Store → Themes → ⋯ → Duplicate**, and work on the copy.

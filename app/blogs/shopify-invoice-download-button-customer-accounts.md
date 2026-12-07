@@ -13,6 +13,8 @@ readingTime: "5 min read"
 
 GST Pro, the app we build, adds a **Download GST Invoice** button to Shopify customer accounts. This guide covers both kinds of account.
 
+We’re a Shopify agency running stores for Indian brands, and GST Pro is the GST invoice app we build and use across them. The steps below are the ones we follow on our clients’ stores.
+
 **Checked December 7, 2026.** Part of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify).
 
 ## New or legacy customer accounts?

@@ -13,6 +13,8 @@ Shopify products have a fixed set of fields: title, price, SKU, and a few more. 
 
 We build GST Pro, the GST invoice app for Shopify India. This guide covers both halves: creating the metafield in Shopify and showing it on the invoice.
 
+We’re a Shopify agency running stores for Indian brands, and GST Pro is the GST invoice app we build and use across them. The steps below are the ones we follow on our clients’ stores.
+
 **Checked December 7, 2026.** Part of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify).
 
 ## What a metafield is

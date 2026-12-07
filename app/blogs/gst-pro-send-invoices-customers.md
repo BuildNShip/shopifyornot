@@ -11,6 +11,8 @@ readingTime: "8 min read"
 
 An invoice only helps if the customer can get it. GST Pro, the app we build, gives you five ways to deliver invoices, and most stores use two or three together. This guide covers each one and when to use it.
 
+We’re a Shopify agency running stores for Indian brands, and GST Pro is the GST invoice app we build and use across them. The steps below are the ones we follow on our clients’ stores.
+
 **Steps checked against the [GST Pro documentation](https://docs.gstproindia.com/) on December 7, 2026.** This is part 6 of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify).
 
 | Method | Best for |

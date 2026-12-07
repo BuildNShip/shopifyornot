@@ -12,7 +12,7 @@ cover:
     alt: "A printed invoice with a QR code on a marble counter beside a parcel, a stack of coins, and a brass calculator."
 ---
 
-We build GST Pro, and this is our honest look at what it does, what it costs, and when a cheaper app is the better choice.
+We’re a Shopify agency running stores for Indian brands, and we build GST Pro, the invoice app we use across them. This is our honest look at what it does, what it costs, and when a cheaper app is the better choice.
 
 Already using it? Our step-by-step [GST Pro setup series](/blog/gst-pro-setup-guide-shopify) covers every setting, from tax rates to GSTR-1.
 

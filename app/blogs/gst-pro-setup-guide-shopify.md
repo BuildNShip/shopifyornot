@@ -13,6 +13,8 @@ We build GST Pro, the GST invoice app for Shopify India, and this series walks t
 
 If you are still deciding whether to use GST Pro at all, start with our [GST Pro review](/blog/gst-pro-shopify-app-review), which covers features, pricing, and alternatives.
 
+We’re a Shopify agency running stores for Indian brands, and GST Pro is the GST invoice app we build and use across them. The steps below are the ones we follow on our clients’ stores.
+
 **Steps checked against the [GST Pro documentation](https://docs.gstproindia.com/) on December 7, 2026.** Menu names can change between app versions.
 
 ## The series

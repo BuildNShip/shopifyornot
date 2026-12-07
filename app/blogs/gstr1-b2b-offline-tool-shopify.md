@@ -13,6 +13,8 @@ Typing B2B invoices into the GST portal one at a time is fine for five invoices 
 
 GST Pro, the app we build, exports Shopify B2B invoices in the format the tool expects. This guide walks through the whole route, for you or your CA.
 
+We’re a Shopify agency running stores for Indian brands, and GST Pro is the GST invoice app we build and use across them. The steps below are the ones we follow on our clients’ stores.
+
 **Checked December 7, 2026.** Part of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify).
 
 ## When to use it

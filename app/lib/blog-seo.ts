@@ -3,7 +3,7 @@ export const blogPath = "/blogs";
 export const editorialTeam = {
     name: "Team ShopifyOrNot",
     path: "/the-story",
-    bio: "We build Shopify apps, run a Shopify store of our own, and work with merchants on theirs. We also built the ShopifyOrNot detector.",
+    bio: "We’re a Shopify agency running stores for Indian brands. We build Shopify apps, including the GST Pro invoice app, and we built the ShopifyOrNot detector.",
 };
 export const blogTitle = "Shopify D2C Blog";
 export const blogDescription =

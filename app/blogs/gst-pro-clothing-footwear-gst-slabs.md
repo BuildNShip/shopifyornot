@@ -11,6 +11,8 @@ readingTime: "5 min read"
 
 Clothing and footwear are the products where a single GST rate per product does not work. The rate depends on the price each piece sells for, so a kurta at full price and the same kurta on sale can fall in different slabs. Shopify has no built-in way to switch rates by price. GST Pro, the app we build, has a setting for exactly this.
 
+We’re a Shopify agency running stores for Indian brands, and GST Pro is the GST invoice app we build and use across them. The steps below are the ones we follow on our clients’ stores.
+
 **Steps checked against the [GST Pro documentation](https://docs.gstproindia.com/) on December 7, 2026.** This is part 3 of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify). Confirm your products’ classification with your CA.
 
 ## The rule since September 22, 2025

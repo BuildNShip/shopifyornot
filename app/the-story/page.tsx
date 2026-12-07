@@ -114,6 +114,14 @@ export default function TheStoryPage() {
                         {editorialTeam.name}
                     </p>
                 </article>
+                <section className="mb-6" aria-labelledby="who-we-are">
+                    <h2 id="who-we-are" className="text-xl font-semibold">Who we are today</h2>
+                    <p className="mt-2">
+                        We&rsquo;re a Shopify agency running stores for Indian brands. We also build Shopify apps,
+                        including GST Pro, the GST invoice app we use across our clients&rsquo; stores. Our guides come
+                        from the problems we solve on those stores.
+                    </p>
+                </section>
                 <section className="mb-6" aria-labelledby="editorial-standards">
                     <h2 id="editorial-standards" className="text-xl font-semibold">How we cover Shopify D2C</h2>
                     <p className="mt-2">

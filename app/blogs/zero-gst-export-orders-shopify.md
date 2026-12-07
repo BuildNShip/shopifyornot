@@ -13,6 +13,8 @@ When a Shopify store in India ships an order abroad, the invoice should not norm
 
 We build GST Pro, the GST invoice app for Shopify India. This guide covers the rule in plain terms and the setting that zeros GST on export invoices. Your CA should confirm the route for your business.
 
+We’re a Shopify agency running stores for Indian brands, and GST Pro is the GST invoice app we build and use across them. The steps below are the ones we follow on our clients’ stores.
+
 **Checked December 7, 2026.** Part of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify).
 
 ## What zero-rated means

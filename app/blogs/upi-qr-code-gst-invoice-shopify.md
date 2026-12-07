@@ -13,6 +13,8 @@ B2B buyers often pay after receiving the invoice, by bank transfer. A UPI QR cod
 
 We build GST Pro, the GST invoice app for Shopify India, which can print a dynamic UPI QR code on each invoice. This guide explains how the code works and how to set it up.
 
+We’re a Shopify agency running stores for Indian brands, and GST Pro is the GST invoice app we build and use across them. The steps below are the ones we follow on our clients’ stores.
+
 **Checked December 7, 2026.** Part of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify).
 
 ## Static and dynamic UPI QR codes

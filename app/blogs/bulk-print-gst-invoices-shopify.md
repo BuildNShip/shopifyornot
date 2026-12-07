@@ -11,6 +11,8 @@ readingTime: "5 min read"
 
 Many Indian D2C stores pack a printed GST invoice in every box. Printing them one order at a time is slow, and it is easy to miss one. GST Pro, the app we build, adds a **Print GST Invoice** option to Shopify’s Orders page so you can print a whole batch at once. Bulk printing is on the Startup plan and above.
 
+We’re a Shopify agency running stores for Indian brands, and GST Pro is the GST invoice app we build and use across them. The steps below are the ones we follow on our clients’ stores.
+
 **Checked December 7, 2026.** Part of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify).
 
 ## Do you need a printed invoice in the box?

@@ -6,7 +6,7 @@ author: "Team ShopifyOrNot"
 category: "Size Chart Guides"
 tags: ["Jotly", "Size Chart", "Chart Assignment", "Tutorial"]
 keywords: ["shopify size chart by collection", "assign size chart to products shopify", "different size charts shopify", "Jotly chart assignment"]
-readingTime: "6 min read"
+readingTime: "7 min read"
 cover:
     url: "/blog/shopify-size-chart-by-collection-tag.webp"
     alt: "Poster-style cover: “Every product, the right chart” in blue beside assignment rules by collection, tag, vendor and priority."
@@ -57,7 +57,7 @@ You assign a chart in step 2 of the create-chart flow, or later by editing the c
 | **Collections** | Every product in the chosen collection, including ones added later | All plans |
 | **Tags** | Any product with the chosen tag or tags | Global and above |
 | **Vendors** | Every product from the chosen vendor | Global and above |
-| **Product metafields** | Products with a specific metafield value ([part 9](/blog/shopify-size-chart-metafield-blocks)) | The docs don’t name a plan |
+| **Product metafields** | Products with a specific metafield value ([part 9](/blog/shopify-size-chart-metafield-blocks)) | Not listed in Jotly’s plan table; check in the app |
 
 Jotly’s docs call collections “the most common approach”: a “Women’s Dresses” chart on the “Dresses” collection shows on every dress.
 
@@ -68,7 +68,7 @@ Jotly’s docs call collections “the most common approach”: a “Women’s D
 3. In the assignment step, choose **Collections** and select one or more from the dropdown.
 4. Build or check the chart content, then click **Save**.
 
-New products added to that collection show the chart automatically. Jotly’s FAQ confirms this.
+New products added to that collection show the chart automatically. Jotly’s guide to showing different size charts says the same goes for charts assigned by tag, vendor or metafield: a new product that joins the collection or gets the tag shows the chart straight away.
 
 ## How to assign a size chart by tag or vendor
 
@@ -80,21 +80,34 @@ Nora created a “Northtide Leggings” chart assigned to the vendor **Northtide
 
 ## How Jotly decides which chart shows
 
-When a product matches more than one chart, Jotly uses these rules from its docs:
+A product shows one main chart. When it matches more than one, Jotly’s guide to showing different size charts gives this order, most specific first:
 
-1. **Specific products win.** A product-specific chart always takes the highest priority and overrides every other targeting method.
-2. **Otherwise, the higher Priority number wins.** The **Priority** field decides which chart shows when a product has several charts assigned.
-3. **All products is the fallback.** It only shows when no more specific chart is assigned.
+1. **Specific products.** A chart assigned to the product itself beats everything else.
+2. **Advanced conditions** (Enterprise).
+3. **Product metafields.**
+4. **Collections.**
+5. **Tags.**
+6. **Vendors.**
+7. **All products,** used only when nothing else matches.
 
-Nora’s overlap: a Northtide legging is in the Women’s Leggings collection (Driftline chart) and has the vendor Northtide (Northtide chart). She left the Driftline chart at its default priority and gave the Northtide chart a higher number, so Northtide pieces show the Northtide chart.
+Within the same kind of rule, the higher **Priority** number wins. On a tie, the most recently created chart wins.
+
+Jotly’s help article on size chart priority gives the same order but lists only products, collections, tags, vendors and the global chart; it leaves out advanced conditions and metafields, which the guide includes. Its worked examples, in short:
+
+- **Two charts on one product:** “Shirt Chart” (Priority 2) and “Red Shirt Special Chart” (Priority 10). The Priority 10 chart shows.
+- **One product in three collections** with charts at Priority 3, 7 and 2: the Priority 7 collection chart shows.
+- **Two tags** with charts at Priority 3 and 1: the Priority 3 tag chart shows, but only if no product or collection chart matches.
+- **A brand-new product** with no chart, no charted collection, and no charted tag or vendor: the All products chart shows, if you have one.
+
+The catch for Nora: priority only settles ties within one kind of rule. A Northtide legging in Women’s Leggings would show the collection chart whatever number she gave the vendor chart, because collections come before vendors. So she moved the Driftline leggings chart off Women’s Leggings and onto a “Driftline Leggings” collection that Ezra set up to hold only Driftline products. Shoppers still browse Women’s Leggings, but no collection chart covers Northtide pieces now, so they fall through to the Northtide vendor chart.
+
+The hoodies had the same catch: a chart on the Hoodies collection would beat the `relaxed-fit` tag chart. Ezra tags the other hoodies `regular-fit`, so Nora moved the hoodie chart from the collection to that tag. The two tag charts never match the same hoodie.
 
 | Product | Matches | Shows |
 | --- | --- | --- |
-| Driftline high-waist legging | Women’s Leggings collection | Women’s Leggings chart |
-| Northtide legging | Women’s Leggings collection, vendor Northtide | Northtide Leggings chart (higher priority) |
-| Driftline relaxed hoodie | Hoodies collection, tag `relaxed-fit` | Whichever chart has the higher priority |
-
-That last row is the one to watch. Nora gave “Relaxed Fit Hoodie” the higher number so the tag chart wins.
+| Driftline high-waist legging | Driftline Leggings collection | Driftline leggings chart |
+| Northtide legging | Vendor Northtide (no collection chart) | Northtide Leggings chart |
+| Driftline relaxed hoodie | Tag `relaxed-fit` | Relaxed Fit Hoodie chart |
 
 **Specific products as an override:** the docs suggest it for unique items, overriding a collection or tag chart, or testing a new chart on a few products.
 
@@ -102,13 +115,13 @@ That last row is the one to watch. Nora gave “Relaxed Fit Hoodie” the higher
 
 - **Draft charts don’t show.** Only charts set to **Active** appear on your store. **Draft** is for charts you’re still preparing.
 - **Name charts clearly.** The docs describe the chart name as a label for managing your charts, though a button setting can show it in place of the button text ([part 4](/blog/shopify-size-chart-button-popup-settings)).
-- **New products follow the rules.** Products added to an assigned collection pick up the chart automatically, and the docs describe tag and vendor charts as showing on any product with that tag or vendor.
+- **New products follow the rules.** Products that join an assigned collection, or get an assigned tag, vendor or metafield value, pick up the chart automatically.
 - **Advanced rules are Enterprise.** Jotly’s FAQ lists assignment “by advanced rules” on the Enterprise plan, and its features page describes combining product, collection, tag and vendor conditions. Nora doesn’t use them yet.
-- **Chart not showing on a product?** Check that the chart is **Active** and saved, that the product is actually in the collection or has the tag or vendor, that no higher-priority or product-specific chart is overriding it, and that the Jotly app embed is on ([part 2](/blog/jotly-install-first-size-chart)).
+- **Chart not showing on a product?** Check that the chart is **Active** and saved, that the product is actually in the collection or has the tag or vendor, that no more specific or higher-priority chart is overriding it, and that the Jotly app embed is on ([part 2](/blog/jotly-install-first-size-chart)).
 
 ## How Nora uses it now
 
-Nora’s own-label charts run by collection, Northtide has a higher-priority vendor chart, and relaxed-fit hoodies get a chart by tag. New Northtide arrivals pick up the right chart on their own. Next, she wanted per-product fit notes inside one chart, which led her to metafields and Enterprise in part 9.
+Nora’s own-label leggings run by a Driftline-only collection, Northtide falls through to its vendor chart, and hoodies get their chart by fit tag. New Northtide arrivals pick up the right chart on their own. Next, she wanted per-product fit notes inside one chart, which led her to metafields and Enterprise in part 9.
 
 ## FAQ
 
@@ -118,11 +131,11 @@ Assign each Jotly chart to specific products, collections, tags or vendors. Prod
 
 ### Do new products get a size chart automatically?
 
-Yes, if they match an assignment. Jotly’s docs say new products added to an assigned collection show the chart automatically.
+Yes, if they match an assignment. Jotly’s guide says this covers charts assigned by collection, tag, vendor or metafield.
 
 ### What happens if two charts match the same product?
 
-A product-specific chart always wins. Otherwise, the chart with the higher **Priority** number shows.
+The more specific rule wins: product, then advanced conditions, metafields, collections, tags, vendors and all products. Within the same kind, the higher **Priority** number shows, and on a tie the newest chart.
 
 ### Can I assign a size chart by brand?
 

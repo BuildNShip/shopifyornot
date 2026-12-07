@@ -6,7 +6,7 @@ author: "Team ShopifyOrNot"
 category: "Size Chart Guides"
 tags: ["Jotly", "Size Chart", "Images and Tabs", "Tutorial"]
 keywords: ["how to add size chart image in shopify", "size chart tabs shopify", "fit scale size chart", "Jotly scale bar"]
-readingTime: "6 min read"
+readingTime: "7 min read"
 cover:
     url: "/blog/shopify-size-chart-images-tabs-scale.webp"
     alt: "Poster-style cover: “Show them how it fits” in maroon beside size chart and how-to-measure tabs above a runs small to runs large fit scale."
@@ -39,7 +39,7 @@ A chart only helps if shoppers measure the way you did. A diagram shows them how
 - **A style runs small or large:** add a scale bar, covered here.
 - **The fit differs product by product within one chart:** a dynamic fit scale reads from each product’s metafields ([part 9](/blog/shopify-size-chart-metafield-blocks)).
 
-**Plan note:** images, videos and tables are on every plan, including Free. Tabs and the size scale bar start on Essentials ($6.99 a month, according to Jotly’s pricing page, December 2026). The pricing page also lists a “true to size scale bar” on Global, and the help center doesn’t explain how it differs from the scale bar covered here.
+**Plan note:** images, videos and tables are on every plan, including Free. Tabs and the size scale bar start on Essentials ($6.99 a month, according to Jotly’s pricing page, December 2026). The pricing page also lists a “true to size scale bar” on Global, and Jotly’s pages don’t say how it differs from the scale bar covered here.
 
 ![Jotly chart builder with a block list of table, text, image, tabs, video, size scale and grid beside a live preview of a size chart](/blog/jotly/chart-builder.webp)
 
@@ -90,6 +90,8 @@ Tabs live inside a **Tabs** block, and each tab holds its own blocks.
 - **Hide a block for now:** click the **Eye** button. Hidden blocks aren’t shown to customers.
 - **Reorder blocks:** use the **up** and **down** buttons, or drag blocks within the tab.
 
+Jotly’s video tutorials cover each of these: adding, renaming and removing tabs, and adding, removing and reordering blocks inside them.
+
 Nora set up two tabs on each chart: **Size chart** with her table and a short fit note, and **How to measure** with her diagram and three lines of instructions.
 
 ## How to add a fit scale bar to a size chart
@@ -105,6 +107,8 @@ A scale bar shows how a product fits, from tight to loose or runs small to runs 
 
 Adjust the **Theme** (look and colors), the **Scale bar type** (style) and the **Chips** (labels along the scale), plus any other settings in the block. Click **Save**.
 
+Jotly’s AI page lists the styles as line, segments, dots, blocks and gradient, and the labels are yours to change: “Tight, Fitted, Relaxed” is its example.
+
 **Step 3: check the pop-up**
 
 Open a product page that uses the chart and click the size chart button to see it in the pop-up.
@@ -118,6 +122,12 @@ Open a product page that uses the chart and click the size chart button to see i
 5. Drag it into place, for example above or below Add to Cart, click **Save** and reload the product page.
 
 Nora labeled her chips “Runs small”, “True to size” and “Runs large”, and placed the **Jotly scale bar** block just above Add to Cart on her product template.
+
+## Editing blocks with AI
+
+Jotly’s AI page says every table, text, tabs and fit scale block in the builder has its own AI button. You describe the change, such as “add a tab called Kids” or “this item runs true to size,” and the block updates in the builder with a short summary. You can undo it in one click, and nothing goes live until you save the chart.
+
+AI never adds images or videos, and never changes the ones you have. Each change counts as one use from a monthly allowance that depends on your plan; Jotly’s AI page doesn’t list the allowance per plan, so check the AI panel, which shows how many uses you have left. Nora built her tabs by hand.
 
 ## Good to know
 

@@ -6,7 +6,7 @@ author: "Team ShopifyOrNot"
 category: "Size Chart Guides"
 tags: ["Jotly", "Size Chart", "Metafields", "Tutorial"]
 keywords: ["shopify size chart metafield", "reusable size chart blocks", "dynamic size chart shopify", "Jotly dynamic blocks"]
-readingTime: "6 min read"
+readingTime: "7 min read"
 cover:
     url: "/blog/shopify-size-chart-metafield-blocks.webp"
     alt: "Poster-style cover: “Edit once, update everywhere” in teal beside a reusable how-to-measure block and product metafield fit notes."
@@ -22,7 +22,7 @@ We’re a Shopify agency, and we don’t build Jotly or have any tie to its deve
 
 *Nora is a fictional composite, not a real client: we made her up to show how a typical US store would set up size charts.*
 
-In [part 8](/blog/shopify-size-chart-by-collection-tag), Nora assigned charts by collection, tag and vendor, and used priority to give Northtide its own chart.
+In [part 8](/blog/shopify-size-chart-by-collection-tag), Nora assigned charts by collection, tag and vendor, and worked out which chart wins when several match, so Northtide got its own chart.
 
 Her leggings share one chart, but they don’t fit the same: compression styles run snug, lounge styles run roomy. Copying the chart per style would mean a dozen near-identical charts, and the same “How to measure” tab was already pasted into every chart.
 
@@ -39,7 +39,7 @@ Metafields keep product facts on the product. The chart reads them, so one chart
 - **The same section appears in many charts:** reusable blocks, covered here.
 - **You need two whole guides on one page:** slots in [part 10](/blog/shopify-multiple-size-charts-product-page).
 
-**Plan note:** dynamic blocks are Enterprise only, per Jotly’s help center; reusable blocks are Global and above, per its features page. The metafield assignment article doesn’t name a plan. Enterprise is $24.99 a month, according to Jotly’s pricing page (December 2026).
+**Plan note:** dynamic blocks are Enterprise only, per Jotly’s help center; reusable blocks are Global and above, per its features page. Metafield assignment isn’t listed in Jotly’s plan table; check in the app. Enterprise is $24.99 a month, according to Jotly’s pricing page (December 2026).
 
 ![A reusable “How to measure” block shared by three Jotly size charts, alongside product metafield fit notes](/blog/jotly/reusable-blocks.webp)
 
@@ -59,9 +59,10 @@ Nora created a single-line text metafield, `custom.fit_type`, and a “Compressi
 **Rules from the docs:**
 
 - **One chart, one metafield and value.** For “cotton” and “linen”, create two charts or use collections or tags.
-- **Values must match exactly,** including capitalization and spacing. “Silk” is not “silk”.
+- **Values must match exactly,** including capital letters and spacing. “Silk” is not “silk”. Jotly’s guide to showing different size charts repeats this.
 - **No metafield, no match.** Jotly then checks other targeting methods (collections, tags, vendor or the global chart).
-- **Product-specific charts still win** over metafield targeting.
+- **Product-specific charts still win** over metafield targeting. Metafield charts in turn beat collection, tag and vendor charts ([part 8](/blog/shopify-size-chart-by-collection-tag)).
+- **New products follow along.** Any new product with the metafield value shows the chart, as long as the metafield is set.
 
 ## How to use dynamic blocks in a size chart
 
@@ -89,15 +90,29 @@ A dynamic block shows a value from each product’s metafield, so one chart can 
 | Number | Placed between the **start** and **end** values you set. Out-of-range values sit at the nearest end |
 | Rating | Placed along the rating’s own scale |
 
-Set the number range to match your data: on the default 0–100 range, 0.5 sits almost at the left edge. For JSON metafields, a **Key inside the JSON** field takes keys like `fit.stretch` or `sizes[0]`.
+Set the number range to match your data: on the default 0–100 range, 0.5 sits almost at the left edge. JSON metafields work too: you choose which key to show in the **Key inside the JSON** field, with keys like `fit.stretch` or `sizes[0]`.
+
+Per Jotly’s metafields feature page, a dynamic text block formats numbers, dates and measurements for you, and rich text keeps its formatting.
 
 Nora added a **Dynamic text** block reading `custom.fit_note` and a **Dynamic fit scale** reading `custom.fit_feel`, with labels “Runs small”, “True to size” and “Runs large”. Ezra fills in both from his sheet.
 
-## Reusable blocks
+## How to use reusable blocks across size charts
 
-Per Jotly’s features page, you save a block such as “How to measure” once and use it in every chart; change it once and every chart updates. The block list includes **Attach reusable block**.
+A reusable block is a master block: you create it once, attach it to as many charts as you like, and every chart that uses it updates when you edit it. Jotly’s reusable blocks feature page gives these steps:
 
-The help center had no step-by-step article for reusable blocks when we checked, so we won’t guess at the steps. Nora turned her “How to measure” content into one reusable block and attached it to her leggings, shorts and hoodie charts.
+1. Open the **Reusable Blocks** tab in Jotly.
+2. Create a block. Add text, images, videos or tables, just like a normal chart.
+3. In any size chart, add the **Attach reusable block** block and pick your reusable block.
+4. Edit the reusable block whenever you need to. Every chart using it shows the change.
+
+Common uses the page lists:
+
+- **Measuring guides:** an image and steps on how to measure, shared by all your tops or bottoms charts.
+- **Contact info:** support hours, email and phone number at the bottom of every chart.
+- **Seasonal messages:** a banner you change once when a promotion starts or ends.
+- **Sizing disclaimers:** fabric or care notes worded the same way everywhere.
+
+Nora turned her “How to measure” content into one reusable block and attached it to her leggings, shorts and hoodie charts.
 
 ## What it can’t do
 

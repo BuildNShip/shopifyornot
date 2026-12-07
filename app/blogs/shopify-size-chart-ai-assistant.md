@@ -81,6 +81,18 @@ Refresh **AI Assistants** in Jotly, and Claude appears under **Connected**.
 
 Cursor must be installed and stay open throughout. In Jotly, open **AI Assistants**, click **Connect** next to Cursor and click **Add to Cursor**. In Cursor, click **Install**, then **Authenticate**. Generate a connect code on the same Jotly page, paste it with your store domain, click **Allow access**, then click **Open Cursor** when your browser asks. Don’t skip that last prompt.
 
+## Jotly AI vs the AI assistant
+
+Jotly has two kinds of AI, and its AI page separates them:
+
+| | Jotly AI | AI assistant (MCP) |
+| --- | --- | --- |
+| **Where it works** | Inside the size chart builder | In ChatGPT, Claude or Cursor |
+| **Scope** | One block at a time: tables, text, tabs and fit scales | Many size guides across your store, from a chat |
+| **Usage** | A monthly allowance of AI uses that resets each billing period | Enterprise plan |
+
+Use Jotly AI for a quick edit while you’re in a chart, such as sorting sizes or rewording a fit note ([part 7](/blog/shopify-size-chart-images-tabs-scale)). Use the assistant when a change touches many charts at once.
+
 ## Safety rules Jotly builds in
 
 | Rule | What it means |
@@ -97,7 +109,7 @@ According to Jotly’s AI assistant page, the assistant can’t see your custome
 ## Good to know
 
 - **To remove access,** open **AI Assistants**, open the assistant under **Connected** and click **Disconnect**.
-- **The listing also names Codex** among the tools Jotly works with, but the help center has set-up guides only for Claude, ChatGPT and Cursor.
+- **Codex:** the App Store listing also lists Codex; Jotly’s website and guides name Claude, ChatGPT and Cursor.
 - **Code not accepted:** check that the store domain matches the one in Jotly, then generate a new code.
 - **Claude:** no **Connectors**? Update the desktop app or use claude.ai. Not using Jotly? Switch **Jotly Size Guides** on in the chat’s tools menu. Missing a new feature? Start a new chat.
 - **ChatGPT:** an error when adding the server? Check the URL for extra spaces and that **Authentication** is **OAuth**. Select **Jotly Size Guides** for the chat, and refresh the connection for new features.

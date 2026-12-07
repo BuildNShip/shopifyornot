@@ -6,7 +6,7 @@ author: "Team ShopifyOrNot"
 category: "Size Chart Guides"
 tags: ["Jotly", "Size Chart", "Button Placement", "Tutorial"]
 keywords: ["shopify size chart popup", "how to add size chart in shopify product page", "shopify size chart button", "Jotly button placement"]
-readingTime: "6 min read"
+readingTime: "7 min read"
 cover:
     url: "/blog/shopify-size-chart-button-placement.webp"
     alt: "Poster-style cover: “Put the button where they look” in teal beside size guide buttons next to size, above and below Add to cart, and floating."
@@ -55,7 +55,7 @@ All placement options live on Jotly’s settings page.
 | Anywhere on the page | **Add anywhere in your product page** | Uses the Jotly app block; Theme 2.0 only |
 | Floating | **Floating** | Shown as a floating button on the product page |
 | Custom placement | **Custom selector** | Needs a valid CSS selector; not recommended for non-technical users |
-| Next to the size label | Not covered in the help articles | Listed on the Essentials plan |
+| Next to the size label | Listed on Jotly’s placement feature page | Essentials and above |
 
 ## How to put the size chart button above or below Add to cart
 
@@ -95,9 +95,22 @@ If the selector already holds other elements, the Jotly button is added at the e
 
 ## Next to the size label
 
-Jotly’s FAQ and features pages list a spot next to the size selector, and the pricing page lists “placement next to size label” on Essentials. The help center has no step-by-step article for it, so check the settings page once you’re on a paid plan.
+Jotly’s placement feature page describes this as putting the button “right where customers choose a size,” included in the Essentials plan and above. The same page lists the anywhere option as supported on Online Store 2.0 themes, and custom placement as putting the button in a specific spot using CSS. Check the settings page for the option once you’re on Essentials.
 
 **Plan note:** according to Jotly’s pricing page (December 2026), Essentials is $6.99 a month, with a 7-day free trial.
+
+## Size chart button on non-product pages
+
+Jotly can also put a size chart button, or the chart itself, on pages that aren’t product pages, such as your homepage or a size guide page. Its help article calls this a hidden feature: it’s off by default and turned on by Jotly’s support on request, by email or a support ticket from the Jotly admin.
+
+Once support turns it on:
+
+1. In the Shopify customizer, click **Pages** and pick the page template.
+2. Click **Add Block** and choose the **“Jotly Size Chart Page”** app block, then drag it into place.
+3. Select a product that has a size chart assigned to it directly. Jotly shows that product’s chart in place of the block.
+4. To show the button instead of the chart, turn off **“Show Size Chart Inline”**.
+
+Only charts assigned directly to a product work here; collection, tag, vendor and other rule-based charts don’t. You can add the block more than once on a page, with a different product in each.
 
 ## Good to know
 
@@ -122,7 +135,7 @@ The app block only works on Theme 2.0 themes. On other themes, use above, below 
 
 ### Can I put the button next to the size selector?
 
-Jotly lists placement next to the size label on the Essentials plan. The help center doesn’t include steps for it.
+Yes, on the Essentials plan and above, according to Jotly’s placement feature page.
 
 ### What happens if my custom selector isn’t on every page?
 

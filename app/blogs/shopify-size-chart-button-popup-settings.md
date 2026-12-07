@@ -72,7 +72,7 @@ If the button shows your chart’s name instead of your button text, Jotly says 
 3. Click the **Add translations for button text** section.
 4. Add the button text for each language and save.
 
-If a language has no translation, the default text is shown. The help article doesn’t give a plan for this, while Jotly’s size chart guide groups button translation with chart translation on Global and above.
+If a language has no translation, the default text is shown. Jotly’s translation guide covers the button under translating size charts, which it lists on the Global plan and above; it doesn’t give a separate plan for the button text alone, so check the setting on your plan.
 
 ## How to change the size chart pop-up title
 

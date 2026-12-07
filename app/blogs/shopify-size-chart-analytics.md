@@ -51,22 +51,19 @@ Jotly’s help article says that, when enabled, Jotly uses the Google Analytics 
 | **Events on size chart interactions** | You can see engagement with size charts alongside your other store data |
 | **Unified reporting** | Size chart events sit in the same reports as everything else |
 
-Two gaps to know about. The article doesn’t list the event names Jotly sends, and it doesn’t name the setting that turns tracking on. It also says “Google Analytics” without naming a version, so if your reports are in GA4, check there after enabling it. If you can’t find the option in the app, ask Jotly’s support which events to expect.
+Jotly doesn’t publish the names of the events it sends or of the setting that turns them on, so ask its support which events to expect. The article says “Google Analytics” without naming a version; if your reports are in GA4, check there after enabling it.
 
 ## What Jotly’s built-in size chart analytics show
 
-On Enterprise, Jotly’s FAQ, features page and pricing page describe analytics inside the app:
+Jotly’s analytics feature page says the built-in analytics track chart views, add to cart and conversion rate, by chart and by device. On Enterprise, it lists:
 
-| Metric | Where it’s described |
-| --- | --- |
-| **Chart views**, per chart | FAQ, features page |
-| **Add to cart after viewing** a chart | FAQ, features page |
-| **Conversion rate** for each chart | FAQ, features page |
-| **Mobile vs desktop** views | FAQ, pricing page |
-| **Top charts** by views and add to cart | Pricing page |
-| **Daily stats** as graphs | Pricing page |
+- **Daily add to cart** tracking
+- **Daily conversion rates**
+- **Top charts** by views and add to cart
+- **Mobile vs desktop** views
+- **Easy graphs** for daily stats
 
-The help center doesn’t have a walkthrough for this screen yet. The numbers in the dashboard pictures on Jotly’s website are illustrations, not results from real stores.
+The page suggests using it to spot the charts that help shoppers buy, and the ones that need better measurements, a fit note or a how-to-measure guide. The numbers in the dashboard pictures on Jotly’s website are illustrations, not results from real stores.
 
 A note on reading them: a chart with a high add-to-cart rate after viewing tells you shoppers who opened it went on to add to cart. It doesn’t prove the chart caused it, and it can’t tell you about returns on its own.
 
@@ -118,11 +115,11 @@ Yes, from the Essentials plan. Jotly sends size chart events to the Google Analy
 
 ### Which events does Jotly send?
 
-The help center doesn’t list event names. Check your reports after enabling tracking, or ask Jotly’s support.
+Jotly doesn’t publish the event names. Check your reports after enabling tracking, or ask Jotly’s support.
 
 ### What do Jotly’s built-in analytics show?
 
-On Enterprise: chart views, add to cart after viewing, conversion rate per chart, mobile vs desktop, top charts and daily graphs.
+On Enterprise: chart views, daily add to cart and conversion rates, top charts by views and add to cart, mobile vs desktop views, and daily graphs.
 
 ### Do I have to share my password with Jotly support?
 

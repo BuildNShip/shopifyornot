@@ -46,7 +46,7 @@ The App Store listing says Jotly works with Shopify Admin, Claude, Codex, ChatGP
 | --- | --- |
 | **Templates** | 123 customizable templates for men, women, unisex, kids, baby and pets |
 | **Builder** | Blocks for tables, text, images, videos, tabs, grids, dividers and a scale bar |
-| **Import** | Paste a table from Excel, Google Sheets or a web page, or copy a table between charts |
+| **Import** | Paste a table from Excel, Google Sheets, a PDF, a website, Word or email (AI rebuilds messy pastes, values copied exactly), or copy a table between charts |
 | **Unit conversion** | cm, inches, mm, feet and meters, with conversion off per row or column for size codes |
 | **Button placement** | Above or below Add to cart, floating, next to the size label, anywhere via an app block, or a custom CSS selector |
 | **Pop-up settings** | Pop-up title source and mobile position (bottom, top or center) |
@@ -55,6 +55,7 @@ The App Store listing says Jotly works with Shopify Admin, Claude, Codex, ChatGP
 | **Dynamic blocks** | Text, image and fit scale that fill in from each product’s metafields |
 | **Slots** | Up to three extra size charts per product page |
 | **Translation** | Store languages, AI translation into any language, and button text translation |
+| **Jotly AI** | An AI button on table, text, tabs and fit scale blocks in the builder, with a monthly allowance of AI uses |
 | **AI assistant** | Connect Claude, ChatGPT or Cursor to create and update charts by chatting |
 | **Analytics** | Google Analytics and Meta Pixel events, plus built-in chart analytics on Enterprise |
 
@@ -91,7 +92,7 @@ Many highlighted reviews, on the listing and on Jotly’s website, were written 
 
 - **A useful free plan.** Three charts, all templates, unit conversion and button placement, with no “Powered by” label.
 - **Flexible assignment.** Products, collections, tags, vendors and metafields, with clear priority rules and new products in a collection picking up charts automatically.
-- **Detailed help articles** for advanced features, with troubleshooting sections.
+- **Detailed help articles** for advanced features, with troubleshooting sections, plus 29 short video tutorials, most under a minute.
 - **Built-in guardrails for AI.** Assistants can’t delete charts, save new charts as drafts by default and need a one-time code to connect.
 - **Collaborator-based support.** Support works through Shopify’s collaborator access, so you never share a password.
 
@@ -103,7 +104,7 @@ Many highlighted reviews, on the listing and on Jotly’s website, were written 
 - **The AI connector needs Enterprise,** and Claude also needs a paid Claude plan. Connections last 30 days before you renew.
 - **Support may ask for collaborator access** to your Shopify admin, sometimes with extra permissions such as themes, products or orders.
 - **Theme limits.** The app block needs an Online Store 2.0 theme, above or below Add to cart needs a visible Add to cart button, and custom placement needs some CSS.
-- **Some features have thin docs.** As of December 7, 2026, the help center has no step-by-step article for chart translation or the built-in analytics screen, and the Google Analytics article doesn’t list event names.
+- **A few details aren’t published.** Jotly’s feature pages and guides cover most features, but the step-by-step help center is shorter than they are. As of December 7, 2026, a few details, such as the Google Analytics event names and the steps for bulk update and delete, aren’t published, so ask support.
 
 ## Who Jotly suits
 

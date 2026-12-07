@@ -6,7 +6,7 @@ author: "Team ShopifyOrNot"
 category: "Size Chart Guides"
 tags: ["Jotly", "Size Chart", "Import", "Tutorial"]
 keywords: ["shopify size chart table", "import size chart shopify", "size chart excel", "Jotly import table"]
-readingTime: "5 min read"
+readingTime: "6 min read"
 cover:
     url: "/blog/shopify-size-chart-import-excel.webp"
     alt: "Poster-style cover: “From spreadsheet to size chart” in olive beside an Excel table being imported into a Jotly size table."
@@ -40,7 +40,7 @@ Copying measurements by hand invites typos, and a wrong number in a size chart s
 - **You need customers to switch between cm and inches:** see [part 6](/blog/shopify-size-chart-cm-inches).
 - **You want tabs or several tables in one chart:** see [part 7](/blog/shopify-size-chart-images-tabs-scale).
 
-**Plan note:** according to Jotly’s pricing page (December 2026), Essentials costs $6.99 a month, adds unlimited charts, and has a 7-day free trial, billed through Shopify. The pricing page also lists “import & export” on Essentials, while the help articles and FAQ describe **Import Table** without naming a plan.
+**Plan note:** according to Jotly’s pricing page (December 2026), Essentials costs $6.99 a month, adds unlimited charts, and has a 7-day free trial, billed through Shopify. The pricing page also lists “import & export” on Essentials, while the help articles and FAQ describe **Import Table** without a plan of their own.
 
 ![Jotly chart builder with a block list of table, text, image, tabs, video, size scale and grid beside a live preview](/blog/jotly/chart-builder.webp)
 
@@ -53,7 +53,19 @@ Copying measurements by hand invites typos, and a wrong number in a size chart s
 3. Paste the copied text into the textarea.
 4. Click **Import**.
 
-The table fills in straight away. Jotly’s create-chart guide adds that the same steps work for Google Sheets, a document or a table on an existing product page: select the whole table by dragging over it, copy it with Ctrl+C or Cmd+C, and paste. It then suggests reviewing the imported values and fixing anything that looks off.
+The table fills in straight away. Jotly’s create-chart guide adds that the same steps work for Google Sheets, a document or a table on an existing product page: select the whole table by dragging over it, copy it with Ctrl+C or Cmd+C, and paste. It then suggests reviewing the imported values and fixing anything that looks off. Jotly’s video tutorials title this one “How to import a size chart from Excel or Google Sheets.”
+
+## Pasting from a PDF, a website or an email
+
+Jotly’s AI page describes the table importer in more detail:
+
+- **Paste from almost anywhere:** Excel, Google Sheets, a PDF, a supplier’s website, Word or an email.
+- **Columns are worked out for you,** whether they’re separated by tabs, commas, semicolons, pipes or spaces.
+- **Messy pastes get rebuilt.** If the text is too messy to read, such as one value per line from a PDF, AI rebuilds it as a table and shows a preview before anything changes.
+- **Values are copied exactly.** Nothing is rounded, converted or made up.
+- **Nothing is saved until you save** the chart, and every change can be undone.
+
+AI uses come from a monthly allowance that depends on your plan and resets each billing period. Only a messy paste that AI rebuilds counts as a use; pastes Jotly can read without AI don’t. If one of Ezra’s pastes ever needed rebuilding, that table would count as one use.
 
 Here is the kind of table Nora pasted for men’s shorts, using her own hypothetical numbers:
 
@@ -100,7 +112,7 @@ Imported tables can be edited like any other. From the create-chart guide:
 - **Review after every import.** Jotly’s own guide suggests checking the imported values before saving.
 - **Copied tables need the “Jotly Table” option.** A table copied with **Copy Table** goes in through **Import Table** with **“Jotly Table”** selected.
 - **Hiding the unit is about the column label.** The docs describe it as removing the default (cm/inch) from the table columns; turning unit conversion on or off is a separate setting, covered in [part 6](/blog/shopify-size-chart-cm-inches).
-- **Bulk update and delete:** Jotly’s pricing page lists bulk update and delete for charts on Essentials, but the help center has no article on it yet, so we don’t cover steps here.
+- **Bulk update and delete:** listed on the Essentials plan; Jotly’s support can walk you through it.
 - **Multiple tables in one chart** and **tabs** are also on Essentials; [part 7](/blog/shopify-size-chart-images-tabs-scale) covers them.
 
 ## How Nora uses it now
@@ -127,6 +139,6 @@ Check **“Hide unit (cm/inch) from table”** in the table block and click **Sa
 
 ### Do I need a paid plan to import tables?
 
-The help articles don’t name a plan for **Import Table**, but Jotly’s pricing page lists import and export on Essentials. Check the app if you’re on Free.
+Jotly’s pricing page lists import and export on Essentials. Check the app if you’re on Free.
 
 **Next:** [Size Chart cm to Inches Switch on Shopify](/blog/shopify-size-chart-cm-inches).

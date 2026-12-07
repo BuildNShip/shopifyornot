@@ -1,0 +1,121 @@
+---
+title: "How to Collect Customer GSTIN on Shopify with GST Pro"
+description: "Part seven of our GST Pro series: collect B2B customers’ GSTIN and company name in the cart, at checkout, on Shopify POS, or by hand, so it prints on invoices."
+date: "2026-12-07"
+author: "Team ShopifyOrNot"
+category: "GST Pro Guides"
+tags: ["GST Pro", "GSTIN", "B2B", "Shopify POS", "Tutorial"]
+readingTime: "7 min read"
+---
+
+A business buyer can only claim input tax credit if your invoice shows their GSTIN. Shopify’s checkout has no GSTIN field of its own, so GST Pro, the app we build, adds ways to collect it. Once captured, the GSTIN and company name print on the invoice automatically. This needs GST Pro’s Business plan or above.
+
+**Steps checked against the [GST Pro documentation](https://docs.gstproindia.com/) on December 7, 2026.** This is part 7 of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify).
+
+Under [Rule 46](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter6/rule46_v1.00.html), an invoice to a registered recipient must show their name, address, and GSTIN.
+
+## Which method to use
+
+| Method | Use it when |
+| --- | --- |
+| Cart page embed | Your theme has a full cart page |
+| Custom code in the cart | Your theme uses a cart drawer or mini cart |
+| Checkout company field | You want the field at checkout, on every theme |
+| Shopify POS tile | You sell in person |
+| Add by hand | A buyer sends their GSTIN after ordering |
+
+## Method 1: Cart page embed
+
+The quickest route on themes with a cart page.
+
+1. In Shopify, go to **Online Store → Themes**.
+2. Click **Customize** on your theme.
+3. Open **App embeds**.
+4. Turn on **Collect Customer GST**.
+5. Expand it to adjust the settings, then save.
+
+Company name and GST number fields now appear on the cart page. If your theme opens a cart drawer instead, the automatic placement may not work; use method 2.
+
+## Method 2: Custom code in a cart drawer
+
+Add these fields inside your cart’s `<form>` tag, usually in the cart drawer’s Liquid file:
+
+```html
+<p class="cart-attribute__field gst-invoice__field gst-invoice__field--company">
+  <label for="company_name">Company Name</label>
+  <input class="gst-invoice__input" id="company_name" type="text" name="attributes[company_name]" value="">
+</p>
+<p class="cart-attribute__field gst-invoice__field gst-invoice__field--gst">
+  <label for="gstin_number">GST Number</label>
+  <input class="gst-invoice__input" id="gstin_number" type="text" name="attributes[gstin_number]" value="">
+</p>
+```
+
+Leave out the company field if you only need the GSTIN.
+
+**How it works:** the fields add two [cart attributes](https://shopify.dev/docs/storefronts/themes/architecture/templates/cart#cart-attributes), `company_name` and `gstin_number`, that travel with the order. GST Pro reads them and saves the details to the customer. If you start checkout without the cart form, such as from a custom “Buy now” flow, you can set the same two attributes in code.
+
+They only work inside a cart `<form>`. Ask a developer if you are not comfortable editing theme code, and duplicate your theme first.
+
+## Method 3: Shopify’s checkout company field
+
+This puts the field at checkout, where it works on any theme.
+
+1. In GST Pro, go to **Customer → Collect GST Number** and choose **Checkout page**.
+2. In Shopify, go to **Settings → Checkout** and set **Company name** to **Optional**.
+3. Go to **Online Store → Themes → Edit default theme content**, open **Checkout & System → Checkout contact**, and change **Optional company label** to **Company and GST Number (Optional)**. Save.
+
+Customers type both into one field, such as “Astral Commerce & 11QYACZ4377F5Z6”. GST Pro splits it into a company name and a GST number on the invoice.
+
+Tell customers the format in the label or nearby help text, and place a test order to confirm the split.
+
+## Method 4: Shopify POS
+
+**One-time setup:**
+
+1. Go to **Shopify admin → Sales channels → Point of Sale → Settings → POS apps**.
+2. Click **Add GSTIN and Company Name to Cart**.
+3. Click **Add** next to the Smart Grid tile.
+
+**At the counter:**
+
+1. On a new order, add or search for the customer.
+2. Add products to the cart.
+3. On the POS home screen, tap **Add GSTIN and Company Name**, and enter them.
+4. Check they show on the cart page, then take payment.
+5. Open the order, tap **Print with GST Pro**, then **Generate invoice**, and print.
+
+## Method 5: Add a GSTIN after the order
+
+When a buyer emails their GSTIN after ordering:
+
+1. Open the order in Shopify.
+2. Scroll to the GST Pro section and find **Customers**.
+3. Click **Add B2B Customer**, search for the customer, and enter the GST number and company name.
+4. Save, and check the order page shows the details.
+
+Regenerate the invoice so the buyer gets a copy with their GSTIN.
+
+## Validate before you rely on it
+
+A mistyped GSTIN means the buyer cannot claim credit, and you may have to amend the invoice. A GSTIN is 15 characters: a 2-digit state code, the 10-character PAN, then three more characters. Check B2B GSTINs on the [GST portal’s taxpayer search](https://services.gst.gov.in/services/searchtp) before filing, especially for large orders.
+
+## FAQ
+
+### Does Shopify checkout have a GSTIN field?
+
+No. GST Pro adds one through the cart, the checkout company field, or Shopify POS.
+
+### How do I collect GSTIN in a Shopify cart drawer?
+
+Add the two GST Pro fields with `company_name` and `gstin_number` attributes inside the cart drawer’s form.
+
+### Can I add a customer’s GSTIN after the order?
+
+Yes. Use Add B2B Customer in GST Pro, then regenerate the invoice.
+
+### Which GST Pro plan collects GSTIN?
+
+Business and above.
+
+**Next:** [Set up e-invoicing](/blog/gst-pro-e-invoice-setup).

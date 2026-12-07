@@ -1,0 +1,110 @@
+---
+title: "How to Set Up GST Pro on Shopify: Tax Settings Guide"
+description: "Step one of our GST Pro tutorial series: the tax settings to choose after installing GST Pro on Shopify, from app mode and default GST rate to shipping and exports."
+date: "2026-12-06"
+author: "Team ShopifyOrNot"
+category: "GST Pro Guides"
+tags: ["GST Pro", "GST", "Shopify Apps", "India", "Tutorial"]
+readingTime: "7 min read"
+---
+
+We build GST Pro, the GST invoice app for Shopify India, and this series walks through setting it up properly, one task per guide. This first part covers the tax settings that decide how every invoice is calculated. Get these right before you touch templates or reports.
+
+If you are still deciding whether to use GST Pro at all, start with our [GST Pro review](/blog/gst-pro-shopify-app-review), which covers features, pricing, and alternatives.
+
+**Steps checked against the [GST Pro documentation](https://docs.gstproindia.com/) on December 7, 2026.** Menu names can change between app versions.
+
+## The series
+
+1. **Tax settings** (this guide)
+2. [Add HSN codes and GST rates to products](/blog/gst-pro-hsn-codes-gst-rates)
+3. [Set GST for clothing and footwear by sale price](/blog/gst-pro-clothing-footwear-gst-slabs)
+4. [Customize GST invoice numbers](/blog/gst-pro-invoice-numbers)
+5. [Customize the invoice template](/blog/gst-pro-customize-invoice-template)
+6. [Send GST invoices to customers](/blog/gst-pro-send-invoices-customers)
+7. [Collect GSTIN from B2B customers](/blog/gst-pro-collect-gstin-b2b)
+8. [Set up e-invoicing](/blog/gst-pro-e-invoice-setup)
+9. [Generate GSTR-1 and GST reports](/blog/gst-pro-gstr1-reports)
+
+## Before you start
+
+Shopify calculates tax at checkout, but it does not produce a GST-compliant invoice. Its own [India GST guide](https://help.shopify.com/en/manual/taxes/india-gst) says so and points merchants to apps. It also asks you to review its default Indian tax rates rather than accept them. Do that first, so the tax customers pay at checkout matches what your invoices will show.
+
+Have these ready:
+
+- your GSTIN and registered business address;
+- the HSN code and GST rate for each product, or at least each product category;
+- a recent order you can use as a test.
+
+## Step 1: Keep GST Pro in Default mode
+
+GST Pro has two modes. **Default mode** supports every feature. **Invoice Only mode** prints invoices from Shopify’s data with very limited features, and it does not support reports.
+
+Use Default mode. Invoice Only exists for edge cases; if you pick it, you lose the GSTR reports that save most of the monthly work.
+
+## Step 2: Choose which products are taxed
+
+Go to **GST Pro → Settings → Taxes** and find **Taxing options**:
+
+| Option | What it does |
+| --- | --- |
+| Tax all products | Applies GST to every product, whatever its Shopify “taxable” status |
+| Tax only “Taxable” products | Applies GST only to products with **Charge tax on this product** ticked in Shopify |
+
+That checkbox lives in Shopify, on each product, under **Pricing**.
+
+Which to pick: if you sell exempt goods alongside taxable ones and have already set the checkbox correctly in Shopify, choose **Tax only “Taxable” products**. If your Shopify checkboxes are untidy and everything you sell is taxable, **Tax all products** avoids a missed product being invoiced without GST.
+
+## Step 3: Set a default GST rate
+
+Still under **Settings → Taxes**, scroll to **Default GST Rate** and enter the rate most of your products carry, such as 18 or 5.
+
+This rate is applied automatically to new products, and to custom items added to an order that have no product behind them. Without it, a product you add next month, or a custom line item on a draft order, could be invoiced at the wrong rate until someone notices.
+
+Print a test invoice with a custom item to confirm the rate appears.
+
+## Step 4: Decide how shipping is taxed
+
+Go to **GST Pro → Settings → Tax Settings** and find **Shipping GST**:
+
+- **Automatic.** GST Pro applies the highest GST rate among the products in the order to the shipping charge. An order with a 12% item and a 5% item gets 12% on shipping.
+- **Manual.** You enter one fixed percentage for shipping on every order.
+
+Automatic follows the common approach of taxing shipping at the rate of the main supply when shipping is bundled with goods. If your accountant has advised a fixed rate, use Manual. Either way, agree it with them before your first filing, because it changes the tax on every order with a shipping fee.
+
+## Step 5: Zero GST on export orders
+
+Under **Settings → Tax Settings**, turn on **International / Export orders should have zero GST**. Orders shipped outside India will then show GST as zero.
+
+Exports are zero-rated, but zero-rating has its own conditions, such as exporting under a Letter of Undertaking or paying IGST and claiming a refund. The setting controls the invoice; your CA should confirm which route applies to you.
+
+## Step 6: Check with a test order
+
+Open a recent order and print its invoice. Check:
+
+- your GSTIN, name, and address are correct;
+- each item shows the right HSN code and rate;
+- an order to your own state shows CGST and SGST, and an order to another state shows IGST;
+- shipping carries the GST you expect.
+
+The CGST/SGST versus IGST split follows the place of supply, which for goods is where delivery ends, under [section 10 of the IGST Act](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_IGST_Act/active/chapterv/section10_v1.00.html). If you have not added HSN codes yet, that is the next guide.
+
+## FAQ
+
+### What is the difference between Default and Invoice Only mode in GST Pro?
+
+Default mode supports all features, including reports. Invoice Only mode prints invoices from Shopify with limited features and no reports. We recommend Default mode.
+
+### How does GST Pro tax shipping?
+
+In Automatic mode it applies the highest GST rate among the order’s products to shipping. In Manual mode it applies a fixed rate you enter.
+
+### Can GST Pro remove GST from international orders?
+
+Yes. Turn on “International / Export orders should have zero GST” in Tax Settings.
+
+### What happens to products added after setup?
+
+They take the Default GST Rate you set under Settings → Taxes, as do custom items added to orders.
+
+**Next:** [Add HSN codes and GST rates to products](/blog/gst-pro-hsn-codes-gst-rates).

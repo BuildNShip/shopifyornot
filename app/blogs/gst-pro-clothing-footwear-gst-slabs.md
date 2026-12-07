@@ -1,0 +1,83 @@
+---
+title: "Clothing and Footwear GST by Price in GST Pro"
+description: "Part three of our GST Pro series: set price-based GST for clothing and footwear, 5% up to ₹2,500 and 18% above, so every Shopify invoice uses the right slab."
+date: "2026-12-06"
+author: "Team ShopifyOrNot"
+category: "GST Pro Guides"
+tags: ["GST Pro", "GST", "Apparel", "Footwear", "Tutorial"]
+readingTime: "5 min read"
+---
+
+Clothing and footwear are the products where a single GST rate per product does not work. The rate depends on the price each piece sells for, so a kurta at full price and the same kurta on sale can fall in different slabs. Shopify has no built-in way to switch rates by price. GST Pro, the app we build, has a setting for exactly this.
+
+**Steps checked against the [GST Pro documentation](https://docs.gstproindia.com/) on December 7, 2026.** This is part 3 of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify). Confirm your products’ classification with your CA.
+
+## The rule since September 22, 2025
+
+The GST rate changes that took effect on September 22, 2025 set these slabs, per the [government’s factsheet](https://pib.gov.in/FactsheetDetails.aspx?Id=150293):
+
+| Product | Sale value up to ₹2,500 | Sale value above ₹2,500 |
+| --- | --- | --- |
+| Apparel and clothing accessories (per piece) | 5% | 18% |
+| Footwear (per pair) | 5% | 18% |
+
+Before that date, the apparel threshold was ₹1,000 and the higher rate was 12%. If you are correcting old invoices, the old slabs apply to supplies made before the change.
+
+## How GST Pro handles it
+
+Each product gets two rates: a **GST** field for the higher slab, and a **Min GST** field for the lower one. You set one price threshold for the store. On each invoice line:
+
+- if the selling price is **below** the threshold, GST Pro uses Min GST;
+- if the selling price is **equal to or above** the threshold, it uses GST.
+
+## Step 1: Turn on the setting
+
+1. Go to **GST Pro → Settings → Tax settings**.
+2. Find **I sell cloths / footwear**.
+3. Turn on the option for the lower slab after September 22, 2025, and enter your threshold.
+
+## Step 2: Set the threshold carefully
+
+This is the step to get exactly right. The law gives 5% to items **up to and including** ₹2,500. GST Pro switches to the higher rate when the price is **equal to or above** the threshold.
+
+So the threshold must sit just above ₹2,500. If your prices are in whole rupees, a threshold of 2501 means a piece priced at ₹2,500 stays at 5% and one at ₹2,501 moves to 18%. A threshold of exactly 2500 would wrongly put a ₹2,500 piece at 18%.
+
+Test both edges with real orders: one item at ₹2,500 and one just above.
+
+## Step 3: Fill in both rates on each product
+
+The **Products** page in GST Pro now shows a **GST** and a **Min GST** field for each product. For apparel and footwear, set:
+
+- **GST:** 18
+- **Min GST:** 5
+
+For products in your store that are not price-dependent, set both fields to the same rate.
+
+The [bulk editing options](/blog/gst-pro-hsn-codes-gst-rates) work here too, so you can update a whole collection at once.
+
+## Things to watch
+
+- **“Sale value” is the price the item sells for.** A discount that brings a ₹2,800 shirt to ₹2,400 can move it into the 5% slab. Check with your CA how your discounts and tax-inclusive prices should be treated, and test a discounted order.
+- **Per piece, not per order.** Three ₹1,200 shirts in one order each stay at 5%. The slab applies to each item’s value, not the order total.
+- **Shipping.** With automatic shipping GST, shipping takes the highest rate in the order. See [the tax settings guide](/blog/gst-pro-setup-guide-shopify).
+- **Shopify’s checkout tax.** GST Pro sets the rate on the invoice. Make sure Shopify’s tax setup charges customers consistently, or the tax collected and the invoice will differ.
+
+## FAQ
+
+### What is the GST rate on clothes under ₹2,500?
+
+5% per piece for apparel with a sale value up to ₹2,500, and 18% above, from September 22, 2025.
+
+### Does the GST slab apply per item or per order?
+
+Per piece for apparel and per pair for footwear, not per order.
+
+### What threshold should I enter in GST Pro?
+
+Just above ₹2,500, such as 2501 for whole-rupee prices, because GST Pro applies the higher rate at prices equal to or above the threshold.
+
+### Can GST Pro handle the old ₹1,000 slab?
+
+Yes. The same setting was used for the earlier ₹1,000 threshold. Use the current threshold for supplies from September 22, 2025.
+
+**Next:** [Customize GST invoice numbers](/blog/gst-pro-invoice-numbers).

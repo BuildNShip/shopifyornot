@@ -1,0 +1,102 @@
+---
+title: "How to Generate GSTR-1 from Shopify with GST Pro"
+description: "Part nine of our GST Pro series: generate GSTR-1 and GSTR-3B reports from Shopify orders, build custom reports for your CA, and upload B2B data offline."
+date: "2026-12-07"
+author: "Team ShopifyOrNot"
+category: "GST Pro Guides"
+tags: ["GST Pro", "GSTR-1", "GST Returns", "Reports", "Tutorial"]
+readingTime: "7 min read"
+---
+
+Monthly GST filing is where a Shopify store’s data either drops straight into the return or turns into an afternoon of spreadsheet work. GST Pro, the app we build, turns Shopify orders and refunds into the reports your CA files from. Reports are on the Startup plan and above.
+
+**Steps checked against the [GST Pro documentation](https://docs.gstproindia.com/) on December 7, 2026.** This is the last part of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify).
+
+GST Pro prepares the reports. Filing still happens on the [GST portal](https://www.gst.gov.in), by you or your CA.
+
+## The preset reports
+
+Go to **Reports** in GST Pro. Four presets are ready:
+
+| Report | What it is for |
+| --- | --- |
+| GSTR-1 Full Report and Summary | The complete outward supplies return, with a summary |
+| GSTR-1 B2B | Invoices to registered buyers |
+| GSTR-1 B2C | Sales to consumers |
+| GSTR-3B Supply Summary | Totals for the monthly summary return |
+
+## Generate a report
+
+1. Click **Generate Report** next to the report you need.
+2. Choose the date range, such as the whole of last month.
+3. Click **Create Report** and wait for it to build.
+4. Download it directly, or have it sent by email.
+
+Reports export to Excel, so your CA can check them before filing.
+
+## Check the data before you file
+
+The report is only as good as the orders behind it. Before each filing:
+
+- **HSN codes.** Filter GST Pro’s Products page for anything missing. Since May 2025, GSTR-1 Table 12 splits HSN into B2B and B2C tabs and requires HSN from a dropdown, per the [GSTN advisory](https://tutorial.gst.gov.in/downloads/news/updated_advisory_hsn_table12_25042025.pdf). See [adding HSN codes](/blog/gst-pro-hsn-codes-gst-rates).
+- **B2B GSTINs.** Orders from businesses without a GSTIN land in B2C. See [collecting GSTIN](/blog/gst-pro-collect-gstin-b2b).
+- **Refunds.** Check they appear as credit notes in the period they were issued.
+- **Interstate split.** Glance at IGST against CGST+SGST. A sudden change usually means a tax setting changed.
+
+## Build a custom report
+
+For anything the presets do not cover, such as an order listing for your bookkeeper:
+
+1. On the **Reports** page, click **Custom Report** and name it.
+2. Choose whether it is an **order report** or a **refund report**, and add a description.
+3. Select the fields to include, such as customer name, order total, or item type.
+4. Save, then generate it for any date range.
+
+## Duplicate GSTR-1 for your CA
+
+If your CA wants the GSTR-1 report with extra columns:
+
+1. On the **Reports** page, click the **⋯** next to **Generate Report** under GSTR-1, and choose **Duplicate**.
+2. Name the copy, choose the fields to include, and save.
+3. Generate it from the Reports page in Excel (.xlsx).
+
+New fields are added at the end of the report. This keeps the original columns in place, because the Excel summary calculations rely on their positions. Do not reorder the original fields.
+
+## Upload B2B invoices with the GST Offline Tool
+
+For larger B2B volumes, your CA may prefer the government’s Returns Offline Tool over typing invoices into the portal.
+
+1. In GST Pro, go to **Reports** and generate **GSTR-1 B2B Offline (CSV)**.
+2. On the GST portal, go to **Downloads → Offline Tools → Returns Offline Tool**, then download and install it.
+3. Open the tool and click **New**. Enter your GSTIN, return period, and financial year carefully, then **Proceed**.
+4. Click **Import Files** and choose **B2B, SEZ, DE Invoices – 4A, 4B, 6B, 6C**.
+5. Click **Import CSV** and select the file from GST Pro.
+6. Click **View Summary**, check there are no errors or missing values, then **Generate File** to create the JSON.
+7. Log in to the GST portal, open GSTR-1 for the period, and upload the JSON.
+
+## A monthly routine we would follow
+
+1. **First week of the month:** check for products missing HSN, and orders from businesses missing a GSTIN.
+2. **Before the GSTR-1 due date:** generate GSTR-1 Full Report and Summary for the previous month and send it to your CA.
+3. **Before GSTR-3B:** generate the GSTR-3B Supply Summary so the totals match GSTR-1.
+4. **Year-end:** review credit notes before the November 30 deadline under [section 34](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter7/section34_v1.00.html).
+
+## FAQ
+
+### Can GST Pro generate GSTR-1 from Shopify orders?
+
+Yes. Reports → GSTR-1 Full Report and Summary, plus separate B2B and B2C reports.
+
+### Does GST Pro file my GST return?
+
+No. It prepares the reports; filing is done on the GST portal by you or your CA.
+
+### Can I add fields to the GSTR-1 report?
+
+Yes. Duplicate the GSTR-1 report, choose extra fields, and save. New fields are added at the end.
+
+### Can I upload B2B invoices with the Returns Offline Tool?
+
+Yes. Generate GSTR-1 B2B Offline (CSV) in GST Pro and import it into the tool’s B2B section.
+
+**Back to the start:** [GST Pro setup series](/blog/gst-pro-setup-guide-shopify).

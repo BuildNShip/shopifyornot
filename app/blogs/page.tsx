@@ -17,6 +17,8 @@ const categorySections = [
     { id: "store-playbooks", title: "Store Playbooks" },
     { id: "merchant-stories", title: "Merchant Stories" },
     { id: "apps-and-builders", title: "Apps & Builders" },
+    { id: "gst-pro-guides", title: "GST Pro Guides" },
+    { id: "whatsapp-commerce", title: "WhatsApp Commerce" },
 ];
 
 export const metadata: Metadata = {

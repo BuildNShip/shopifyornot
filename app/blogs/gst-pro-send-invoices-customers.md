@@ -1,0 +1,140 @@
+---
+title: "How to Send GST Invoices to Shopify Customers"
+description: "Part six of our GST Pro series: email invoices from your own address, add a link to order emails, add a download button, automate with Flow, and bulk print."
+date: "2026-12-07"
+author: "Team ShopifyOrNot"
+category: "GST Pro Guides"
+tags: ["GST Pro", "Invoices", "Shopify Flow", "Email", "Tutorial"]
+readingTime: "8 min read"
+---
+
+An invoice only helps if the customer can get it. GST Pro, the app we build, gives you five ways to deliver invoices, and most stores use two or three together. This guide covers each one and when to use it.
+
+**Steps checked against the [GST Pro documentation](https://docs.gstproindia.com/) on December 7, 2026.** This is part 6 of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify).
+
+| Method | Best for |
+| --- | --- |
+| Email from your own address | Every customer, automatically |
+| Link in Shopify’s order confirmation | Stores that want no extra email |
+| Download button in customer accounts | Customers who come back for invoices later |
+| Shopify Flow | Rules such as “email B2B invoices to accounts@” |
+| Bulk print | Packing invoices with shipments |
+
+## 1. Email invoices from your own address
+
+GST Pro sends invoice emails through your own mail account using SMTP, so customers see your address, not ours.
+
+1. Go to the **Email** page in GST Pro and turn on **Send from my own mail**.
+2. Enter your SMTP settings (below).
+3. Customize the email body.
+4. Click **Test Email** and check the result in your inbox.
+
+### Gmail or Google Workspace
+
+Gmail needs an app password, not your normal password.
+
+1. In your [Google Account security settings](https://myaccount.google.com/security), turn on **2-Step Verification** if it is off.
+2. Open **App passwords** (search for it if you cannot find it), create one named “GST Pro”, and copy the 16-character password.
+3. In GST Pro enter:
+   - **Host:** smtp.gmail.com
+   - **Port:** 465
+   - **Username:** your full Gmail address
+   - **Password:** the app password
+   - **From email:** the same address, or another address set up in your Gmail account
+
+### Other providers
+
+You need the SMTP server, port (usually 587 for TLS or 465 for SSL), your email address, and a password or app password. Common servers:
+
+| Provider | SMTP server | Port |
+| --- | --- | --- |
+| Outlook / Hotmail | smtp.office365.com | 587 |
+| Yahoo | smtp.mail.yahoo.com | 587 |
+| iCloud | smtp.mail.me.com | 587 |
+
+Check your provider’s own help pages for the exact settings.
+
+## 2. Add an invoice link to Shopify’s order confirmation
+
+This adds a download link to the email Shopify already sends, so customers get one email instead of two.
+
+1. In GST Pro, go to **Email → Send via Shopify → Invoice** and copy the code snippet.
+2. In Shopify, go to **Settings → Notifications → Customer notifications**.
+3. Open **Order confirmation** and click **Edit code**.
+4. Find `{% endcapture %} <!DOCTYPE html>`, usually around line 49.
+5. Paste the snippet just above `{% endcapture %}`.
+6. Click **Preview → Send test email** and check the link.
+
+Keep a copy of the original template before you edit it, so you can roll back.
+
+## 3. Add a download button to customer accounts
+
+Customers can download invoices from their order history whenever they need them.
+
+**New customer accounts:**
+
+1. Make sure new customer accounts are on under **Shopify Admin → Settings → Customer accounts**.
+2. Go to **Settings → Checkout** and click **Customize**.
+3. Open **App embeds**, search for **GST Pro**, and add the **Download GST Invoice** button.
+4. Change the button label if you want, then save.
+
+**Legacy customer accounts:** turn legacy accounts on under **Settings**, then follow the same steps 2 to 4.
+
+## 4. Automate with Shopify Flow
+
+[Shopify Flow](https://help.shopify.com/en/manual/shopify-flow) can send GST Pro documents when an event happens. This needs GST Pro’s Business plan or above.
+
+1. Install Shopify Flow if you have not, and click **Create workflow**.
+2. Choose a trigger, such as **Order created**, **Order paid**, or **Draft order created**.
+3. Add conditions if you want, such as order value, customer tags, product type, or location.
+4. Add an action, search for **GST Pro**, and choose **Send document**.
+5. Choose the document type: **invoice**, **estimate**, **credit note**, or **packing slip**.
+6. Fill in **Send to email**, **Email subject**, and **Email body**. Tick **Email body contains HTML** to use HTML.
+7. Add CC or BCC recipients if needed, tick **Include PDF attachment**, and set a file name.
+8. For draft-order triggers, enter `{{draftOrder.id}}` in the **Draft order ID** field.
+9. Click **Turn on workflow**.
+
+Workflows we would set up first:
+
+- **B2B invoice to accounts:** Order paid, customer tagged “B2B”, invoice sent to the customer with your accounts team in BCC.
+- **Estimate for draft orders:** Draft order created, estimate sent as a PDF, for wholesale quotes.
+- **Credit note on refund:** send the credit note so the customer has a record of the refund.
+
+## 5. Bulk print invoices
+
+For stores that pack a printed invoice in every box:
+
+1. In Shopify admin, go to **Orders**.
+2. Select orders with their checkboxes, or tick the header box to select the whole page.
+3. Click the **⋯** menu and choose **Print GST Invoice**.
+4. Print, or save as PDF.
+
+Shopify lets you select up to 50 orders at a time, so print in batches of 50.
+
+## And WhatsApp?
+
+Invoices can also go out on WhatsApp through Wavy, a separate WhatsApp app that connects to GST Pro. WhatsApp’s own rules on consent and message templates apply; our guide to [WhatsApp order updates on Shopify](/blog/whatsapp-order-updates-shopify) explains them.
+
+## FAQ
+
+### How do I email GST invoices automatically from my own address?
+
+Turn on Send from my own mail on GST Pro’s Email page and add your SMTP settings.
+
+### What are the Gmail SMTP settings for GST Pro?
+
+Host smtp.gmail.com, port 465, your Gmail address as username, and a Google app password.
+
+### Can customers download invoices from their account?
+
+Yes. Add GST Pro’s Download GST Invoice button through App embeds in the checkout and accounts editor.
+
+### How many invoices can I bulk print?
+
+Up to 50 at a time, the most orders Shopify lets you select at once.
+
+### Can GST Pro send invoices through Shopify Flow?
+
+Yes, on the Business plan and above, with the Send document action.
+
+**Next:** [Collect GSTIN from B2B customers](/blog/gst-pro-collect-gstin-b2b).

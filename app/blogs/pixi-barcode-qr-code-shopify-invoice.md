@@ -7,6 +7,9 @@ category: "Pixi Guides"
 tags: ["Pixi", "Barcode", "QR Code", "Tutorial"]
 keywords: ["Pixi Order Printer barcode", "Shopify invoice QR code", "barcode on packing slip Shopify", "Liquid barcode filter"]
 readingTime: "5 min read"
+cover:
+    url: "/blog/pixi-barcode-qr-code-shopify-invoice.webp"
+    alt: "Poster-style cover: 'Scan it, pack it right' in teal beside a large barcode graphic."
 ---
 
 When your packer reads product names off a slip, similar items get mixed up. A barcode they can scan, or a QR code a customer can point their phone at, takes the guesswork out. Pixi Order Printer, the app we build, adds both to your documents with two Liquid filters.

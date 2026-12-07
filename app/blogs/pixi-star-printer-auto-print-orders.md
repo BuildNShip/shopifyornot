@@ -7,6 +7,9 @@ category: "Pixi Guides"
 tags: ["Pixi", "Star Printer", "Printing", "Shopify POS", "Tutorial"]
 keywords: ["Pixi Order Printer Star printer", "Shopify auto print orders", "Star mC-Print3 CloudPRNT Shopify", "auto-print pick slips Shopify"]
 readingTime: "5 min read"
+cover:
+    url: "/blog/pixi-star-printer-auto-print-orders.webp"
+    alt: "Poster-style cover: 'Orders that print themselves' in red beside Pixi's Star printer print history."
 ---
 
 When orders come in faster than you can open them, printing each one by hand becomes the bottleneck at the packing table. Pixi Order Printer, the app we build, can print a pick slip on a Star printer as soon as an order comes in, with no computer needed.

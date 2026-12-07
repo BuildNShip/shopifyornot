@@ -7,6 +7,9 @@ category: "Pixi Guides"
 tags: ["Pixi", "Draft Orders", "Estimates", "Wholesale", "Tutorial"]
 keywords: ["Pixi Order Printer draft order estimate", "Shopify draft order quote PDF", "Shopify estimate template", "send quote from Shopify draft order"]
 readingTime: "5 min read"
+cover:
+    url: "/blog/pixi-draft-order-estimates.webp"
+    alt: "Poster-style cover: 'Quote first, order later' in navy beside a Shopify Flow workflow that sends a Pixi document."
 ---
 
 Wholesale buyers rarely order straight away. They want a quote first: the items, the quantities, the total, on a document they can show their own team. Shopify’s draft orders hold that information, and Pixi Order Printer, the app we build, turns a draft order into a branded estimate you can print or email.

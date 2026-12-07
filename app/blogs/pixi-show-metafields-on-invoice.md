@@ -7,6 +7,9 @@ category: "Pixi Guides"
 tags: ["Pixi", "Metafields", "GraphQL", "Tutorial"]
 keywords: ["Pixi Order Printer metafields", "Shopify metafields on invoice", "show metafields packing slip", "Shopify metaobject invoice"]
 readingTime: "4 min read"
+cover:
+    url: "/blog/pixi-show-metafields-on-invoice.webp"
+    alt: "Poster-style cover: 'The details buyers ask for' in olive beside a Pixi invoice template being customised."
 ---
 
 Your products carry details that matter to customers, like materials, sizes or care notes, but your invoice only shows a title, quantity and price. Shopify stores those details in metafields. Pixi Order Printer, the app we build, can put them on your invoices and packing slips.

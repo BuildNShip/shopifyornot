@@ -7,6 +7,9 @@ category: "Pixi Guides"
 tags: ["Pixi", "Pixi AI", "Invoice Design", "Tutorial"]
 keywords: ["Pixi Order Printer AI template editor", "Shopify invoice design", "AI invoice template", "Pixi AI credits"]
 readingTime: "5 min read"
+cover:
+    url: "/blog/pixi-ai-template-editor.webp"
+    alt: "Poster-style cover: 'Just ask. Pixi AI edits it' in purple beside an invoice open in Pixi's Modify with AI editor."
 ---
 
 Your invoice works, but it doesn’t look like your brand. The fonts are generic, the colours are someone else’s, and the section you want isn’t there. Pixi AI, part of Pixi Order Printer, the app we build, lets you describe the change in plain words and see it on the template.

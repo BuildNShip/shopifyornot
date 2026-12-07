@@ -7,6 +7,9 @@ category: "Pixi Guides"
 tags: ["Pixi", "Liquid", "Schema", "Tutorial"]
 keywords: ["Pixi Order Printer Liquid", "Shopify invoice template Liquid", "Pixi schema settings", "custom invoice template Shopify"]
 readingTime: "5 min read"
+cover:
+    url: "/blog/pixi-liquid-schema-custom-templates.webp"
+    alt: "Poster-style cover: 'Built once, edited by all' in burgundy beside Liquid code in Pixi's template editor."
 ---
 
 A fully custom invoice template is great until someone on your team needs to change a label and has to wait for the developer. The fix is a template that a developer builds once, with settings anyone can change without code. Pixi Order Printer, the app we build, supports this with Liquid for the layout and a schema for the settings.

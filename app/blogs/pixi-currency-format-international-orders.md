@@ -7,6 +7,9 @@ category: "Pixi Guides"
 tags: ["Pixi", "Currency", "International", "Tutorial"]
 keywords: ["Pixi Order Printer currency format", "Shopify invoice currency", "Shopify money format invoice", "international order invoice"]
 readingTime: "4 min read"
+cover:
+    url: "/blog/pixi-currency-format-international-orders.webp"
+    alt: "Poster-style cover: 'One store, every currency' in ochre beside Pixi's Standards and Currency settings."
 ---
 
 The first time a customer abroad orders from you, the invoice suddenly matters in a new way. They read the totals in their own terms, and a confusing currency or number format makes even a correct invoice look wrong. Pixi Order Printer, the app we build, lets you set the currency and how amounts are written on your documents.

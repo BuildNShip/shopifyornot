@@ -7,8 +7,8 @@ author: "Team ShopifyOrNot"
 category: "Shopify Updates"
 tags: ["Shopify Rollouts", "Shopify Markets", "Shopify Themes", "A/B Testing", "Conversion Optimization"]
 cover:
-    url: "/blog/shopify-rollouts-banner.webp"
-    alt: "A laptop and phone displaying a sample storefront beside a calendar and clock."
+    url: "/blog/shopify-rollouts.webp"
+    alt: "Poster-style cover: a scheduled theme launch, a sale event and a 50/50 A/B test"
 ---
 
 Shopify Rollouts lets you schedule changes to your online store, run a temporary campaign, or show two versions of a change to different shoppers. You’ll find it under **Markets → Rollouts** in Shopify admin. Depending on the change, you can coordinate your theme, checkout and customer accounts, discounts, and product catalogs in one rollout. [Shopify Rollouts overview](https://help.shopify.com/en/manual/markets/rollouts)

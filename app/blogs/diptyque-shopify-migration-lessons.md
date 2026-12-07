@@ -8,7 +8,7 @@ tags: ["Shopify Markets", "Migrations", "Product Pages"]
 readingTime: "4 min read"
 cover:
     url: "/blog/diptyque-shopify-migration-lessons.webp"
-    alt: "A laptop showing two storefront previews beside an unbranded candle and perfume bottle."
+    alt: "Poster-style cover: the same task timed on the old platform and on Shopify, then compared"
 ---
 
 Diptyque did not commit to Shopify on a slide deck. According to [Shopify’s Diptyque case study](https://www.shopify.com/case-studies/diptyque), the brand launched a cross-border European Shopify storefront in November 2025, then moved every market to Shopify in a single launch in July 2026. For those months, both systems were running, and the team could compare real work on each.

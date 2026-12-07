@@ -8,7 +8,7 @@ category: "Store Playbooks"
 tags: ["Shopify Purchase Tracking", "Google Ads", "Meta Pixel", "Conversions API", "Conversion Tracking"]
 cover:
     url: "/blog/shopify-purchase-tracking-google-ads-meta.webp"
-    alt: "A shipping box and receipts beside a laptop showing a gap in a line chart."
+    alt: "Poster-style cover: Shopify orders compared with Google Ads conversions and Meta purchases"
 ---
 
 If Shopify shows paid orders but Google Ads or Meta shows zero purchases, start with one recent online checkout. Confirm Shopify created the order, then check whether the right advertising account received a purchase event. If it did, move on to campaign attribution. That distinction can save you from reinstalling a pixel when the issue is a reporting column or campaign goal.

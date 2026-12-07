@@ -8,8 +8,8 @@ category: "Apps & Builders"
 tags: ["Shopify Detection", "Shopify Apps", "Storefronts"]
 readingTime: "5 min read"
 cover:
-    url: "/blog/detector-comparison.webp"
-    alt: "Three side-by-side storefront report cards with green checkmarks and a magnifying glass."
+    url: "/blog/shopify-detector-tools-compared.webp"
+    alt: "Poster-style cover: detector tools compared on accuracy, speed, bulk checks and price"
 ---
 
 We build Shopify apps, and we built ShopifyOrNot because we kept needing one answer before a sales call: is this store on Shopify or not? That makes us a biased reviewer of detector tools, so this post shows the raw results, including the ones where our own detector looked weak.

@@ -8,7 +8,7 @@ tags: ["Shopify Apps", "Bundles", "Fulfillment"]
 readingTime: "4 min read"
 cover:
     url: "/blog/choose-shopify-bundle-app.webp"
-    alt: "An open box with three empty compartments surrounded by small accessories."
+    alt: "Poster-style cover: a build-your-own kit with three product slots"
 ---
 
 A build-your-own kit can look polished in an app demo and still behave badly with your own products. We sit on both sides of this: we build Shopify apps, and we run a store. So we know a demo store is set up to make the app look good, and we know what it costs a merchant when the hard case shows up after launch.

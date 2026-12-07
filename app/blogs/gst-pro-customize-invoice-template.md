@@ -10,7 +10,7 @@ keywords: ["GST Pro invoice template", "Shopify GST invoice template", "customiz
 readingTime: "4 min read"
 cover:
     url: "/blog/gst-pro-customize-invoice-template.webp"
-    alt: "A blank letterhead with a gold border, a fountain pen, a wax seal stamp, and fabric swatches."
+    alt: "Poster-style cover: a tax invoice with logo, brand colors, fields and footer options"
 ---
 
 Once the tax settings are right, the invoice itself is where a store shows its brand and saves its support team questions. This guide covers the template changes merchants ask us about most. We build GST Pro, and every change below happens under **Templates → Customize**.

@@ -9,7 +9,7 @@ keywords: ["Pixi Order Printer Send via Shopify", "Shopify order confirmation in
 readingTime: "4 min read"
 cover:
     url: "/blog/pixi-invoice-link-shopify-order-confirmation.webp"
-    alt: "A smartphone with a blank screen beside an envelope with a green ribbon looped through it and an amber candle."
+    alt: "Poster-style cover: an order confirmation email with a Download invoice button"
 ---
 
 Your customer already gets an order confirmation email from Shopify. Sending a second email just to deliver the invoice can feel like clutter, and some customers never open it. Pixi Order Printer, the app we build, can put a download link for the invoice PDF straight into the email Shopify already sends.

@@ -10,7 +10,7 @@ keywords: ["GST Pro invoice clothing", "Shopify clothing GST", "GST on clothes a
 readingTime: "5 min read"
 cover:
     url: "/blog/gst-pro-clothing-footwear-gst-slabs.webp"
-    alt: "Folded embroidered kurtas and leather sandals with blank price tags beside a brass balance scale."
+    alt: "Poster-style cover: clothing GST slabs decided by per-item price"
 ---
 
 Clothing and footwear are the products where a single GST rate per product does not work. The rate depends on the price each piece sells for, so a kurta at full price and the same kurta on sale can fall in different slabs. Shopify has no built-in way to switch rates by price. GST Pro, the app we build, has a setting for exactly this.

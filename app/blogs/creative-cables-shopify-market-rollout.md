@@ -8,7 +8,7 @@ tags: ["Shopify Markets", "Migrations", "Payments"]
 readingTime: "4 min read"
 cover:
     url: "/blog/creative-cables-shopify-market-rollout.webp"
-    alt: "Three coiled lamp cables in different colors beside an open catalog with a world map."
+    alt: "Poster-style cover: a market-by-market rollout with two markets live and the next queued"
 ---
 
 Creative Cables did not move to Shopify in one launch. According to [Shopify’s Creative Cables case study](https://www.shopify.com/case-studies/creative-cables), the company began in Italy and used that store to test architecture, workflows, and integrations. France and Germany followed, and Switzerland was the last market to move, in December 2025.

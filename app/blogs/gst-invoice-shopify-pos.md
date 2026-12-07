@@ -10,7 +10,7 @@ keywords: ["GST Pro invoice POS", "Shopify POS GST invoice", "Shopify POS GSTIN"
 readingTime: "6 min read"
 cover:
     url: "/blog/gst-invoice-shopify-pos.webp"
-    alt: "A boutique counter with a card terminal, a receipt printer, a shoe box, and folded clothes."
+    alt: "Poster-style cover: a POS tax invoice with GSTIN added and CGST and SGST split"
 ---
 
 Selling in person brings two GST questions online stores rarely face. A business customer at the counter wants their GSTIN on the bill, now. And a busy store wonders whether every walk-in purchase needs its own invoice.

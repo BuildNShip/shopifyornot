@@ -9,7 +9,7 @@ keywords: ["GST Pro invoice", "GST Pro review", "Shopify GST invoice app", "GST 
 readingTime: "11 min read"
 cover:
     url: "/blog/gst-pro-shopify-app-review.webp"
-    alt: "A printed invoice with a QR code on a marble counter beside a parcel, a stack of coins, and a brass calculator."
+    alt: "Poster-style cover: a GST Pro feature checklist covering GST invoices, e-invoicing and GSTR-1 reports"
 ---
 
 We’re a Shopify agency running stores for Indian brands, and we build GST Pro, the invoice app we use across them. This is our honest look at what it does, what it costs, and when a cheaper app is the better choice.

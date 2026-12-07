@@ -9,7 +9,7 @@ keywords: ["Pixi Order Printer invoice template", "Shopify invoice template", "c
 readingTime: "4 min read"
 cover:
     url: "/blog/pixi-create-invoice-template.webp"
-    alt: "A blank letterhead with a gold border beside paper colour swatches, a fountain pen and a lit candle."
+    alt: "Poster-style cover: an invoice template with logo, layout and fonts ready to preview"
 ---
 
 An invoice is often the only document a customer files from your store, and a plain one makes a small brand look smaller. Pixi, the app we build, gives you ready-made invoice designs you can brand without touching code. This guide walks through creating your first template.

@@ -8,7 +8,7 @@ tags: ["Shopify Apps", "Returns", "Customer Accounts"]
 readingTime: "4 min read"
 cover:
     url: "/blog/native-shopify-returns-vs-returns-app.webp"
-    alt: "Two labeled parcels flanking a tablet with a three-step workflow diagram."
+    alt: "Poster-style cover: Shopify’s built-in returns features listed beside things to check in a returns app"
 ---
 
 Start with Shopify’s built-in returns, and add an app only for a requirement the built-in workflow leaves uncovered. That is the order we would follow in any store, because a returns app is a recurring cost and one more system for support to learn.

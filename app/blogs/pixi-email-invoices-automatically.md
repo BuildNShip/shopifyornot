@@ -9,7 +9,7 @@ keywords: ["Pixi Order Printer email automation", "email invoices automatically 
 readingTime: "4 min read"
 cover:
     url: "/blog/pixi-email-invoices-automatically.webp"
-    alt: "A laptop with a plain green screen beside a stack of cream envelopes and a lit amber candle."
+    alt: "Poster-style cover: an automatic invoice email for an order"
 ---
 
 If customers keep writing in to ask for their invoice, the fix is to send it before they ask. Pixi, the app we build, can email invoices and other order documents to customers as soon as something happens in your store. This guide sets up your first email automation.

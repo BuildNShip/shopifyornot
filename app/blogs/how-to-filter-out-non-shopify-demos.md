@@ -8,8 +8,8 @@ category: "Apps & Builders"
 tags: ["Shopify Detection", "Automation", "Shopify Apps"]
 readingTime: "5 min read"
 cover:
-    url: "/blog/demo-booking-workflow.webp"
-    alt: "A desk calendar with a marked appointment beside a green funnel."
+    url: "/blog/how-to-filter-out-non-shopify-demos.webp"
+    alt: "Poster-style cover: three store URLs checked, with one marked not Shopify"
 ---
 
 If your app only works with Shopify, a demo with a store on another platform wastes a slot for both sides. We build Shopify apps, and this is the reason ShopifyOrNot has an API: so the check can run the moment someone asks for a demo.

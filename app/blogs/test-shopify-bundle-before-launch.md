@@ -8,7 +8,7 @@ tags: ["Bundles", "Inventory", "Fulfillment"]
 readingTime: "4 min read"
 cover:
     url: "/blog/test-shopify-bundle-before-launch.webp"
-    alt: "An open box of three products beside a digital scale and a packing checklist."
+    alt: "Poster-style cover: bundle checks for price, inventory, discounts and fulfillment"
 ---
 
 A bundle touches more of a store than a normal product does: several SKUs, shared stock, a discount, and a pack that someone has to assemble. Before promoting one, we would run it through the same path a customer and the warehouse will use, and write down the expected result next to the actual result at every step.

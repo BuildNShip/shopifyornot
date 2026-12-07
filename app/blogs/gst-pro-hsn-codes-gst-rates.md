@@ -10,7 +10,7 @@ keywords: ["GST Pro invoice HSN code", "Shopify HSN code", "Shopify GST rate for
 readingTime: "6 min read"
 cover:
     url: "/blog/gst-pro-hsn-codes-gst-rates.webp"
-    alt: "A row of kraft product boxes with blank paper tags beside a wooden rubber stamp."
+    alt: "Poster-style cover: a table of items with HSN codes and GST rates set"
 ---
 
 Every line on a GST invoice needs an HSN code and a GST rate, and GST Pro takes both from the product. This guide shows the five ways to fill them in, from a single product to a catalogue of thousands. We build GST Pro, so these are the routes we point merchants to most.

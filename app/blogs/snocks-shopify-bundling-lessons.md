@@ -8,7 +8,7 @@ tags: ["Bundles", "Apparel", "Merchandising"]
 readingTime: "4 min read"
 cover:
     url: "/blog/snocks-shopify-bundling-lessons.webp"
-    alt: "Three pairs of folded socks packed together in a shallow kraft box."
+    alt: "Poster-style cover: sock multipacks of three, six and twelve"
 ---
 
 SNOCKS began by selling socks on Amazon and later expanded into direct-to-consumer sales. [Shopify’s SNOCKS case study](https://www.shopify.com/case-studies/snocks) links the apparel brand’s bundling work to an improvement in average order value.

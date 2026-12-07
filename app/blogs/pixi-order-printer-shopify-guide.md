@@ -9,7 +9,7 @@ keywords: ["Pixi Order Printer", "Pixi Order Printer guide", "Shopify invoice ap
 readingTime: "5 min read"
 cover:
     url: "/blog/pixi-order-printer-shopify-guide.webp"
-    alt: "Amber glass candles beside a stack of printed order documents and a kraft parcel tied with twine on a marble counter."
+    alt: "Poster-style cover: invoices, packing slips, gift notes and return forms as PDFs"
 ---
 
 Sooner or later a buyer asks for a proper invoice, and a screenshot of the Shopify order page won’t do. Pixi Order Printer, the app we build, turns your Shopify orders into invoices, packing slips, gift and return forms, and estimates, and gets them to customers without copying anything by hand. This guide explains what it does, when to use each part, and where the rest of the series picks up.

@@ -9,7 +9,7 @@ keywords: ["GST Pro invoice migration", "switch Shopify invoice app", "Shopify G
 readingTime: "6 min read"
 cover:
     url: "/blog/switch-gst-invoice-app-shopify.webp"
-    alt: "An old leather notebook and a new green notebook with a brass fountain pen across both."
+    alt: "Poster-style cover: an unbroken invoice number series when switching GST apps"
 ---
 
 Switching GST invoice apps in the middle of a financial year worries merchants for one reason: invoice numbers. The old app issued invoices up to some number; the new one must carry on without gaps, repeats, or a second series nobody can explain.

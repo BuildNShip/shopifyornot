@@ -9,7 +9,7 @@ keywords: ["Pixi Order Printer SMTP", "Gmail SMTP Shopify invoice", "Gmail app p
 readingTime: "4 min read"
 cover:
     url: "/blog/pixi-gmail-smtp-setup.webp"
-    alt: "A brass desk mailbox with envelopes sealed in green wax, a brass key and a candle."
+    alt: "Poster-style cover: Gmail SMTP settings for Pixi with a test email sent"
 ---
 
 Customers trust an email from an address they recognise. If your invoices arrive from someone else’s address, some people hesitate to open them, and replies go to the wrong place. Pixi, the app we build, can send invoice emails through your own email account with SMTP, so they come from you.

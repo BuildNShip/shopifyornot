@@ -9,7 +9,7 @@ keywords: ["GST Pro invoice GSTIN", "Shopify GSTIN at checkout", "collect GST nu
 readingTime: "7 min read"
 cover:
     url: "/blog/gst-pro-collect-gstin-b2b.webp"
-    alt: "A clipboard with a blank form, a brass card holder with blank business cards, and a small parcel."
+    alt: "Poster-style cover: a B2B tax invoice with the buyer’s GSTIN and place of supply"
 ---
 
 A business buyer can only claim input tax credit if your invoice shows their GSTIN. Shopify’s checkout has no GSTIN field of its own, so GST Pro, the app we build, adds ways to collect it. Once captured, the GSTIN and company name print on the invoice automatically. This needs GST Pro’s Business plan or above.

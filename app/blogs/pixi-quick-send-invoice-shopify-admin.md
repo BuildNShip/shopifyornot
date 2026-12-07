@@ -9,7 +9,7 @@ keywords: ["Pixi Order Printer quick send", "resend invoice Shopify admin", "Sho
 readingTime: "5 min read"
 cover:
     url: "/blog/pixi-quick-send-invoice-shopify-admin.webp"
-    alt: "A paper airplane resting on a stack of blank paper beside a brass service bell and a glass candle."
+    alt: "Poster-style cover: an order in Shopify admin with a Send invoice button"
 ---
 
 Automatic emails handle most orders, but there is always the customer who lost the invoice, or the buyer who needs it sent to someone else. Digging out the PDF, attaching it, and writing a fresh email each time adds up. Pixi Order Printer, the app we build, lets you send an invoice email from the order itself, in a couple of clicks.

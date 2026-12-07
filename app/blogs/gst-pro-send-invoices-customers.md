@@ -9,7 +9,7 @@ keywords: ["GST Pro invoice email", "send GST invoice Shopify", "Shopify invoice
 readingTime: "8 min read"
 cover:
     url: "/blog/gst-pro-send-invoices-customers.webp"
-    alt: "Kraft envelopes with folded papers beside a small brass desk mailbox."
+    alt: "Poster-style cover: an email to a customer with a GST invoice PDF to download"
 ---
 
 An invoice only helps if the customer can get it. GST Pro, the app we build, gives you five ways to deliver invoices, and most stores use two or three together. This guide covers each one and when to use it.

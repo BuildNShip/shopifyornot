@@ -8,7 +8,7 @@ tags: ["Payments", "Checkout", "Shopify Markets"]
 readingTime: "5 min read"
 cover:
     url: "/blog/shopify-payments-alongside-third-party-provider.webp"
-    alt: "Two payment cards beside a contactless card reader on a countertop."
+    alt: "Poster-style cover: Shopify Payments and a second provider both shown at checkout"
 ---
 
 On November 30, 2026, [Shopify announced](https://changelog.shopify.com/posts/add-shopify-payments-alongside-your-third-party-payment-provider) that eligible stores can activate Shopify Payments alongside an active direct third-party payment provider.

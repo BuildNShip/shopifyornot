@@ -10,7 +10,7 @@ keywords: ["GST Pro invoice translation", "Shopify invoice Hindi", "translate GS
 readingTime: "5 min read"
 cover:
     url: "/blog/translate-gst-invoice-shopify.webp"
-    alt: "An open book on a brass stand beside cards with ornate calligraphy and a fountain pen."
+    alt: "Poster-style cover: invoice field labels translated and renamed"
 ---
 
 An invoice is read by your customer, your customer’s accountant, and occasionally a tax officer. Sometimes the default labels do not suit any of them. A Gujarati wholesale buyer may prefer Gujarati. Your CA may want “Taxable value” where the template says something else. GST Pro, the app we build, lets you replace every label on the invoice with your own text.

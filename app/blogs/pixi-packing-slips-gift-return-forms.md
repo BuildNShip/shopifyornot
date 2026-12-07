@@ -9,7 +9,7 @@ keywords: ["Pixi Order Printer packing slip", "Shopify packing slip", "Shopify g
 readingTime: "4 min read"
 cover:
     url: "/blog/pixi-packing-slips-gift-return-forms.webp"
-    alt: "An open kraft box of candles wrapped in tissue, with a blank slip, a blank gift tag and dried lavender."
+    alt: "Poster-style cover: a packing slip without prices, a gift note and a return form"
 ---
 
 An invoice tells the customer what they paid. It doesn’t help the person packing the box, and it’s the wrong thing to slip into a gift. Pixi, the app we build, has separate designs for packing slips, gift forms, return forms and refunds, so each job gets the right document.

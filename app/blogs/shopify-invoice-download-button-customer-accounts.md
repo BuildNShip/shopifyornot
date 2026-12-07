@@ -10,7 +10,7 @@ keywords: ["GST Pro invoice download", "Shopify customer account invoice downloa
 readingTime: "5 min read"
 cover:
     url: "/blog/shopify-invoice-download-button-customer-accounts.webp"
-    alt: "A laptop showing a download arrow beside a desk file holder with a printed invoice."
+    alt: "Poster-style cover: a customer account order page with a Download invoice button"
 ---
 
 “Can you send me the invoice again?” is one of the most common support emails an Indian store gets, usually at month-end when a business buyer is closing their books. A download button on the customer’s order page answers it before they ask.

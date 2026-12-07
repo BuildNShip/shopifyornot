@@ -8,8 +8,8 @@ category: "Apps & Builders"
 tags: ["Shopify Detection", "Storefronts", "Shopify Apps"]
 readingTime: "5 min read"
 cover:
-    url: "/blog/storefront-detection.webp"
-    alt: "A magnifying glass over a storefront displayed on a laptop, beside a shopping bag."
+    url: "/blog/how-to-check-if-website-is-shopify.webp"
+    alt: "Poster-style cover: Shopify signals found on a storefront, with the verdict Shopify"
 ---
 
 The fastest way to check is to paste the storefront URL into a [Shopify detector](/) and read the evidence it returns. We built that detector, and the main thing building it taught us is that signals are not equal. A `myshopify.com` domain paired with Shopify storefront code is strong evidence. A single image or script served from Shopify’s CDN is weak.

@@ -8,7 +8,7 @@ tags: ["Shipping", "Checkout", "Store Economics"]
 readingTime: "4 min read"
 cover:
     url: "/blog/shopify-free-shipping-threshold.webp"
-    alt: "A parcel balanced against a stack of coins on a green scale."
+    alt: "Poster-style cover: a free-shipping progress bar with average order and shipping cost checks"
 ---
 
 A good free-shipping threshold is one that customers can reach by adding a useful extra item, and that your contribution margin can afford. A common rule of thumb is to set it a bit above your average order value. As people who run a store and pay the carrier invoices, we think that skips the part that matters: whether the extra item pays for the shipping you are giving away.

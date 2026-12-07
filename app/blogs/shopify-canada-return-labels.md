@@ -8,7 +8,7 @@ tags: ["Returns", "Shipping", "Canada"]
 readingTime: "4 min read"
 cover:
     url: "/blog/shopify-canada-return-labels.webp"
-    alt: "A labeled parcel with a red maple leaf next to a printer dispensing a shipping label."
+    alt: "Poster-style cover: an approved return with a Canada Post label sent to the customer"
 ---
 
 On November 24, 2026, [Shopify announced](https://changelog.shopify.com/posts/create-canada-post-and-ups-return-labels-in-shopify) domestic Canadian return labels through Canada Post and UPS. For an eligible order, you create the label from the return in Shopify admin.

@@ -10,7 +10,7 @@ keywords: ["GST Pro invoice GSTR-1 offline", "Shopify GSTR-1 B2B", "GST returns 
 readingTime: "4 min read"
 cover:
     url: "/blog/gstr1-b2b-offline-tool-shopify.webp"
-    alt: "A desktop monitor showing a blurred grid beside a USB drive and a green ledger."
+    alt: "Poster-style cover: four steps to file GSTR-1 B2B with the offline tool"
 ---
 
 Typing B2B invoices into the GST portal one at a time is fine for five invoices and painful for five hundred. The government’s **Returns Offline Tool** lets you import invoices from a file instead, check them on your computer, and upload one JSON file to the portal.

@@ -9,7 +9,7 @@ readingTime: "4 min read"
 featured: true
 cover:
     url: "/blog/shopify-product-page-audit.webp"
-    alt: "A phone displaying a mug product page beside a handwritten-style checklist."
+    alt: "Poster-style cover: a product page checklist with size and fit missing"
 ---
 
 Pick one product page that already gets traffic, open it on a phone, and give it thirty minutes. That is the whole audit. We like it because it needs no tools and no budget, and because it looks at the page the way a shopper does: on a small screen, with one thumb, in a hurry.

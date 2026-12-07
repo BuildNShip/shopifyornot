@@ -10,7 +10,7 @@ keywords: ["GST Pro invoice UPI QR", "Shopify UPI QR code invoice", "dynamic UPI
 readingTime: "6 min read"
 cover:
     url: "/blog/upi-qr-code-gst-invoice-shopify.webp"
-    alt: "A smartphone lying flat beside a card with a QR code and a stack of gold coins."
+    alt: "Poster-style cover: a UPI QR code on an invoice with Scan to pay"
 ---
 
 B2B buyers often pay after receiving the invoice, by bank transfer. A UPI QR code printed on the invoice cuts that to one step: they scan it, the amount fills in, and they pay. No typing account numbers, no wrong amounts.

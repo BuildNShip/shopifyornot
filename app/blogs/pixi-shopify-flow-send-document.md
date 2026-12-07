@@ -9,7 +9,7 @@ keywords: ["Pixi Order Printer Shopify Flow", "Shopify Flow send invoice", "Pixi
 readingTime: "5 min read"
 cover:
     url: "/blog/pixi-shopify-flow-send-document.webp"
-    alt: "Brass gears in a row feeding a wooden chute with a brass ball, beside an amber candle."
+    alt: "Poster-style cover: a Shopify Flow from order fulfilled to Pixi PDF to customer email"
 ---
 
 Some invoices need to go somewhere specific: a wholesale buyer’s accounts inbox, a second address, or only for orders that match a rule. A single email automation for every order can’t make that call. Pixi Order Printer, the app we build, adds a Send document action to Shopify Flow, so your own workflows decide who gets which document and when.

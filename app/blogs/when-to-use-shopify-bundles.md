@@ -8,7 +8,7 @@ tags: ["Shopify Apps", "Bundles", "Inventory"]
 readingTime: "4 min read"
 cover:
     url: "/blog/when-to-use-shopify-bundles.webp"
-    alt: "A tube, pump bottle, and jar packed together in a fitted skincare gift tray."
+    alt: "Poster-style cover: a fixed three-product bundle built with Shopify Bundles"
 ---
 
 For a fixed kit or a multipack, yes: Shopify Bundles is usually enough for a first bundle. It is Shopify’s own free app, and the [Shopify Bundles documentation](https://help.shopify.com/en/manual/products/bundles/shopify-bundles) lists it as available across Shopify plans. It is not enough when shoppers need to pick their own items, because the first-party app does not support mix-and-match bundles.

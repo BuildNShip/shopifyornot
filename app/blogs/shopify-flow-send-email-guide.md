@@ -18,6 +18,8 @@ We’re a Shopify agency, and we don’t build FlowSend or have any tie to its d
 
 **Steps checked against the FlowSend docs on December 7, 2026.** FlowSend is on the [Shopify App Store](https://apps.shopify.com/flowsend).
 
+Still deciding whether to install it? Read our [FlowSend review](/blog/flowsend-shopify-app-review) first.
+
 ## Leah’s story
 
 *Leah is a fictional composite, not a real client: we made her up to show how a typical US store would set up Shopify Flow emails.*

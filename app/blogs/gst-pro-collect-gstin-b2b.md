@@ -46,7 +46,12 @@ The quickest route on themes with a cart page.
 2. Click **Customize** on your theme.
 3. Open **App embeds**.
 4. Turn on **Collect Customer GST**.
+
+   ![The App embeds panel in Shopify’s theme editor with Collect Customer GST turned on.](/blog/gst-pro/how-collect-customer-b2b-gst-number-4.webp)
+
 5. Expand it to adjust the settings, then save.
+
+   ![A Shopify cart page with Company Name and GST Number fields added by GST Pro.](/blog/gst-pro/how-collect-customer-b2b-gst-number-0.webp)
 
 Company name and GST number fields now appear on the cart page. If your theme opens a cart drawer instead, the automatic placement may not work; use method 2.
 
@@ -76,7 +81,13 @@ They only work inside a cart `<form>`. Ask a developer if you are not comfortabl
 This puts the field at checkout, where it works on any theme.
 
 1. In GST Pro, go to **Customer → Collect GST Number** and choose **Checkout page**.
+
+   ![GST Pro’s Collect Customer/B2B GST Number page with the Checkout Page option selected.](/blog/gst-pro/how-to-collect-customer-b2b-gst-number-from-checkout-page-0.webp)
+
 2. In Shopify, go to **Settings → Checkout** and set **Company name** to **Optional**.
+
+   ![Shopify’s checkout settings with Company name set to Optional.](/blog/gst-pro/how-to-collect-customer-b2b-gst-number-from-checkout-page-1.webp)
+
 3. Go to **Online Store → Themes → Edit default theme content**, open **Checkout & System → Checkout contact**, and change **Optional company label** to **Company and GST Number (Optional)**. Save.
 
 Customers type both into one field, such as “Astral Commerce & 11QYACZ4377F5Z6”. GST Pro splits it into a company name and a GST number on the invoice.
@@ -90,6 +101,8 @@ Tell customers the format in the label or nearby help text, and place a test ord
 1. Go to **Shopify admin → Sales channels → Point of Sale → Settings → POS apps**.
 2. Click **Add GSTIN and Company Name to Cart**.
 3. Click **Add** next to the Smart Grid tile.
+
+   ![The Add GSTIN and Company Name to Cart POS app settings, with the Add button for the Smart Grid tile.](/blog/gst-pro/collect-gstin-and-company-name-on-pos-2.webp)
 
 **At the counter:**
 

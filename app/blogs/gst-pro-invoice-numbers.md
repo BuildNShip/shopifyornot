@@ -32,10 +32,15 @@ Keep that 16-character limit in mind when you choose a prefix. `INV/2026-27/0000
 
 1. Go to **GST Pro → Settings → General**.
 2. Under **Invoice number format**, choose **Custom Invoice Numbers**.
+
+   ![The Invoice number format setting in GST Pro with Custom Invoice Numbers selected and a table of financial years.](/blog/gst-pro/customize-invoice-number-1.webp)
+
 3. Pick the financial year to edit, or click **Add** to set up a new one.
 4. Tick **Start with custom number every financial year** if you want the count to restart each April.
 5. Enter a **prefix** and **suffix**, and the first invoice number.
 6. Check the **preview** and adjust until the sample looks right, then save.
+
+   ![The Add new invoice format dialog in GST Pro with prefix, suffix, first invoice number, and a preview.](/blog/gst-pro/customize-invoice-number-2.webp)
 
 Because each financial year has its own settings, you can set next year’s prefix in advance, such as moving from `26-27` to `27-28`, and it will apply from April 1.
 

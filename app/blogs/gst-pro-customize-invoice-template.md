@@ -28,6 +28,8 @@ Customers who keep the invoice can find their shipment from it.
 2. Open **Overview**.
 3. Tick **Show tracking company** and **Show tracking no**.
 
+   ![The Overview section of GST Pro’s template editor with the tracking company and tracking number options.](/blog/gst-pro/set-up-tracking-details-2.webp)
+
 ## Show product and variant metafields
 
 Metafields let you print details Shopify does not have a field for, such as size, material, or a batch number. Create the metafield in Shopify first, following [Shopify’s metafield guide](https://help.shopify.com/en/manual/custom-data/metafields/metafield-definitions/creating-custom-metafield-definitions#create-a-custom-definition).
@@ -35,6 +37,9 @@ Metafields let you print details Shopify does not have a field for, such as size
 1. Go to **Templates**, choose your template, and click **Customize**.
 2. Select **Line items**.
 3. Turn on **Show product metafields** and **Show product variant metafields**.
+
+   ![The Show product metafields and Show product variant metafields options in GST Pro’s Line items settings.](/blog/gst-pro/how-to-show-product-and-variant-metafield-in-gst-pro-invoice-2.webp)
+
 4. In the box, enter each metafield as `Label | namespace.key`. For example, `Size | custom.size` prints the heading “Size” and the value of the `custom.size` metafield.
 5. Separate several metafields with commas: `Size | custom.size, Material | custom.material`.
 6. Click **Save Template**, then open an order to check.

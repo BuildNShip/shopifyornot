@@ -42,9 +42,18 @@ Every Flow workflow has three parts, described in [Shopify’s Flow guide](https
 
 1. Install **Shopify Flow** from the App Store if you have not, and open it.
 2. Click **Create workflow**.
+
+   ![Shopify Flow’s Workflows page with the Create workflow button.](/blog/gst-pro/flow-integration-0.webp)
+
 3. **Choose a trigger**, such as **Order created**, **Order paid**, or **Draft order created**. Use the search bar to find it.
+
+   ![Shopify Flow’s trigger list filtered to Order created.](/blog/gst-pro/flow-integration-2.webp)
+
 4. **Add conditions** if you want to filter, with the **+** button. Common filters: order value, customer tags, product type, shipping location.
 5. **Add the action:** click **+**, search for **GST Pro**, and choose **Send document**.
+
+   ![Shopify Flow’s action search showing GST Pro’s Send document action.](/blog/gst-pro/flow-integration-5.webp)
+
 6. **Fill in the form:**
    - **Document type:** invoice, estimate, credit note, or packing slip.
    - **Send to email**, **Email subject**, **Email body.** Tick **Email body contains HTML** to format the body with HTML.
@@ -52,6 +61,8 @@ Every Flow workflow has three parts, described in [Shopify’s Flow guide](https
    - **Include PDF attachment**, and a **custom file name** for the PDF.
    - For draft-order triggers, set **Draft order ID** to `{{draftOrder.id}}`.
 7. Click **Turn on workflow**.
+
+   ![A GST Pro Send document workflow in Shopify Flow, with the Turn on workflow button at the top right.](/blog/gst-pro/flow-integration-11.webp)
 
 You can use Flow variables in the email fields, such as the customer’s name or order number, so each email is personal.
 

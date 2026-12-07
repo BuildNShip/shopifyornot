@@ -30,6 +30,9 @@ What we do in a case like this: re-download the CSV, import it into Excel with t
 
 1. Go to **GST Pro → Products**.
 2. Click **Email me the CSV file**.
+
+   ![The Bulk edit as CSV dialog in GST Pro with the Email me the CSV file button.](/blog/gst-pro/how-to-get-upload-csv-file-in-gst-pro-1.webp)
+
 3. Open the email and download the file.
 
 The CSV goes to the **contact email** in **GST Pro → Settings → General → Store details**. That email also prints under your address on invoices. If you change it to receive the file elsewhere, change it back afterwards.
@@ -63,6 +66,9 @@ HSN codes need 6 digits on all invoices if your previous year’s turnover was a
 
 1. Save the file as **CSV**, not as an Excel workbook.
 2. Back on **GST Pro → Products**, choose **Upload updated CSV file**.
+
+   ![The Bulk edit as CSV dialog in GST Pro with the Upload updated CSV file button.](/blog/gst-pro/how-to-get-upload-csv-file-in-gst-pro-4.webp)
+
 3. Select the file and upload.
 
 ## Step 4: Check

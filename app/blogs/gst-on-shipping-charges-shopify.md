@@ -51,6 +51,8 @@ If a third-party courier bills the customer directly for delivery, that is the c
 
 Go to **GST Pro → Settings → Tax Settings** and find **Shipping GST**.
 
+![The shipping GST options in GST Pro’s tax settings: Automatic Shipping GST and a Shipping GST field.](/blog/gst-pro/how-to-add-or-edit-shipping-gst-using-gst-pro-app-0.webp)
+
 ### Automatic
 
 GST Pro applies the **highest GST rate among the products in the order** to the shipping charge.

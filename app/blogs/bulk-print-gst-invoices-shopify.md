@@ -33,8 +33,16 @@ A printed copy in the box still helps:
 1. In Shopify admin, go to **Orders**.
 2. Filter to the orders you are packing, such as **Unfulfilled**.
 3. Select them: tick the box in the table header to select every order on the page, or tick orders one by one.
+
+   ![Shopify’s Orders page with the header checkbox that selects every order on the page.](/blog/gst-pro/how-to-bulk-print-gst-invoices-with-gst-pro-on-shopify-0.webp)
+
 4. Click the **⋯** menu at the top of the table and choose **Print GST Invoice**.
+
+   ![Shopify’s Orders page with orders selected and Print GST Invoice in the actions menu.](/blog/gst-pro/how-to-bulk-print-gst-invoices-with-gst-pro-on-shopify-1.webp)
+
 5. Click **Print**, or choose **Save as PDF** to keep a file.
+
+   ![GST Pro’s print preview of a GST invoice with the Print button.](/blog/gst-pro/how-to-bulk-print-gst-invoices-with-gst-pro-on-shopify-2.webp)
 
 **Shopify lets you select up to 50 orders at a time,** so 50 invoices is the most you can print in one go. For more, print in batches of 50.
 

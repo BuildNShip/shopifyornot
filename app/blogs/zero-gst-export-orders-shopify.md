@@ -45,6 +45,9 @@ One condition worth knowing: if payment for exported goods is not received in ti
 
 1. Go to **GST Pro → Settings → Tax Settings**.
 2. Turn on **International / Export orders should have zero GST**.
+
+   ![The International / Export orders should have zero GST checkbox in GST Pro’s tax settings.](/blog/gst-pro/disable-gst-for-international-orders-0.webp)
+
 3. Save.
 
 Every order shipped outside India now shows GST as zero on the invoice.

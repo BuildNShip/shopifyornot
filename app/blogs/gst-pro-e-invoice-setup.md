@@ -47,12 +47,19 @@ Per the [GST e-invoice overview](https://tutorial.gst.gov.in/downloads/news/pamp
 
 Go to **GST Pro → Settings → Integrations** and turn on e-invoicing.
 
+![The Integrations page in GST Pro settings with the Enable e-invoicing toggle.](/blog/gst-pro/how-to-setup-e-invoice-1.webp)
+
 ## Step 2: Turn on locations and supplier address
 
 E-invoices need the correct supplier details for each registration. Two settings are essential:
 
 1. **GST Pro → Settings → Locations:** turn on multiple locations, and set the GSTIN for each location.
+
+   ![The Locations page in GST Pro settings with the My store has multiple GST Numbers checkbox.](/blog/gst-pro/how-to-setup-e-invoice-2.webp)
+
 2. **GST Pro → Settings → General:** turn on **Use supplier address from Shopify**.
+
+   ![The Use supplier address from Shopify checkbox in GST Pro’s general settings.](/blog/gst-pro/how-to-setup-e-invoice-3.webp)
 
 If you are registered in one state only, you still need these on, with your one location set up.
 
@@ -61,15 +68,23 @@ If you are registered in one state only, you still need these on, with your one 
 1. Create API credentials for GST Pro on the e-invoice portal. GST Pro’s documentation includes a step-by-step file for this.
 2. Copy the credentials.
 3. In **GST Pro → Settings → Integrations**, paste them in.
+
+   ![GST Pro’s e-invoicing integration listing a GSTIN with a Connect button.](/blog/gst-pro/how-to-setup-e-invoice-4.webp)
+
 4. Click **Save & validate**. GST Pro checks the credentials before connecting to the IRP.
 
 ## Step 4: Generate an e-invoice
 
 1. Go to **GST Pro → B2B & E-invoicing**.
 2. Find the order and click **Generate E-invoice**.
+
+   ![GST Pro’s B2B orders and e-invoicing page with a Generate e-invoice button on each order.](/blog/gst-pro/how-to-setup-e-invoice-6.webp)
+
 3. **Verify details.** Review the order, and edit the **Bill to** details if needed.
 4. **Preview and push to IRP.** GST Pro highlights any errors, such as a missing HSN code or an invalid GSTIN. Go back, fix them, and continue.
 5. **Print.** Once the IRP accepts it, print the e-invoice with its IRN and QR code.
+
+   ![A generated e-invoice in GST Pro with its QR code, ready to print.](/blog/gst-pro/e-invoice-onboarding-7.webp)
 
 ## Refunds and returns
 

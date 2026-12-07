@@ -42,6 +42,9 @@ Go to **Reports** in GST Pro. Four presets are ready:
 ## Generate a report
 
 1. Click **Generate Report** next to the report you need.
+
+   ![GST Pro’s Reports page with the preset GST reports, including GSTR-1 B2B Offline (CSV).](/blog/gst-pro/gstr1-b2b-offline-csv-file-0.webp)
+
 2. Choose the date range, such as the whole of last month.
 3. Click **Create Report** and wait for it to build.
 4. Download it directly, or have it sent by email.
@@ -71,7 +74,13 @@ For anything the presets do not cover, such as an order listing for your bookkee
 If your CA wants the GSTR-1 report with extra columns:
 
 1. On the **Reports** page, click the **⋯** next to **Generate Report** under GSTR-1, and choose **Duplicate**.
+
+   ![The Duplicate option next to the GSTR-1 report on GST Pro’s Reports page.](/blog/gst-pro/gstr1-report-duplication-0.webp)
+
 2. Name the copy, choose the fields to include, and save.
+
+   ![The Duplicate Report form in GST Pro with a name, description, and fields to include.](/blog/gst-pro/gstr1-report-duplication-1.webp)
+
 3. Generate it from the Reports page in Excel (.xlsx).
 
 New fields are added at the end of the report. This keeps the original columns in place, because the Excel summary calculations rely on their positions. Do not reorder the original fields.

@@ -41,8 +41,13 @@ That last point helps busy counters. Even so, most stores print a bill for every
 ## One-time setup
 
 1. In Shopify admin, go to **Sales channels → Point of Sale → Settings → POS apps**.
+
+   ![Shopify’s Point of Sale settings with POS apps highlighted.](/blog/gst-pro/collect-gstin-and-company-name-on-pos-0.webp)
+
 2. Click **Add GSTIN and Company Name to Cart**.
 3. Click **Add** next to **Smart Grid tile**.
+
+   ![The Add GSTIN and Company Name to Cart POS app settings, with the Add button for the Smart Grid tile.](/blog/gst-pro/collect-gstin-and-company-name-on-pos-2.webp)
 
 The tile now appears on the POS home screen.
 
@@ -51,7 +56,13 @@ The tile now appears on the POS home screen.
 1. Start a new order and tap **Add customer**. Search for them, or create a new customer.
 2. Add the products to the cart.
 3. On the POS home screen, tap **Add GSTIN and Company Name**.
+
+   ![The Shopify POS home screen with the Add GSTIN and Company Name tile.](/blog/gst-pro/collect-gstin-and-company-name-on-pos-7.webp)
+
 4. Enter the GSTIN and company name.
+
+   ![The GSTIN and company name form in Shopify POS.](/blog/gst-pro/collect-gstin-and-company-name-on-pos-8.webp)
+
 5. Open the cart and check the details show there.
 6. Take payment as usual.
 
@@ -59,8 +70,13 @@ The tile now appears on the POS home screen.
 
 1. In POS, go to **Orders** and open the order.
 2. Tap **Print with GST Pro**.
+
+   ![An order in Shopify POS with the Print with GST Pro option.](/blog/gst-pro/collect-gstin-and-company-name-on-pos-11.webp)
+
 3. Tap **Generate invoice**.
 4. Check the GSTIN and company name are on it, and print.
+
+   ![A GST Pro invoice showing the customer’s GSTIN and company name under Billed to.](/blog/gst-pro/collect-gstin-and-company-name-on-pos-14.webp)
 
 You can do the same from the order in Shopify admin on the web.
 

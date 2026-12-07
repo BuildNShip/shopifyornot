@@ -69,6 +69,8 @@ Use Default mode. Invoice Only exists for edge cases; if you pick it, you lose t
 
 Go to **GST Pro → Settings → Taxes** and find **Taxing options**:
 
+![GST Pro’s tax settings with the Taxing options menu open, showing Tax all products and Tax only taxable products.](/blog/gst-pro/difference-between-tax-all-products-and-tax-only-taxable-products-1.webp)
+
 | Option | What it does |
 | --- | --- |
 | Tax all products | Applies GST to every product, whatever its Shopify “taxable” status |
@@ -82,6 +84,8 @@ Which to pick: if you sell exempt goods alongside taxable ones and have already 
 
 Still under **Settings → Taxes**, scroll to **Default GST Rate** and enter the rate most of your products carry, such as 18 or 5.
 
+![The Default GST Rate field in GST Pro’s tax settings.](/blog/gst-pro/how-to-set-gst-rate-to-all-new-products-including-custom-products-2.webp)
+
 This rate is applied automatically to new products, and to custom items added to an order that have no product behind them. Without it, a product you add next month, or a custom line item on a draft order, could be invoiced at the wrong rate until someone notices.
 
 Print a test invoice with a custom item to confirm the rate appears.
@@ -89,6 +93,8 @@ Print a test invoice with a custom item to confirm the rate appears.
 ## Step 4: Decide how shipping is taxed
 
 Go to **GST Pro → Settings → Tax Settings** and find **Shipping GST**:
+
+![The Automatic Shipping GST checkbox in GST Pro’s tax settings.](/blog/gst-pro/how-to-add-or-edit-shipping-gst-using-gst-pro-app-1.webp)
 
 - **Automatic.** GST Pro applies the highest GST rate among the products in the order to the shipping charge. An order with a 12% item and a 5% item gets 12% on shipping.
 - **Manual.** You enter one fixed percentage for shipping on every order.
@@ -98,6 +104,8 @@ Automatic follows the common approach of taxing shipping at the rate of the main
 ## Step 5: Zero GST on export orders
 
 Under **Settings → Tax Settings**, turn on **International / Export orders should have zero GST**. Orders shipped outside India will then show GST as zero.
+
+![The International / Export orders should have zero GST checkbox in GST Pro’s tax settings.](/blog/gst-pro/disable-gst-for-international-orders-0.webp)
 
 Exports are zero-rated, but zero-rating has its own conditions, such as exporting under a Letter of Undertaking or paying IGST and claiming a refund. The setting controls the invoice; your CA should confirm which route applies to you.
 

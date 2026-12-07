@@ -40,21 +40,35 @@ The offline CSV covers the B2B section of GSTR-1, Table 4: invoices to registere
 
 1. Go to **GST Pro → Reports**.
 2. Find **GSTR-1 B2B Offline (CSV)** and generate it for the return period.
+
+   ![GST Pro’s Reports page with GSTR-1 B2B Offline (CSV) highlighted.](/blog/gst-pro/gstr1-b2b-offline-csv-file-0.webp)
+
 3. Download the file.
 
 ## Step 2: Install the Returns Offline Tool
 
 1. On the [GST portal](https://www.gst.gov.in), go to **Downloads → Offline Tools → Returns Offline Tool**.
+
+   ![The GST portal’s Downloads menu with Offline Tools and Returns Offline Tool.](/blog/gst-pro/gstr1-b2b-offline-csv-file-1.webp)
+
 2. Click **Download**.
 3. Extract the zip file, open it, and run the installer. It works on Windows.
+
+   ![The extracted Returns Offline Tool folder with the GST Offline Tool installer.](/blog/gst-pro/gstr1-b2b-offline-csv-file-3.webp)
 
 ## Step 3: Import the CSV
 
 1. Open the tool and click **New**.
+
+   ![The start screen of the GST Offline Tool.](/blog/gst-pro/gstr1-b2b-offline-csv-file-4.webp)
+
 2. Enter your **GSTIN**, the **return period**, and the **financial year**. Check these carefully; a wrong period means the file will not upload.
 3. Click **Proceed**.
 4. Click **Import Files**.
 5. Choose the section **B2B, SEZ, DE Invoices – 4A, 4B, 6B, 6C**.
+
+   ![The Offline Tool’s section list with B2B, SEZ, DE Invoices selected.](/blog/gst-pro/gstr1-b2b-offline-csv-file-7.webp)
+
 6. Click **Import CSV** and select the file from GST Pro.
 
 ## Step 4: Check and generate the JSON
@@ -63,6 +77,8 @@ The offline CSV covers the B2B section of GSTR-1, Table 4: invoices to registere
 2. Look for errors, red flags, or missing values. Common ones: an invalid GSTIN, a missing place of supply, or a rate that does not match the tax amount.
 3. Fix errors at the source, in Shopify or GST Pro, then export again. Fixing them only in the tool leaves your records and your return out of step.
 4. Click **Generate File**. The tool creates a `.json` file.
+
+   ![The Offline Tool’s summary screen with the Generate File button.](/blog/gst-pro/gstr1-b2b-offline-csv-file-9.webp)
 
 ## Step 5: Upload to the portal
 

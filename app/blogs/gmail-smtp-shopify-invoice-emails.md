@@ -28,6 +28,8 @@ Google does not let apps sign in with your normal password. Instead you create a
 2. Find **2-Step Verification** and turn it on.
 3. Add a second step, such as your phone or an authenticator app.
 
+   ![The second steps list in a Google Account: passkeys, Google prompt, authenticator, phone number, and backup codes.](/blog/gst-pro/setup-gmail-smtp-provider-1.webp)
+
 ## Step 2: Create an app password
 
 1. In your Google Account, open **App passwords**. If you cannot see it, search for “App passwords” in the account search bar.

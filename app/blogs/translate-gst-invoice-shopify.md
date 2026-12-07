@@ -40,10 +40,18 @@ You can use it two ways:
 ## Translate the invoice
 
 1. In Shopify, open **GST Pro → Settings → Translations**.
+
+   ![GST Pro’s All Settings page with Translations highlighted.](/blog/gst-pro/uses-of-translations-in-gst-pro-0.webp)
+
 2. You will see every field included on the invoice.
 3. Clear a field and type the translated text.
+
+   ![GST Pro’s Translations page with Hindi labels entered for Discount and Round off.](/blog/gst-pro/uses-of-translations-in-gst-pro-1.webp)
+
 4. Repeat for each field, then click **Save**.
 5. Open an order’s invoice to check.
+
+   ![A GST Pro invoice with Hindi labels in its totals section.](/blog/gst-pro/uses-of-translations-in-gst-pro-2.webp)
 
 **Bilingual invoices.** You can type both languages in one label, such as “Invoice / बीजक”. This keeps the invoice readable for everyone, including an auditor.
 
@@ -51,7 +59,12 @@ You can use it two ways:
 
 1. Go to **GST Pro → Settings → Translations → Line items**.
 2. Edit the column labels, such as changing “Item” to “Description” or “HSN” to “HSN/SAC”.
+
+   ![The Line items translations in GST Pro with the Quantity label being edited.](/blog/gst-pro/uses-of-translations-in-gst-pro-5.webp)
+
 3. Save, and check an invoice.
+
+   ![A GST Pro invoice with the renamed Quantity column.](/blog/gst-pro/uses-of-translations-in-gst-pro-6.webp)
 
 ## What to keep recognisable
 

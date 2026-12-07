@@ -55,10 +55,21 @@ For many products, fill values in bulk with Shopify’s bulk editor or a CSV imp
 ## Step 2: Show it on the invoice
 
 1. In GST Pro, go to **Templates**, choose your template, and click **Customize**.
+
+   ![GST Pro’s Templates page with the Customize button on the selected invoice template.](/blog/gst-pro/how-to-show-product-and-variant-metafield-in-gst-pro-invoice-0.webp)
+
 2. Select **Line items**.
+
+   ![The Customize template menu in GST Pro with Line items highlighted.](/blog/gst-pro/how-to-show-product-and-variant-metafield-in-gst-pro-invoice-1.webp)
+
 3. Turn on **Show product metafields**, **Show product variant metafields**, or both.
 4. In the box under each, enter the fields in the format `Label | namespace.key`.
+
+   ![Metafields entered as Size | custom.size in GST Pro’s product and variant metafield boxes.](/blog/gst-pro/how-to-show-product-and-variant-metafield-in-gst-pro-invoice-3.webp)
+
 5. Click **Save Template**.
+
+   ![A GST Pro invoice with the size metafield printed under the item name.](/blog/gst-pro/how-to-show-product-and-variant-metafield-in-gst-pro-invoice-5.webp)
 
 The part before the pipe (`|`) is the heading printed on the invoice. The part after it is the metafield. For example:
 

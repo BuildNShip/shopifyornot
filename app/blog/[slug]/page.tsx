@@ -245,6 +245,10 @@ export default async function BlogPage({ params }: BlogPageProps) {
                                 h2: ({ node, ...props }) => (
                                     <h2 {...props} id={sectionIds.get(node?.position?.start.line ?? 0)} />
                                 ),
+                                img: ({ src, alt }) => (
+                                    // eslint-disable-next-line @next/next/no-img-element
+                                    <img src={typeof src === "string" ? src : undefined} alt={alt ?? ""} loading="lazy" decoding="async" />
+                                ),
                                 th: ({ children, style }) => <th scope="col" style={style}>{children}</th>,
                                 table: ({ children }) => (
                                     <div className={styles.tableBlock}>

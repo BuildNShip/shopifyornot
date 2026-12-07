@@ -35,7 +35,12 @@ Use this for a handful of products or a correction.
 
 1. Open **Products** in GST Pro.
 2. Select the product and click **Edit Products**.
+
+   ![A product selected on GST Pro’s Products page, with the Edit Products button.](/blog/gst-pro/setting-up-hsn-and-gst-1.webp)
+
 3. Enter the HSN code and GST rate, then **Save**.
+
+   ![GST Pro’s edit dialog with fields for the HSN number and GST percentage.](/blog/gst-pro/setting-up-hsn-and-gst-2.webp)
 
 ## Option 2: A whole category or collection
 
@@ -43,7 +48,13 @@ Useful when every product in a collection shares a code, such as all men’s T-s
 
 1. Open **Products** in GST Pro and click the search button.
 2. Click **Filter** and choose the category or collection.
+
+   ![The Filter menu on GST Pro’s Products page, choosing a collection.](/blog/gst-pro/setting-up-hsn-and-gst-6.webp)
+
 3. Select all the products shown, then click **Edit** (or **Bulk Edit Filtered Products**).
+
+   ![All products in a filtered collection selected on GST Pro’s Products page, with the Edit Products button.](/blog/gst-pro/setting-up-hsn-and-gst-7.webp)
+
 4. Enter the HSN code and GST rate, then **Save**.
 
 Every product in that filter now carries the same code and rate.
@@ -54,6 +65,9 @@ If your entire catalogue shares one HSN code and rate:
 
 1. Go to **GST Pro → Products**.
 2. Click **More actions** and choose **Bulk edit for all products**.
+
+   ![The Bulk edit all products dialog in GST Pro with HSN number and GST percentage fields.](/blog/gst-pro/bulk-edit-gst-and-hsn-1.webp)
+
 3. Enter the GST rate and HSN code, then **Save**.
 
 Use this carefully. It overwrites every product, including any you had already set differently.
@@ -66,6 +80,8 @@ The best route for a large catalogue with many different codes.
 2. Open the file in Excel or Google Sheets and fill in the HSN and GST columns.
 3. Back on the same page, choose **Upload updated CSV file**.
 
+   ![The Bulk edit as CSV dialog with Email me the CSV file and Upload updated CSV file.](/blog/gst-pro/how-to-get-upload-csv-file-in-gst-pro-1.webp)
+
 One catch from our own documentation: the CSV goes to the contact email under **GST Pro → Settings → General → Store details**. That same email prints under the supplier address on invoices. If you change it to receive the file somewhere else, change it back afterwards.
 
 ## Option 5: Sync HS codes already in Shopify
@@ -75,6 +91,8 @@ If you sell internationally, you may already have HS codes on your products in S
 1. Go to **GST Pro → Products**.
 2. Click **More actions**.
 3. Choose **Sync HS codes from Shopify**.
+
+   ![The More actions menu on GST Pro’s Products page with Sync HS codes from Shopify.](/blog/gst-pro/hs-code-sync-from-shopify-2.webp)
 
 Shopify’s field needs at least 6 digits, per its [India GST guide](https://help.shopify.com/en/manual/taxes/india-gst). The first digits of an international HS code generally match India’s HSN at the same level, but India’s HSN extends to 8 digits for some uses, so check a sample after syncing.
 

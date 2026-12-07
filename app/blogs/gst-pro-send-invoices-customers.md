@@ -73,10 +73,16 @@ Check your provider’s own help pages for the exact settings.
 This adds a download link to the email Shopify already sends, so customers get one email instead of two.
 
 1. In GST Pro, go to **Email → Send via Shopify → Invoice** and copy the code snippet.
+
+   ![GST Pro’s Generate snippet for invoice page with the code to copy.](/blog/gst-pro/add-link-to-shopify-email-0.webp)
+
 2. In Shopify, go to **Settings → Notifications → Customer notifications**.
 3. Open **Order confirmation** and click **Edit code**.
 4. Find `{% endcapture %} <!DOCTYPE html>`, usually around line 49.
 5. Paste the snippet just above `{% endcapture %}`.
+
+   ![Shopify’s order confirmation template with the paste point marked above endcapture.](/blog/gst-pro/add-link-to-shopify-email-3.webp)
+
 6. Click **Preview → Send test email** and check the link.
 
 Keep a copy of the original template before you edit it, so you can roll back.
@@ -90,6 +96,9 @@ Customers can download invoices from their order history whenever they need them
 1. Make sure new customer accounts are on under **Shopify Admin → Settings → Customer accounts**.
 2. Go to **Settings → Checkout** and click **Customize**.
 3. Open **App embeds**, search for **GST Pro**, and add the **Download GST Invoice** button.
+
+   ![Shopify’s checkout editor with GST Pro’s Download GST Invoice block being added to Orders and Order status.](/blog/gst-pro/adding-download-invoice-button-in-new-customer-page-2.webp)
+
 4. Change the button label if you want, then save.
 
 **Legacy customer accounts:** turn legacy accounts on under **Settings**, then follow the same steps 2 to 4.
@@ -121,6 +130,9 @@ For stores that pack a printed invoice in every box:
 1. In Shopify admin, go to **Orders**.
 2. Select orders with their checkboxes, or tick the header box to select the whole page.
 3. Click the **⋯** menu and choose **Print GST Invoice**.
+
+   ![Shopify’s Orders page with orders selected and Print GST Invoice in the actions menu.](/blog/gst-pro/how-to-bulk-print-gst-invoices-with-gst-pro-on-shopify-1.webp)
+
 4. Print, or save as PDF.
 
 Shopify lets you select up to 50 orders at a time, so print in batches of 50.

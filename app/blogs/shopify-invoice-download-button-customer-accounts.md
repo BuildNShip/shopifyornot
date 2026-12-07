@@ -34,15 +34,27 @@ Check which you use under **Settings → Customer accounts** in Shopify admin. T
 ## New customer accounts
 
 1. Go to **Settings → Customer accounts** and make sure new customer accounts are on.
+
+   ![Shopify’s customer accounts settings with Customer accounts (recommended) selected.](/blog/gst-pro/adding-download-invoice-button-in-new-customer-page-0.webp)
+
 2. Go to **Settings → Checkout** and click **Customize** under configurations.
 3. In the editor, open **App embeds**.
 4. Search for **GST Pro** and add the **Download GST Invoice** button.
+
+   ![Shopify’s checkout editor with GST Pro’s Download GST Invoice block being added to Orders and Order status.](/blog/gst-pro/adding-download-invoice-button-in-new-customer-page-2.webp)
+
 5. Change the button label if you want, such as “Download tax invoice”.
+
+   ![The Download GST Invoice block settings with a button label field, and the button on an order page.](/blog/gst-pro/adding-download-invoice-button-in-new-customer-page-3.webp)
+
 6. Save.
 
 ## Legacy customer accounts
 
 1. Make sure legacy customer accounts are on in Shopify’s settings.
+
+   ![Shopify’s customer accounts settings with Legacy selected.](/blog/gst-pro/adding-download-invoice-button-in-legacy-customer-accounts-0.webp)
+
 2. Go to **Settings → Checkout** and click **Customize** under configurations.
 3. Open **App embeds**, search for **GST Pro**, and add the **Download GST Invoice** button.
 4. Set the label and save.

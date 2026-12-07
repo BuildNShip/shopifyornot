@@ -50,6 +50,8 @@ Each product gets two rates: a **GST** field for the higher slab, and a **Min GS
 2. Find **I sell cloths / footwear**.
 3. Turn on the option for the lower slab after September 22, 2025, and enter your threshold.
 
+   ![The I sell clothes and/or footwear setting in GST Pro, with selling price thresholds for before and after September 22, 2025.](/blog/gst-pro/new-gst-slabs-september-22-2025-1.webp)
+
 ## Step 2: Set the threshold carefully
 
 This is the step to get exactly right. The law gives 5% to items **up to and including** ₹2,500. GST Pro switches to the higher rate when the price is **equal to or above** the threshold.
@@ -61,6 +63,8 @@ Test both edges with real orders: one item at ₹2,500 and one just above.
 ## Step 3: Fill in both rates on each product
 
 The **Products** page in GST Pro now shows a **GST** and a **Min GST** field for each product. For apparel and footwear, set:
+
+![GST Pro’s Products page with a GST column and a lower-slab GST column for each product.](/blog/gst-pro/new-gst-slabs-september-22-2025-0.webp)
 
 - **GST:** 18
 - **Min GST:** 5

@@ -5,6 +5,7 @@ date: "2026-12-03"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["Gmail", "SMTP", "Email", "GST Pro", "Invoices"]
+keywords: ["GST Pro invoice email SMTP", "Shopify Gmail SMTP", "Gmail app password SMTP"]
 readingTime: "6 min read"
 ---
 

@@ -5,6 +5,7 @@ date: "2026-12-07"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["GST Pro", "E-Invoicing", "IRN", "B2B", "Tutorial"]
+keywords: ["GST Pro e-invoice", "Shopify e-invoicing India", "Shopify IRN e-invoice"]
 readingTime: "7 min read"
 ---
 

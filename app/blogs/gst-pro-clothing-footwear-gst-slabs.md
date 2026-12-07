@@ -5,6 +5,7 @@ date: "2026-12-06"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["GST Pro", "GST", "Apparel", "Footwear", "Tutorial"]
+keywords: ["GST Pro invoice clothing", "Shopify clothing GST", "GST on clothes above 2500", "footwear GST rate"]
 readingTime: "5 min read"
 ---
 

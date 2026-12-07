@@ -5,6 +5,7 @@ date: "2026-12-01"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["GST", "Shipping", "GST Pro", "Shopify India"]
+keywords: ["GST Pro invoice shipping GST", "Shopify shipping GST", "GST on delivery charges"]
 readingTime: "6 min read"
 ---
 

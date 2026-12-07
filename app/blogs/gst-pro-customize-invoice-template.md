@@ -5,6 +5,7 @@ date: "2026-12-06"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["GST Pro", "Invoice Template", "Metafields", "UPI", "Tutorial"]
+keywords: ["GST Pro invoice template", "Shopify GST invoice template", "customize Shopify invoice"]
 readingTime: "7 min read"
 ---
 

@@ -10,6 +10,9 @@ import {
 } from "../../lib/blog-seo";
 import { getAllBlogPosts, getBlogPost, getBlogSlugs } from "../../lib/blogs";
 import JsonLd from "../../components/JsonLd";
+import {
+    countWords, extractFaqs, gstProApp, gstProAppId, readingTimeToIso,
+} from "../../lib/article-schema";
 import { organizationId, pageSchema } from "../../lib/site-schema";
 import styles from "./page.module.css";
 
@@ -60,14 +63,14 @@ export async function generateMetadata({ params }: BlogPageProps): Promise<Metad
         notFound();
     }
 
-    const { author, category, cover, date, description, title, updated } = post.frontmatter;
+    const { author, category, cover, date, description, keywords, tags, title, updated } = post.frontmatter;
     const path = blogPostPath(slug);
 
     return {
         title: `${title} | ShopifyOrNot`,
         description,
         authors: author ? [{ name: author, url: author === editorialTeam.name ? editorialTeam.path : undefined }] : [],
-        keywords: [],
+        keywords: [...new Set([...(keywords ?? []), ...(tags ?? [])])],
         robots: { index: true, follow: true, "max-image-preview": "large" },
         alternates: { canonical: path },
         openGraph: {
@@ -98,7 +101,7 @@ export default async function BlogPage({ params }: BlogPageProps) {
         notFound();
     }
 
-    const { author, category, cover, date, description, readingTime, tags, title, updated } = post.frontmatter;
+    const { author, category, cover, date, description, keywords, readingTime, tags, title, updated } = post.frontmatter;
     const canonicalUrl = new URL(blogPostPath(slug), siteUrl).href;
     const breadcrumbs = [
         { name: "Home", path: "/" },
@@ -108,12 +111,17 @@ export default async function BlogPage({ params }: BlogPageProps) {
     const articlePage = pageSchema(blogPostPath(slug), title, description ?? title);
     const breadcrumbsId = `${canonicalUrl}#breadcrumb`;
     const articleId = `${canonicalUrl}#article`;
+    const faqs = extractFaqs(post.content);
+    const faqId = `${canonicalUrl}#faq`;
+    const mentionsGstPro = Boolean(tags?.includes("GST Pro") || category === "GST Pro Guides");
+    const articleKeywords = [...new Set([...(keywords ?? []), ...(tags ?? [])])];
     const structuredData = [
         {
             "@type": "WebPage",
             ...articlePage,
             breadcrumb: { "@id": breadcrumbsId },
             mainEntity: { "@id": articleId },
+            ...(faqs.length ? { hasPart: { "@id": faqId } } : {}),
         },
         {
             "@type": "BlogPosting",
@@ -128,7 +136,10 @@ export default async function BlogPage({ params }: BlogPageProps) {
             datePublished: date,
             dateModified: updated ?? date,
             articleSection: category,
-            keywords: tags,
+            keywords: articleKeywords.length ? articleKeywords : undefined,
+            wordCount: countWords(post.content),
+            timeRequired: readingTimeToIso(readingTime),
+            ...(mentionsGstPro ? { about: { "@id": gstProAppId } } : {}),
             mainEntityOfPage: { "@id": articlePage["@id"] },
             publisher: { "@id": organizationId },
             inLanguage: "en",
@@ -143,6 +154,19 @@ export default async function BlogPage({ params }: BlogPageProps) {
                 item: new URL(path, siteUrl).href,
             })),
         },
+        ...(faqs.length ? [{
+            "@type": "FAQPage",
+            "@id": faqId,
+            url: canonicalUrl,
+            isPartOf: { "@id": articlePage["@id"] },
+            inLanguage: "en",
+            mainEntity: faqs.map(({ question, answer }) => ({
+                "@type": "Question",
+                name: question,
+                acceptedAnswer: { "@type": "Answer", text: answer },
+            })),
+        }] : []),
+        ...(mentionsGstPro ? [gstProApp] : []),
     ];
     const sections = getArticleSections(post.content);
     const sectionIds = new Map(sections.map(({ line, id }) => [line, id]));

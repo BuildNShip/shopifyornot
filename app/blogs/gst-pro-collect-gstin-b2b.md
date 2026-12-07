@@ -5,6 +5,7 @@ date: "2026-12-07"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["GST Pro", "GSTIN", "B2B", "Shopify POS", "Tutorial"]
+keywords: ["GST Pro invoice GSTIN", "Shopify GSTIN at checkout", "collect GST number Shopify", "Shopify B2B GST invoice"]
 readingTime: "7 min read"
 ---
 

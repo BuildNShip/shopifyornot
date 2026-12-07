@@ -5,6 +5,7 @@ date: "2026-12-02"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["UPI", "QR Code", "B2B", "GST Pro", "Invoices"]
+keywords: ["GST Pro invoice UPI QR", "Shopify UPI QR code invoice", "dynamic UPI QR invoice"]
 readingTime: "6 min read"
 ---
 

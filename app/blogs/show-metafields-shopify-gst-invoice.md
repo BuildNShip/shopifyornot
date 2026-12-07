@@ -5,6 +5,7 @@ date: "2026-12-02"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["Metafields", "Invoices", "GST Pro", "Shopify"]
+keywords: ["GST Pro invoice metafields", "Shopify metafields on invoice", "Shopify invoice custom fields"]
 readingTime: "5 min read"
 ---
 

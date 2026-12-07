@@ -5,6 +5,7 @@ date: "2026-12-07"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["GST Pro", "GSTR-1", "GST Returns", "Reports", "Tutorial"]
+keywords: ["GST Pro invoice GSTR-1", "Shopify GSTR-1 report", "Shopify GST report"]
 readingTime: "7 min read"
 ---
 

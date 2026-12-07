@@ -5,6 +5,7 @@ date: "2026-12-05"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["GSTR-1", "GST Returns", "Offline Tool", "GST Pro", "B2B"]
+keywords: ["GST Pro invoice GSTR-1 offline", "Shopify GSTR-1 B2B", "GST returns offline tool"]
 readingTime: "7 min read"
 ---
 

@@ -5,6 +5,7 @@ date: "2026-12-07"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["HSN Codes", "CSV", "Bulk Edit", "GST Pro"]
+keywords: ["GST Pro invoice HSN CSV", "Shopify bulk HSN code", "Shopify HSN CSV import"]
 readingTime: "6 min read"
 ---
 

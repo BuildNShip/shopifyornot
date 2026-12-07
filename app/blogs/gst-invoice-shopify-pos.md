@@ -5,6 +5,7 @@ date: "2026-12-05"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["Shopify POS", "Retail", "GSTIN", "GST Pro", "Invoices"]
+keywords: ["GST Pro invoice POS", "Shopify POS GST invoice", "Shopify POS GSTIN"]
 readingTime: "6 min read"
 ---
 

@@ -5,6 +5,7 @@ date: "2026-12-06"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["GST Pro", "Invoice Numbers", "GST", "Tutorial"]
+keywords: ["GST Pro invoice number", "Shopify GST invoice number", "invoice number series financial year"]
 readingTime: "5 min read"
 ---
 

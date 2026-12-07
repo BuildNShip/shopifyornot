@@ -1,0 +1,68 @@
+import { siteUrl } from "./blog-seo";
+
+export const gstProAppId = `${siteUrl}/#gst-pro-app`;
+
+export const gstProApp = {
+    "@type": "SoftwareApplication",
+    "@id": gstProAppId,
+    name: "GST Pro: GST Invoice India",
+    alternateName: ["GST Pro", "GST Pro Invoice"],
+    applicationCategory: "BusinessApplication",
+    applicationSubCategory: "GST invoicing for Shopify",
+    operatingSystem: "Web, Shopify",
+    url: "https://apps.shopify.com/gst-invoice-pro",
+    sameAs: ["https://gstproindia.com/", "https://docs.gstproindia.com/"],
+    offers: {
+        "@type": "AggregateOffer",
+        priceCurrency: "INR",
+        lowPrice: "0",
+        highPrice: "6542.27",
+        offerCount: 4,
+    },
+};
+
+function toPlainText(markdown: string) {
+    return markdown
+        .replace(/```[\s\S]*?```/g, " ")
+        .replace(/!\[([^\]]*)\]\([^)]*\)/g, "$1")
+        .replace(/\[([^\]]+)\]\([^)]*\)/g, "$1")
+        .replace(/`([^`]+)`/g, "$1")
+        .replace(/[*_>#|]/g, "")
+        .replace(/\s+/g, " ")
+        .trim();
+}
+
+export function extractFaqs(markdown: string) {
+    const faqStart = markdown.search(/^##\s+(FAQ|FAQs|Frequently asked questions)\s*$/im);
+    if (faqStart === -1) {
+        return [];
+    }
+    const afterHeading = markdown.slice(faqStart).split(/\r?\n/).slice(1).join("\n");
+    const nextSection = afterHeading.search(/^##\s/m);
+    const faqBlock = nextSection === -1 ? afterHeading : afterHeading.slice(0, nextSection);
+
+    return faqBlock
+        .split(/^###\s+/m)
+        .slice(1)
+        .map((chunk) => {
+            const [questionLine, ...rest] = chunk.split(/\r?\n/);
+            const answer = rest
+                .join("\n")
+                .split(/\r?\n\s*\r?\n/)
+                .map((paragraph) => paragraph.trim())
+                .filter((paragraph) => paragraph && !/^\*\*(Next|Back to|Back to the start)/.test(paragraph))
+                .join("\n\n");
+            return { question: toPlainText(questionLine), answer: toPlainText(answer) };
+        })
+        .filter(({ question, answer }) => question && answer);
+}
+
+export function countWords(markdown: string) {
+    const text = toPlainText(markdown);
+    return text ? text.split(" ").length : 0;
+}
+
+export function readingTimeToIso(readingTime?: string) {
+    const minutes = readingTime?.match(/(\d+)/)?.[1];
+    return minutes ? `PT${minutes}M` : undefined;
+}

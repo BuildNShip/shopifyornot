@@ -5,6 +5,7 @@ date: "2026-12-07"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["Invoice Numbers", "GST", "GST Pro", "Migration"]
+keywords: ["GST Pro invoice migration", "switch Shopify invoice app", "Shopify GST invoice number continue"]
 readingTime: "6 min read"
 ---
 

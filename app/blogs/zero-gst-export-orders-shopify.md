@@ -5,6 +5,7 @@ date: "2026-12-01"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["GST", "Exports", "LUT", "GST Pro", "Shopify India"]
+keywords: ["GST Pro invoice export", "Shopify export GST", "zero rated GST export LUT"]
 readingTime: "6 min read"
 ---
 

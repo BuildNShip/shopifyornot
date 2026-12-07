@@ -5,6 +5,7 @@ date: "2026-12-06"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["GSTIN", "Cart Drawer", "Liquid", "B2B", "GST Pro"]
+keywords: ["GST Pro invoice cart drawer", "Shopify cart drawer GSTIN", "Shopify cart attributes GST"]
 readingTime: "7 min read"
 ---
 

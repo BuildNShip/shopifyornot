@@ -5,6 +5,7 @@ date: "2026-12-07"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["GST Pro", "Invoices", "Shopify Flow", "Email", "Tutorial"]
+keywords: ["GST Pro invoice email", "send GST invoice Shopify", "Shopify invoice email"]
 readingTime: "8 min read"
 ---
 

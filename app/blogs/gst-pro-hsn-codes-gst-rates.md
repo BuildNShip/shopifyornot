@@ -5,6 +5,7 @@ date: "2026-12-06"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["GST Pro", "HSN Codes", "GST", "Shopify Apps", "Tutorial"]
+keywords: ["GST Pro invoice HSN code", "Shopify HSN code", "Shopify GST rate for products", "HSN code on GST invoice"]
 readingTime: "6 min read"
 ---
 

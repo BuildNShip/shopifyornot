@@ -5,6 +5,7 @@ date: "2026-12-05"
 author: "Team ShopifyOrNot"
 category: "Apps & Builders"
 tags: ["Shopify Apps", "GST", "Invoices", "India", "App Review"]
+keywords: ["GST Pro invoice", "GST Pro review", "Shopify GST invoice app", "GST invoice app for Shopify India"]
 readingTime: "11 min read"
 cover:
     url: "/blog/gst-pro-shopify-app-review.webp"

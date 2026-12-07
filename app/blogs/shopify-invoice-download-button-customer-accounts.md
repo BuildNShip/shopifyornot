@@ -5,6 +5,7 @@ date: "2026-12-04"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["Customer Accounts", "Invoices", "GST Pro", "Shopify"]
+keywords: ["GST Pro invoice download", "Shopify customer account invoice download", "Shopify download invoice button"]
 readingTime: "5 min read"
 ---
 

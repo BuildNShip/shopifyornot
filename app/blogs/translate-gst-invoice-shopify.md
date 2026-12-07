@@ -5,6 +5,7 @@ date: "2026-12-06"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["Translations", "Invoices", "Hindi", "GST Pro"]
+keywords: ["GST Pro invoice translation", "Shopify invoice Hindi", "translate GST invoice"]
 readingTime: "5 min read"
 ---
 

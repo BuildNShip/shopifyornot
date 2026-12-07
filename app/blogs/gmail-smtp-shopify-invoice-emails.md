@@ -26,6 +26,9 @@ Google does not let apps sign in with your normal password. Instead you create a
 
 1. Open your [Google Account security settings](https://myaccount.google.com/security).
 2. Find **2-Step Verification** and turn it on.
+
+   ![Searching for 2-Step Verification in Google Account settings.](/blog/gst-pro/setup-gmail-smtp-provider-0.webp)
+
 3. Add a second step, such as your phone or an authenticator app.
 
    ![The second steps list in a Google Account: passkeys, Google prompt, authenticator, phone number, and backup codes.](/blog/gst-pro/setup-gmail-smtp-provider-1.webp)
@@ -33,6 +36,9 @@ Google does not let apps sign in with your normal password. Instead you create a
 ## Step 2: Create an app password
 
 1. In your Google Account, open **App passwords**. If you cannot see it, search for “App passwords” in the account search bar.
+
+   ![Searching for App passwords in Google Account settings.](/blog/gst-pro/setup-gmail-smtp-provider-2.webp)
+
 2. Enter a name, such as **GST Pro**.
 3. Click **Create**.
 4. Copy the 16-character password. Google shows it once.
@@ -42,6 +48,9 @@ Google does not let apps sign in with your normal password. Instead you create a
 ## Step 3: Enter the settings in GST Pro
 
 1. In GST Pro, open the **Email** page and turn on **Send from my own mail**.
+
+   ![GST Pro’s Email page with Send from my own mail turned on, the SMTP settings filled in, and the Test Email button.](/blog/gst-pro/email-automation-using-smtp-0.webp)
+
 2. Enter:
 
 | Field | Value |

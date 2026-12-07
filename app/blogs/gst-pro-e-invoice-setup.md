@@ -73,6 +73,8 @@ If you are registered in one state only, you still need these on, with your one 
 
 4. Click **Save & validate**. GST Pro checks the credentials before connecting to the IRP.
 
+   ![The Enter IRP Credentials dialog in GST Pro with username and password fields and a Save and Validate button.](/blog/gst-pro/how-to-setup-e-invoice-5.webp)
+
 ## Step 4: Generate an e-invoice
 
 1. Go to **GST Pro → B2B & E-invoicing**.

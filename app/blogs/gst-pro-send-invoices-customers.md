@@ -39,6 +39,9 @@ What we do in a case like this: turn on automatic invoice emails from the storeâ
 GST Pro sends invoice emails through your own mail account using SMTP, so customers see your address, not ours.
 
 1. Go to the **Email** page in GST Pro and turn on **Send from my own mail**.
+
+   ![GST Proâ€™s Email page with Send from my own mail turned on, the SMTP settings filled in, and the Test Email button.](/blog/gst-pro/email-automation-using-smtp-0.webp)
+
 2. Enter your SMTP settings (below).
 3. Customize the email body.
 4. Click **Test Email** and check the result in your inbox.

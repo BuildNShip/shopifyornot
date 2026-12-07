@@ -90,6 +90,8 @@ This puts the field at checkout, where it works on any theme.
 
 3. Go to **Online Store → Themes → Edit default theme content**, open **Checkout & System → Checkout contact**, and change **Optional company label** to **Company and GST Number (Optional)**. Save.
 
+   ![A Shopify checkout with the Company and GST Number (Optional) field in the delivery address.](/blog/gst-pro/how-to-collect-customer-b2b-gst-number-from-checkout-page-5.webp)
+
 Customers type both into one field, such as “Astral Commerce & 11QYACZ4377F5Z6”. GST Pro splits it into a company name and a GST number on the invoice.
 
 Tell customers the format in the label or nearby help text, and place a test order to confirm the split.

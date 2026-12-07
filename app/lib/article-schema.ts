@@ -21,6 +21,20 @@ export const gstProApp = {
     },
 };
 
+export const pixiAppId = `${siteUrl}/#pixi-order-printer-app`;
+
+export const pixiApp = {
+    "@type": "SoftwareApplication",
+    "@id": pixiAppId,
+    name: "Pixi Order Printer PDF Invoice",
+    alternateName: ["Pixi", "Pixi Order Printer"],
+    applicationCategory: "BusinessApplication",
+    applicationSubCategory: "Invoices, packing slips and order printing for Shopify",
+    operatingSystem: "Web, Shopify",
+    url: "https://apps.shopify.com/pixi-order-printer",
+    sameAs: ["https://pixi.rldocs.com/"],
+};
+
 function toPlainText(markdown: string) {
     return markdown
         .replace(/```[\s\S]*?```/g, " ")

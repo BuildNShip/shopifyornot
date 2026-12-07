@@ -2,6 +2,7 @@
 title: "How to Customize GST Invoice Numbers in GST Pro"
 description: "Part four of our GST Pro series: set a GST invoice number series with prefixes, suffixes, and a new series each financial year, and start from any number."
 date: "2026-12-06"
+updated: "2026-12-07"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["GST Pro", "Invoice Numbers", "GST", "Tutorial"]

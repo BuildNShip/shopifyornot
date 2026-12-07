@@ -2,6 +2,7 @@
 title: "How to Customize Your GST Invoice Template in GST Pro"
 description: "Part five of our GST Pro series: add tracking details, metafields, translations, a UPI QR code, and label-printer styles to your Shopify GST invoice."
 date: "2026-12-06"
+updated: "2026-12-07"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["GST Pro", "Invoice Template", "Metafields", "UPI", "Tutorial"]

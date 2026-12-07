@@ -2,6 +2,7 @@
 title: "How to Add a UPI QR Code to Shopify GST Invoices"
 description: "Put a dynamic UPI QR code on Shopify GST invoices so B2B buyers can scan and pay the exact amount. How UPI payment links work and how to set one up in GST Pro."
 date: "2026-12-02"
+updated: "2026-12-07"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["UPI", "QR Code", "B2B", "GST Pro", "Invoices"]

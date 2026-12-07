@@ -2,6 +2,7 @@
 title: "GST on Shipping Charges for Shopify Stores in India"
 description: "Which GST rate applies to the delivery fee on a Shopify order, why the highest rate in the order is the usual answer, and how to set shipping GST in GST Pro."
 date: "2026-12-01"
+updated: "2026-12-07"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["GST", "Shipping", "GST Pro", "Shopify India"]

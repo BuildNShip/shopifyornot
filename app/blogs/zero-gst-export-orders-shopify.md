@@ -2,6 +2,7 @@
 title: "Zero GST on Shopify Export Orders: A Setup Guide"
 description: "Exports from India are zero-rated under GST. Here is what that means for a Shopify store shipping abroad, the LUT route, and how to zero GST on export invoices."
 date: "2026-12-01"
+updated: "2026-12-07"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["GST", "Exports", "LUT", "GST Pro", "Shopify India"]

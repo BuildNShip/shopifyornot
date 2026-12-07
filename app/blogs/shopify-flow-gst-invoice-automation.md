@@ -2,6 +2,7 @@
 title: "Automate GST Invoices with Shopify Flow and GST Pro"
 description: "Use Shopify Flow to send GST invoices, estimates, credit notes, and packing slips automatically. Setup steps and five workflows we would build first."
 date: "2026-12-03"
+updated: "2026-12-07"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["Shopify Flow", "Automation", "GST Pro", "Invoices"]

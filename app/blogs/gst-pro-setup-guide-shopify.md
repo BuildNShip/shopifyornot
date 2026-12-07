@@ -2,6 +2,7 @@
 title: "GST Pro Invoice Setup on Shopify: Tax Settings Guide"
 description: "Step one of our GST Pro tutorial series: the tax settings to choose after installing GST Pro on Shopify, from app mode and default GST rate to shipping and exports."
 date: "2026-12-06"
+updated: "2026-12-07"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["GST Pro", "GST", "Shopify Apps", "India", "Tutorial"]

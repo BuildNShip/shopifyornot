@@ -2,6 +2,7 @@
 title: "GST Invoices on Shopify POS: GSTIN and Printing"
 description: "Issue GST invoices from Shopify POS: add a GSTIN and company name at the counter, print with GST Pro, and know when one daily invoice is allowed."
 date: "2026-12-05"
+updated: "2026-12-07"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["Shopify POS", "Retail", "GSTIN", "GST Pro", "Invoices"]

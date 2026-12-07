@@ -2,6 +2,7 @@
 title: "How to Bulk Print GST Invoices on Shopify"
 description: "Print GST invoices for many Shopify orders at once from the Orders page, in batches of 50, and set up a daily packing routine that never misses an invoice."
 date: "2026-12-04"
+updated: "2026-12-07"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["Bulk Print", "Invoices", "GST Pro", "Fulfillment"]

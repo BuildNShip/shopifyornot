@@ -2,6 +2,7 @@
 title: "File GSTR-1 B2B from Shopify with the Offline Tool"
 description: "Upload Shopify B2B invoices to GSTR-1 with the GST Returns Offline Tool: generate the CSV in GST Pro, import it, create the JSON, and upload it to the portal."
 date: "2026-12-05"
+updated: "2026-12-07"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["GSTR-1", "GST Returns", "Offline Tool", "GST Pro", "B2B"]

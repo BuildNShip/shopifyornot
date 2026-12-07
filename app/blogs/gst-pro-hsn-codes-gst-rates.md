@@ -2,6 +2,7 @@
 title: "How to Add HSN Codes and GST Rates in GST Pro"
 description: "Part two of our GST Pro series: add HSN codes and GST rates to Shopify products one at a time, by collection, in bulk, by CSV, or by syncing Shopify HS codes."
 date: "2026-12-06"
+updated: "2026-12-07"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["GST Pro", "HSN Codes", "GST", "Shopify Apps", "Tutorial"]

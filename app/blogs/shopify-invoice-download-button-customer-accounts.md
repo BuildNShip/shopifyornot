@@ -2,6 +2,7 @@
 title: "Add an Invoice Download Button to Shopify Accounts"
 description: "Let customers download GST invoices from their Shopify account order page. Setup for new and legacy customer accounts, and why it cuts support requests."
 date: "2026-12-04"
+updated: "2026-12-07"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["Customer Accounts", "Invoices", "GST Pro", "Shopify"]

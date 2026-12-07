@@ -2,6 +2,7 @@
 title: "How to Translate or Rename Fields on a GST Invoice"
 description: "Print Shopify GST invoices in Hindi or another language, or rename invoice labels to suit your accountant, using GST Pro’s translations. What to keep unchanged."
 date: "2026-12-06"
+updated: "2026-12-07"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["Translations", "Invoices", "Hindi", "GST Pro"]

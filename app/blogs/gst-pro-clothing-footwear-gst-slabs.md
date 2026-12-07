@@ -2,6 +2,7 @@
 title: "Clothing and Footwear GST by Price in GST Pro"
 description: "Part three of our GST Pro series: set price-based GST for clothing and footwear, 5% up to ₹2,500 and 18% above, so every Shopify invoice uses the right slab."
 date: "2026-12-06"
+updated: "2026-12-07"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["GST Pro", "GST", "Apparel", "Footwear", "Tutorial"]

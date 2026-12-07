@@ -2,6 +2,7 @@
 title: "Collect GSTIN in a Shopify Cart Drawer"
 description: "Add GSTIN and company name fields to a Shopify cart drawer with cart attributes, validate the GSTIN format, and get it onto GST invoices with GST Pro."
 date: "2026-12-06"
+updated: "2026-12-07"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["GSTIN", "Cart Drawer", "Liquid", "B2B", "GST Pro"]

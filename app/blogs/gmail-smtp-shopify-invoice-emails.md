@@ -2,6 +2,7 @@
 title: "Gmail SMTP Setup for Shopify Invoice Emails"
 description: "Send Shopify GST invoices from your own Gmail or Google Workspace address: create an app password, enter the SMTP settings, and stay within Google’s limits."
 date: "2026-12-03"
+updated: "2026-12-07"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["Gmail", "SMTP", "Email", "GST Pro", "Invoices"]

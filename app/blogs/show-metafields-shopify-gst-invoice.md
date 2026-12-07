@@ -2,6 +2,7 @@
 title: "How to Show Shopify Metafields on GST Invoices"
 description: "Print product and variant metafields such as size, material, or batch number on Shopify GST invoices: create the metafield, then add it in GST Pro."
 date: "2026-12-02"
+updated: "2026-12-07"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["Metafields", "Invoices", "GST Pro", "Shopify"]

@@ -7,6 +7,9 @@ category: "GST Pro Guides"
 tags: ["HSN Codes", "CSV", "Bulk Edit", "GST Pro"]
 keywords: ["GST Pro invoice HSN CSV", "Shopify bulk HSN code", "Shopify HSN CSV import"]
 readingTime: "6 min read"
+cover:
+    url: "/blog/bulk-update-hsn-codes-csv-shopify.webp"
+    alt: "Glass spice and tea jars with blank kraft labels beside a laptop showing a blurred grid."
 ---
 
 For a catalogue of a few hundred products with different HSN codes and rates, a spreadsheet is the fastest route. GST Pro, the app we build, lets you download every product as a CSV, fill in HSN codes and GST rates, and upload it back. The process is simple. The mistakes happen in the spreadsheet, so most of this guide is about those.

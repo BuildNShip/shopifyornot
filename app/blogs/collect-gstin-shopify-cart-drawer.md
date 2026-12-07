@@ -7,6 +7,9 @@ category: "GST Pro Guides"
 tags: ["GSTIN", "Cart Drawer", "Liquid", "B2B", "GST Pro"]
 keywords: ["GST Pro invoice cart drawer", "Shopify cart drawer GSTIN", "Shopify cart attributes GST"]
 readingTime: "7 min read"
+cover:
+    url: "/blog/collect-gstin-shopify-cart-drawer.webp"
+    alt: "An open oak drawer holding a small woven basket, a folded scarf, and blank business cards."
 ---
 
 GST Pro, the app we build, has a one-click app embed that adds GSTIN and company name fields to a Shopify cart page. Many modern themes skip the cart page and open a cart drawer instead, and the embed cannot always place fields inside a drawer. This guide shows how to add them by hand. It is written for developers and merchants comfortable editing theme code.

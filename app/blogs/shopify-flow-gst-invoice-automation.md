@@ -7,6 +7,9 @@ category: "GST Pro Guides"
 tags: ["Shopify Flow", "Automation", "GST Pro", "Invoices"]
 keywords: ["GST Pro invoice Shopify Flow", "Shopify Flow invoice", "automate GST invoice Shopify"]
 readingTime: "7 min read"
+cover:
+    url: "/blog/shopify-flow-gst-invoice-automation.webp"
+    alt: "A wooden marble run guiding a brass ball beside interlocking brass gears."
 ---
 
 Shopify Flow is Shopify’s free automation app: when something happens in your store, it checks conditions and runs actions. GST Pro, the app we build, adds a **Send document** action to Flow, so invoices and other documents go to the right people without anyone opening the order.

@@ -7,6 +7,9 @@ category: "GST Pro Guides"
 tags: ["Gmail", "SMTP", "Email", "GST Pro", "Invoices"]
 keywords: ["GST Pro invoice email SMTP", "Shopify Gmail SMTP", "Gmail app password SMTP"]
 readingTime: "6 min read"
+cover:
+    url: "/blog/gmail-smtp-shopify-invoice-emails.webp"
+    alt: "White envelopes sealed with green wax beside a brass letter opener and a laptop."
 ---
 
 When a customer receives their invoice, the sender should be you: `orders@yourbrand.in`, not an address they have never seen. GST Pro, the app we build, sends invoice emails through your own mailbox using SMTP, the standard way email apps send mail. Gmail and Google Workspace are what most stores use, so this guide covers them in detail, with other providers at the end.

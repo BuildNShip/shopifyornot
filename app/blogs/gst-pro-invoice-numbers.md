@@ -7,6 +7,9 @@ category: "GST Pro Guides"
 tags: ["GST Pro", "Invoice Numbers", "GST", "Tutorial"]
 keywords: ["GST Pro invoice number", "Shopify GST invoice number", "invoice number series financial year"]
 readingTime: "5 min read"
+cover:
+    url: "/blog/gst-pro-invoice-numbers.webp"
+    alt: "A vintage brass numbering stamp beside a stack of blank paper and a green ink pad."
 ---
 
 A Shopify order number is not a GST invoice number. GST law needs a consecutive series that is unique for each financial year, and most businesses want their own prefix on it. GST Pro, the app we build, lets you set that series, restart it every April, and start from any number you choose.

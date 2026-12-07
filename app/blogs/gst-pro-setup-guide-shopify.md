@@ -7,6 +7,9 @@ category: "GST Pro Guides"
 tags: ["GST Pro", "GST", "Shopify Apps", "India", "Tutorial"]
 keywords: ["GST Pro invoice setup", "GST Pro Shopify", "Shopify GST settings India", "Shopify GST invoice"]
 readingTime: "7 min read"
+cover:
+    url: "/blog/gst-pro-setup-guide-shopify.webp"
+    alt: "A wooden control panel with brass dials and switches beside a printed invoice on a marble counter."
 ---
 
 We build GST Pro, the GST invoice app for Shopify India, and this series walks through setting it up properly, one task per guide. This first part covers the tax settings that decide how every invoice is calculated. Get these right before you touch templates or reports.

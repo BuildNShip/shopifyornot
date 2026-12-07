@@ -7,6 +7,9 @@ category: "GST Pro Guides"
 tags: ["GST", "Exports", "LUT", "GST Pro", "Shopify India"]
 keywords: ["GST Pro invoice export", "Shopify export GST", "zero rated GST export LUT"]
 readingTime: "6 min read"
+cover:
+    url: "/blog/zero-gst-export-orders-shopify.webp"
+    alt: "A brass desk globe beside kraft parcels with blank leather luggage tags."
 ---
 
 When a Shopify store in India ships an order abroad, the invoice should not normally carry Indian GST. Exports are zero-rated. But “zero-rated” does not just mean “no tax”: it comes with a choice of routes and paperwork that decide whether you can claim back the GST you paid on your inputs.

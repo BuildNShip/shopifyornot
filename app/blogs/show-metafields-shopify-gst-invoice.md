@@ -7,6 +7,9 @@ category: "GST Pro Guides"
 tags: ["Metafields", "Invoices", "GST Pro", "Shopify"]
 keywords: ["GST Pro invoice metafields", "Shopify metafields on invoice", "Shopify invoice custom fields"]
 readingTime: "5 min read"
+cover:
+    url: "/blog/show-metafields-shopify-gst-invoice.webp"
+    alt: "A gold ring and chain with small blank tags on a green velvet tray beside a measuring tape."
 ---
 
 Shopify products have a fixed set of fields: title, price, SKU, and a few more. Many stores need more on the invoice: a jewellery store needs purity and weight, a clothing brand needs size and fabric, a supplement brand needs a batch number. Metafields are Shopify’s way to store that extra data, and GST Pro can print them on each invoice line.

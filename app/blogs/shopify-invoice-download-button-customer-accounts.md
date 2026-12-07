@@ -7,6 +7,9 @@ category: "GST Pro Guides"
 tags: ["Customer Accounts", "Invoices", "GST Pro", "Shopify"]
 keywords: ["GST Pro invoice download", "Shopify customer account invoice download", "Shopify download invoice button"]
 readingTime: "5 min read"
+cover:
+    url: "/blog/shopify-invoice-download-button-customer-accounts.webp"
+    alt: "A laptop showing a download arrow beside a desk file holder with a printed invoice."
 ---
 
 “Can you send me the invoice again?” is one of the most common support emails an Indian store gets, usually at month-end when a business buyer is closing their books. A download button on the customer’s order page answers it before they ask.

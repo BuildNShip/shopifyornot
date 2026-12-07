@@ -7,6 +7,9 @@ category: "GST Pro Guides"
 tags: ["GST", "Shipping", "GST Pro", "Shopify India"]
 keywords: ["GST Pro invoice shipping GST", "Shopify shipping GST", "GST on delivery charges"]
 readingTime: "6 min read"
+cover:
+    url: "/blog/gst-on-shipping-charges-shopify.webp"
+    alt: "Stacked kraft parcels on a wooden hand truck beside a roll of paper tape."
 ---
 
 If you charge customers for delivery, that delivery fee is part of what you sell, and it carries GST. The question merchants ask us most is which rate. A store selling only 18% products has an easy answer. A store whose orders mix 5% and 18% products does not.

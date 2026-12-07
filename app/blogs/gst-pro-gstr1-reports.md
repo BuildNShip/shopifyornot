@@ -7,6 +7,9 @@ category: "GST Pro Guides"
 tags: ["GST Pro", "GSTR-1", "GST Returns", "Reports", "Tutorial"]
 keywords: ["GST Pro invoice GSTR-1", "Shopify GSTR-1 report", "Shopify GST report"]
 readingTime: "7 min read"
+cover:
+    url: "/blog/gst-pro-gstr1-reports.webp"
+    alt: "An open ledger book, a brass calculator, and a stack of folders with green tabs."
 ---
 
 Monthly GST filing is where a Shopify store’s data either drops straight into the return or turns into an afternoon of spreadsheet work. GST Pro, the app we build, turns Shopify orders and refunds into the reports your CA files from. Reports are on the Startup plan and above.

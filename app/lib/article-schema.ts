@@ -91,6 +91,20 @@ export const jotlyApp = {
     sameAs: ["https://jotlyapps.com/"],
 };
 
+export const notifyMeAppId = `${siteUrl}/#notify-me-app`;
+
+export const notifyMeApp = {
+    "@type": "SoftwareApplication",
+    "@id": notifyMeAppId,
+    name: "Notify Me! Back in Stock, Preorder",
+    alternateName: ["Notify Me!", "Notify Me"],
+    applicationCategory: "BusinessApplication",
+    applicationSubCategory: "Shopify back in stock alerts and pre-orders",
+    operatingSystem: "Web, Shopify",
+    url: "https://apps.shopify.com/preorder-back-in-stock",
+    sameAs: ["https://notify-me.io/"],
+};
+
 function toPlainText(markdown: string) {
     return markdown
         .replace(/```[\s\S]*?```/g, " ")

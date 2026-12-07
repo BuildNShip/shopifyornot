@@ -47,7 +47,6 @@ export const hypeDiscountsApp = {
     operatingSystem: "Web, Shopify",
     url: "https://apps.shopify.com/hype-discounts",
     sameAs: ["https://discount-docs.usehype.com/"],
-    publisher: { "@type": "Organization", name: "Hype" },
 };
 
 function toPlainText(markdown: string) {

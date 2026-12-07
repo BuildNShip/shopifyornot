@@ -23,7 +23,7 @@ export default function MarketingCopy() {
                 <span className="font-bold text-[#008060] bg-[#E6F7F1] px-1 py-0.5 rounded">
                     21hrs/week
                 </span>{" "}
-                qualifying leads manually — let's eliminate that.
+                qualifying leads manually — let&apos;s eliminate that.
             </motion.p>
         </motion.div>
     );

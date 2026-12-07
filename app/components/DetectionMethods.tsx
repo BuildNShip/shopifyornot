@@ -65,7 +65,7 @@ export default function DetectionMethods() {
                 initial="initial"
                 animate="animate"
             >
-                {methods.map((method, index) => (
+                {methods.map((method) => (
                     <motion.div
                         key={method.title}
                         variants={itemVariants}

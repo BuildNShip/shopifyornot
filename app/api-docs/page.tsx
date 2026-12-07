@@ -2,8 +2,7 @@
 
 import React, { useState } from "react";
 import { motion } from "framer-motion";
-import { Code2, Copy, CheckCheck, ArrowLeft, Zap, Shield, Database, Globe } from "lucide-react";
-import Link from "next/link";
+import { Code2, Copy, CheckCheck, Zap, Shield, Database, Globe } from "lucide-react";
 import LightRaysBackground from "../components/LightRaysBackground";
 
 export default function ApiDocsPage() {
@@ -278,7 +277,7 @@ export default function ApiDocsPage() {
                                     </tr>
                                 </thead>
                                 <tbody>
-                                    {responseFields.map((field, index) => (
+                                    {responseFields.map((field) => (
                                         <tr key={field.field} className="border-b border-[#F6F6F6]">
                                             <td className="py-3 px-4">
                                                 <code className="text-xs font-mono text-[#008060]">

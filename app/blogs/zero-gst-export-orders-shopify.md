@@ -1,0 +1,75 @@
+---
+title: "Zero GST on Shopify Export Orders: A Setup Guide"
+description: "Exports from India are zero-rated under GST. Here is what that means for a Shopify store shipping abroad, the LUT route, and how to zero GST on export invoices."
+date: "2026-12-01"
+author: "Team ShopifyOrNot"
+category: "GST Pro Guides"
+tags: ["GST", "Exports", "LUT", "GST Pro", "Shopify India"]
+readingTime: "6 min read"
+---
+
+When a Shopify store in India ships an order abroad, the invoice should not normally carry Indian GST. Exports are zero-rated. But “zero-rated” does not just mean “no tax”: it comes with a choice of routes and paperwork that decide whether you can claim back the GST you paid on your inputs.
+
+We build GST Pro, the GST invoice app for Shopify India. This guide covers the rule in plain terms and the setting that zeros GST on export invoices. Your CA should confirm the route for your business.
+
+**Checked December 7, 2026.** Part of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify).
+
+## What zero-rated means
+
+Under [section 16 of the IGST Act](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_IGST_Act/active/chaptervii/section16_v1.00.html), exports are zero-rated supplies. You can still claim input tax credit on what you bought to make or sell them. There are two ways to export:
+
+| Route | What you do | What you get back |
+| --- | --- | --- |
+| **Under a Letter of Undertaking (LUT) or bond** | Export without charging IGST | A refund of unused input tax credit |
+| **With payment of IGST** | Charge and pay IGST on the export | A refund of the IGST paid |
+
+Most small exporters use the LUT route, because no tax is paid up front. An LUT is filed online on the GST portal, in Form GST RFD-11, and is renewed each financial year.
+
+One condition worth knowing: if payment for exported goods is not received in time, the law can require you to pay the tax back. Keep proof of payment for every export order.
+
+## Set it up in GST Pro
+
+1. Go to **GST Pro → Settings → Tax Settings**.
+2. Turn on **International / Export orders should have zero GST**.
+3. Save.
+
+Every order shipped outside India now shows GST as zero on the invoice.
+
+If you export with payment of IGST instead, leave this off and check with your CA how the IGST should appear.
+
+## What to add to an export invoice
+
+Under the LUT route, export invoices typically carry a statement that the supply is meant for export under LUT without payment of IGST, with your LUT reference. You can add text like this to your template using [GST Pro’s translations and template settings](/blog/gst-pro-customize-invoice-template). Your CA can give you the exact wording they want.
+
+Also check:
+
+- the customer’s overseas address is complete;
+- HSN codes are on every product, since export documents need them. See [adding HSN codes](/blog/gst-pro-hsn-codes-gst-rates).
+
+## Check Shopify’s checkout
+
+The invoice setting does not change what Shopify charges at checkout. Make sure customers in other countries are not charged Indian GST at checkout either, under your tax settings in Shopify. Its [India GST guide](https://help.shopify.com/en/manual/taxes/india-gst) explains them. Place a test order to an international address and compare the checkout with the invoice.
+
+## Exports by courier
+
+Many Shopify exports go by courier rather than through a freight forwarder. Courier exports have their own customs process and value limits. Your courier can tell you what they need from you, usually a copy of the invoice and KYC documents.
+
+## FAQ
+
+### Do I charge GST on Shopify orders shipped abroad?
+
+Not normally. Exports are zero-rated. Under an LUT you export without charging IGST.
+
+### What is an LUT in GST?
+
+A Letter of Undertaking lets you export without paying IGST. It is filed online in Form GST RFD-11 and renewed each financial year.
+
+### How do I zero GST on export invoices in GST Pro?
+
+Turn on “International / Export orders should have zero GST” under Settings → Tax Settings.
+
+### Can I still claim input tax credit on exports?
+
+Yes. Zero-rated supplies keep input tax credit, and under the LUT route you can claim a refund of unused credit.
+
+**Back to:** [GST Pro tax settings guide](/blog/gst-pro-setup-guide-shopify).

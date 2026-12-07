@@ -1,0 +1,82 @@
+---
+title: "GST Invoices on Shopify POS: GSTIN and Printing"
+description: "Issue GST invoices from Shopify POS: add a GSTIN and company name at the counter, print with GST Pro, and know when one daily invoice is allowed."
+date: "2026-12-05"
+author: "Team ShopifyOrNot"
+category: "GST Pro Guides"
+tags: ["Shopify POS", "Retail", "GSTIN", "GST Pro", "Invoices"]
+readingTime: "6 min read"
+---
+
+Selling in person brings two GST questions online stores rarely face. A business customer at the counter wants their GSTIN on the bill, now. And a busy store wonders whether every walk-in purchase needs its own invoice.
+
+GST Pro, the app we build, works inside Shopify POS: it adds a tile for GSTIN and company name, and prints invoices from the POS order. This guide covers the setup, the counter workflow, and what the rules say.
+
+**Checked December 7, 2026.** Part of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify).
+
+## What the rules say about retail invoices
+
+From [Rule 46 of the CGST Rules](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter6/rule46_v1.00.html):
+
+- **Registered buyers** need a full tax invoice with their name, address, and GSTIN, so they can claim input tax credit.
+- **Unregistered buyers** with a taxable value of ₹50,000 or more need their name, address, delivery address, and state on the invoice.
+- **Unregistered buyers who do not ask for an invoice:** the supplier may issue one consolidated invoice for all such sales at the end of each day.
+
+That last point helps busy counters. Even so, most stores print a bill for every sale, because customers expect one for returns and warranties.
+
+## One-time setup
+
+1. In Shopify admin, go to **Sales channels → Point of Sale → Settings → POS apps**.
+2. Click **Add GSTIN and Company Name to Cart**.
+3. Click **Add** next to **Smart Grid tile**.
+
+The tile now appears on the POS home screen.
+
+## At the counter: a business customer
+
+1. Start a new order and tap **Add customer**. Search for them, or create a new customer.
+2. Add the products to the cart.
+3. On the POS home screen, tap **Add GSTIN and Company Name**.
+4. Enter the GSTIN and company name.
+5. Open the cart and check the details show there.
+6. Take payment as usual.
+
+## Print the invoice
+
+1. In POS, go to **Orders** and open the order.
+2. Tap **Print with GST Pro**.
+3. Tap **Generate invoice**.
+4. Check the GSTIN and company name are on it, and print.
+
+You can do the same from the order in Shopify admin on the web.
+
+## Tips for the counter
+
+- **Check the GSTIN.** It is 15 characters: a 2-digit state code, the 10-character PAN, and three more characters. For large orders, check it on the [GST portal’s taxpayer search](https://services.gst.gov.in/services/searchtp).
+- **Save the customer.** Once a business customer’s GSTIN is on their profile, the next order is faster.
+- **Place of supply.** For goods sold over the counter, the place of supply is your store, so CGST and SGST apply even if the buyer is from another state.
+- **Printer.** If you print on a thermal printer, see the font fix in [the invoice template guide](/blog/gst-pro-customize-invoice-template). POS printing is on GST Pro’s Advanced plan.
+
+## Online and in-store together
+
+The same invoice series, HSN codes, and reports cover POS and online orders. A business buyer can order online and collect in store, or buy in store and download the invoice later from their account.
+
+## FAQ
+
+### Can Shopify POS print GST invoices?
+
+Yes, with GST Pro. Open the order in POS, tap Print with GST Pro, then Generate invoice.
+
+### How do I add a customer’s GSTIN on Shopify POS?
+
+Add GST Pro’s Smart Grid tile, then tap Add GSTIN and Company Name during the sale.
+
+### Does every retail sale need its own GST invoice?
+
+For unregistered buyers who do not ask for one, Rule 46 allows one consolidated invoice at the end of each day. Registered buyers need their own invoice.
+
+### Is IGST charged to an out-of-state customer at my store?
+
+Not for goods sold over the counter. The place of supply is your store, so CGST and SGST apply.
+
+**Back to:** [Collect GSTIN from B2B customers](/blog/gst-pro-collect-gstin-b2b).

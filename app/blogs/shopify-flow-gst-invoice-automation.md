@@ -1,0 +1,108 @@
+---
+title: "Automate GST Invoices with Shopify Flow and GST Pro"
+description: "Use Shopify Flow to send GST invoices, estimates, credit notes, and packing slips automatically. Setup steps and five workflows we would build first."
+date: "2026-12-03"
+author: "Team ShopifyOrNot"
+category: "GST Pro Guides"
+tags: ["Shopify Flow", "Automation", "GST Pro", "Invoices"]
+readingTime: "7 min read"
+---
+
+Shopify Flow is Shopify’s free automation app: when something happens in your store, it checks conditions and runs actions. GST Pro, the app we build, adds a **Send document** action to Flow, so invoices and other documents go to the right people without anyone opening the order.
+
+This needs GST Pro’s Business plan or above.
+
+**Checked December 7, 2026.** Part of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify).
+
+## How a workflow is built
+
+Every Flow workflow has three parts, described in [Shopify’s Flow guide](https://help.shopify.com/en/manual/shopify-flow):
+
+| Part | Example |
+| --- | --- |
+| **Trigger** | Order paid |
+| **Condition** (optional) | Customer has the tag “B2B” |
+| **Action** | GST Pro: send the invoice to the customer and accounts team |
+
+## Step-by-step setup
+
+1. Install **Shopify Flow** from the App Store if you have not, and open it.
+2. Click **Create workflow**.
+3. **Choose a trigger**, such as **Order created**, **Order paid**, or **Draft order created**. Use the search bar to find it.
+4. **Add conditions** if you want to filter, with the **+** button. Common filters: order value, customer tags, product type, shipping location.
+5. **Add the action:** click **+**, search for **GST Pro**, and choose **Send document**.
+6. **Fill in the form:**
+   - **Document type:** invoice, estimate, credit note, or packing slip.
+   - **Send to email**, **Email subject**, **Email body.** Tick **Email body contains HTML** to format the body with HTML.
+   - **CC** and **BCC** recipients.
+   - **Include PDF attachment**, and a **custom file name** for the PDF.
+   - For draft-order triggers, set **Draft order ID** to `{{draftOrder.id}}`.
+7. Click **Turn on workflow**.
+
+You can use Flow variables in the email fields, such as the customer’s name or order number, so each email is personal.
+
+## Five workflows we would build first
+
+### 1. B2B invoice to the buyer and your accounts team
+
+- **Trigger:** Order paid
+- **Condition:** customer tags include “B2B”
+- **Action:** send the invoice to the customer, BCC your accounts inbox, with the PDF attached
+
+Business buyers need the invoice for their books, and your team gets a copy without searching.
+
+### 2. Estimate for wholesale quotes
+
+- **Trigger:** Draft order created
+- **Action:** send an estimate with the PDF, Draft order ID set to `{{draftOrder.id}}`
+
+Wholesale buyers get a formal quote the moment your team creates the draft order.
+
+### 3. Credit note on refund
+
+- **Trigger:** Refund created
+- **Action:** send the credit note to the customer
+
+The customer gets a record of the refund. Credit notes matter for GST: they reduce your tax liability and must be declared on time, under [section 34 of the CGST Act](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter7/section34_v1.00.html).
+
+### 4. Packing slip to the warehouse
+
+- **Trigger:** Order paid
+- **Condition:** shipping location is a particular warehouse
+- **Action:** send the packing slip to that warehouse’s email
+
+Useful when a third-party warehouse fulfils some orders.
+
+### 5. High-value orders to the owner
+
+- **Trigger:** Order paid
+- **Condition:** order total above an amount you choose, such as ₹50,000
+- **Action:** send the invoice to the owner
+
+Above ₹50,000, goods movements may also need an e-way bill under [Rule 138](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter16/rule138_v1.00.html), so an alert on large orders is a useful prompt.
+
+## Before you turn it on
+
+- **Test with your own email** first, in place of the customer’s.
+- **Avoid doubles.** If GST Pro already emails every invoice automatically, a Flow invoice email will send a second one. Use Flow for documents and recipients the automatic email does not cover.
+- **Name workflows clearly**, such as “B2B invoice → buyer + accounts”, so the team knows what each does.
+
+## FAQ
+
+### Can Shopify Flow send GST invoices?
+
+Yes, with GST Pro’s Send document action, on GST Pro’s Business plan and above.
+
+### Which documents can GST Pro send through Flow?
+
+Invoices, estimates, credit notes, and packing slips.
+
+### How do I send an estimate for a draft order?
+
+Use the Draft order created trigger and set the Draft order ID field to `{{draftOrder.id}}`.
+
+### Can I attach the invoice as a PDF?
+
+Yes. Tick Include PDF attachment, and optionally set a file name.
+
+**Back to:** [Send GST invoices to customers](/blog/gst-pro-send-invoices-customers).

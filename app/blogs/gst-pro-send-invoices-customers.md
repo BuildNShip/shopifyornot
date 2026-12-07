@@ -115,6 +115,13 @@ Shopify lets you select up to 50 orders at a time, so print in batches of 50.
 
 Invoices can also go out on WhatsApp through Wavy, a separate WhatsApp app that connects to GST Pro. WhatsApp’s own rules on consent and message templates apply; our guide to [WhatsApp order updates on Shopify](/blog/whatsapp-order-updates-shopify) explains them.
 
+## Go deeper
+
+- [Gmail SMTP setup](/blog/gmail-smtp-shopify-invoice-emails)
+- [Automate invoices with Shopify Flow](/blog/shopify-flow-gst-invoice-automation)
+- [Bulk print GST invoices](/blog/bulk-print-gst-invoices-shopify)
+- [Invoice download button in customer accounts](/blog/shopify-invoice-download-button-customer-accounts)
+
 ## FAQ
 
 ### How do I email GST invoices automatically from my own address?

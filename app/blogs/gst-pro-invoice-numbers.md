@@ -61,6 +61,10 @@ Print the invoice for that order to confirm before going live.
 - **Several GSTINs.** If you are registered in more than one state, each registration needs its own series. Plan prefixes per location.
 - **Ignore the legacy guide.** GST Pro’s older method lives under “Customise Invoice numbers (Legacy)” in the docs. The financial-year settings above replace it.
 
+## Go deeper
+
+- [Switching GST invoice apps mid-year](/blog/switch-gst-invoice-app-shopify)
+
 ## FAQ
 
 ### Can I add a prefix to GST invoice numbers in GST Pro?

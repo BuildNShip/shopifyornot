@@ -1,0 +1,90 @@
+---
+title: "File GSTR-1 B2B from Shopify with the Offline Tool"
+description: "Upload Shopify B2B invoices to GSTR-1 with the GST Returns Offline Tool: generate the CSV in GST Pro, import it, create the JSON, and upload it to the portal."
+date: "2026-12-05"
+author: "Team ShopifyOrNot"
+category: "GST Pro Guides"
+tags: ["GSTR-1", "GST Returns", "Offline Tool", "GST Pro", "B2B"]
+readingTime: "7 min read"
+---
+
+Typing B2B invoices into the GST portal one at a time is fine for five invoices and painful for five hundred. The government’s **Returns Offline Tool** lets you import invoices from a file instead, check them on your computer, and upload one JSON file to the portal.
+
+GST Pro, the app we build, exports Shopify B2B invoices in the format the tool expects. This guide walks through the whole route, for you or your CA.
+
+**Checked December 7, 2026.** Part of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify).
+
+## When to use it
+
+| Situation | Best route |
+| --- | --- |
+| A handful of B2B invoices a month | Enter them directly on the portal |
+| Dozens or hundreds of B2B invoices | Offline Tool with GST Pro’s CSV |
+| A CA filing for you | Send them GST Pro’s GSTR-1 report or offline CSV |
+
+The offline CSV covers the B2B section of GSTR-1, Table 4: invoices to registered buyers, SEZ supplies, and deemed exports. B2C sales and the HSN summary come from GST Pro’s other [GSTR-1 reports](/blog/gst-pro-gstr1-reports).
+
+## Before you start
+
+- Every B2B order has a correct GSTIN. Orders without one are not B2B in the return. See [collecting GSTIN](/blog/gst-pro-collect-gstin-b2b).
+- Every product has an HSN code. See [adding HSN codes](/blog/gst-pro-hsn-codes-gst-rates).
+- You know the return period, and whether you file monthly or quarterly.
+
+## Step 1: Generate the CSV in GST Pro
+
+1. Go to **GST Pro → Reports**.
+2. Find **GSTR-1 B2B Offline (CSV)** and generate it for the return period.
+3. Download the file.
+
+## Step 2: Install the Returns Offline Tool
+
+1. On the [GST portal](https://www.gst.gov.in), go to **Downloads → Offline Tools → Returns Offline Tool**.
+2. Click **Download**.
+3. Extract the zip file, open it, and run the installer. It works on Windows.
+
+## Step 3: Import the CSV
+
+1. Open the tool and click **New**.
+2. Enter your **GSTIN**, the **return period**, and the **financial year**. Check these carefully; a wrong period means the file will not upload.
+3. Click **Proceed**.
+4. Click **Import Files**.
+5. Choose the section **B2B, SEZ, DE Invoices – 4A, 4B, 6B, 6C**.
+6. Click **Import CSV** and select the file from GST Pro.
+
+## Step 4: Check and generate the JSON
+
+1. Click **View Summary**.
+2. Look for errors, red flags, or missing values. Common ones: an invalid GSTIN, a missing place of supply, or a rate that does not match the tax amount.
+3. Fix errors at the source, in Shopify or GST Pro, then export again. Fixing them only in the tool leaves your records and your return out of step.
+4. Click **Generate File**. The tool creates a `.json` file.
+
+## Step 5: Upload to the portal
+
+1. Log in to the [GST portal](https://www.gst.gov.in).
+2. Open GSTR-1 for the same return period.
+3. Choose to prepare offline and upload the JSON file.
+4. Wait for processing, then check the summary on the portal before you file.
+
+## Deadlines
+
+Monthly filers file GSTR-1 by the 11th of the next month. Quarterly filers under the QRMP scheme can upload B2B invoices for the first two months through the Invoice Furnishing Facility (IFF), and file GSTR-1 for the quarter. Uploading B2B invoices on time matters to your buyers: their input tax credit depends on your invoices appearing in their records.
+
+## FAQ
+
+### What is the GST Returns Offline Tool?
+
+A free government tool for preparing GST returns on your computer. It imports invoice files and creates a JSON file to upload to the portal.
+
+### Which GSTR-1 section does GST Pro’s offline CSV fill?
+
+B2B, SEZ, and deemed export invoices: 4A, 4B, 6B, 6C.
+
+### Does the Offline Tool work on Mac?
+
+The tool is distributed as a Windows installer. Use a Windows computer, or ask your CA to run it.
+
+### Why did my JSON upload fail?
+
+Usually a mismatch: a wrong GSTIN, return period, or financial year entered in the tool.
+
+**Back to:** [Generate GSTR-1 and GST reports](/blog/gst-pro-gstr1-reports).

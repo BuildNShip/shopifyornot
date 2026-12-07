@@ -78,6 +78,12 @@ GST Pro templates work on thermal label printers, but the default font can print
 
 Under **Branding and style** you can add your logo and adjust the look. GST Pro has several templates; pick the one closest to what you need before customizing, since changes are saved per template.
 
+## Go deeper
+
+- [Add a UPI QR code to invoices](/blog/upi-qr-code-gst-invoice-shopify)
+- [Show Shopify metafields on invoices](/blog/show-metafields-shopify-gst-invoice)
+- [Translate or rename invoice fields](/blog/translate-gst-invoice-shopify)
+
 ## FAQ
 
 ### How do I show tracking numbers on a GST Pro invoice?

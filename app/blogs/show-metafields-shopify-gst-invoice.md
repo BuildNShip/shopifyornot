@@ -1,0 +1,99 @@
+---
+title: "How to Show Shopify Metafields on GST Invoices"
+description: "Print product and variant metafields such as size, material, or batch number on Shopify GST invoices: create the metafield, then add it in GST Pro."
+date: "2026-12-02"
+author: "Team ShopifyOrNot"
+category: "GST Pro Guides"
+tags: ["Metafields", "Invoices", "GST Pro", "Shopify"]
+readingTime: "5 min read"
+---
+
+Shopify products have a fixed set of fields: title, price, SKU, and a few more. Many stores need more on the invoice: a jewellery store needs purity and weight, a clothing brand needs size and fabric, a supplement brand needs a batch number. Metafields are Shopify’s way to store that extra data, and GST Pro can print them on each invoice line.
+
+We build GST Pro, the GST invoice app for Shopify India. This guide covers both halves: creating the metafield in Shopify and showing it on the invoice.
+
+**Checked December 7, 2026.** Part of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify).
+
+## What a metafield is
+
+A metafield is a custom field with three parts:
+
+- a **namespace**, which groups related fields, usually `custom`;
+- a **key**, the field’s name, such as `material`;
+- a **value**, filled in per product or per variant.
+
+Together the namespace and key identify it: `custom.material`.
+
+**Product or variant?** Use a product metafield when the value is the same for every variant (material, country of origin). Use a variant metafield when it changes per variant (size, weight, batch).
+
+## Step 1: Create the metafield in Shopify
+
+1. In Shopify admin, go to **Settings → Custom data**.
+2. Choose **Products** or **Variants**.
+3. Click **Add definition**, give it a name, and note the namespace and key Shopify creates, such as `custom.material`.
+4. Pick a type, such as single-line text.
+5. Save.
+
+Then fill in the value on each product or variant. Shopify’s [metafield definitions guide](https://help.shopify.com/en/manual/custom-data/metafields/metafield-definitions/creating-custom-metafield-definitions#create-a-custom-definition) covers the details.
+
+For many products, fill values in bulk with Shopify’s bulk editor or a CSV import rather than one at a time.
+
+## Step 2: Show it on the invoice
+
+1. In GST Pro, go to **Templates**, choose your template, and click **Customize**.
+2. Select **Line items**.
+3. Turn on **Show product metafields**, **Show product variant metafields**, or both.
+4. In the box under each, enter the fields in the format `Label | namespace.key`.
+5. Click **Save Template**.
+
+The part before the pipe (`|`) is the heading printed on the invoice. The part after it is the metafield. For example:
+
+```text
+Material | custom.material
+```
+
+prints “Material” with each product’s material value.
+
+To add several, separate them with commas:
+
+```text
+Size | custom.size, Fabric | custom.fabric, Batch | custom.batch_number
+```
+
+Open an order and view its invoice to check.
+
+## Ideas by store type
+
+| Store | Useful metafields |
+| --- | --- |
+| Clothing | Size, fabric, care instructions |
+| Jewellery | Purity, gross and net weight |
+| Supplements and food | Batch number, expiry date |
+| Electronics | Model number, warranty period |
+| Handmade | Artisan name, region |
+
+## Troubleshooting
+
+- **Nothing prints.** Check the namespace and key match exactly, including underscores. `custom.batch_number` and `custom.batchnumber` are different fields.
+- **Printed for some items only.** The value is empty on the others. Fill it in, or accept a blank.
+- **Product versus variant.** A variant value will not appear if you only turned on product metafields.
+
+## FAQ
+
+### Can GST Pro show Shopify metafields on invoices?
+
+Yes. Turn on product or variant metafields under Line items in the template, and list them as `Label | namespace.key`.
+
+### How do I find a metafield’s namespace and key?
+
+In Shopify admin, under Settings → Custom data, open the definition. It shows the namespace and key, such as `custom.size`.
+
+### Can I show more than one metafield?
+
+Yes. Separate each `Label | namespace.key` entry with a comma.
+
+### Should I use a product or variant metafield?
+
+Product for values shared by every variant, variant for values that change, such as size or batch.
+
+**Back to:** [Customize your GST invoice template](/blog/gst-pro-customize-invoice-template).

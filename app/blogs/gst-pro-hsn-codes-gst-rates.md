@@ -80,6 +80,10 @@ Use the filter on the GST Pro **Products** page to show products missing an HSN 
 
 Since May 2025, GSTR-1 Table 12 is split into B2B and B2C tabs and HSN codes must be chosen from a dropdown, per the [GSTN advisory](https://tutorial.gst.gov.in/downloads/news/updated_advisory_hsn_table12_25042025.pdf). Clean codes on products mean the HSN summary in [GST Pro’s GSTR-1 report](/blog/gst-pro-gstr1-reports) drops straight in.
 
+## Go deeper
+
+- [Bulk update HSN codes with a CSV](/blog/bulk-update-hsn-codes-csv-shopify)
+
 ## FAQ
 
 ### Can I bulk update HSN codes in GST Pro?

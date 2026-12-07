@@ -1,0 +1,118 @@
+---
+title: "Collect GSTIN in a Shopify Cart Drawer"
+description: "Add GSTIN and company name fields to a Shopify cart drawer with cart attributes, validate the GSTIN format, and get it onto GST invoices with GST Pro."
+date: "2026-12-06"
+author: "Team ShopifyOrNot"
+category: "GST Pro Guides"
+tags: ["GSTIN", "Cart Drawer", "Liquid", "B2B", "GST Pro"]
+readingTime: "7 min read"
+---
+
+GST Pro, the app we build, has a one-click app embed that adds GSTIN and company name fields to a Shopify cart page. Many modern themes skip the cart page and open a cart drawer instead, and the embed cannot always place fields inside a drawer. This guide shows how to add them by hand. It is written for developers and merchants comfortable editing theme code.
+
+**Checked December 7, 2026.** Part of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify). Collecting GSTIN is on GST Pro’s Business plan and above.
+
+**Before editing:** duplicate your theme under **Online Store → Themes → ⋯ → Duplicate**, and work on the copy.
+
+## How it works
+
+The fields use **cart attributes**: key-value pairs that travel from the cart to the order, described in [Shopify’s cart template reference](https://shopify.dev/docs/storefronts/themes/architecture/templates/cart#cart-attributes). GST Pro looks for two keys:
+
+| Attribute | Holds |
+| --- | --- |
+| `company_name` | The buyer’s company name |
+| `gstin_number` | The buyer’s GSTIN |
+
+When an order arrives with these attributes, GST Pro saves them to the customer and prints them on the invoice.
+
+Any input named `attributes[key]` inside the cart form is sent with the cart when the customer checks out. That is all the code needs to do.
+
+## Step 1: Find the cart drawer form
+
+Open **Online Store → Themes → Edit code** on your copy and find the drawer. In Dawn and many themes based on it, the drawer is in `snippets/cart-drawer.liquid`. Look for the `<form>` that posts to the cart, usually with `action="{{ routes.cart_url }}"`.
+
+## Step 2: Add the fields inside the form
+
+Place this inside that `<form>`, above the checkout button:
+
+```html
+<p class="cart-attribute__field gst-invoice__field gst-invoice__field--company">
+  <label for="company_name">Company Name</label>
+  <input class="gst-invoice__input" id="company_name" type="text"
+         name="attributes[company_name]" value="{{ cart.attributes.company_name }}">
+</p>
+<p class="cart-attribute__field gst-invoice__field gst-invoice__field--gst">
+  <label for="gstin_number">GST Number</label>
+  <input class="gst-invoice__input" id="gstin_number" type="text"
+         name="attributes[gstin_number]" value="{{ cart.attributes.gstin_number }}"
+         maxlength="15" style="text-transform: uppercase"
+         pattern="[0-9]{2}[A-Z]{5}[0-9]{4}[A-Z][1-9A-Z]Z[0-9A-Z]"
+         title="15-character GSTIN, for example 27ABCDE1234F1Z5">
+</p>
+```
+
+This is GST Pro’s documented snippet with three additions:
+
+- `value="{{ cart.attributes... }}"` keeps what the customer typed if they reopen the drawer.
+- `maxlength`, `pattern`, and `title` check the GSTIN format before checkout.
+- `text-transform: uppercase` shows the GSTIN in capitals as they type.
+
+Leave out the company name block if you only need the GSTIN.
+
+## The GSTIN format
+
+The `pattern` follows the structure of a GSTIN:
+
+| Characters | Meaning |
+| --- | --- |
+| 1–2 | State code |
+| 3–12 | The business’s PAN |
+| 13 | Entity number for the same PAN in that state |
+| 14 | “Z” by default |
+| 15 | Check character |
+
+The pattern only checks the shape. A correctly shaped GSTIN can still belong to someone else, so check large B2B orders on the [GST portal’s taxpayer search](https://services.gst.gov.in/services/searchtp).
+
+Note that `pattern` checks lowercase input as invalid. If customers type lowercase, the browser will ask them to correct it.
+
+## If the field sits outside the form
+
+Some drawers place their footer outside the `<form>`. An input outside the form is not sent. Two fixes:
+
+- Move the fields inside the form element, or
+- add a `form` attribute that points to the form’s `id`, such as `form="CartDrawer-Form"` in Dawn.
+
+## Checkout without the cart form
+
+If your store sends customers to checkout without the cart form, such as a “Buy now” button, set the same attributes with Shopify’s cart API before redirecting: a request to `/cart/update.js` with `attributes[company_name]` and `attributes[gstin_number]`.
+
+## Step 3: Test it
+
+1. Add a product, open the drawer, and enter a company name and test GSTIN.
+2. Place a test order.
+3. In Shopify admin, open the order: the attributes appear under **Additional details**.
+4. Open the GST Pro invoice and check both print.
+
+## No code? Use checkout instead
+
+If editing theme code is not an option, GST Pro can collect the GSTIN through Shopify’s checkout company field instead. See [collecting GSTIN from B2B customers](/blog/gst-pro-collect-gstin-b2b).
+
+## FAQ
+
+### Why don’t GST fields show in my cart drawer?
+
+The app embed places fields on cart pages and may not reach a drawer. Add the fields to the drawer’s form by hand.
+
+### Which attribute names does GST Pro read?
+
+`company_name` and `gstin_number`.
+
+### How do I validate a GSTIN in the cart?
+
+Add `maxlength="15"` and a `pattern` that matches the GSTIN structure to the input.
+
+### Where do cart attributes appear in Shopify admin?
+
+On the order page, under Additional details.
+
+**Back to:** [Collect GSTIN from B2B customers](/blog/gst-pro-collect-gstin-b2b).

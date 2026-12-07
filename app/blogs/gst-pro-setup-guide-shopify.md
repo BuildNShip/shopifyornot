@@ -26,6 +26,23 @@ If you are still deciding whether to use GST Pro at all, start with our [GST Pro
 8. [Set up e-invoicing](/blog/gst-pro-e-invoice-setup)
 9. [Generate GSTR-1 and GST reports](/blog/gst-pro-gstr1-reports)
 
+## In-depth guides
+
+- [GST on shipping charges](/blog/gst-on-shipping-charges-shopify)
+- [Zero GST on export orders](/blog/zero-gst-export-orders-shopify)
+- [Bulk update HSN codes with a CSV](/blog/bulk-update-hsn-codes-csv-shopify)
+- [Switching GST invoice apps mid-year](/blog/switch-gst-invoice-app-shopify)
+- [Add a UPI QR code to invoices](/blog/upi-qr-code-gst-invoice-shopify)
+- [Show Shopify metafields on invoices](/blog/show-metafields-shopify-gst-invoice)
+- [Translate or rename invoice fields](/blog/translate-gst-invoice-shopify)
+- [Gmail SMTP setup](/blog/gmail-smtp-shopify-invoice-emails)
+- [Automate invoices with Shopify Flow](/blog/shopify-flow-gst-invoice-automation)
+- [Bulk print GST invoices](/blog/bulk-print-gst-invoices-shopify)
+- [Invoice download button in customer accounts](/blog/shopify-invoice-download-button-customer-accounts)
+- [Collect GSTIN in a cart drawer](/blog/collect-gstin-shopify-cart-drawer)
+- [GST invoices on Shopify POS](/blog/gst-invoice-shopify-pos)
+- [File GSTR-1 B2B with the Offline Tool](/blog/gstr1-b2b-offline-tool-shopify)
+
 ## Before you start
 
 Shopify calculates tax at checkout, but it does not produce a GST-compliant invoice. Its own [India GST guide](https://help.shopify.com/en/manual/taxes/india-gst) says so and points merchants to apps. It also asks you to review its default Indian tax rates rather than accept them. Do that first, so the tax customers pay at checkout matches what your invoices will show.
@@ -88,6 +105,11 @@ Open a recent order and print its invoice. Check:
 - shipping carries the GST you expect.
 
 The CGST/SGST versus IGST split follows the place of supply, which for goods is where delivery ends, under [section 10 of the IGST Act](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_IGST_Act/active/chapterv/section10_v1.00.html). If you have not added HSN codes yet, that is the next guide.
+
+## Go deeper
+
+- [GST on shipping charges](/blog/gst-on-shipping-charges-shopify)
+- [Zero GST on export orders](/blog/zero-gst-export-orders-shopify)
 
 ## FAQ
 

@@ -1,0 +1,76 @@
+---
+title: "How to Translate or Rename Fields on a GST Invoice"
+description: "Print Shopify GST invoices in Hindi or another language, or rename invoice labels to suit your accountant, using GST Pro’s translations. What to keep unchanged."
+date: "2026-12-06"
+author: "Team ShopifyOrNot"
+category: "GST Pro Guides"
+tags: ["Translations", "Invoices", "Hindi", "GST Pro"]
+readingTime: "5 min read"
+---
+
+An invoice is read by your customer, your customer’s accountant, and occasionally a tax officer. Sometimes the default labels do not suit any of them. A Gujarati wholesale buyer may prefer Gujarati. Your CA may want “Taxable value” where the template says something else. GST Pro, the app we build, lets you replace every label on the invoice with your own text.
+
+**Checked December 7, 2026.** Part of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify).
+
+## What you can change
+
+Translations in GST Pro cover the **labels** on the invoice: headings like “Invoice”, “Bill to”, “Qty”, “Rate”, and “Total”. They do not change your data, such as product names or addresses, which come from Shopify.
+
+You can use it two ways:
+
+| Use | Example |
+| --- | --- |
+| **Translate** into another language | “Invoice” → “बीजक” |
+| **Rename** in English | “Item” → “Description of goods” |
+
+## Translate the invoice
+
+1. In Shopify, open **GST Pro → Settings → Translations**.
+2. You will see every field included on the invoice.
+3. Clear a field and type the translated text.
+4. Repeat for each field, then click **Save**.
+5. Open an order’s invoice to check.
+
+**Bilingual invoices.** You can type both languages in one label, such as “Invoice / बीजक”. This keeps the invoice readable for everyone, including an auditor.
+
+## Rename line item columns
+
+1. Go to **GST Pro → Settings → Translations → Line items**.
+2. Edit the column labels, such as changing “Item” to “Description” or “HSN” to “HSN/SAC”.
+3. Save, and check an invoice.
+
+## What to keep recognisable
+
+GST law does not prescribe a language for invoices, but [Rule 46](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter6/rule46_v1.00.html) does prescribe what an invoice must contain. Whatever you call the labels, the invoice must still clearly show:
+
+- your GSTIN, and the buyer’s if registered;
+- the invoice number and date;
+- HSN codes;
+- taxable value, tax rates, and tax amounts for CGST, SGST, or IGST;
+- place of supply for interstate sales.
+
+Keep tax terms like **GSTIN**, **HSN**, **CGST**, **SGST**, and **IGST** as they are, even in a translated invoice. They are what officers and accountants look for.
+
+## Product names in other languages
+
+Translations change labels, not product titles. If you want product names in another language, that comes from Shopify: you could store a translated name in a metafield and print it as an extra line. See [showing metafields on invoices](/blog/show-metafields-shopify-gst-invoice).
+
+## FAQ
+
+### Can I print a GST invoice in Hindi?
+
+Yes. Replace each label under GST Pro Settings → Translations with the Hindi text.
+
+### Is an English GST invoice mandatory?
+
+The rules list required contents, not a language. A bilingual invoice keeps it readable for everyone.
+
+### Can I rename invoice columns without translating?
+
+Yes. Edit the labels under Translations → Line items.
+
+### Do translations change product names?
+
+No. Labels only. Product names come from Shopify.
+
+**Back to:** [Customize your GST invoice template](/blog/gst-pro-customize-invoice-template).

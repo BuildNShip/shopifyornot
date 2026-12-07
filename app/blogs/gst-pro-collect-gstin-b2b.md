@@ -100,6 +100,11 @@ Regenerate the invoice so the buyer gets a copy with their GSTIN.
 
 A mistyped GSTIN means the buyer cannot claim credit, and you may have to amend the invoice. A GSTIN is 15 characters: a 2-digit state code, the 10-character PAN, then three more characters. Check B2B GSTINs on the [GST portal’s taxpayer search](https://services.gst.gov.in/services/searchtp) before filing, especially for large orders.
 
+## Go deeper
+
+- [Collect GSTIN in a cart drawer](/blog/collect-gstin-shopify-cart-drawer)
+- [GST invoices on Shopify POS](/blog/gst-invoice-shopify-pos)
+
 ## FAQ
 
 ### Does Shopify checkout have a GSTIN field?

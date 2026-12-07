@@ -81,6 +81,10 @@ For larger B2B volumes, your CA may prefer the government’s Returns Offline To
 3. **Before GSTR-3B:** generate the GSTR-3B Supply Summary so the totals match GSTR-1.
 4. **Year-end:** review credit notes before the November 30 deadline under [section 34](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter7/section34_v1.00.html).
 
+## Go deeper
+
+- [File GSTR-1 B2B with the Offline Tool](/blog/gstr1-b2b-offline-tool-shopify)
+
 ## FAQ
 
 ### Can GST Pro generate GSTR-1 from Shopify orders?

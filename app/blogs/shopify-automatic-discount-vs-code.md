@@ -115,8 +115,9 @@ For the strictest limit, also turn on **Logged-in customers only** under **Custo
 
 - **Only automatic campaigns use one of the 25 automatic discount slots.** At 25, saving an automatic campaign shows an error and it stays **Draft**.
 - **A link doesn’t bypass the campaign’s other rules,** and anyone with the code can enter it at checkout without the link.
-- **Campaign type locks** once an automatic campaign’s **Common settings** are saved.
-- **Switching between Automatic and a code replaces the Shopify discount.** Usage limits reset, and the switch can fail if the code or title was already used.
+- **Choose the type before you save Common settings.** An automatic campaign’s type locks once its **Common settings** are saved. The lock is on automatic campaigns, so a code campaign can still be switched.
+- **Switching between a code and Automatic replaces the Shopify discount.** Usage limits reset, and the switch can fail if the code or title was already used.
+- **To move a saved automatic offer to a code,** create a new code campaign and click **Disable Campaign** on the automatic one.
 
 ## How Dana uses it now
 
@@ -142,6 +143,6 @@ Yes, as long as each discount allows the other under **Combinations**. Every cam
 
 ### Can I switch an automatic campaign to a code later?
 
-Campaign type locks once an automatic campaign’s Common settings are saved. Switching replaces the Shopify discount and resets usage limits, so decide early.
+No. An automatic campaign’s type locks once its Common settings are saved. Create a new code campaign instead and disable the automatic one.
 
 **Next:** [How to Schedule a Shopify Black Friday Sale](/blog/shopify-schedule-black-friday-sale).

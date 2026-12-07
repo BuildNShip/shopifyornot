@@ -83,7 +83,11 @@ Every campaign starts with its **Combinations** boxes unticked. Both sides have 
 6. Click **Save**.
 7. Place a test order and check the totals before you pay.
 
-The other discount needs all three boxes because Shopify counts a Hype campaign as a product, order and shipping discount at once. Two Hype campaigns follow the same rules.
+The other discount needs all three boxes because Shopify counts a Hype campaign as a product, order and shipping discount at once.
+
+### Combining two Hype campaigns
+
+Hype’s docs say two Hype campaigns follow the same rules, and recommend putting offers that belong together in one campaign. When they can’t share a campaign, for example an automatic public sale and a link campaign for your email list, each campaign is “the other discount” for the other. Since Shopify counts every Hype campaign as all three types, tick **Product discounts**, **Order discounts** and **Shipping discounts** under **Combinations** on both campaigns.
 
 | Discounts | Combine? |
 | --- | --- |
@@ -117,7 +121,7 @@ Dana’s Black Friday campaign now holds three discounts: the Multi Products Dis
 
 ### Why are my Shopify discounts not combining?
 
-Both discounts must allow each other under Combinations. A non-Hype discount needs Product, Order and Shipping discounts all ticked to combine with a Hype campaign.
+Both discounts must allow each other under Combinations. Any discount that should combine with a Hype campaign, including another Hype campaign, needs Product, Order and Shipping discounts all ticked.
 
 ### Can a customer use a discount code with an automatic discount on Shopify?
 

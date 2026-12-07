@@ -81,6 +81,18 @@ Gift with Purchase needs the app embed: see [part 2](/blog/shopify-automatic-dis
 | **No tiers** | Each full **Quantity** earns one free unit | Quantity 2: buy 4, get 2 |
 | **Tiered gift quantities** | Click **Add tier** for each Buy and get pair. The highest tier reached applies. Needs **Minimum quantity of items** | Buy 5 get 1, buy 9 get 3: buying 9 earns 3 |
 
+### Buy one get one vs buy two get one
+
+With no tiers, Hype’s rule is that each full **Quantity** earns one free unit. So the number you type in **Minimum quantity of items** is how many a shopper buys to earn one free:
+
+| Offer | Minimum quantity of items | A shopper who buys 4 gets |
+| --- | --- | --- |
+| Buy one, get one free (BOGO) | 1 | 4 free |
+| Buy two, get one free | 2 | 2 free (the docs’ own example) |
+| Buy three, get one free | 3 | 1 free |
+
+For a BOGO at half price rather than free, keep the quantity at 1 and choose **Percentage** with 50 under **At a discounted value**.
+
 ### Minimum purchase amount works differently
 
 If you use **Minimum purchase amount** instead of a quantity, Hype doesn’t add the free unit. The shopper adds it, and checkout discounts it. For an offer that adds the free item to the cart on its own, use **Minimum quantity of items**.
@@ -110,7 +122,7 @@ Dana set a **Minimum quantity of items** of 2, kept **Track by variant** so two 
 
 ### How do I set up a BOGO discount on Shopify?
 
-In Hype, create a Gift with Purchase discount, set a **Minimum quantity of items** under **Customer buys**, tick **Gifts will be the same as selected products (BXGY)** and choose **Free**. Place a test order to check the quantities.
+In Hype, create a Gift with Purchase discount, set **Minimum quantity of items** to 1 under **Customer buys**, tick **Gifts will be the same as selected products (BXGY)** and choose **Free**. Each item bought then earns one free unit.
 
 ### Can Shopify buy X get Y add the free item to the cart automatically?
 

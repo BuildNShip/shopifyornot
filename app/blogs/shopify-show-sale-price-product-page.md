@@ -36,7 +36,7 @@ During Black Friday, shoppers compare prices fast. If the product page shows the
 
 - **You run a percentage sale on Order Discount, Multi Products Discount or Volume Discount:** live pricing is the right tool.
 - **You want a line of text, not a new price:** use a product-page Banner ([part 12](/blog/shopify-black-friday-announcement-bar)).
-- **Your offer is a gift or a cart ladder:** live pricing doesn’t cover Gift with Purchase or Cart Goals. Show those with blocks ([part 6](/blog/shopify-free-gift-with-purchase), [part 8](/blog/shopify-tiered-discount-spend-more-save-more)).
+- **Your offer is a gift or a cart ladder:** Hype’s docs list live pricing for Order Discount, Multi Products Discount and Volume Discount. Gift with Purchase and Cart Goals aren’t on that list, so show those offers with blocks ([part 6](/blog/shopify-free-gift-with-purchase), [part 8](/blog/shopify-tiered-discount-spend-more-save-more)).
 
 ![Hype Discounts live pricing on a Shopify product page, with the original price struck through](/blog/hype/live-sale-prices.webp)
 

@@ -52,9 +52,14 @@ Both are acceptable. What is not acceptable is a gap or a repeated number within
 
 1. Go to **GST Pro → Settings → General**.
 2. Under **Invoice number format**, choose **Custom Invoice Numbers**.
+
+   ![The Invoice number format setting in GST Pro with Custom Invoice Numbers selected and a table of financial years.](/blog/gst-pro/customize-invoice-number-1.webp)
+
 3. Select the current financial year.
 4. Set the **prefix** and **suffix** to match the old app’s format exactly.
 5. Set the **first invoice number** so the first new order gets the next number in the series.
+
+   ![The Edit financial year dialog in GST Pro with prefix, suffix, and the First invoice number for financial year field.](/blog/gst-pro/how-to-customize-the-starting-invoice-number-for-a-specific-order-0.webp)
 
 GST Pro numbers the nth order of the year as the starting number + (n − 1). So:
 

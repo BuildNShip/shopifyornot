@@ -62,6 +62,9 @@ Merchant UPI codes from your bank can carry more fields, such as a merchant code
 ## Set it up in GST Pro
 
 1. Go to **Templates → Customize → Overview**.
+
+   ![GST Pro’s Customize template menu with Overview highlighted, beside a preview of the invoice.](/blog/gst-pro/set-up-tracking-details-1.webp)
+
 2. Turn on **Show QR code**.
 3. Enter a **QR title**, such as “Scan to pay with UPI”.
 4. Paste your link into **QR content**.

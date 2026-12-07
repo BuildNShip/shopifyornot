@@ -31,6 +31,8 @@ The fields use **cart attributes**: key-value pairs that travel from the cart to
 
 When an order arrives with these attributes, GST Pro saves them to the customer and prints them on the invoice.
 
+![A Shopify cart page with Company Name and GST Number fields for the GST invoice.](/blog/gst-pro/how-collect-customer-b2b-gst-number-0.webp)
+
 Any input named `attributes[key]` inside the cart form is sent with the cart when the customer checks out. That is all the code needs to do.
 
 ## Step 1: Find the cart drawer form
@@ -102,6 +104,8 @@ If your store sends customers to checkout without the cart form, such as a “Bu
 ## No code? Use checkout instead
 
 If editing theme code is not an option, GST Pro can collect the GSTIN through Shopify’s checkout company field instead. See [collecting GSTIN from B2B customers](/blog/gst-pro-collect-gstin-b2b).
+
+![A Shopify checkout with the Company and GST Number (Optional) field in the delivery address.](/blog/gst-pro/how-to-collect-customer-b2b-gst-number-from-checkout-page-5.webp)
 
 ## FAQ
 

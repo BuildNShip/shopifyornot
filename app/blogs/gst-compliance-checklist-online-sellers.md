@@ -41,6 +41,7 @@ With a new team member taking over daily work, she needed one GST handbook: what
 - **The right home State.** Orders within Karnataka carry CGST + SGST; other States, IGST. For B2C goods, the delivery address on the invoice decides. See [CGST, SGST and IGST explained](/blog/cgst-sgst-igst-explained).
 - **Shipping and extras.** Delivery, COD and handling fees are part of the sale’s value and generally take the goods’ rate. See [GST on shipping charges](/blog/gst-on-shipping-charges-shopify) and [GST on COD fees and other charges](/blog/gst-on-extra-charges-shopify).
 - **Zero-rated exports.** File an LUT in Form GST RFD-11 before the year’s first export and ship without IGST; the IGST-paid route is now open only to notified cases. See [LUT and export invoices](/blog/export-invoice-lut-shopify) and [zero GST on export orders](/blog/zero-gst-export-orders-shopify).
+- **Pre-orders, bundles and hampers.** Advances for goods generally carry no GST until the invoice; a hamper at one price is usually a mixed supply at the highest rate. See [GST on pre-orders](/blog/gst-pre-orders-advance-payment-shopify) and [GST on bundles and hampers](/blog/gst-bundles-gift-hampers-shopify).
 - **Digital products are services.** Downloads and online courses need a SAC code and their own place-of-supply check. See [GST on digital products](/blog/gst-digital-products-shopify).
 - **Tools for each layer.** Invoicing, filing and accounting are separate jobs. See [GST software for a Shopify store](/blog/gst-software-shopify-store) and [accounting software for Shopify in India](/blog/accounting-software-shopify-india).
 
@@ -81,6 +82,8 @@ Behind that table:
 
 - **Claim only eligible credit.** Input tax credit needs the supplier’s invoice in your GSTR-2B, and some purchases are blocked. See [input tax credit for Shopify sellers](/blog/input-tax-credit-shopify-sellers).
 - **Reverse credit on lost or written-off stock.** RTO parcels usually need a credit note; goods lost or written off lose their input tax credit. See [lost, damaged and RTO shipments](/blog/gst-lost-damaged-rto-shipments).
+- **Imported stock: credit from the bill of entry.** IGST paid at customs is claimable; customs duty isn’t. See [importing stock](/blog/import-goods-igst-shopify).
+- **Watch for blocked credit.** An officer can block suspect credit under Rule 86A. See [blocked ITC under Rule 86A](/blog/blocked-itc-rule-86a-shopify).
 - **Pay reverse charge in cash.** Rent from an unregistered landlord and imported services can put the GST on you. See [reverse charge for Shopify sellers](/blog/reverse-charge-gst-shopify-sellers).
 
 Selling on a marketplace too? Claim its TCS each month; see [TCS and TDS under GST](/blog/tcs-tds-under-gst-sellers).
@@ -90,6 +93,7 @@ Selling on a marketplace too? Claim its TCS each month; see [TCS and TDS under G
 - **GSTR-9 by December 31.** It’s optional up to ₹2 crore turnover from FY 2024-25, and GSTR-9C applies above ₹5 crore. See [GSTR-9 for Shopify sellers](/blog/gstr-9-annual-return-shopify).
 - **November 30 cut-offs.** The last date for the previous year’s credit notes and, under [Section 16(4)](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter5/section16_v1.00.html), its input tax credit, unless the annual return is filed earlier.
 - **Nothing left unfiled.** GSTR-1, GSTR-3B and GSTR-9 can’t be filed more than three years after their due date.
+- **Selling old equipment is a sale.** Laptops and machines you sell carry GST, at least the credit you took less 5 points a quarter. See [selling business assets](/blog/sell-business-assets-gst).
 - **Watch the ₹5 crore line.** Crossing it brings e-invoicing and 6-digit HSN from the next April. See [when your store crosses ₹5 crore](/blog/crossing-5-crore-gst-shopify).
 - **April 1 resets.** Start the new year’s invoice series, and recheck HSN digits and e-invoicing against last year’s turnover.
 - **Rate changes, whenever they come.** Update checkout and invoices from the same date, then place a test order.

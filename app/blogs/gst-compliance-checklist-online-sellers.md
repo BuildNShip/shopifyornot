@@ -56,7 +56,9 @@ With a new team member taking over daily work, she needed one GST handbook: what
 - **Discounts on the invoice, gifts with care.** A discount shown on the invoice lowers the taxable value; credit on free samples is blocked. See [GST on discounts, free gifts and samples](/blog/gst-on-discounts-free-gifts-shopify) and [GST on gift cards and vouchers](/blog/gst-on-gift-cards-vouchers-shopify).
 - **A credit note for each refund.** Not an edited invoice. Declare it by November 30 after the financial year ends, or the annual return date if earlier. See [revised tax invoices and credit notes](/blog/revised-tax-invoice-credit-note-shopify).
 - **Fees you keep stay taxable.** Restocking, return-shipping and cancellation fees kept from a refund carry GST like the original sale. See [GST on cancellation and restocking fees](/blog/gst-on-cancellation-restocking-fees).
+- **Recharges at actuals.** Costs you pay for a buyer stay out of your taxable value only if the Rule 33 pure agent conditions are met. See [pure agent and reimbursements](/blog/pure-agent-reimbursement-gst).
 - **Counter sales.** Sales under ₹200 to unregistered buyers who don’t ask for a bill can share one end-of-day invoice. See [GST billing on Shopify POS](/blog/gst-billing-software-shopify-pos).
+- **DM and WhatsApp sales count too.** An order paid by UPI outside checkout still needs an invoice and a place in GSTR-1; record it as a Shopify draft order. See [GST on Instagram and WhatsApp orders](/blog/gst-instagram-whatsapp-sales).
 - **E-invoices, if turnover requires.** Required once aggregate turnover passed ₹5 crore in any year from 2017-18. Ananya isn’t there, but checks suppliers’ QR codes. See [verifying an e-invoice QR code](/blog/e-invoice-qr-code-verification).
 - **E-way bills for large consignments.** Goods worth more than ₹50,000 in one consignment (tax included) generally need an e-way bill before they move. See [e-way bills for Shopify orders](/blog/e-way-bill-shopify-orders).
 - **Billed to one buyer, shipped to another.** The place of supply follows the buyer who directs delivery, and the invoice shows both addresses. See [bill-to-ship-to orders](/blog/bill-to-ship-to-gst-shopify).
@@ -64,6 +66,7 @@ With a new team member taking over daily work, she needed one GST handbook: what
 - **A delivery challan when stock moves.** Moving your own stock between the godown and a pop-up isn’t a sale, so it travels on a delivery challan, not an invoice. See [stock transfers and delivery challans](/blog/stock-transfer-delivery-challan-shopify).
 - **Your GSTIN on purchase bills.** Gateway, courier, app and equipment invoices need your GSTIN for input tax credit. See [GST on payment gateway fees](/blog/gst-on-payment-gateway-charges-shopify) and [GST on phones and laptops](/blog/gst-on-mobile-phones-laptops-business).
 - **Shopify and app bills from abroad.** Add your GSTIN to your Shopify billing profile; foreign software bills without GST usually mean reverse charge for you. See [GST on Shopify fees and app subscriptions](/blog/gst-on-shopify-fees-app-subscriptions).
+- **Ad accounts and freelancers.** Add your GSTIN to Meta and Google ad billing before you spend; unregistered freelancers usually mean no GST and no credit. See [GST on Meta and Google ads](/blog/gst-on-meta-google-ads-india) and [paying freelancers](/blog/gst-on-payments-to-freelancers).
 
 ## 4. Monthly: the filing cycle
 
@@ -81,6 +84,7 @@ Ananya files monthly because her boutiques want monthly credit. QRMP filers use 
 Behind that table:
 
 - **GSTR-1 sets your liability.** From the July 2025 tax period, GSTR-3B’s auto-filled liability can’t be edited, per [GSTN’s advisory](https://www.mahagst.gov.in/public/uploads/gstnadvisory/1760596521_352%20Advisory%20regarding%20non-editable%20of%20auto-populated%20liability%20in%20GSTR-3B.pdf) (copy hosted by Maharashtra GST).
+- **Fix GSTR-1 mistakes the right way.** Correct the same period in GSTR-1A before GSTR-3B, or amend in a later GSTR-1 by November 30 after the year ends. See [how to fix GSTR-1 after filing](/blog/amend-gstr-1-gstr-1a).
 - **No sales still means a return.** File a nil return, online or by SMS to 14409.
 - **Appeal within three months if you disagree.** APL-01 needs a pre-deposit; audits come with an ADT-01 notice. See [GST appeals](/blog/gst-appeal-apl-01-online-sellers) and [department audits](/blog/gst-department-audit-section-65).
 - **Answer notices on time.** Check View Notices and Orders on the portal, and reply in the form and window the notice gives. See [what to do with a GST notice](/blog/gst-notice-reply-online-sellers).

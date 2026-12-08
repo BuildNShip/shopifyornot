@@ -89,7 +89,7 @@ A warehouse or godown in the same State goes in the **Additional Places of Busin
 | Consent based | Consent letter plus up to two supporting documents |
 | Co-working space | Membership agreement (plus the lease, if the provider rents the space) |
 
-Ananya’s godown had a registered rent agreement, and she was already registered. To add a same-State place after registration, file an amendment; under [Rule 19](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter3/rule19_v1.00.html), it’s approved after verification within 15 working days.
+Ananya’s godown had a registered rent agreement, and she was already registered. To add a same-State place after registration, file an amendment in FORM GST REG-14 within 15 days of the change. Since November 1, 2026, [Notification 5/2026–Central Tax](https://taxinformation.cbic.gov.in/view-pdf/1010782/ENG/Notifications) has replaced Rule 19: only a change to the principal place of business goes to an officer, and an additional place is amended once the application passes the portal’s online checks. See [adding a godown to your registration](/blog/gst-registration-amendment-add-godown).
 
 Had the godown been in another State, the answer would differ: a warehouse in **another State** needs its own registration there ([portal FAQ](https://tutorial.gst.gov.in/userguide/registration/Landing_Page.htm)).
 

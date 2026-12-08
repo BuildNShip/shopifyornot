@@ -28,9 +28,10 @@ With a new team member taking over daily work, she needed one GST handbook: what
 
 - **Register when the law says.** [Section 24 of the CGST Act](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter6/section24_v1.00.html) requires registration for inter-state taxable supplies, whatever the turnover, so a store shipping across India usually needs a GSTIN from day one. See [GST registration for online sellers](/blog/gst-registration-online-sellers).
 - **Book the biometric check if asked.** Some applications need Aadhaar authentication at a GST Suvidha Kendra. See [GST Suvidha Kendra and biometric checks](/blog/gst-suvidha-kendra-biometric).
-- **List every place of business.** A same-State godown goes on the same registration; a warehouse in another State needs its own.
+- **List every place of business.** A same-State godown goes on the same registration by a REG-14 amendment; a warehouse in another State needs its own GSTIN. See [adding a godown](/blog/gst-registration-amendment-add-godown) and [a warehouse in another State](/blog/gst-warehouse-another-state-shopify).
 - **Composition only if you sell locally.** The flat-rate scheme bars inter-State supplies of goods, so a store shipping across India usually can’t use it. See [the GST composition scheme for online sellers](/blog/gst-composition-scheme-online-sellers).
 - **Keep the login yours.** The registered mobile and email should be the owner’s; passwords expire after 120 days. See the [GST portal login guide](/blog/gst-portal-login-guide).
+- **Closing down? Cancel properly.** File returns first, apply in REG-16, then file GSTR-10. See [how to cancel GST registration](/blog/cancel-gst-registration-online).
 - **Know where to get help.** Portal errors go to the helpdesk; a payment debited but not credited goes in FORM GST PMT-07. See [GST helpdesk and complaints](/blog/gst-helpdesk-grievance).
 
 ## 2. Store set-up: before the next order
@@ -62,10 +63,10 @@ Ananya files monthly because her boutiques want monthly credit. QRMP filers use 
 | When | Task | Guide |
 | --- | --- | --- |
 | 1st–5th | Close last month: orders invoiced, refunds credit-noted, HSN and GSTINs present | [GST return due dates](/blog/gst-return-filing-dates) |
-| 6th–10th | Reconcile Shopify, invoices and the GSTR-1 draft | [Reconcile Shopify with GSTR-1](/blog/reconcile-shopify-gstr1-excel) |
+| 6th–10th | Reconcile Shopify, invoices and the GSTR-1 draft; put large inter-State B2C invoices in B2CL | [Reconcile Shopify with GSTR-1](/blog/reconcile-shopify-gstr1-excel) · [B2CL vs B2CS](/blog/b2cl-b2cs-gstr1-shopify) |
 | By the 11th | File GSTR-1 | [How to file GST returns online](/blog/how-to-file-gst-return-online) |
 | 12th–19th | Check the drafted GSTR-3B and GSTR-2B; fix sales figures through GSTR-1A | [What is a GST return?](/blog/what-is-gst-return) |
-| By the 20th | File GSTR-3B and pay the balance in cash | [Return and payment status](/blog/gst-return-payment-status) |
+| By the 20th | File GSTR-3B and pay the balance in cash | [Return and payment status](/blog/gst-return-payment-status) · [GST ledgers](/blog/gst-electronic-cash-credit-ledger) |
 | After filing | Post the set-off and payment in the books | [GST journal entries](/blog/gst-journal-entries-shopify) |
 
 Behind that table:

@@ -15,8 +15,6 @@ cover:
 
 Ananya’s new bookkeeper asked her a simple question: how should Shopify sales, refunds, gateway fees and the month-end GST payment be posted? The answer starts with the GST payable entry, which records the tax you owe on sales as a liability, and ends with the set-off entry that clears it against input tax credit and cash. Below are the double-entry examples they worked through.
 
-We’re a Shopify agency that runs stores for Indian brands, and we build [GST Pro](https://apps.shopify.com/gst-invoice-pro), a GST invoice app for Shopify. This guide covers the rules first and the app second.
-
 **Rules checked against CBIC and GST portal sources on December 8, 2026.**
 
 ## Ananya’s problem
@@ -171,7 +169,7 @@ QRMP filers deposit tax through PMT-06 by the 25th for the first two months of a
 
 Shopify calculates tax at checkout, but it [doesn’t create a GST-compliant bill or file your taxes](https://help.shopify.com/en/manual/taxes/india-gst). It also isn’t an accounting system, so these entries live in her bookkeeper’s books.
 
-GST Pro, our app, doesn’t post journal entries either. What it gives her bookkeeper are the figures to post from:
+[GST Pro](https://apps.shopify.com/gst-invoice-pro), our app, doesn’t post journal entries either. What it gives her bookkeeper are the figures to post from:
 
 - a GST invoice for every Shopify order, with **CGST+SGST or IGST** split by place of supply, which feeds entries 1 and 2;
 - credit notes and refund data, which feed entry 5;
@@ -184,7 +182,6 @@ If you sell the same way, hand your bookkeeper these seven patterns and the mont
 
 ## Good to know
 
-- We’re a Shopify agency, not chartered accountants. This guide explains the rules and the app; your CA should confirm how they apply to your business.
 - Not every input tax is claimable. Some purchases may not qualify for ITC, so check with your CA before posting to an *Input* ledger.
 - Shipping charged to customers is part of the sale and carries GST; see [GST on shipping charges](/blog/gst-on-shipping-charges-shopify).
 - Export orders without GST need different entries; see [zero GST on export orders](/blog/zero-gst-export-orders-shopify).

@@ -15,8 +15,6 @@ cover:
 
 An order billed to Bengaluru but shipped to Kerala, and a wholesale order from Pune: Ananya had to pick the tax for each. GST bifurcation depends on one question: is the sale within your State or across a State border? A sale within your State carries CGST plus SGST (or UTGST) in equal halves, a sale to another State carries a single IGST, and the place of supply decides which side of that line an order falls on.
 
-We’re a Shopify agency that runs stores for Indian brands, and we build [GST Pro](https://apps.shopify.com/gst-invoice-pro), a GST invoice app for Shopify. This guide covers the rules first and the app second.
-
 **Rules checked against CBIC and GST portal sources on December 8, 2026.**
 
 ## Ananya’s problem
@@ -125,7 +123,7 @@ Shopify’s [India GST guide](https://help.shopify.com/en/manual/taxes/india-gst
 - In Shopify’s example, other States are set to charge IGST instead of the federal tax.
 - Shopify doesn’t create a GST-compliant bill or file returns.
 
-GST Pro fills that gap. It creates a GST invoice for every order, with CGST+SGST or IGST split by place of supply. The settings she checked:
+[GST Pro](https://apps.shopify.com/gst-invoice-pro) fills that gap. It creates a GST invoice for every order, with CGST+SGST or IGST split by place of supply. The settings she checked:
 
 - **Shipping GST:** set in the app. See [GST on shipping charges](/blog/gst-on-shipping-charges-shopify).
 - **Exports:** turn on zero GST for international orders.
@@ -139,7 +137,6 @@ After setup, she placed a test order to Karnataka and one to another State, and 
 - **Refunds:** see [revised tax invoices and credit notes](/blog/revised-tax-invoice-credit-note-shopify).
 - **Invoice fields:** Rule 46 requires the place of supply with the State name on inter-state invoices. See [what a GST invoice must show](/blog/gst-invoice-format).
 - **Checking a buyer’s GSTIN:** see [how to verify a GSTIN](/blog/verify-gstin-online).
-- **Not tax advice:** we’re a Shopify agency, not chartered accountants. This explains the rules and the app; your CA should confirm how they apply to your business.
 
 ## FAQ
 

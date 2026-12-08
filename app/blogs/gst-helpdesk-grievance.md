@@ -15,8 +15,6 @@ cover:
 
 Ananya was paying her monthly GST by net banking when the portal showed an error, and a minute later her bank sent an SMS saying the money had gone. To make a GST complaint online about a problem like that, she had to know which route fits: the [Grievance Redressal Portal for GST](https://selfservice.gstsystem.in/) or the GST helpdesk on 1800-103-4786, both listed on the [GST portal’s Contact Us page](https://www.gst.gov.in/contact). Payment problems have their own route (FORM GST PMT-07), and disagreements with a tax officer don’t go to the helpdesk at all.
 
-We’re a Shopify agency that runs stores for Indian brands, and we build [GST Pro](https://apps.shopify.com/gst-invoice-pro), a GST invoice app for Shopify. This guide covers the rules first and the app second.
-
 **Rules checked against CBIC and GST portal sources on December 8, 2026.**
 
 ## Ananya’s problem
@@ -114,7 +112,6 @@ If you file or pay on the portal each month, note references and screenshots as 
 - **Someone registered GST on your PAN?** The portal has a complaint route for PAN misuse. Search by PAN under **Search Taxpayer** first, as described in the portal’s [PAN misuse note](https://tutorial.gst.gov.in/downloads/news/misuseofPANdocument.pdf). For checking other businesses, see [how to verify a GSTIN](/blog/verify-gstin-online).
 - **A ticket doesn’t extend a due date.** Unless the government extends it, the [due dates](/blog/gst-return-filing-dates) still apply. Keep screenshots of your attempts with timestamps.
 - **Invoice questions** are usually about format, not the portal. Start with [what a GST invoice must show](/blog/gst-invoice-format).
-- **Not tax advice:** we’re a Shopify agency, not chartered accountants. This explains the rules and the app; your CA should confirm how they apply to your business.
 
 ## FAQ
 

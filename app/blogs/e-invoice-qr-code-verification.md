@@ -15,8 +15,6 @@ cover:
 
 Ananya’s fabric supplier started sending invoices with a QR code, and her bookkeeper asked how to tell a genuine one from a copy. E-invoice QR code verification takes a minute: scan the code with GSTN’s official **GSTN e-Services** app, or look up the IRN on the e-invoice portal’s **Verify B2B e-Invoice** page. Either one tells you whether the invoice was really registered on an Invoice Registration Portal (IRP) and whether its IRN is still active.
 
-We’re a Shopify agency that runs stores for Indian brands, and we build [GST Pro](https://apps.shopify.com/gst-invoice-pro), a GST invoice app for Shopify. This guide covers the rules first and the app second.
-
 **Rules checked against CBIC and GST portal sources on December 8, 2026.**
 
 ## Ananya’s problem
@@ -106,7 +104,7 @@ An invoice can carry more than one QR code, for example a UPI payment code next 
 
 ## How Ananya handles it on Shopify
 
-GST Pro doesn’t verify e-invoices you receive from suppliers, so her bookkeeper scans each new one with GSTN’s app and checks the IRN on the portal if anything looks off.
+[GST Pro](https://apps.shopify.com/gst-invoice-pro) doesn’t verify e-invoices you receive from suppliers, so her bookkeeper scans each new one with GSTN’s app and checks the IRN on the portal if anything looks off.
 
 On the selling side, Shopify calculates tax at checkout, but its [India GST guide](https://help.shopify.com/en/manual/taxes/india-gst) says it doesn’t create a GST-compliant bill. It doesn’t connect to an IRP either. Ananya uses GST Pro for her invoices, and since she isn’t required to e-invoice, they go out as ordinary tax invoices.
 
@@ -121,7 +119,6 @@ If you buy from suppliers who e-invoice, make the scan part of filing each bill.
 - **Report on time:** since April 1, 2025, businesses with aggregate annual turnover of ₹10 crore or more can’t report an e-invoice more than 30 days after its date, per GSTN’s [advisory](https://services.gst.gov.in/services/advisoryandreleases/read/543) as summarized in an [IRP release note](https://einvoice6.gst.gov.in/content/release-notes/).
 - **No partial cancellation:** an IRN can only be cancelled in full, and its invoice number can’t be reused, per the portal FAQs. For changes after that, see [revised tax invoices and credit notes](/blog/revised-tax-invoice-credit-note-shopify).
 - **Check the buyer’s GSTIN** before you report: see [how to verify a GSTIN](/blog/verify-gstin-online) and [collecting GSTIN on Shopify](/blog/gst-pro-collect-gstin-b2b).
-- **Not tax advice:** we’re a Shopify agency, not chartered accountants. This explains the rules and the app; your CA should confirm how they apply to your business.
 
 ## FAQ
 

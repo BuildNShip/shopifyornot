@@ -15,8 +15,6 @@ cover:
 
 Ananya kept mixing up which GST return was due when, and twice found herself sending her CA figures the night before a deadline. GST return filing dates for a regular taxpayer follow a fixed monthly rhythm: GSTR-1 by the 11th and GSTR-3B by the 20th of the next month, or quarterly dates if you’ve opted for the QRMP scheme. Here’s each date, who files what, and the routine she and her CA settled on.
 
-We’re a Shopify agency that runs stores for Indian brands, and we build [GST Pro](https://apps.shopify.com/gst-invoice-pro), a GST invoice app for Shopify. This guide covers the rules first and the app second.
-
 **Rules checked against CBIC and GST portal sources on December 8, 2026.**
 
 ## Ananya’s problem
@@ -103,7 +101,7 @@ The government occasionally extends a due date by notification. Treat the dates 
 
 Shopify calculates tax at checkout, but it [doesn’t create a GST-compliant bill or file your taxes for you](https://help.shopify.com/en/manual/taxes/india-gst). Filing happens on the GST portal; for Ananya, her CA does it.
 
-GST Pro issues a GST invoice for every Shopify order and turns orders and refunds into the reports her CA files from. Under **Reports** she uses:
+[GST Pro](https://apps.shopify.com/gst-invoice-pro) issues a GST invoice for every Shopify order and turns orders and refunds into the reports her CA files from. Under **Reports** she uses:
 
 - **GSTR 1 Full Report and Summary**, plus separate **GSTR 1 B2B** and **GSTR 1 B2C** reports.
 - **GSTR 3B Supply Summary**, for the totals that should match GSTR-3B.
@@ -117,7 +115,6 @@ If you file the same way, write the calendar down, split the rows between you, y
 
 ## Good to know
 
-- We’re a Shopify agency, not chartered accountants. This guide explains the rules and the app; your CA should confirm how they apply to your business.
 - A refund often lands in a later month than the sale it reverses, so its credit note goes in a later return. See [revised tax invoices and credit notes on Shopify](/blog/revised-tax-invoice-credit-note-shopify).
 - HSN codes are required in GSTR-1’s HSN summary. Fix missing codes before the 11th, not on it: see [HSN codes and GST rates in GST Pro](/blog/gst-pro-hsn-codes-gst-rates).
 - B2B orders without a captured GSTIN end up as B2C. [Collect GSTIN at checkout](/blog/gst-pro-collect-gstin-b2b).

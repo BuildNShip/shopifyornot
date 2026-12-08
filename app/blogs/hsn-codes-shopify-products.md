@@ -15,8 +15,6 @@ cover:
 
 Ananya’s Shopify catalog had hundreds of SKUs and not one HSN code, and she wasn’t sure whether her kurtas, T-shirts and bedsheets could share a single code. An HSN code list is where she started: every product needs its code, and the code decides the GST rate. Below are the official 4-digit headings for common Shopify product types, and how to narrow each to your exact code.
 
-We’re a Shopify agency that runs stores for Indian brands, and we build [GST Pro](https://apps.shopify.com/gst-invoice-pro), a GST invoice app for Shopify. This guide covers the rules first and the app second.
-
 **Rules checked against CBIC and GST portal sources on December 8, 2026.**
 
 ## Ananya’s problem
@@ -141,7 +139,7 @@ Then read the 6- and 8-digit lines under your heading and pick the one that matc
 
 Shopify’s [India GST guide](https://help.shopify.com/en/manual/taxes/india-gst) says you can store the HSN code in a product’s HS tariff code field. That field needs at least 6 digits; for shorter codes, Shopify suggests metafields or product tags. Shopify doesn’t create GST-compliant invoices, though.
 
-Ananya uses GST Pro, where the HSN code and GST rate are set per product and printed on every invoice line. There are several ways to fill them:
+Ananya uses [GST Pro](https://apps.shopify.com/gst-invoice-pro), where the HSN code and GST rate are set per product and printed on every invoice line. There are several ways to fill them:
 
 - **One product at a time**, for a few items or a correction.
 - **Bulk edit**, for a whole collection that shares a code, such as all her bed linen.
@@ -156,7 +154,6 @@ If you sell the same way, map codes to product types, not SKUs, and have your CA
 
 - **The code depends on the exact product.** Material, how it’s made and how it’s used can all move a product to a different heading. Treat the table above as a starting point.
 - **Shipping and other charges** on an invoice follow their own GST logic. See [GST on shipping charges](/blog/gst-on-shipping-charges-shopify).
-- **Not tax advice:** we’re a Shopify agency, not chartered accountants. This explains the rules and the app; your CA should confirm how they apply to your business.
 
 ## FAQ
 

@@ -15,8 +15,6 @@ cover:
 
 A boutique in Kochi sent back Ananya’s invoice: their accountant couldn’t claim credit on a Shopify order confirmation. If you sell to businesses from Shopify, the GST invoice format is where that starts, and there’s no single official template to copy. [Rule 46 of the CGST Rules](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter6/rule46_v1.00.html) lists the details every tax invoice must contain, and any layout works (a printed bill book, a spreadsheet or an app) as long as those fields are on it.
 
-We’re a Shopify agency that runs stores for Indian brands, and we build [GST Pro](https://apps.shopify.com/gst-invoice-pro), a GST invoice app for Shopify. This guide covers the rules first and the app second.
-
 **Rules checked against CBIC and GST portal sources on December 8, 2026.**
 
 ## Ananya’s problem
@@ -154,7 +152,7 @@ Example: Ananya, in Karnataka, ships an order with a ₹1,000 taxable value to t
 
 Shopify calculates tax at checkout, but its [India GST guide](https://help.shopify.com/en/manual/taxes/india-gst) says it doesn’t create a GST-compliant bill or file your taxes.
 
-So Ananya set up GST Pro, which creates a GST invoice for every Shopify order and splits tax into CGST+SGST or IGST by place of supply. For the Rule 46 fields:
+So Ananya set up [GST Pro](https://apps.shopify.com/gst-invoice-pro), which creates a GST invoice for every Shopify order and splits tax into CGST+SGST or IGST by place of supply. For the Rule 46 fields:
 
 - **HSN codes and rates:** set per product, in bulk, by CSV, or synced from Shopify’s HS codes. See [HSN codes and GST rates in GST Pro](/blog/gst-pro-hsn-codes-gst-rates).
 - **Invoice numbers:** a series she can customize for each financial year. See [invoice numbering](/blog/gst-pro-invoice-numbers).
@@ -173,7 +171,6 @@ If you sell to businesses the same way, check your invoice against the Rule 46 l
 - **Switching apps mid-year:** keep the numbering unique across the year. See [switching GST invoice apps](/blog/switch-gst-invoice-app-shopify).
 - **Fees you pay:** GST on your payment gateway’s fee is a separate matter. See [GST on payment gateway fees](/blog/gst-on-payment-gateway-charges-shopify).
 - **After invoicing:** see [GST return due dates](/blog/gst-return-filing-dates), [reconciling Shopify sales with GSTR-1](/blog/reconcile-shopify-gstr1-excel) and [GST journal entries](/blog/gst-journal-entries-shopify).
-- **Not tax advice:** we’re a Shopify agency, not chartered accountants. This explains the rules and the app; your CA should confirm how they apply to your business.
 
 ## FAQ
 

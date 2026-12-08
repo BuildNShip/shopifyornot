@@ -15,8 +15,6 @@ cover:
 
 Ananya’s Shopify sales report for the month showed one total, and the GSTR-1 her CA prepared for the same month showed another. A GST reconciliation format in Excel is how she found the gap: a row-by-row check that your Shopify sales match what you reported in GSTR-1 and paid in GSTR-3B. Here’s her layout, her monthly steps, and the usual mismatches.
 
-We’re a Shopify agency that runs stores for Indian brands, and we build [GST Pro](https://apps.shopify.com/gst-invoice-pro), a GST invoice app for Shopify. This guide covers the rules first and the app second.
-
 **Rules checked against CBIC and GST portal sources on December 8, 2026.**
 
 ## Ananya’s problem
@@ -121,7 +119,7 @@ GSTR-1 reconciliation covers sales. The purchase side is **GSTR-2B**, the auto-d
 
 Shopify calculates tax at checkout, but it [doesn’t create a GST-compliant bill or file your taxes](https://help.shopify.com/en/manual/taxes/india-gst). Its exports give Ananya the order and payment side of the reconciliation; the invoice side comes from her GST invoicing.
 
-She uses GST Pro, our app, which issues a GST invoice for every Shopify order, with CGST+SGST or IGST split by place of supply, and builds reports from them under **Reports**:
+She uses [GST Pro](https://apps.shopify.com/gst-invoice-pro), our app, which issues a GST invoice for every Shopify order, with CGST+SGST or IGST split by place of supply, and builds reports from them under **Reports**:
 
 - **GSTR 1 Full Report and Summary:** her invoice-side list and totals for the month, exported to Excel.
 - **GSTR 3B Supply Summary:** the totals to compare against GSTR-3B.
@@ -133,7 +131,6 @@ If you sell the same way, build the workbook once and reconcile every month befo
 
 ## Good to know
 
-- We’re a Shopify agency, not chartered accountants. This guide explains the rules and the app; your CA should confirm how they apply to your business.
 - Reconcile monthly, before the [GSTR-1 due date](/blog/gst-return-filing-dates). A year of gaps is far harder to explain at GSTR-9 time.
 - Missing HSN codes won’t break a totals match, but they will hold up GSTR-1; see [HSN codes and GST rates in GST Pro](/blog/gst-pro-hsn-codes-gst-rates).
 

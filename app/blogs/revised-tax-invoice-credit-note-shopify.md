@@ -15,8 +15,6 @@ cover:
 
 After her festive sale, Ananya had a run of returns and partial refunds, and her first instinct was to “revise the invoice.” Under GST, a revised tax invoice has one narrow job: re-issuing invoices for sales made while your registration was pending. What a refund usually calls for is a credit note (the value went down) or a debit note (the value went up).
 
-We’re a Shopify agency that runs stores for Indian brands, and we build [GST Pro](https://apps.shopify.com/gst-invoice-pro), a GST invoice app for Shopify. This guide covers the rules first and the app second.
-
 **Rules checked against CBIC and GST portal sources on December 8, 2026.**
 
 ## Ananya’s problem
@@ -120,7 +118,7 @@ Example: a customer buys two T-shirts from Saanjh at ₹1,000 each before GST an
 
 Shopify calculates tax at checkout and handles refunds, returns and edits, but [it doesn’t issue GST-compliant invoices or file returns](https://help.shopify.com/en/manual/taxes/india-gst). So the refunds she processed in Shopify didn’t produce the credit notes themselves.
 
-Ananya uses GST Pro for the document side:
+Ananya uses [GST Pro](https://apps.shopify.com/gst-invoice-pro) for the document side:
 
 - **Credit notes.** She uses its credit note templates, and a credit note is issued against the original invoice when she refunds. See our guides to the [invoice template](/blog/gst-pro-customize-invoice-template) and [invoice numbering](/blog/gst-pro-invoice-numbers).
 - **Reports.** Each month she pulls the **GSTR 1 Full Report and Summary**, which includes refunds, and a **Custom Report** set to a **refund report** to list credit notes for the date range. See our [GSTR-1 reports guide](/blog/gst-pro-gstr1-reports).
@@ -132,7 +130,6 @@ If you run sales with heavy returns, issue the credit notes as the refunds happe
 
 ## Good to know
 
-- **We’re a Shopify agency, not chartered accountants.** This explains the rules and the app; your CA should confirm how they apply to your business.
 - **Issue credit notes as refunds happen.** A refund left unrecorded past November 30 can no longer reduce your tax.
 - **Old invoices from another app.** A credit note must refer to the original invoice; see our guide to [switching GST invoice apps mid-year](/blog/switch-gst-invoice-app-shopify).
 - **When they’re filed.** A refund often lands in a later month than the sale; see [GST return due dates](/blog/gst-return-filing-dates).

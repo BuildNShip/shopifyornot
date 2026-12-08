@@ -15,8 +15,6 @@ cover:
 
 A new boutique in Hyderabad sent Ananya its GSTIN along with a large first wholesale order, and she wanted to check it before invoicing. The quickest GST search is the GST portal’s free **Search Taxpayer** tool: enter the GSTIN, and it shows whose number it is, whether it’s active and which returns they’ve filed, with no login needed. Running that check before you invoice a business buyer catches the typos and stale numbers that cause trouble later.
 
-We’re a Shopify agency that runs stores for Indian brands, and we build [GST Pro](https://apps.shopify.com/gst-invoice-pro), a GST invoice app for Shopify. This guide covers the rules first and the app second.
-
 **Rules checked against CBIC and GST portal sources on December 8, 2026.**
 
 ## Ananya’s problem
@@ -107,7 +105,7 @@ A cancelled or suspended GSTIN is a situation for your CA, not something to sett
 
 ## How Ananya handles it on Shopify
 
-Shopify’s checkout has no GSTIN field of its own, and its [India GST guide](https://help.shopify.com/en/manual/taxes/india-gst) says it doesn’t create GST-compliant bills. Ananya uses GST Pro for invoices, and it collects the buyer’s GSTIN and company name in several places:
+Shopify’s checkout has no GSTIN field of its own, and its [India GST guide](https://help.shopify.com/en/manual/taxes/india-gst) says it doesn’t create GST-compliant bills. Ananya uses [GST Pro](https://apps.shopify.com/gst-invoice-pro) for invoices, and it collects the buyer’s GSTIN and company name in several places:
 
 - **Cart page:** turn on the app embed in your theme.
 - **Cart drawer:** add the fields with a short code snippet. See [collecting GSTIN in a cart drawer](/blog/collect-gstin-shopify-cart-drawer).
@@ -127,7 +125,6 @@ If you sell wholesale the same way, make the portal check a fixed step between g
 - **Name mismatch:** small differences between trade name and legal name are normal. A completely different business name isn’t.
 - **Your own GSTIN:** search it too. It’s how buyers will see you.
 - **Invoice fields:** see [what a GST invoice must show](/blog/gst-invoice-format).
-- **Not tax advice:** we’re a Shopify agency, not chartered accountants. This explains the rules and the app; your CA should confirm how they apply to your business.
 
 ## FAQ
 

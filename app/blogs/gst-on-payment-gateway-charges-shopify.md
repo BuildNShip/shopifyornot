@@ -15,8 +15,6 @@ cover:
 
 Ananya’s gateway settlements kept landing short of her order totals, and the statement listed GST on fees she hadn’t expected. GST on payment gateway charges applies to the fee the gateway takes from you, not to the money your customer pays. You charge GST on your sale as usual; the gateway charges GST on its service to you, and if you’re registered you can usually claim that back as input tax credit.
 
-We’re a Shopify agency that runs stores for Indian brands, and we build [GST Pro](https://apps.shopify.com/gst-invoice-pro), a GST invoice app for Shopify. This guide covers the rules first and the app second.
-
 **Rules checked against CBIC and GST portal sources on December 8, 2026.**
 
 ## Ananya’s problem
@@ -90,7 +88,7 @@ Shopify bills you for your plan and apps. Its help center says that if your stor
 
 Shopify calculates tax at checkout, but [it doesn’t issue GST-compliant invoices or file returns](https://help.shopify.com/en/manual/taxes/india-gst). Gateway fees sit entirely outside the order: they show up in her gateway’s settlement reports and tax invoices.
 
-Ananya uses GST Pro on the sales side:
+Ananya uses [GST Pro](https://apps.shopify.com/gst-invoice-pro) on the sales side:
 
 - **Customer invoices.** A GST invoice for every Shopify order, with CGST and SGST or IGST by place of supply. See our [setup guide](/blog/gst-pro-setup-guide-shopify).
 - **Shipping GST.** Set in the app, for delivery fees she charges. See our [shipping GST guide](/blog/gst-on-shipping-charges-shopify).
@@ -102,7 +100,6 @@ If your settlements also come in short, read them as two supplies: your sale to 
 
 ## Good to know
 
-- **We’re a Shopify agency, not chartered accountants.** This explains the rules and the app; your CA should confirm how they apply to your business.
 - **Give your GSTIN to every business that bills you** (gateway, courier, apps). Without it, the supplier can’t report the invoice against your GSTIN, so it won’t reach your GSTR-2B.
 - **Refunds.** Check your gateway’s terms on whether fees are returned on refunded orders; this varies by provider.
 - **Match settlements to orders.** Our guide to [reconciling Shopify sales with GSTR-1](/blog/reconcile-shopify-gstr1-excel) covers payouts.

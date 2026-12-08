@@ -15,8 +15,6 @@ cover:
 
 Ananya’s CA told her the month’s return was filed, and her bank showed the GST payment debited, but she wanted to confirm both herself. To check your GST return filing status, log in to the GST portal and open **Services > Returns > Track Return Status**. To check a GST payment, use **Services > Payments > Track Payment Status** with your challan’s CPIN, which works without logging in.
 
-We’re a Shopify agency that runs stores for Indian brands, and we build [GST Pro](https://apps.shopify.com/gst-invoice-pro), a GST invoice app for Shopify. This guide covers the rules first and the app second.
-
 **Rules checked against CBIC and GST portal sources on December 8, 2026.**
 
 ## Ananya’s problem
@@ -114,7 +112,7 @@ The money sits in the cash ledger until it’s used to pay the liability in GSTR
 
 Shopify calculates tax at checkout, but its [India GST guide](https://help.shopify.com/en/manual/taxes/india-gst) says it doesn’t file your taxes. Filing and paying happen on the GST portal, in Ananya’s case by her CA.
 
-GST Pro’s part is the data behind those returns. Under **Reports**, it has **GSTR 1 Full Report and Summary**, **GSTR 1 B2B**, **GSTR 1 B2C** and **GSTR 3B Supply Summary**, plus a **Custom Report** for orders or refunds. The B2B report downloads as a CSV for the GST Returns Offline Tool. See [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports) and [the GSTR-1 B2B offline tool](/blog/gstr1-b2b-offline-tool-shopify).
+[GST Pro](https://apps.shopify.com/gst-invoice-pro)’s part is the data behind those returns. Under **Reports**, it has **GSTR 1 Full Report and Summary**, **GSTR 1 B2B**, **GSTR 1 B2C** and **GSTR 3B Supply Summary**, plus a **Custom Report** for orders or refunds. The B2B report downloads as a CSV for the GST Returns Offline Tool. See [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports) and [the GSTR-1 B2B offline tool](/blog/gstr1-b2b-offline-tool-shopify).
 
 GST Pro doesn’t file returns, make payments or show your portal status. So after her CA files, Ananya runs the checks above: Track Return Status for the return, the challan’s CPIN for the payment, and the cash ledger for where the money went. If your CA files for you, a quick monthly check like this shows what was done on your behalf.
 
@@ -124,7 +122,6 @@ GST Pro doesn’t file returns, make payments or show your portal status. So aft
 - **Invoices first:** the returns are only as good as the invoices behind them. See [the GST invoice format](/blog/gst-invoice-format) and [reconciling Shopify sales with GSTR-1](/blog/reconcile-shopify-gstr1-excel).
 - **Portal problems:** for errors that aren’t about a payment, see [GST helpdesk and complaints](/blog/gst-helpdesk-grievance).
 - **Screens change:** menu names follow the portal’s manuals; if a label differs, go by the linked manual.
-- **Not tax advice:** we’re a Shopify agency, not chartered accountants. This explains the rules and the app; your CA should confirm how they apply to your business.
 
 ## FAQ
 

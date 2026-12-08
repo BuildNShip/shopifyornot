@@ -15,8 +15,6 @@ cover:
 
 When Ananya started her Shopify store, she didn’t know what she needed to register for GST, or what it would cost. GST registration documents for an online seller come down to a PAN, identity and photo details for the people behind the business, and proof of your place of business. You apply on the GST portal in form REG-01, and the CGST Rules don’t prescribe a government fee for a normal registration.
 
-We’re a Shopify agency that runs stores for Indian brands, and we build [GST Pro](https://apps.shopify.com/gst-invoice-pro), a GST invoice app for Shopify. This guide covers the rules first and the app second.
-
 **Rules checked against CBIC and GST portal sources on December 8, 2026.**
 
 ## Ananya’s problem
@@ -120,7 +118,7 @@ Once her GSTIN came through, Ananya added it in two places:
 - **Shopify billing:** in **Settings > Billing > Billing profile**, she added her GSTIN in the Tax ID section. Per Shopify’s help center, this concerns GST on Shopify’s own fees, from invoices issued after you add it.
 - **GST Pro:** she added her GSTIN and registered address when she set up the app, so they print on every invoice. See our [GST Pro setup guide](/blog/gst-pro-setup-guide-shopify).
 
-GST Pro then creates a GST invoice for every order, splitting CGST+SGST or IGST by place of supply, with [HSN codes set per product](/blog/gst-pro-hsn-codes-gst-rates) and [buyers’ GSTINs collected for B2B](/blog/gst-pro-collect-gstin-b2b). For the fields, see the [GST invoice format](/blog/gst-invoice-format).
+[GST Pro](https://apps.shopify.com/gst-invoice-pro) then creates a GST invoice for every order, splitting CGST+SGST or IGST by place of supply, with [HSN codes set per product](/blog/gst-pro-hsn-codes-gst-rates) and [buyers’ GSTINs collected for B2B](/blog/gst-pro-collect-gstin-b2b). For the fields, see the [GST invoice format](/blog/gst-invoice-format).
 
 If you sell the same way, gather your documents before Part A, check the Section 24 rules with your CA before relying on the turnover threshold, and list any same-State godown as an additional place of business.
 
@@ -128,7 +126,6 @@ If you sell the same way, gather your documents before Part A, check the Section
 
 - **Late application:** apply within 30 days of becoming liable and registration is effective from that date. Later than that, it’s effective from the date of grant (Rule 10).
 - **Next steps:** see [CGST, SGST and IGST explained](/blog/cgst-sgst-igst-explained) and [GST return due dates](/blog/gst-return-filing-dates).
-- **Not tax advice:** we’re a Shopify agency, not chartered accountants. This explains the rules and the app; your CA should confirm how they apply to your business.
 
 ## FAQ
 

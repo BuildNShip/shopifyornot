@@ -15,8 +15,6 @@ cover:
 
 At Ananya’s weekend pop-up, a boutique owner asked for a GSTIN invoice while walk-in buyers queued. POS billing for a retail counter in India has to do more than ring up a sale: it has to produce a valid GST invoice or bill of supply, capture a business buyer’s GSTIN, and keep records your CA can file from. Whichever billing software you pick, check it against the rules below first.
 
-We’re a Shopify agency that runs stores for Indian brands, and we build [GST Pro](https://apps.shopify.com/gst-invoice-pro), a GST invoice app for Shopify. This guide covers the rules first and the app second. To be upfront: the set-up described at the end, Shopify POS plus GST Pro, is our own stack, so weigh it with that in mind.
-
 **Rules checked against CBIC and GST portal sources on December 8, 2026.**
 
 ## Ananya’s problem
@@ -95,7 +93,7 @@ Her POS orders land in the same Shopify admin as her online orders.
 
 **What it doesn’t do.** A POS receipt isn’t a GST invoice. Shopify’s [India GST page](https://help.shopify.com/en/manual/taxes/india-gst) says it doesn’t create a GST-compliant bill and doesn’t file your taxes; it suggests an app or a local invoicing service.
 
-**Where GST Pro fits.** Ananya already uses GST Pro, which creates a GST invoice for every Shopify order, POS included, with CGST+SGST or IGST split by place of supply. At her counter:
+**Where [GST Pro](https://apps.shopify.com/gst-invoice-pro) fits.** Ananya already uses GST Pro, which creates a GST invoice for every Shopify order, POS included, with CGST+SGST or IGST split by place of supply. At her counter:
 
 - **GSTIN and company name:** when the boutique owner asks, staff add them during the sale through GST Pro’s POS tile, so she gets a proper invoice.
 - **Printing:** staff print the GST invoice from the POS order, or Ananya bulk-prints later.
@@ -113,7 +111,6 @@ If you sell at a counter as well as online, test one B2C sale, one GSTIN sale an
 - **Long receipts:** Shopify says printed POS receipts show at most 50 line items, though totals and taxes stay correct. For bigger orders, email the invoice.
 - **Offline card payments** need separate set-up and supported hardware in Shopify; check what’s available for your location before relying on it.
 - **E-invoicing** applies to B2B invoices once aggregate turnover passed ₹5 crore in any year from 2017-18. See [e-invoicing setup](/blog/gst-pro-e-invoice-setup).
-- **Not tax advice:** we’re a Shopify agency, not chartered accountants. This explains the rules and the app; your CA should confirm how they apply to your business.
 
 ## FAQ
 

@@ -29,6 +29,7 @@ With a new team member taking over daily work, she needed one GST handbook: what
 - **Register when the law says.** [Section 24 of the CGST Act](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter6/section24_v1.00.html) requires registration for inter-state taxable supplies, whatever the turnover, so a store shipping across India usually needs a GSTIN from day one. See [GST registration for online sellers](/blog/gst-registration-online-sellers).
 - **Book the biometric check if asked.** Some applications need Aadhaar authentication at a GST Suvidha Kendra. See [GST Suvidha Kendra and biometric checks](/blog/gst-suvidha-kendra-biometric).
 - **List every place of business.** A same-State godown goes on the same registration; a warehouse in another State needs its own.
+- **Composition only if you sell locally.** The flat-rate scheme bars inter-State supplies of goods, so a store shipping across India usually can’t use it. See [the GST composition scheme for online sellers](/blog/gst-composition-scheme-online-sellers).
 - **Keep the login yours.** The registered mobile and email should be the owner’s; passwords expire after 120 days. See the [GST portal login guide](/blog/gst-portal-login-guide).
 - **Know where to get help.** Portal errors go to the helpdesk; a payment debited but not credited goes in FORM GST PMT-07. See [GST helpdesk and complaints](/blog/gst-helpdesk-grievance).
 
@@ -38,7 +39,7 @@ With a new team member taking over daily work, she needed one GST handbook: what
 - **Current rates, in two places.** Since September 22, 2025, Ananya’s apparel and bed linen carry 5% up to ₹2,500 per piece and 18% above. Check yours in the GST portal’s [HSN/SAC and tax rate search](https://services.gst.gov.in/services/searchhsnsac). See [GST 2.0 rate changes](/blog/gst-rate-changes-2025-shopify).
 - **The right home State.** Orders within Karnataka carry CGST + SGST; other States, IGST. For B2C goods, the delivery address on the invoice decides. See [CGST, SGST and IGST explained](/blog/cgst-sgst-igst-explained).
 - **Shipping and extras.** Delivery, COD and handling fees are part of the sale’s value and generally take the goods’ rate. See [GST on shipping charges](/blog/gst-on-shipping-charges-shopify) and [GST on COD fees and other charges](/blog/gst-on-extra-charges-shopify).
-- **Zero-rated exports.** Ship under a bond or LUT without IGST, or pay IGST and claim a refund. See [zero GST on export orders](/blog/zero-gst-export-orders-shopify).
+- **Zero-rated exports.** File an LUT in Form GST RFD-11 before the year’s first export and ship without IGST; the IGST-paid route is now open only to notified cases. See [LUT and export invoices](/blog/export-invoice-lut-shopify) and [zero GST on export orders](/blog/zero-gst-export-orders-shopify).
 - **Tools for each layer.** Invoicing, filing and accounting are separate jobs. See [GST software for a Shopify store](/blog/gst-software-shopify-store) and [accounting software for Shopify in India](/blog/accounting-software-shopify-india).
 
 ## 3. Invoicing: every order, every refund
@@ -72,11 +73,14 @@ Behind that table:
 - **No sales still means a return.** File a nil return, online or by SMS to 14409.
 - **Late costs money.** Section 47 charges a late fee and Section 50 interest. See [GST filing charges and late fees](/blog/gst-filing-charges-late-fees).
 
+- **Claim only eligible credit.** Input tax credit needs the supplier’s invoice in your GSTR-2B, and some purchases are blocked. See [input tax credit for Shopify sellers](/blog/input-tax-credit-shopify-sellers).
+- **Pay reverse charge in cash.** Rent from an unregistered landlord and imported services can put the GST on you. See [reverse charge for Shopify sellers](/blog/reverse-charge-gst-shopify-sellers).
+
 Selling on a marketplace too? Claim its TCS each month; see [TCS and TDS under GST](/blog/tcs-tds-under-gst-sellers).
 
 ## 5. Yearly: close the financial year
 
-- **GSTR-9 by December 31.** GSTR-9C applies above ₹5 crore turnover; ask your CA each year whether GSTR-9 is optional for you.
+- **GSTR-9 by December 31.** It’s optional up to ₹2 crore turnover from FY 2024-25, and GSTR-9C applies above ₹5 crore. See [GSTR-9 for Shopify sellers](/blog/gstr-9-annual-return-shopify).
 - **November 30 cut-offs.** The last date for the previous year’s credit notes and, under [Section 16(4)](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter5/section16_v1.00.html), its input tax credit, unless the annual return is filed earlier.
 - **Nothing left unfiled.** GSTR-1, GSTR-3B and GSTR-9 can’t be filed more than three years after their due date.
 - **April 1 resets.** Start the new year’s invoice series, and recheck HSN digits and e-invoicing against last year’s turnover.

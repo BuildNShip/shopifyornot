@@ -2,7 +2,7 @@
 title: "Zero GST on Shopify Export Orders: A Setup Guide"
 description: "Exports from India are zero-rated under GST. Here is what that means for a Shopify store shipping abroad, the LUT route, and how to zero GST on export invoices."
 date: "2026-12-01"
-updated: "2026-12-07"
+updated: "2026-12-08"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["GST", "Exports", "LUT", "GST Pro", "Shopify India"]
@@ -38,7 +38,7 @@ Under [section 16 of the IGST Act](https://taxinformation.cbic.gov.in/content/ht
 | **Under a Letter of Undertaking (LUT) or bond** | Export without charging IGST | A refund of unused input tax credit |
 | **With payment of IGST** | Charge and pay IGST on the export | A refund of the IGST paid |
 
-Most small exporters use the LUT route, because no tax is paid up front. An LUT is filed online on the GST portal, in Form GST RFD-11, and is renewed each financial year.
+Since October 1, 2023, the IGST-paid route is open only to persons and goods or services the government notifies under [Section 16(4) of the IGST Act](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_IGST_Act/active/chaptervii/section16_v1.00.html), so ask your CA whether it applies to you. Most small exporters use the LUT route, because no tax is paid up front. An LUT is filed online on the GST portal, in Form GST RFD-11, and is renewed each financial year. For the paperwork, see [LUT and export invoices](/blog/export-invoice-lut-shopify).
 
 One condition worth knowing: if payment for exported goods is not received in time, the law can require you to pay the tax back. Keep proof of payment for every export order.
 

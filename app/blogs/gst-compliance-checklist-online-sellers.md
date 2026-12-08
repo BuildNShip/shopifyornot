@@ -41,6 +41,7 @@ With a new team member taking over daily work, she needed one GST handbook: what
 - **The right home State.** Orders within Karnataka carry CGST + SGST; other States, IGST. For B2C goods, the delivery address on the invoice decides. See [CGST, SGST and IGST explained](/blog/cgst-sgst-igst-explained).
 - **Shipping and extras.** Delivery, COD and handling fees are part of the sale’s value and generally take the goods’ rate. See [GST on shipping charges](/blog/gst-on-shipping-charges-shopify) and [GST on COD fees and other charges](/blog/gst-on-extra-charges-shopify).
 - **Zero-rated exports.** File an LUT in Form GST RFD-11 before the year’s first export and ship without IGST; the IGST-paid route is now open only to notified cases. See [LUT and export invoices](/blog/export-invoice-lut-shopify) and [zero GST on export orders](/blog/zero-gst-export-orders-shopify).
+- **Digital products are services.** Downloads and online courses need a SAC code and their own place-of-supply check. See [GST on digital products](/blog/gst-digital-products-shopify).
 - **Tools for each layer.** Invoicing, filing and accounting are separate jobs. See [GST software for a Shopify store](/blog/gst-software-shopify-store) and [accounting software for Shopify in India](/blog/accounting-software-shopify-india).
 
 ## 3. Invoicing: every order, every refund
@@ -53,6 +54,7 @@ With a new team member taking over daily work, she needed one GST handbook: what
 - **Counter sales.** Sales under ₹200 to unregistered buyers who don’t ask for a bill can share one end-of-day invoice. See [GST billing on Shopify POS](/blog/gst-billing-software-shopify-pos).
 - **E-invoices, if turnover requires.** Required once aggregate turnover passed ₹5 crore in any year from 2017-18. Ananya isn’t there, but checks suppliers’ QR codes. See [verifying an e-invoice QR code](/blog/e-invoice-qr-code-verification).
 - **E-way bills for large consignments.** Goods worth more than ₹50,000 in one consignment (tax included) generally need an e-way bill before they move. See [e-way bills for Shopify orders](/blog/e-way-bill-shopify-orders).
+- **Job work on a challan, reported in ITC-04.** Fabric sent to a tailor travels without tax if it comes back within a year. See [job work under GST](/blog/gst-job-work-itc-04-shopify).
 - **A delivery challan when stock moves.** Moving your own stock between the godown and a pop-up isn’t a sale, so it travels on a delivery challan, not an invoice. See [stock transfers and delivery challans](/blog/stock-transfer-delivery-challan-shopify).
 - **Your GSTIN on purchase bills.** Gateway, courier, app and equipment invoices need your GSTIN for input tax credit. See [GST on payment gateway fees](/blog/gst-on-payment-gateway-charges-shopify) and [GST on phones and laptops](/blog/gst-on-mobile-phones-laptops-business).
 
@@ -73,6 +75,7 @@ Behind that table:
 
 - **GSTR-1 sets your liability.** From the July 2025 tax period, GSTR-3B’s auto-filled liability can’t be edited, per [GSTN’s advisory](https://www.mahagst.gov.in/public/uploads/gstnadvisory/1760596521_352%20Advisory%20regarding%20non-editable%20of%20auto-populated%20liability%20in%20GSTR-3B.pdf) (copy hosted by Maharashtra GST).
 - **No sales still means a return.** File a nil return, online or by SMS to 14409.
+- **Appeal within three months if you disagree.** APL-01 needs a pre-deposit; audits come with an ADT-01 notice. See [GST appeals](/blog/gst-appeal-apl-01-online-sellers) and [department audits](/blog/gst-department-audit-section-65).
 - **Answer notices on time.** Check View Notices and Orders on the portal, and reply in the form and window the notice gives. See [what to do with a GST notice](/blog/gst-notice-reply-online-sellers).
 - **Late costs money.** Section 47 charges a late fee and Section 50 interest. See [GST filing charges and late fees](/blog/gst-filing-charges-late-fees).
 
@@ -87,6 +90,7 @@ Selling on a marketplace too? Claim its TCS each month; see [TCS and TDS under G
 - **GSTR-9 by December 31.** It’s optional up to ₹2 crore turnover from FY 2024-25, and GSTR-9C applies above ₹5 crore. See [GSTR-9 for Shopify sellers](/blog/gstr-9-annual-return-shopify).
 - **November 30 cut-offs.** The last date for the previous year’s credit notes and, under [Section 16(4)](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter5/section16_v1.00.html), its input tax credit, unless the annual return is filed earlier.
 - **Nothing left unfiled.** GSTR-1, GSTR-3B and GSTR-9 can’t be filed more than three years after their due date.
+- **Watch the ₹5 crore line.** Crossing it brings e-invoicing and 6-digit HSN from the next April. See [when your store crosses ₹5 crore](/blog/crossing-5-crore-gst-shopify).
 - **April 1 resets.** Start the new year’s invoice series, and recheck HSN digits and e-invoicing against last year’s turnover.
 - **Rate changes, whenever they come.** Update checkout and invoices from the same date, then place a test order.
 - **Records kept 72 months.** [Section 36](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter8/section36_v1.00.html) requires keeping accounts until 72 months from that year’s annual return due date, longer if an appeal is open. Electronic records need an edit log ([Rule 56(8)](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter7/rule56_v1.00.html)).

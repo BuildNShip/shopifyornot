@@ -5,7 +5,7 @@ date: "2026-12-08"
 author: "Team ShopifyOrNot"
 category: "GST for Shopify Sellers"
 tags: ["GST", "Shopify India", "GST Reconciliation", "GST Pro"]
-keywords: ["gst reconciliation format in excel", "gst reconciliation", "gstr 1 vs 3b reconciliation", "shopify sales gst report"]
+keywords: ["gst reconciliation format in excel", "gst reconciliation", "gstr 1 vs 3b reconciliation", "shopify sales gst report", "gst reconciliation software"]
 readingTime: "7 min read"
 cover:
     url: "/blog/reconcile-shopify-gstr1-excel.webp"

@@ -1,12 +1,12 @@
 ---
 title: "GST Invoices on Shopify POS: GSTIN and Printing"
-description: "Issue GST invoices from Shopify POS: add a GSTIN and company name at the counter, print with GST Pro, and know when one daily invoice is allowed."
+description: "Issue GST invoices from Shopify POS: add a GSTIN and company name at the counter, print with GST Pro, and when a daily invoice for sales under ₹200 is allowed."
 date: "2026-12-05"
-updated: "2026-12-07"
+updated: "2026-12-08"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["Shopify POS", "Retail", "GSTIN", "GST Pro", "Invoices"]
-keywords: ["GST Pro invoice POS", "Shopify POS GST invoice", "Shopify POS GSTIN"]
+keywords: ["GST Pro invoice POS", "Shopify POS GST invoice", "Shopify POS GSTIN", "POS billing with GST"]
 readingTime: "6 min read"
 cover:
     url: "/blog/gst-invoice-shopify-pos.webp"
@@ -35,7 +35,7 @@ From [Rule 46 of the CGST Rules](https://taxinformation.cbic.gov.in/content/html
 
 - **Registered buyers** need a full tax invoice with their name, address, and GSTIN, so they can claim input tax credit.
 - **Unregistered buyers** with a taxable value of ₹50,000 or more need their name, address, delivery address, and state on the invoice.
-- **Unregistered buyers who do not ask for an invoice:** the supplier may issue one consolidated invoice for all such sales at the end of each day.
+- **Sales under ₹200 to unregistered buyers who do not ask for an invoice:** the supplier may skip the individual invoice and issue one consolidated invoice for all such sales at the end of each day. Anything at or above ₹200 needs its own invoice.
 
 That last point helps busy counters. Even so, most stores print a bill for every sale, because customers expect one for returns and warranties.
 
@@ -104,7 +104,7 @@ Add GST Pro’s Smart Grid tile, then tap Add GSTIN and Company Name during the 
 
 ### Does every retail sale need its own GST invoice?
 
-For unregistered buyers who do not ask for one, Rule 46 allows one consolidated invoice at the end of each day. Registered buyers need their own invoice.
+For sales under ₹200 to unregistered buyers who do not ask for one, Rule 46 allows one consolidated invoice at the end of each day. Larger sales and registered buyers need their own invoice.
 
 ### Is IGST charged to an out-of-state customer at my store?
 

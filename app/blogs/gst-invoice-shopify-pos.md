@@ -27,7 +27,7 @@ We’re a Shopify agency running stores for Indian brands, and GST Pro is the GS
 
 A footwear brand opens a store alongside its website and uses Shopify POS at the counter. Business customers ask for bills with their GSTIN, and staff write them by hand or promise to email them later.
 
-What we do in a case like this: add GST Pro’s Smart Grid tile, so entering a GSTIN and company name is one tap during the sale, and show staff the three steps to print: **Print with GST Pro**, **Generate invoice**, print. We also remind them that over-the-counter sales take CGST and SGST even when the customer is from another state.
+What we do in a case like this: add GST Pro’s Smart Grid tile, so entering a GSTIN and company name is one tap during the sale, and show staff the three steps to print: **Print with GST Pro**, **Generate invoice**, print. We also remind them to record a walk-in buyer’s address only when it’s needed: for unregistered buyers, the address on the invoice decides between CGST + SGST and IGST.
 
 ## What the rules say about retail invoices
 
@@ -85,7 +85,7 @@ You can do the same from the order in Shopify admin on the web.
 
 - **Check the GSTIN.** It is 15 characters: a 2-digit state code, the 10-character PAN, and three more characters. For large orders, check it on the [GST portal’s taxpayer search](https://services.gst.gov.in/services/searchtp).
 - **Save the customer.** Once a business customer’s GSTIN is on their profile, the next order is faster.
-- **Place of supply.** For goods sold over the counter, the place of supply is your store, so CGST and SGST apply even if the buyer is from another state.
+- **Place of supply.** For a registered buyer collecting goods at the counter, the place of supply is generally your store, so CGST and SGST apply. For unregistered buyers, Section 10(1)(ca) of the IGST Act (in force since October 1, 2023, per [Circular 209/3/2024-GST](https://gstcouncil.gov.in/sites/default/files/2024-09/circular-no-209-03-2024.pdf)) uses the address recorded on the invoice, or your own location if none is recorded. Check edge cases with your CA.
 - **Printer.** If you print on a thermal printer, see the font fix in [the invoice template guide](/blog/gst-pro-customize-invoice-template). POS printing is on GST Pro’s Advanced plan.
 
 ## Online and in-store together
@@ -108,6 +108,6 @@ For sales under ₹200 to unregistered buyers who do not ask for one, Rule 46 al
 
 ### Is IGST charged to an out-of-state customer at my store?
 
-Not for goods sold over the counter. The place of supply is your store, so CGST and SGST apply.
+Usually not. If no address is recorded for an unregistered buyer, the place of supply is your location, so CGST and SGST apply. If you record their out-of-state address on the invoice, it becomes IGST under Section 10(1)(ca).
 
 **Back to:** [Collect GSTIN from B2B customers](/blog/gst-pro-collect-gstin-b2b).

@@ -54,7 +54,7 @@ Example: on a Saturday, Ananya’s counter makes 15 cash sales under ₹200 each
 
 ### Which tax goes on a counter sale?
 
-For goods handed over at your counter, [Section 10(1) of the IGST Act](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_IGST_Act/active/chapterv/section10_v1.00.html) generally places the supply where the goods are delivered, which is your store. So CGST + SGST apply even to a visitor from another state. An amendment adding clause (ca), which uses the address on the invoice for unregistered buyers, shows on CBIC’s site as not yet in force, so Ananya checked the current position with her CA, and you should too. See [CGST, SGST and IGST explained](/blog/cgst-sgst-igst-explained).
+For goods handed over at your counter to a registered buyer, [Section 10(1) of the IGST Act](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_IGST_Act/active/chapterv/section10_v1.00.html) generally places the supply where the goods are delivered, which is your store. For unregistered buyers, clause (ca) of Section 10(1), in force since October 1, 2023 per [CBIC Circular 209/3/2024-GST](https://gstcouncil.gov.in/sites/default/files/2024-09/circular-no-209-03-2024.pdf), uses the buyer’s address recorded on the invoice, or your own location if no address is recorded. So a walk-in sale with no address recorded is taxed as CGST + SGST, while recording a visitor’s out-of-state address can change it to IGST. Ananya keeps counter bills consistent and checked her set-up with her CA. See [CGST, SGST and IGST explained](/blog/cgst-sgst-igst-explained).
 
 ### What does she print, and what does she keep?
 

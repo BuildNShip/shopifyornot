@@ -1,0 +1,125 @@
+---
+title: "GST Rules for Online Sellers: A Shopify Checklist"
+description: "GST rules and regulations for online sellers as one Shopify checklist: registration, store set-up, invoicing, monthly returns and yearly tasks, with guides."
+date: "2026-12-08"
+author: "Team ShopifyOrNot"
+category: "GST for Shopify Sellers"
+tags: ["GST", "Shopify India", "GST Compliance", "GST Pro"]
+keywords: ["gst rules and regulations", "gst compliance for ecommerce", "gst handbook", "e-commerce gst compliance"]
+readingTime: "8 min read"
+cover:
+    url: "/blog/gst-compliance-checklist-online-sellers.webp"
+    alt: "Poster-style cover: a GST checklist for online sellers from registration to the yearly review"
+---
+
+A year into running her Shopify store, Ananya hired an assistant and realized every GST task lived in her head. The GST rules and regulations a Shopify seller touches fit on one page: register, set up the store, invoice every order, file and pay monthly, and close the year. Here’s that page, linking the full guide behind each item.
+
+**Rules checked against CBIC and GST portal sources on December 8, 2026.**
+
+## Ananya’s problem
+
+*Ananya is a fictional composite, not a real client: we made her up to show the GST questions a typical Indian D2C store on Shopify runs into.*
+
+Ananya Rao runs Saanjh Cotton Co., selling cotton kurtas, T-shirts and bed linen on Shopify from Bengaluru, Karnataka. She learned GST one question at a time: a rejected B2B invoice, a refund without a credit note, a rate change. Her CA files returns and a bookkeeper keeps the books; the checks in between were hers.
+
+With a new team member taking over daily work, she needed one GST handbook: what to check, when, and where to read more.
+
+## 1. Registration: done once, checked yearly
+
+- **Register when the law says.** [Section 24 of the CGST Act](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter6/section24_v1.00.html) requires registration for inter-state taxable supplies, whatever the turnover, so a store shipping across India usually needs a GSTIN from day one. See [GST registration for online sellers](/blog/gst-registration-online-sellers).
+- **Book the biometric check if asked.** Some applications need Aadhaar authentication at a GST Suvidha Kendra. See [GST Suvidha Kendra and biometric checks](/blog/gst-suvidha-kendra-biometric).
+- **List every place of business.** A same-State godown goes on the same registration; a warehouse in another State needs its own.
+- **Keep the login yours.** The registered mobile and email should be the owner’s; passwords expire after 120 days. See the [GST portal login guide](/blog/gst-portal-login-guide).
+- **Know where to get help.** Portal errors go to the helpdesk; a payment debited but not credited goes in FORM GST PMT-07. See [GST helpdesk and complaints](/blog/gst-helpdesk-grievance).
+
+## 2. Store set-up: before the next order
+
+- **An HSN code on every product.** With previous-year turnover up to ₹5 crore, 4 digits (optional on B2C invoices); above that, 6 digits on all invoices, per [Notification 78/2020–Central Tax](https://www.gstcouncil.gov.in/sites/default/files/2024-05/notfctn-78-central-tax-english-2020.pdf). See [HSN codes for Shopify products](/blog/hsn-codes-shopify-products).
+- **Current rates, in two places.** Since September 22, 2025, Ananya’s apparel and bed linen carry 5% up to ₹2,500 per piece and 18% above. Check yours in the GST portal’s [HSN/SAC and tax rate search](https://services.gst.gov.in/services/searchhsnsac). See [GST 2.0 rate changes](/blog/gst-rate-changes-2025-shopify).
+- **The right home State.** Orders within Karnataka carry CGST + SGST; other States, IGST. For B2C goods, the delivery address on the invoice decides. See [CGST, SGST and IGST explained](/blog/cgst-sgst-igst-explained).
+- **Shipping and extras.** Delivery, COD and handling fees are part of the sale’s value and generally take the goods’ rate. See [GST on shipping charges](/blog/gst-on-shipping-charges-shopify) and [GST on COD fees and other charges](/blog/gst-on-extra-charges-shopify).
+- **Zero-rated exports.** Ship under a bond or LUT without IGST, or pay IGST and claim a refund. See [zero GST on export orders](/blog/zero-gst-export-orders-shopify).
+- **Tools for each layer.** Invoicing, filing and accounting are separate jobs. See [GST software for a Shopify store](/blog/gst-software-shopify-store) and [accounting software for Shopify in India](/blog/accounting-software-shopify-india).
+
+## 3. Invoicing: every order, every refund
+
+- **A tax invoice with the [Rule 46](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter6/rule46_v1.00.html) fields.** An order confirmation isn’t one. See [the GST invoice format](/blog/gst-invoice-format).
+- **Clean number series.** Up to 16 characters, unique for the financial year; a separate pop-up counter series is fine.
+- **B2B GSTINs, checked.** Capture the GSTIN and company name, and search it on the portal before a large first order. See [how to verify a GSTIN](/blog/verify-gstin-online).
+- **A credit note for each refund.** Not an edited invoice. Declare it by November 30 after the financial year ends, or the annual return date if earlier. See [revised tax invoices and credit notes](/blog/revised-tax-invoice-credit-note-shopify).
+- **Counter sales.** Sales under ₹200 to unregistered buyers who don’t ask for a bill can share one end-of-day invoice. See [GST billing on Shopify POS](/blog/gst-billing-software-shopify-pos).
+- **E-invoices, if turnover requires.** Required once aggregate turnover passed ₹5 crore in any year from 2017-18. Ananya isn’t there, but checks suppliers’ QR codes. See [verifying an e-invoice QR code](/blog/e-invoice-qr-code-verification).
+- **Your GSTIN on purchase bills.** Gateway, courier, app and equipment invoices need your GSTIN for input tax credit. See [GST on payment gateway fees](/blog/gst-on-payment-gateway-charges-shopify) and [GST on phones and laptops](/blog/gst-on-mobile-phones-laptops-business).
+
+## 4. Monthly: the filing cycle
+
+Ananya files monthly because her boutiques want monthly credit. QRMP filers use quarterly dates.
+
+| When | Task | Guide |
+| --- | --- | --- |
+| 1st–5th | Close last month: orders invoiced, refunds credit-noted, HSN and GSTINs present | [GST return due dates](/blog/gst-return-filing-dates) |
+| 6th–10th | Reconcile Shopify, invoices and the GSTR-1 draft | [Reconcile Shopify with GSTR-1](/blog/reconcile-shopify-gstr1-excel) |
+| By the 11th | File GSTR-1 | [How to file GST returns online](/blog/how-to-file-gst-return-online) |
+| 12th–19th | Check the drafted GSTR-3B and GSTR-2B; fix sales figures through GSTR-1A | [What is a GST return?](/blog/what-is-gst-return) |
+| By the 20th | File GSTR-3B and pay the balance in cash | [Return and payment status](/blog/gst-return-payment-status) |
+| After filing | Post the set-off and payment in the books | [GST journal entries](/blog/gst-journal-entries-shopify) |
+
+Behind that table:
+
+- **GSTR-1 sets your liability.** From the July 2025 tax period, GSTR-3B’s auto-filled liability can’t be edited, per [GSTN’s advisory](https://www.mahagst.gov.in/public/uploads/gstnadvisory/1760596521_352%20Advisory%20regarding%20non-editable%20of%20auto-populated%20liability%20in%20GSTR-3B.pdf) (copy hosted by Maharashtra GST).
+- **No sales still means a return.** File a nil return, online or by SMS to 14409.
+- **Late costs money.** Section 47 charges a late fee and Section 50 interest. See [GST filing charges and late fees](/blog/gst-filing-charges-late-fees).
+
+Selling on a marketplace too? Claim its TCS each month; see [TCS and TDS under GST](/blog/tcs-tds-under-gst-sellers).
+
+## 5. Yearly: close the financial year
+
+- **GSTR-9 by December 31.** GSTR-9C applies above ₹5 crore turnover; ask your CA each year whether GSTR-9 is optional for you.
+- **November 30 cut-offs.** The last date for the previous year’s credit notes and, under [Section 16(4)](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter5/section16_v1.00.html), its input tax credit, unless the annual return is filed earlier.
+- **Nothing left unfiled.** GSTR-1, GSTR-3B and GSTR-9 can’t be filed more than three years after their due date.
+- **April 1 resets.** Start the new year’s invoice series, and recheck HSN digits and e-invoicing against last year’s turnover.
+- **Rate changes, whenever they come.** Update checkout and invoices from the same date, then place a test order.
+- **Records kept 72 months.** [Section 36](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter8/section36_v1.00.html) requires keeping accounts until 72 months from that year’s annual return due date, longer if an appeal is open. Electronic records need an edit log ([Rule 56(8)](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter7/rule56_v1.00.html)).
+
+Example: FY 2025-26’s GSTR-9 is due December 31, 2026, so Ananya keeps that year’s invoices and books until December 31, 2032.
+
+## How Ananya handles it on Shopify
+
+Shopify calculates tax at checkout, but its [India GST guide](https://help.shopify.com/en/manual/taxes/india-gst) says it doesn’t create a GST-compliant bill or file your taxes. For the invoice and report items, she uses [GST Pro](https://apps.shopify.com/gst-invoice-pro), our app, which issues a GST invoice for every Shopify order with CGST+SGST or IGST split by place of supply:
+
+- **Set-up:** HSN codes and rates per product, by bulk edit or CSV; price-based apparel rates; shipping GST; GST off for international orders. See [HSN codes and GST rates in GST Pro](/blog/gst-pro-hsn-codes-gst-rates), [bulk HSN updates by CSV](/blog/bulk-update-hsn-codes-csv-shopify) and [clothing and footwear slabs](/blog/gst-pro-clothing-footwear-gst-slabs).
+- **Invoicing:** numbering customized per financial year, buyer GSTIN collected at the cart drawer, checkout or POS, and credit note templates. See [invoice numbers](/blog/gst-pro-invoice-numbers), [collecting GSTIN](/blog/gst-pro-collect-gstin-b2b) and [POS invoices](/blog/gst-invoice-shopify-pos).
+- **Monthly:** under **Reports**, the **GSTR 1 Full Report and Summary**, **GSTR 1 B2B**, **GSTR 1 B2C** and **GSTR 3B Supply Summary**, plus a **Custom Report** of orders or refunds. See [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports) and [the GSTR-1 B2B offline tool](/blog/gstr1-b2b-offline-tool-shopify).
+- **Later:** e-invoices through the IRP, if ever needed. See [e-invoicing setup](/blog/gst-pro-e-invoice-setup).
+
+Her assistant’s month now starts in GST Pro: in the first week, pull last month’s **GSTR 1 Full Report and Summary** and a refund **Custom Report**, reconcile them and send them to the CA before the 11th; before the 20th, send the **GSTR 3B Supply Summary**. Invoices go out by email through her SMTP and download from customer accounts, so nobody sends them by hand.
+
+GST Pro doesn’t file returns, keep accounts or reconcile GSTR-2B. Her checklist puts her CA’s or bookkeeper’s name next to those rows.
+
+Handing GST work to someone new? Write down the same five sections and put a name next to every item.
+
+## Good to know
+
+- **Dates move.** Due dates are sometimes extended; check [GST portal](https://www.gst.gov.in) news before each deadline.
+- **Composition isn’t an option for most stores.** Sellers making inter-state supplies of goods can’t use it. See [what is a GST return?](/blog/what-is-gst-return)
+- **The figures stay yours.** Even when a CA files, [Section 48(3)](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter9/section48_v1.00.html) keeps responsibility with you.
+
+## FAQ
+
+### What are the main GST compliance tasks for an e-commerce seller?
+
+Register, set HSN codes and rates, invoice every order, credit-note every refund, file GSTR-1 and GSTR-3B each period, and GSTR-9 each year.
+
+### Do I need GST registration for a small Shopify store?
+
+If you ship goods to other States, Section 24 generally requires it whatever your turnover. Confirm with your CA.
+
+### How long must I keep GST records?
+
+Until 72 months from the due date of that year’s annual return, longer if an appeal is open.
+
+### What happens if I miss a GST return due date?
+
+A late fee applies under Section 47, and interest under Section 50 on tax paid late. After three years, the return can’t be filed at all.
+
+**Related:** [GST Invoice Format: What a Tax Invoice Must Show](/blog/gst-invoice-format) · [GST Return Due Dates for Online Sellers in India](/blog/gst-return-filing-dates) · [How to File GST Returns Online: GSTR-1 and GSTR-3B](/blog/how-to-file-gst-return-online).

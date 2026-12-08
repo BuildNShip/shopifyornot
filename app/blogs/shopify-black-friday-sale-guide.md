@@ -2,6 +2,7 @@
 title: "Shopify Black Friday Sale: A BFCM Discount Playbook"
 description: "Plan a Shopify Black Friday sale with Hype Discounts: a BFCM checklist, which discount type fits each offer, and a 15-part walkthrough from set-up to results."
 date: "2026-12-07"
+updated: "2026-12-08"
 author: "Team ShopifyOrNot"
 category: "BFCM Guides"
 tags: ["Hype Discounts", "Discounts", "Black Friday", "BFCM", "Tutorial"]
@@ -122,6 +123,8 @@ Above Free, your first 7 days are free. Every paid order counts, whether or not 
 13. [Shopify POS and International Discounts for BFCM](/blog/shopify-pos-and-international-discounts)
 14. [Shopify Discount Not Working? A BFCM Fix List](/blog/shopify-discount-not-working)
 15. [Reading Your Shopify BFCM Discount Results](/blog/shopify-bfcm-results-discount-report)
+
+After the sale, our [Hype Discounts guides](/blog/hype-discounts-review) cover the rest of the app: Sidekick, Growth Ideas, swatches, the Hype Cart progress bar, block text and the developer tools.
 
 ## Good to know
 

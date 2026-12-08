@@ -2,6 +2,7 @@
 title: "Reading Your Shopify BFCM Discount Results"
 description: "Part 15 of our Black Friday discounts series: read your Shopify discount results in Hype, avoid the double counts, try Growth Ideas and plan for the bill."
 date: "2026-12-07"
+updated: "2026-12-08"
 author: "Team ShopifyOrNot"
 category: "BFCM Guides"
 tags: ["Hype Discounts", "Discounts", "Black Friday", "Analytics", "Tutorial"]
@@ -73,8 +74,11 @@ The card shows **No data yet** until a campaign has its first order. You can als
 1. Click **Growth Ideas** in the app menu.
 2. Click **Get Recommendations**. The page shows a scanning message and updates when the scan ends.
 3. Click a suggestion to read **Why this could work** and see its values.
-4. Click **Create New Campaign**. Hype creates a Draft campaign with the values filled in.
-5. Change what you need, check the **Discount** and **Campaign blocks** steps, then click **Finish**.
+4. Click **Create New Campaign**. Hype creates a Draft campaign with the values filled in and opens **Common settings**.
+5. Change what you need and click **Save**.
+6. Check the **Discount** and **Campaign blocks** steps, then click **Finish**.
+
+The campaign stays Draft, and nothing reaches your store, until you save Common settings.
 
 Each suggestion has a **Score** out of 100. Higher means a better fit for your store’s data, but the docs are clear that the score ranks suggestions and doesn’t predict revenue. Suggestions cover only four types: Order Discount, Gift with Purchase, Cart Goals and Volume Discount. With little order history, a scan can return few ideas or none.
 

@@ -21,6 +21,7 @@ const categorySections = [
     { id: "gst-for-shopify-sellers", title: "GST for Shopify Sellers" },
     { id: "pixi-guides", title: "Pixi Guides" },
     { id: "bfcm-guides", title: "BFCM Guides" },
+    { id: "discount-guides", title: "Discount Guides" },
     { id: "shopify-flow-email-guides", title: "Shopify Flow Email Guides" },
     { id: "loyalty-program-guides", title: "Loyalty Program Guides" },
     { id: "customer-retention-guides", title: "Customer Retention Guides" },

@@ -44,11 +44,13 @@ With a new team member taking over daily work, she needed one GST handbook: what
 ## 3. Invoicing: every order, every refund
 
 - **A tax invoice with the [Rule 46](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter6/rule46_v1.00.html) fields.** An order confirmation isn’t one. See [the GST invoice format](/blog/gst-invoice-format).
-- **Clean number series.** Up to 16 characters, unique for the financial year; a separate pop-up counter series is fine.
+- **Clean number series.** Up to 16 characters, unique for the financial year; a separate pop-up counter series is fine. Typing invoices by hand in an invoice-maker app is where series break. See [invoice maker apps vs automatic Shopify invoices](/blog/gst-invoice-maker-app-vs-shopify).
 - **B2B GSTINs, checked.** Capture the GSTIN and company name, and search it on the portal before a large first order. See [how to verify a GSTIN](/blog/verify-gstin-online).
 - **A credit note for each refund.** Not an edited invoice. Declare it by November 30 after the financial year ends, or the annual return date if earlier. See [revised tax invoices and credit notes](/blog/revised-tax-invoice-credit-note-shopify).
 - **Counter sales.** Sales under ₹200 to unregistered buyers who don’t ask for a bill can share one end-of-day invoice. See [GST billing on Shopify POS](/blog/gst-billing-software-shopify-pos).
 - **E-invoices, if turnover requires.** Required once aggregate turnover passed ₹5 crore in any year from 2017-18. Ananya isn’t there, but checks suppliers’ QR codes. See [verifying an e-invoice QR code](/blog/e-invoice-qr-code-verification).
+- **E-way bills for large consignments.** Goods worth more than ₹50,000 in one consignment (tax included) generally need an e-way bill before they move. See [e-way bills for Shopify orders](/blog/e-way-bill-shopify-orders).
+- **A delivery challan when stock moves.** Moving your own stock between the godown and a pop-up isn’t a sale, so it travels on a delivery challan, not an invoice. See [stock transfers and delivery challans](/blog/stock-transfer-delivery-challan-shopify).
 - **Your GSTIN on purchase bills.** Gateway, courier, app and equipment invoices need your GSTIN for input tax credit. See [GST on payment gateway fees](/blog/gst-on-payment-gateway-charges-shopify) and [GST on phones and laptops](/blog/gst-on-mobile-phones-laptops-business).
 
 ## 4. Monthly: the filing cycle

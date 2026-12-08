@@ -2,38 +2,47 @@
 title: "GST Journal Entries for Shopify Sales and Refunds"
 description: "GST payable entry examples for Shopify sellers: output tax on sales, input tax credit, gateway fees, refunds, the monthly set-off and the cash payment."
 date: "2026-12-08"
+updated: "2026-12-08"
 author: "Team ShopifyOrNot"
 category: "GST for Shopify Sellers"
 tags: ["GST", "Shopify India", "Accounting", "GST Pro"]
 keywords: ["gst payable entry", "gst journal entries", "output tax", "gst set off entry", "input tax credit entry"]
-readingTime: "7 min read"
+readingTime: "8 min read"
 cover:
     url: "/blog/gst-journal-entries-shopify.webp"
     alt: "Poster-style cover: a GST sales journal entry with output CGST and SGST"
 ---
 
-A GST payable entry records the tax you owe on sales as a liability, and the monthly set-off entry clears it against input tax credit and cash. Below are standard double-entry examples for a Shopify store: sales, purchases, gateway fees, refunds, the set-off and the payment.
+Ananya’s new bookkeeper asked her a simple question: how should Shopify sales, refunds, gateway fees and the month-end GST payment be posted? The answer starts with the GST payable entry, which records the tax you owe on sales as a liability, and ends with the set-off entry that clears it against input tax credit and cash. Below are the double-entry examples they worked through.
 
 We’re a Shopify agency that runs stores for Indian brands, and we build [GST Pro](https://apps.shopify.com/gst-invoice-pro), a GST invoice app for Shopify. This guide covers the rules first and the app second.
 
 **Rules checked against CBIC and GST portal sources on December 8, 2026.**
 
+## Ananya’s problem
+
+*Ananya is a fictional composite, not a real client: we made her up to show the GST questions a typical Indian D2C store on Shopify runs into.*
+
+Ananya Rao runs Saanjh Cotton Co. from Bengaluru, Karnataka, selling cotton kurtas, T-shirts and bed linen on Shopify. Orders come in prepaid through her payment gateway, which settles them net of its fee, and some go out as cash on delivery. A few boutiques, in Kochi and Pune, buy wholesale. Her CA files the returns; a part-time bookkeeper keeps the books.
+
+The bookkeeper had kept books for shops, but never for an online store. Her list: which ledgers to open, how a gateway-paid sale looks, how to reverse a refund, and how to post the month-end GST payment. Ananya needed one set of examples they could both use.
+
 These are standard illustrations. Your accountant’s chart of accounts and ledger names may differ, and many stores post sales in summary rather than per order.
 
-## Output tax vs input tax
+## Which ledgers does she need? Output tax vs input tax
 
 - **Output tax** is GST you charge on your sales. It’s a liability until you pay it, so it sits in ledgers such as *Output CGST*, *Output SGST* and *Output IGST*.
 - **Input tax** is GST you pay on business purchases: stock, packaging, gateway fees, apps and services. If you’re eligible, you claim it as **input tax credit (ITC)**, so it sits as an asset in *Input CGST*, *Input SGST* and *Input IGST*.
 
 Each month, output tax is set off against input tax credit, and whatever remains is paid in cash through GSTR-3B.
 
-Keep separate ledgers for each tax head. The law restricts which credit can pay which liability, so a single “GST payable” account hides the information you need at month-end.
+So the bookkeeper opened separate ledgers for each tax head. The law restricts which credit can pay which liability, so a single “GST payable” account hides the information you need at month-end.
 
-All examples below use **round figures and an illustrative 18% rate**. That’s for easy arithmetic, not the rate for any particular product. Look up your product’s rate by its HSN code.
+All examples below use **round figures and an illustrative 18% rate**. That’s for easy arithmetic, not the rate for any particular product, Ananya’s kurtas included. Look up your product’s rate by its HSN code; see [HSN codes for common Shopify products](/blog/hsn-codes-shopify-products).
 
-## 1. Intra-state sale (CGST and SGST)
+## 1. A sale within Karnataka (CGST and SGST)
 
-Example: a customer in your own state buys goods worth ₹1,000 plus GST.
+Example: a customer in Bengaluru, in Ananya’s own state, buys goods worth ₹1,000 plus GST.
 
 ```
 Dr  Payment gateway / Debtor      1,180
@@ -42,9 +51,9 @@ Dr  Payment gateway / Debtor      1,180
     Cr  Output SGST                      90
 ```
 
-## 2. Inter-state sale (IGST)
+## 2. A sale to another state (IGST)
 
-Example: the same order shipped to a customer in another state.
+Example: the same order shipped to a customer in Kerala.
 
 ```
 Dr  Payment gateway / Debtor      1,180
@@ -52,11 +61,11 @@ Dr  Payment gateway / Debtor      1,180
     Cr  Output IGST                     180
 ```
 
-Whether a sale is intra- or inter-state depends on the place of supply. Your GST invoice should already show the right split, so post what it shows.
+Whether a sale is intra- or inter-state depends on the place of supply. Her GST invoice should already show the right split, so the bookkeeper posts what it shows. The rules behind the split are in [CGST, SGST and IGST explained](/blog/cgst-sgst-igst-explained).
 
-## 3. Purchase with input tax credit
+## 3. A purchase with input tax credit
 
-Example: you buy packaging worth ₹500 from a supplier in another state.
+Example: Ananya buys packaging worth ₹500 from a supplier in another state.
 
 ```
 Dr  Purchases (packaging)           500
@@ -66,7 +75,9 @@ Dr  Input IGST                       90
 
 Before claiming the credit, check the supplier’s invoice appears in your **GSTR-2B**, the auto-drafted ITC statement the portal prepares each month (described in [CBIC Circular 143/13/2020-GST](https://gstcouncil.gov.in/sites/default/files/2024-06/circular_refund_143_11_2020.pdf)).
 
-## 4. Payment gateway fee with input tax credit
+## 4. When the gateway settles net of its fee
+
+The bookkeeper’s first question, since settlements never match order totals.
 
 Example: the gateway settles the ₹1,180 order from entry 1, deducting a ₹20 fee plus ₹3.60 GST. The fee and its GST are illustrative; your gateway’s invoice shows the actual figures.
 
@@ -79,9 +90,9 @@ Dr  Input IGST                        3.60
 
 Whether the GST on the fee is IGST or CGST+SGST depends on the gateway’s invoice. To claim it, you generally need the gateway’s invoice issued to your GSTIN. More in [GST on payment gateway fees](/blog/gst-on-payment-gateway-charges-shopify).
 
-## 5. Refund with a credit note
+## 5. A refund with a credit note
 
-Example: the customer from entry 1 returns the goods and you refund in full, issuing a credit note.
+Example: the Bengaluru customer from entry 1 returns the goods and Ananya refunds in full, issuing a credit note.
 
 ```
 Dr  Sales returns                 1,000
@@ -92,9 +103,9 @@ Dr  Output SGST                      90
 
 The credit note reduces your output tax in the period you report it. For a partial refund, reverse only the refunded value and its tax. When and how to issue credit notes is in [revised tax invoices and credit notes on Shopify](/blog/revised-tax-invoice-credit-note-shopify).
 
-## 6. Month-end GST set-off entry
+## 6. The month-end GST set-off entry
 
-The order in which credit can be used is fixed by law. Under Section 49 of the CGST Act and Rule 88A of the CGST Rules, as [CBIC Circular 98/17/2019-GST](https://gstcouncil.gov.in/sites/default/files/2024-06/circular-98-17-2019-gst.pdf) explains:
+The bookkeeper found this hardest, because the order in which credit can be used is fixed by law. Under Section 49 of the CGST Act and Rule 88A of the CGST Rules, as [CBIC Circular 98/17/2019-GST](https://gstcouncil.gov.in/sites/default/files/2024-06/circular-98-17-2019-gst.pdf) explains:
 
 | Credit on account of | Can pay | Rule |
 | --- | --- | --- |
@@ -102,7 +113,7 @@ The order in which credit can be used is fixed by law. Under Section 49 of the C
 | CGST | CGST, then IGST | Can’t pay SGST |
 | SGST | SGST, then IGST | Can’t pay CGST |
 
-Example: at month-end your ledgers show these balances.
+Example: at month-end, Saanjh’s ledgers show these balances.
 
 | Head | Output tax | Input tax credit |
 | --- | --- | --- |
@@ -156,18 +167,20 @@ Dr  Output SGST                     300
 
 QRMP filers deposit tax through PMT-06 by the 25th for the first two months of a quarter, per [Circular 143/13/2020-GST](https://gstcouncil.gov.in/sites/default/files/2024-06/circular_refund_143_11_2020.pdf). Monthly filers pay when filing GSTR-3B, due by the 20th. See [GST return due dates](/blog/gst-return-filing-dates) for the full calendar. Interest and late fees, if any, are separate entries.
 
-## How to handle it on Shopify
+## How Ananya handles it on Shopify
 
-Shopify calculates tax at checkout, but it [doesn’t create a GST-compliant bill or file your taxes](https://help.shopify.com/en/manual/taxes/india-gst). It also isn’t an accounting system, so these entries live in your books.
+Shopify calculates tax at checkout, but it [doesn’t create a GST-compliant bill or file your taxes](https://help.shopify.com/en/manual/taxes/india-gst). It also isn’t an accounting system, so these entries live in her bookkeeper’s books.
 
-GST Pro, our app, doesn’t post journal entries either. What it gives your accountant are the figures to post from:
+GST Pro, our app, doesn’t post journal entries either. What it gives her bookkeeper are the figures to post from:
 
 - a GST invoice for every Shopify order, with **CGST+SGST or IGST** split by place of supply, which feeds entries 1 and 2;
 - credit notes and refund data, which feed entry 5;
 - the **GSTR 1 Full Report and Summary** and **GSTR 3B Supply Summary** under **Reports**, which give monthly output tax totals by head for the set-off;
-- a **Custom Report** (order or refund report) for any date range, if your accountant prefers to post summary entries.
+- a **Custom Report** (order or refund report) for any date range, if the bookkeeper prefers to post summary entries.
 
-Input tax credit (entries 3 and 4) comes from your purchase bills and GSTR-2B, not from GST Pro. For checking the totals before you post, see [reconciling Shopify sales with GSTR-1 in Excel](/blog/reconcile-shopify-gstr1-excel) and [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports).
+Input tax credit (entries 3 and 4) comes from her purchase bills and GSTR-2B, not from GST Pro. Before posting, Ananya checks the totals; see [reconciling Shopify sales with GSTR-1 in Excel](/blog/reconcile-shopify-gstr1-excel) and [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports).
+
+If you sell the same way, hand your bookkeeper these seven patterns and the monthly reports, and let your CA confirm the ledgers and the credit you can claim.
 
 ## Good to know
 

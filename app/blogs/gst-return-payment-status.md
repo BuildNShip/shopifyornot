@@ -2,23 +2,32 @@
 title: "Check GST Return Filing and Payment Status"
 description: "GST return filing status and payment status: use Track Return Status, track a challan by CPIN, read each status, and fix a debited payment shown unpaid."
 date: "2026-12-08"
+updated: "2026-12-08"
 author: "Team ShopifyOrNot"
 category: "GST for Shopify Sellers"
 tags: ["GST", "Shopify India", "GST Returns", "GST Pro"]
 keywords: ["gst return filing status", "gst payment status", "gst challan status", "track gst return"]
-readingTime: "7 min read"
+readingTime: "8 min read"
 cover:
     url: "/blog/gst-return-payment-status.webp"
     alt: "Poster-style cover: GST return and challan statuses on the GST portal"
 ---
 
-To check your GST return filing status, log in to the GST portal and open **Services > Returns > Track Return Status**. To check a GST payment, use **Services > Payments > Track Payment Status** with your challan’s CPIN, which works without logging in. Below: what each status means, and what to do when the bank took the money but the challan says unpaid.
+Ananya’s CA told her the month’s return was filed, and her bank showed the GST payment debited, but she wanted to confirm both herself. To check your GST return filing status, log in to the GST portal and open **Services > Returns > Track Return Status**. To check a GST payment, use **Services > Payments > Track Payment Status** with your challan’s CPIN, which works without logging in.
 
 We’re a Shopify agency that runs stores for Indian brands, and we build [GST Pro](https://apps.shopify.com/gst-invoice-pro), a GST invoice app for Shopify. This guide covers the rules first and the app second.
 
 **Rules checked against CBIC and GST portal sources on December 8, 2026.**
 
-## How do you track GST return filing status?
+## Ananya’s problem
+
+*Ananya is a fictional composite, not a real client: we made her up to show the GST questions a typical Indian D2C store on Shopify runs into.*
+
+Ananya Rao runs Saanjh Cotton Co., selling cotton kurtas, T-shirts and bed linen on Shopify from Bengaluru. She files monthly, because her wholesale boutiques want their credit each month, and her CA does the filing. This month the CA’s message said the return was filed, and her bank statement showed the tax payment debited.
+
+When she looked up the challan on the portal, though, it still said Not Paid. Her questions: how does she see for herself that the return is filed and the tax is paid, and what should she do when the bank has taken the money but the challan says otherwise?
+
+## How does she check the return was filed?
 
 The portal’s [Track Return Status manual](https://tutorial.gst.gov.in/userguide/returns/Track_Return_Status_Manual.htm) describes a post-login service:
 
@@ -43,17 +52,17 @@ The portal’s [Track Return Status FAQ](https://tutorial.gst.gov.in/userguide/r
 | FILED – VALID | The return is filed |
 | FILED – INVALID | The return is filed, but tax wasn’t paid or was short paid |
 
-“Filed – Invalid” points to unpaid tax, so raise it with your CA quickly.
+“Filed – Valid” is what Ananya wants to see. “Filed – Invalid” points to unpaid tax, so raise it with your CA quickly.
 
-## Can you check return status without logging in?
+## Can she check return status without logging in?
 
-The portal manuals describe Track Return Status only after login. Before login, the route is **Search Taxpayer** on the portal home page. Enter any GSTIN, then click **SHOW FILING TABLE** and pick a financial year to see that taxpayer’s filing details, per the [Search Taxpayer manual](https://tutorial.gst.gov.in/userguide/taxpayersdashboard/Search_Taxpayer_manual.htm).
+The portal manuals describe Track Return Status only after login. Before login, the route is **Search Taxpayer** on the portal home page. Enter any GSTIN, Ananya’s own included, then click **SHOW FILING TABLE** and pick a financial year to see that taxpayer’s filing details, per the [Search Taxpayer manual](https://tutorial.gst.gov.in/userguide/taxpayersdashboard/Search_Taxpayer_manual.htm).
 
-It works for a supplier’s GSTIN too, which helps before a large B2B purchase; see [verifying a GSTIN](/blog/verify-gstin-online). GSTN’s **GSTN e-Services** mobile app also shows a GSTIN’s return filing history, per its [Google Play listing](https://play.google.com/store/apps/details?id=com.gstn.eservicesapp).
+It works for a supplier’s GSTIN too, such as her fabric supplier’s, which helps before a large B2B purchase; see [verifying a GSTIN](/blog/verify-gstin-online). GSTN’s **GSTN e-Services** mobile app also shows a GSTIN’s return filing history, per its [Google Play listing](https://play.google.com/store/apps/details?id=com.gstn.eservicesapp).
 
-## How do you check GST payment status with a CPIN?
+## How does she check the payment with a CPIN?
 
-Every GST payment starts with a challan in Form GST PMT-06. Generating it gives you a **CPIN** (Common Portal Identification Number). Under [Rule 87 of the CGST Rules](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter9/rule87_v1.00.html), the challan is valid for 15 days. Once the money reaches the government account, the bank generates a **CIN** (Challan Identification Number), and the amount is credited to your electronic cash ledger.
+The bank debit only tells Ananya the money left her account. The portal tells her whether it arrived. Every GST payment starts with a challan in Form GST PMT-06. Generating it gives you a **CPIN** (Common Portal Identification Number). Under [Rule 87 of the CGST Rules](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter9/rule87_v1.00.html), the challan is valid for 15 days. Once the money reaches the government account, the bank generates a **CIN** (Challan Identification Number), and the amount is credited to your electronic cash ledger.
 
 **Without logging in** ([pre-login manual](https://tutorial.gst.gov.in/userguide/payments/Track_Payment_Status_%28Pre_Login%29.htm)):
 
@@ -82,7 +91,7 @@ The portal’s [Track Payment Status FAQ](https://tutorial.gst.gov.in/userguide/
 
 ## Money debited but the challan shows not paid?
 
-First, check the status again after some time. “Initiated” and “No Response from Bank” can resolve once the bank confirms the payment.
+This was Ananya’s situation. First, check the status again after some time. “Initiated” and “No Response from Bank” can resolve once the bank confirms the payment.
 
 If the bank account was debited but no CIN was generated, or it wasn’t passed on to the portal, [Rule 87(8)](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter9/rule87_v1.00.html) lets you file a grievance in **Form GST PMT-07**. The [PMT-07 manual](https://tutorial.gst.gov.in/userguide/payments/Filing_Payment_Related_Grievances_%28PMT-07%29_Manual.htm) gives the route: **Services > Payments > Grievance against Payment (GST PMT-07)**. You’ll need:
 
@@ -93,21 +102,21 @@ If the bank account was debited but no CIN was generated, or it wasn’t passed 
 
 You sign it with DSC or EVC, and the portal emails a **Grievance Tracking Number** to follow under **Enquire Status**.
 
-A **Blocked** status needs particular care. The post-login manual says a payment made after the challan’s expiry isn’t a valid payment and won’t update on the portal. Talk to your CA and the bank before paying the same amount again.
+A **Blocked** status needs particular care. The post-login manual says a payment made after the challan’s expiry isn’t a valid payment and won’t update on the portal. Talk to your CA and the bank before paying the same amount again. Ananya keeps the CPIN and bank statement entry together for her CA.
 
-## Where do you see a payment afterwards?
+## Where does she see the payment afterwards?
 
 A paid challan lands in your **electronic cash ledger**: **Services > Ledgers > Electronic Cash Ledger**, per the [ledger manual](https://tutorial.gst.gov.in/userguide/ledgers/View_the_Cash_balance.htm). It shows balances under IGST, CGST, SGST/UTGST and cess, viewable up to 12 months at a time and exportable as PDF or Excel.
 
-The money sits in the cash ledger until it’s used to pay the liability in GSTR-3B. So a PAID challan isn’t the same as a filed return. Check both. If the ledger itself looks wrong, Rule 87(12) provides Form GST PMT-04 to report the discrepancy.
+The money sits in the cash ledger until it’s used to pay the liability in GSTR-3B. So a PAID challan isn’t the same as a filed return. That’s why Ananya checks both: the challan for the payment, and Track Return Status for the return. If the ledger itself looks wrong, Rule 87(12) provides Form GST PMT-04 to report the discrepancy.
 
-## How to handle it on Shopify
+## How Ananya handles it on Shopify
 
-Shopify calculates tax at checkout, but its [India GST guide](https://help.shopify.com/en/manual/taxes/india-gst) says it doesn’t file your taxes. Filing and paying happen on the GST portal, usually by your CA.
+Shopify calculates tax at checkout, but its [India GST guide](https://help.shopify.com/en/manual/taxes/india-gst) says it doesn’t file your taxes. Filing and paying happen on the GST portal, in Ananya’s case by her CA.
 
 GST Pro’s part is the data behind those returns. Under **Reports**, it has **GSTR 1 Full Report and Summary**, **GSTR 1 B2B**, **GSTR 1 B2C** and **GSTR 3B Supply Summary**, plus a **Custom Report** for orders or refunds. The B2B report downloads as a CSV for the GST Returns Offline Tool. See [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports) and [the GSTR-1 B2B offline tool](/blog/gstr1-b2b-offline-tool-shopify).
 
-GST Pro doesn’t file returns, make payments or show your portal status. Once your CA files, the steps above are how you confirm it went through.
+GST Pro doesn’t file returns, make payments or show your portal status. So after her CA files, Ananya runs the checks above: Track Return Status for the return, the challan’s CPIN for the payment, and the cash ledger for where the money went. If your CA files for you, a quick monthly check like this shows what was done on your behalf.
 
 ## Good to know
 

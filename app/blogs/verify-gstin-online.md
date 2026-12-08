@@ -2,25 +2,34 @@
 title: "How to Verify a GSTIN Before a B2B Sale"
 description: "GST search made simple: check a buyer’s GSTIN on the GST portal, read its status and filing record, understand the GSTIN format, and avoid ITC problems."
 date: "2026-12-08"
+updated: "2026-12-08"
 author: "Team ShopifyOrNot"
 category: "GST for Shopify Sellers"
 tags: ["GST", "Shopify India", "GSTIN", "GST Pro"]
 keywords: ["gst search", "master gst search", "gstin verification", "gst number check", "gstin format"]
-readingTime: "7 min read"
+readingTime: "8 min read"
 cover:
     url: "/blog/verify-gstin-online.webp"
     alt: "Poster-style cover: the parts of a 15-character GSTIN: state code, PAN, entity code and check digit"
 ---
 
-The quickest GST search is the GST portal’s free **Search Taxpayer** tool. Enter the GSTIN, and it shows whose number it is, whether it’s active and which returns they’ve filed, with no login needed. Running that check before you invoice a business buyer catches the typos and stale numbers that cause trouble later.
+A new boutique in Hyderabad sent Ananya its GSTIN along with a large first wholesale order, and she wanted to check it before invoicing. The quickest GST search is the GST portal’s free **Search Taxpayer** tool: enter the GSTIN, and it shows whose number it is, whether it’s active and which returns they’ve filed, with no login needed. Running that check before you invoice a business buyer catches the typos and stale numbers that cause trouble later.
 
 We’re a Shopify agency that runs stores for Indian brands, and we build [GST Pro](https://apps.shopify.com/gst-invoice-pro), a GST invoice app for Shopify. This guide covers the rules first and the app second.
 
 **Rules checked against CBIC and GST portal sources on December 8, 2026.**
 
-## What is the GSTIN format?
+## Ananya’s problem
 
-A GSTIN has 15 characters. [Rule 10 of the CGST Rules](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter3/rule10_v1.00.html) sets out its parts:
+*Ananya is a fictional composite, not a real client: we made her up to show the GST questions a typical Indian D2C store on Shopify runs into.*
+
+Ananya Rao runs Saanjh Cotton Co., selling cotton kurtas, T-shirts and bed linen on Shopify from Bengaluru. A few boutiques already buy wholesale from her with a GSTIN, including one in Kochi and one in Pune. Then a new boutique in Hyderabad emailed a large first order, with its company name and GSTIN, and asked for a GST invoice so it could claim credit.
+
+A wrong number could put her invoice against someone else’s GSTIN, and her CA might have to correct it. Her question: how does she check that the GSTIN is real, active and actually this boutique’s, before the invoice goes out?
+
+## What should a GSTIN look like?
+
+Ananya started with the number itself. A GSTIN has 15 characters. [Rule 10 of the CGST Rules](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter3/rule10_v1.00.html) sets out its parts:
 
 | Characters | What they are |
 | --- | --- |
@@ -33,12 +42,12 @@ In practice the 13th character counts registrations on the same PAN within a Sta
 
 Two quick checks you can do by eye:
 
-- **The State code** should match the buyer’s State. A buyer claiming to be in Gujarat with a GSTIN that starts with another State’s code is worth a question.
+- **The State code** should match the buyer’s State. A boutique claiming to be in Telangana with a GSTIN that starts with another State’s code is worth a question.
 - **Characters 3–12** should match the buyer’s PAN, if they’ve shared it.
 
 A correctly shaped GSTIN can still be wrong. It may belong to a different business, or it may have been cancelled. Only the portal can tell you that.
 
-## How do you search a GSTIN on the GST portal?
+## How does she search the GSTIN on the GST portal?
 
 The [portal’s Search Taxpayer manual](https://tutorial.gst.gov.in/userguide/taxpayersdashboard/Search_Taxpayer_manual.htm) describes the steps without logging in:
 
@@ -63,11 +72,11 @@ Per the [portal’s FAQ](https://tutorial.gst.gov.in/userguide/taxpayersdashboar
 
 Logged in, you also see names of the proprietor, directors or promoters, contact details, e-way bill history, a compliance rating, annual aggregate turnover and the percentage of tax paid in cash.
 
-What to compare against the buyer’s order:
+What Ananya compared against the Hyderabad boutique’s email:
 
-- **Legal or trade name** matches the company name they gave you.
+- **Legal or trade name** matches the company name they gave her.
 - **Status** is active.
-- **State and address** match where they say they are.
+- **State and address** match where they say they are, and where she’s shipping the order.
 - **Return filing** looks regular. This doesn’t affect whether you can invoice them, but it tells you something about the business you’re dealing with.
 
 ## Can you search GST numbers by PAN?
@@ -76,11 +85,11 @@ Yes. The [Search by PAN manual](https://tutorial.gst.gov.in/userguide/taxpayersd
 
 This is useful when a buyer has registrations in several States and you need the one for the State you’re billing. The same page also lets you report a GSTIN that someone registered on your PAN without your knowledge.
 
-## Why does a wrong GSTIN matter?
+## Why does the boutique care about the GSTIN too?
 
-Under [Rule 46](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter6/rule46_v1.00.html), an invoice to a registered buyer must show their name, address and GSTIN. The GSTIN also drives what happens after the invoice:
+The boutique asked for a GST invoice because its credit depends on it. Under [Rule 46](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter6/rule46_v1.00.html), an invoice to a registered buyer must show their name, address and GSTIN. The GSTIN also drives what happens after the invoice:
 
-1. You report B2B invoices in GSTR-1 against the buyer’s GSTIN. See [filing GSTR-1 B2B with the offline tool](/blog/gstr1-b2b-offline-tool-shopify).
+1. You report B2B invoices in GSTR-1 against the buyer’s GSTIN. Ananya’s CA does this for her every month. See [filing GSTR-1 B2B with the offline tool](/blog/gstr1-b2b-offline-tool-shopify).
 2. Those details reach the buyer through their auto-generated GSTR-2B statement, under [Rule 60](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter8/rule60_v1.00.html).
 3. [Section 16(2)(aa) of the CGST Act](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter5/section16_v1.00.html) makes the buyer’s input tax credit depend on you furnishing the invoice details and those details being communicated to them.
 
@@ -88,7 +97,7 @@ If the GSTIN is wrong, the invoice can land against someone else’s number. You
 
 ## What if the GSTIN is cancelled or suspended?
 
-The search shows the status, and the [manual](https://tutorial.gst.gov.in/userguide/taxpayersdashboard/Search_Taxpayer_manual.htm) notes that an auto-suspended GSTIN is displayed with its effective date. If a buyer’s GSTIN isn’t active:
+The search shows the status, and the [manual](https://tutorial.gst.gov.in/userguide/taxpayersdashboard/Search_Taxpayer_manual.htm) notes that an auto-suspended GSTIN is displayed with its effective date. Ananya’s rule for any buyer whose GSTIN isn’t active:
 
 - Don’t print it on the invoice as if it were valid.
 - Ask the buyer for their current GSTIN. They may have a new registration, or one in a different State.
@@ -96,19 +105,21 @@ The search shows the status, and the [manual](https://tutorial.gst.gov.in/usergu
 
 A cancelled or suspended GSTIN is a situation for your CA, not something to settle at checkout.
 
-## How to handle it on Shopify
+## How Ananya handles it on Shopify
 
-Shopify’s checkout has no GSTIN field of its own, and its [India GST guide](https://help.shopify.com/en/manual/taxes/india-gst) says it doesn’t create GST-compliant bills. GST Pro collects the buyer’s GSTIN and company name in several places:
+Shopify’s checkout has no GSTIN field of its own, and its [India GST guide](https://help.shopify.com/en/manual/taxes/india-gst) says it doesn’t create GST-compliant bills. Ananya uses GST Pro for invoices, and it collects the buyer’s GSTIN and company name in several places:
 
 - **Cart page:** turn on the app embed in your theme.
 - **Cart drawer:** add the fields with a short code snippet. See [collecting GSTIN in a cart drawer](/blog/collect-gstin-shopify-cart-drawer).
 - **Checkout:** use Shopify’s company field at checkout.
 - **POS:** collect it at the counter. See [GST invoices on Shopify POS](/blog/gst-invoice-shopify-pos).
-- **By hand:** use **Add B2B Customer** for buyers who email their details after ordering.
+- **By hand:** use **Add B2B Customer** for buyers who email their details after ordering, like the Hyderabad boutique.
 
 Our guide to [collecting GSTIN for B2B](/blog/gst-pro-collect-gstin-b2b) has the steps for each. Once captured, the GSTIN and company name print on the invoice.
 
-What GST Pro doesn’t do is look up GSTINs on the GST portal. A cart-drawer field can check the format, but not whether the number is real, active or belongs to that buyer. For large B2B orders, run the Search Taxpayer check yourself before the invoice goes out. If you e-invoice, see our [e-invoicing setup guide](/blog/gst-pro-e-invoice-setup) for how GST Pro shows the errors to fix before pushing to the IRP.
+What GST Pro doesn’t do is look up GSTINs on the GST portal. A cart-drawer field can check the format, but not whether the number is real, active or belongs to that buyer. So for large B2B orders, Ananya runs the Search Taxpayer check herself before the invoice goes out. Ananya doesn’t e-invoice her own sales; if you do, see our [e-invoicing setup guide](/blog/gst-pro-e-invoice-setup) for how GST Pro shows the errors to fix before pushing to the IRP.
+
+If you sell wholesale the same way, make the portal check a fixed step between getting a buyer’s GSTIN and sending the first invoice.
 
 ## Good to know
 

@@ -2,23 +2,32 @@
 title: "GST Helpdesk and Complaints: How to Get Help"
 description: "Raise a GST complaint online: the GST helpdesk number, the Grievance Redressal Portal, payment grievances (PMT-07) and what to keep ready before you call."
 date: "2026-12-08"
+updated: "2026-12-08"
 author: "Team ShopifyOrNot"
 category: "GST for Shopify Sellers"
 tags: ["GST", "Shopify India", "GST Helpdesk", "GST Pro"]
 keywords: ["complaint gst online", "gst helpdesk", "help service gst", "gst helpline number", "gst grievance"]
-readingTime: "7 min read"
+readingTime: "8 min read"
 cover:
     url: "/blog/gst-helpdesk-grievance.webp"
     alt: "Poster-style cover: three steps before raising a GST portal helpdesk ticket"
 ---
 
-To make a GST complaint online about a portal problem, use the [Grievance Redressal Portal for GST](https://selfservice.gstsystem.in/) or call the GST helpdesk on 1800-103-4786, both listed on the [GST portal’s Contact Us page](https://www.gst.gov.in/contact). Payment problems have their own route (FORM GST PMT-07), and disagreements with a tax officer don’t go to the helpdesk at all.
+Ananya was paying her monthly GST by net banking when the portal showed an error, and a minute later her bank sent an SMS saying the money had gone. To make a GST complaint online about a problem like that, she had to know which route fits: the [Grievance Redressal Portal for GST](https://selfservice.gstsystem.in/) or the GST helpdesk on 1800-103-4786, both listed on the [GST portal’s Contact Us page](https://www.gst.gov.in/contact). Payment problems have their own route (FORM GST PMT-07), and disagreements with a tax officer don’t go to the helpdesk at all.
 
 We’re a Shopify agency that runs stores for Indian brands, and we build [GST Pro](https://apps.shopify.com/gst-invoice-pro), a GST invoice app for Shopify. This guide covers the rules first and the app second.
 
 **Rules checked against CBIC and GST portal sources on December 8, 2026.**
 
-## Which GST help channel should you use?
+## Ananya’s problem
+
+*Ananya is a fictional composite, not a real client: we made her up to show the GST questions a typical Indian D2C store on Shopify runs into.*
+
+Ananya Rao runs Saanjh Cotton Co., a Shopify brand in Bengaluru selling cotton kurtas, T-shirts and bed linen. Her CA prepares the monthly returns, and she pays the tax herself. This month the payment page errored out after the bank step, and her CA had a portal form that wouldn’t submit.
+
+Searching for a helpline turned up several numbers, some on social media. Which channel handles which problem, what should she note first, and what about the money that left her bank?
+
+## Which GST help channel fits her problem?
 
 Each channel handles a different kind of problem.
 
@@ -36,9 +45,9 @@ The CBIC GST site says the CBIC Mitra number changed to 1800 425 0232 from Augus
 
 The GST helpdesk number is **1800-103-4786**, a toll-free line shown on the [GST portal’s Contact Us page](https://www.gst.gov.in/contact) and on the Grievance Redressal Portal. It’s for technical and portal problems: login, registration screens, return filing errors and payment screens. We couldn’t find a current official page stating its hours, so we haven’t listed them.
 
-## How do you raise a complaint on the Grievance Redressal Portal?
+## How does she raise a complaint on the Grievance Redressal Portal?
 
-The [Grievance Redressal Portal for GST](https://selfservice.gstsystem.in/) (selfservice.gstsystem.in) is the GST portal’s ticketing site for problems faced on the GST portal. You can explain the issue and upload screenshots.
+For the form that wouldn’t submit, a ticket is the better record than a phone call. The [Grievance Redressal Portal for GST](https://selfservice.gstsystem.in/) (selfservice.gstsystem.in) is the GST portal’s ticketing site for problems faced on the GST portal. You can explain the issue and upload screenshots.
 
 The steps, from the GST portal’s [welcome kit for new taxpayers](https://tutorial.gst.gov.in/downloads/news/welcome_kit_for_new_taxpyers.pdf):
 
@@ -51,7 +60,7 @@ The steps, from the GST portal’s [welcome kit for new taxpayers](https://tutor
 
 To follow up, use **Check Status** with your ticket number; closed tickets show the resolution comments. The portal doesn’t publish a response time. If a deadline is close, say so in the ticket and keep proof of your attempts.
 
-## What if your GST payment was debited but not credited?
+## What if her GST payment was debited but not credited?
 
 This is a payment grievance, and the law gives it a specific form. [Rule 87(8) of the CGST Rules](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter9/rule87_v1.00.html) says that if your bank account is debited but no Challan Identification Number (CIN) is generated, or it isn’t communicated to the portal, you may represent electronically in **FORM GST PMT-07**.
 
@@ -65,11 +74,11 @@ Per the [GST portal’s PMT-07 manual](https://tutorial.gst.gov.in/userguide/pay
 
 The portal emails you a **Grievance Tracking Number**. The manual says you can check the status after about 10 minutes through **Enquire Status**, where a grievance shows as **Submitted** or **Resolved**.
 
-Example: you pay ₹10,000 of GST by net banking and your bank shows the debit, but the challan isn’t marked paid. Check the challan status first, then file PMT-07 if it still isn’t credited. See [how to check GST return and payment status](/blog/gst-return-payment-status).
+Example: Ananya pays ₹10,000 of GST by net banking and her bank shows the debit, but the challan isn’t marked paid. She checks the challan status first, then files PMT-07 if it still isn’t credited. See [how to check GST return and payment status](/blog/gst-return-payment-status).
 
-## Technical problems vs tax disputes
+## Can the helpdesk sort out a tax dispute?
 
-The helpdesk and the Grievance Redressal Portal fix the portal. They can’t change a tax demand or an officer’s decision.
+No. The helpdesk and the Grievance Redressal Portal fix the portal. They can’t change a tax demand or an officer’s decision. Ananya hasn’t had one, but she asked her CA where those would go:
 
 - **A notice or query from your tax officer:** reply through the portal, in the way the notice asks. Your CA should handle it.
 - **An order you disagree with:** under [Section 107 of the CGST Act](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter18/section107_v1.00.html), you can appeal to the Appellate Authority within three months of the order being communicated. The portal’s [appeal manual](https://tutorial.gst.gov.in/userguide/appeal/appeal_manual.htm) covers filing.
@@ -77,9 +86,9 @@ The helpdesk and the Grievance Redressal Portal fix the portal. They can’t cha
 
 Appeals have strict time limits and their own forms. That’s CA territory.
 
-## What to keep ready before you raise a ticket
+## What should she note before raising a ticket?
 
-Before you call or lodge a complaint, collect:
+Ananya learned to write things down while the error is still on screen. Before you call or lodge a complaint, collect:
 
 - **Your GSTIN** (or TRN, if you haven’t finished registering).
 - **The reference number for the transaction:** the ARN for an application, the CPIN (and CIN or BRN) for a payment, or the return type and period.
@@ -88,15 +97,17 @@ Before you call or lodge a complaint, collect:
 
 Never share your portal password or OTP, even with a caller claiming to be the helpdesk; the [e-invoice support page](https://einvoice1.gst.gov.in/Others/Support/) also warns against sharing passwords.
 
-## How to handle it on Shopify
+## How Ananya handles it on Shopify
 
-Most GST portal problems have nothing to do with your store, but a few habits help:
+Most GST portal problems have nothing to do with her store, but a few habits keep the Shopify side out of the way when something goes wrong:
 
-- **Keep your invoice data clean.** If GSTR-1 upload fails, check the file before blaming the portal. Our [GSTR-1 B2B offline tool guide](/blog/gstr1-b2b-offline-tool-shopify) covers common errors.
-- **Keep reports for the period.** GST Pro’s presets under **Reports**, including **GSTR 1 Full Report and Summary** and **GSTR 3B Supply Summary**, let you re-export what you declared. See [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports).
-- **E-invoice errors:** an IRN error can come from the invoice data or the IRP. GST Pro generates e-invoices through the IRP; see [e-invoicing setup](/blog/gst-pro-e-invoice-setup) for the app side.
+- **She keeps her invoice data clean.** If a GSTR-1 upload fails, her CA checks the file before blaming the portal. Our [GSTR-1 B2B offline tool guide](/blog/gstr1-b2b-offline-tool-shopify) covers common errors.
+- **She keeps reports for each period.** GST Pro’s presets under **Reports**, including **GSTR 1 Full Report and Summary** and **GSTR 3B Supply Summary**, let her re-export what she declared. See [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports).
+- **E-invoice errors:** she isn’t required to e-invoice, but if she were, an IRN error could come from the invoice data or the IRP. GST Pro generates e-invoices through the IRP; see [e-invoicing setup](/blog/gst-pro-e-invoice-setup) for the app side.
 
-For problems with GST Pro itself, contact the app’s support through its [Shopify App Store listing](https://apps.shopify.com/gst-invoice-pro), not the GST helpdesk. GST Pro doesn’t file returns or make payments, so the portal side stays with you and your CA.
+For problems with GST Pro itself, she contacts the app’s support through its [Shopify App Store listing](https://apps.shopify.com/gst-invoice-pro), not the GST helpdesk. GST Pro doesn’t file returns or make payments, so the portal side stays with her and her CA.
+
+If you file or pay on the portal each month, note references and screenshots as you go; any ticket will ask for them.
 
 ## Good to know
 

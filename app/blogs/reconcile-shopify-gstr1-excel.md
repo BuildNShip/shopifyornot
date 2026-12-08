@@ -2,23 +2,32 @@
 title: "Reconcile Shopify Sales with GSTR-1 in Excel"
 description: "A GST reconciliation format in Excel for Shopify sellers: match orders, refunds and payouts to GSTR-1 and GSTR-3B, and fix the mismatches that show up most."
 date: "2026-12-08"
+updated: "2026-12-08"
 author: "Team ShopifyOrNot"
 category: "GST for Shopify Sellers"
 tags: ["GST", "Shopify India", "GST Reconciliation", "GST Pro"]
 keywords: ["gst reconciliation format in excel", "gst reconciliation", "gstr 1 vs 3b reconciliation", "shopify sales gst report", "gst reconciliation software"]
-readingTime: "7 min read"
+readingTime: "9 min read"
 cover:
     url: "/blog/reconcile-shopify-gstr1-excel.webp"
     alt: "Poster-style cover: matching Shopify orders, GST invoices, credit notes and GSTR-1 against GSTR-3B"
 ---
 
-A GST reconciliation format in Excel lets you prove, line by line, that the sales in your Shopify admin match what you reported in GSTR-1 and paid in GSTR-3B. This guide gives you the column layout, the monthly steps, and the mismatches that cause most of the gaps on a Shopify store.
+Ananya’s Shopify sales report for the month showed one total, and the GSTR-1 her CA prepared for the same month showed another. A GST reconciliation format in Excel is how she found the gap: a row-by-row check that your Shopify sales match what you reported in GSTR-1 and paid in GSTR-3B. Here’s her layout, her monthly steps, and the usual mismatches.
 
 We’re a Shopify agency that runs stores for Indian brands, and we build [GST Pro](https://apps.shopify.com/gst-invoice-pro), a GST invoice app for Shopify. This guide covers the rules first and the app second.
 
 **Rules checked against CBIC and GST portal sources on December 8, 2026.**
 
-## Why reconcile Shopify sales with GSTR-1?
+## Ananya’s problem
+
+*Ananya is a fictional composite, not a real client: we made her up to show the GST questions a typical Indian D2C store on Shopify runs into.*
+
+Ananya Rao runs Saanjh Cotton Co., a Bengaluru brand selling cotton kurtas, T-shirts and bed linen on Shopify. Most orders are prepaid through her payment gateway, some are cash on delivery, and boutiques in Kochi and Pune buy wholesale with a GSTIN. Her CA files monthly returns. When the CA sent the GSTR-1 draft, Ananya put it next to her Shopify sales report. The totals didn’t agree.
+
+She couldn’t tell which figure was wrong, or whether both simply counted different things. Her question: how does she line up Shopify, her invoices and the returns so any gap points to a specific order?
+
+## Which records should agree?
 
 Four records describe the same month of sales, and they should agree:
 
@@ -27,13 +36,15 @@ Four records describe the same month of sales, and they should agree:
 3. **GSTR-1:** what you reported to the government.
 4. **GSTR-3B:** what you paid.
 
+Ananya had compared record 1 with record 3 and skipped the invoices in between.
+
 Reconciling matters more now than it used to. The tax liability in GSTR-3B is auto-populated from GSTR-1, GSTR-1A and IFF, and from the July 2025 tax period that liability can’t be edited in GSTR-3B itself, per [GSTN’s advisory of June 7, 2025](https://www.mahagst.gov.in/public/uploads/gstnadvisory/1760596521_352%20Advisory%20regarding%20non-editable%20of%20auto-populated%20liability%20in%20GSTR-3B.pdf) (copy hosted by Maharashtra GST). Corrections go through GSTR-1A for the same period, before GSTR-3B is filed. Catch errors before GSTR-1 goes in, or at the latest before GSTR-3B.
 
 Payouts don’t decide your GST, but matching them confirms every invoiced order was paid and every refund went out.
 
-## A GST reconciliation format in Excel
+## Ananya’s GST reconciliation format in Excel
 
-Build one row per invoice or credit note. These columns cover a typical Shopify store:
+She builds one row per invoice or credit note. These columns cover a typical Shopify store:
 
 | Column | What goes in it | Where it comes from |
 | --- | --- | --- |
@@ -52,26 +63,26 @@ Build one row per invoice or credit note. These columns cover a typical Shopify 
 | Payout date | Date the money reached your bank | Payment provider report |
 | Status | Matched, or a note on the gap | You |
 
-Add a summary tab that totals taxable value, CGST, SGST and IGST by **B2B vs B2C** and by **place of supply**. Those groupings mirror how GSTR-1 asks for the data, so you can compare like with like.
+A summary tab totals taxable value, CGST, SGST and IGST by **B2B vs B2C** and by **place of supply**. Those groupings mirror how GSTR-1 asks for the data, so she compares like with like: the Kochi and Pune boutique invoices in B2B, everything else in B2C.
 
-## How to reconcile, step by step
+## How Ananya reconciles, step by step
 
-### 1. Export your Shopify data
+### 1. Export the Shopify data
 
 Shopify’s help center describes a few exports that help here:
 
 - **Orders:** from the **Orders** page, use **Export orders** to download a CSV of orders, as described in [Exporting orders](https://help.shopify.com/en/manual/orders/export-orders).
 - **Sales by order:** the **Total sales by order** finance report lists each sale and return by date, with gross sales, discounts, net sales, shipping, taxes and total sales, per Shopify’s [finance reports](https://help.shopify.com/en/manual/reports-and-analytics/shopify-reports/report-types/default-reports/finances-report) page.
 - **Taxes:** the **Taxes** finance report shows taxes by type, rate and amount.
-- **Payouts:** use your payment gateway’s settlement report, which lists each payment, the fees deducted and the date it reached your bank. COD remittances come from your courier or COD partner.
+- **Payouts:** use your payment gateway’s settlement report, which lists each payment, the fees deducted and the date it reached your bank. Ananya’s COD remittances come from her courier, so she pulls that report too.
 
-### 2. Export your GST invoice data
+### 2. Export the GST invoice data
 
-Export every invoice and credit note issued in the month, with the invoice number, order number, GSTIN, place of supply and the tax split. This is your primary list: GSTR-1 should be built from invoices, not from orders.
+She exports every invoice and credit note issued in the month, with the invoice number, order number, GSTIN, place of supply and the tax split. This is the primary list: GSTR-1 should be built from invoices, not from orders.
 
 ### 3. Match on invoice and order number
 
-Paste both exports into the workbook. Each invoice number should map to exactly one order number, so use `XLOOKUP` (or `VLOOKUP`) on the order number to bring the Shopify totals next to each invoice. Then flag:
+Both exports go into the workbook. Each invoice number should map to exactly one order number, so she uses `XLOOKUP` (or `VLOOKUP`) on the order number to bring the Shopify totals next to each invoice. Then she flags:
 
 - orders with no invoice;
 - invoices with no matching order;
@@ -79,13 +90,15 @@ Paste both exports into the workbook. Each invoice number should map to exactly 
 
 ### 4. Compare to GSTR-1
 
-Total your invoice list by B2B, B2C and credit notes, and compare it with the GSTR-1 data your CA prepared or filed. Taxable value and each tax head should match.
+She totals the invoice list by B2B, B2C and credit notes, and compares it with the GSTR-1 data her CA prepared or filed. Taxable value and each tax head should match.
 
 ### 5. Compare GSTR-1 with GSTR-3B
 
-The portal’s [GSTR-3B FAQ](https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm) explains that Tables 3.1(a), (b), (c) and (e) and Table 3.2 of GSTR-3B are auto-drafted from GSTR-1 and GSTR-1A. Check those totals against your summary tab. If they disagree, the fix is in GSTR-1A, not in GSTR-3B.
+The portal’s [GSTR-3B FAQ](https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm) explains that Tables 3.1(a), (b), (c) and (e) and Table 3.2 of GSTR-3B are auto-drafted from GSTR-1 and GSTR-1A. She checks those totals against her summary tab. If they disagree, the fix is in GSTR-1A, not in GSTR-3B.
 
-## Common mismatches on Shopify stores
+## Where do the gaps usually come from?
+
+Ananya’s flagged rows fell into familiar patterns, such as a refund issued for an order from the month before.
 
 | Mismatch | Why it happens | What to check |
 | --- | --- | --- |
@@ -98,21 +111,25 @@ The portal’s [GSTR-3B FAQ](https://tutorial.gst.gov.in/userguide/returns/GSTR3
 | Test orders | Staff or test-gateway orders left in the store | Remove them from both sides, and cancel any invoice properly |
 | Wrong place of supply | Billing vs shipping state used inconsistently | Check IGST against CGST+SGST by state |
 
-## A note on GSTR-2B (the purchase side)
+For the refund paperwork behind the first two rows, see [revised tax invoices and credit notes on Shopify](/blog/revised-tax-invoice-credit-note-shopify).
 
-GSTR-1 reconciliation covers your sales. The purchase side is **GSTR-2B**, the auto-drafted statement of input tax credit built from what your suppliers report, as [CBIC Circular 143/13/2020-GST](https://gstcouncil.gov.in/sites/default/files/2024-06/circular_refund_143_11_2020.pdf) describes. For a Shopify seller, it’s where you check that credit on supplier bills, payment gateway fees and app or service invoices actually shows up before you claim it. See [GST on payment gateway fees](/blog/gst-on-payment-gateway-charges-shopify) for the gateway side.
+## What about the purchase side (GSTR-2B)?
 
-## How to handle it on Shopify
+GSTR-1 reconciliation covers sales. The purchase side is **GSTR-2B**, the auto-drafted statement of input tax credit built from what your suppliers report, as [CBIC Circular 143/13/2020-GST](https://gstcouncil.gov.in/sites/default/files/2024-06/circular_refund_143_11_2020.pdf) describes. For a Shopify seller like Ananya, it’s where she checks that credit on her fabric supplier’s bills, payment gateway fees and app or service invoices actually shows up before claiming it. See [GST on payment gateway fees](/blog/gst-on-payment-gateway-charges-shopify) for the gateway side.
 
-Shopify calculates tax at checkout, but it [doesn’t create a GST-compliant bill or file your taxes](https://help.shopify.com/en/manual/taxes/india-gst). Its exports give you the order and payment side of the reconciliation; the invoice side has to come from your GST invoicing.
+## How Ananya handles it on Shopify
 
-GST Pro, our app, issues a GST invoice for every Shopify order, with CGST+SGST or IGST split by place of supply, and builds reports from them under **Reports**:
+Shopify calculates tax at checkout, but it [doesn’t create a GST-compliant bill or file your taxes](https://help.shopify.com/en/manual/taxes/india-gst). Its exports give Ananya the order and payment side of the reconciliation; the invoice side comes from her GST invoicing.
 
-- **GSTR 1 Full Report and Summary:** your invoice-side list and totals for the month, exported to Excel.
+She uses GST Pro, our app, which issues a GST invoice for every Shopify order, with CGST+SGST or IGST split by place of supply, and builds reports from them under **Reports**:
+
+- **GSTR 1 Full Report and Summary:** her invoice-side list and totals for the month, exported to Excel.
 - **GSTR 3B Supply Summary:** the totals to compare against GSTR-3B.
-- **Custom Report:** an **order report** or a **refund report** with the fields you choose, for any date range.
+- **Custom Report:** an **order report** or a **refund report** with the fields she chooses, for any date range.
 
-The GSTR-1 report gives you the invoice rows, and a refund custom report for the month gives you the refunds. Paste both into the workbook above and match them against your Shopify export. GST Pro doesn’t do the reconciliation or check GSTR-2B for you; it gives you clean invoice-side data to reconcile against. More in [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports).
+Each month the GSTR-1 report gives her the invoice rows, and a refund custom report for the month gives her the refunds. She pastes both into the workbook, matches them against her Shopify export, and sends the summary tab to her CA. GST Pro doesn’t do the reconciliation or check GSTR-2B for her; it gives her clean invoice-side data to reconcile against. More in [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports).
+
+If you sell the same way, build the workbook once and reconcile every month before your CA files.
 
 ## Good to know
 

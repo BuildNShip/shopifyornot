@@ -2,48 +2,59 @@
 title: "GST Registration for Online Sellers: Documents and Fees"
 description: "GST registration documents for online sellers: who must register, what the portal asks proprietors, firms and companies for, fees, and the REG-01 steps."
 date: "2026-12-08"
+updated: "2026-12-08"
 author: "Team ShopifyOrNot"
 category: "GST for Shopify Sellers"
 tags: ["GST", "Shopify India", "GST Registration", "GST Pro"]
 keywords: ["gst registration documents", "gst registration fees", "gst kaise banta hai", "documents required for additional place of business in gst"]
-readingTime: "7 min read"
+readingTime: "8 min read"
 cover:
     url: "/blog/gst-registration-online-sellers.webp"
     alt: "Poster-style cover: three steps to GST registration, from PAN and mobile to getting a GSTIN"
 ---
 
-GST registration documents for an online seller come down to a PAN, identity and photo details for the people behind the business, and proof of your place of business. You apply on the GST portal in form REG-01, and the CGST Rules don’t prescribe a government fee for a normal registration.
+When Ananya started her Shopify store, she didn’t know what she needed to register for GST, or what it would cost. GST registration documents for an online seller come down to a PAN, identity and photo details for the people behind the business, and proof of your place of business. You apply on the GST portal in form REG-01, and the CGST Rules don’t prescribe a government fee for a normal registration.
 
 We’re a Shopify agency that runs stores for Indian brands, and we build [GST Pro](https://apps.shopify.com/gst-invoice-pro), a GST invoice app for Shopify. This guide covers the rules first and the app second.
 
 **Rules checked against CBIC and GST portal sources on December 8, 2026.**
 
-## When does an online seller have to register?
+## Ananya’s problem
+
+*Ananya is a fictional composite, not a real client: we made her up to show the GST questions a typical Indian D2C store on Shopify runs into.*
+
+Ananya Rao runs Saanjh Cotton Co., a Bengaluru brand selling cotton kurtas, T-shirts and bed linen on Shopify. Looking back at her first months, she remembers the questions: did a small new store need a GSTIN, which documents would the portal want, and was there a fee? Friends had quoted very different amounts.
+
+Later she rented a storage godown on the edge of Bengaluru, in the same state, and needed to add it to her registration.
+
+## Did Ananya have to register from day one?
 
 **Turnover.** [Section 22 of the CGST Act](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter6/section22_v1.00.html) requires registration once aggregate turnover in a financial year exceeds ₹20 lakh, or ₹10 lakh in the special category States it defines. Turnover is counted across India for every registration on your PAN, including exempt supplies and exports.
 
 For goods-only sellers, [Notification 10/2019–Central Tax](https://www.gstcouncil.gov.in/sites/default/files/2024-05/notfctn-10-central-tax-english-2019.pdf) raises the exemption to ₹40 lakh. It excludes anyone who must register under Section 24, sellers of ice cream, pan masala or tobacco, and intra-state supplies in the States it lists (including Telangana, Puducherry and several north-eastern and hill States).
+
+Ananya’s early sales were well under those limits, but her CA pointed her to the next rule.
 
 **Compulsory registration.** [Section 24](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter6/section24_v1.00.html) requires registration whatever your turnover for, among others:
 
 - anyone making an **inter-state taxable supply**;
 - anyone supplying through an e-commerce operator that must **collect tax at source** under Section 52.
 
-The first point matters most for Shopify stores: shipping goods to a customer in another State is an inter-state supply.
+The first point matters most for Shopify stores: shipping goods to a customer in another State is an inter-state supply. Ananya planned to ship across India from launch, so this was the rule that applied to her.
 
 The second is aimed at marketplaces that collect payment for sellers and deduct TCS. A store on your own Shopify domain selling your own goods isn’t normally “supplying through” one, but confirm your position with your CA. Small marketplace sellers who stay within one State may qualify for an enrolment number instead of registration under [Notification 34/2023–Central Tax](https://gstcouncil.gov.in/sites/default/files/2024-05/gst-ct-34-2023.pdf).
 
 Apply within 30 days of becoming liable, in every State where you’re liable ([Section 25](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter6/section25_v1.00.html)).
 
-## How much does GST registration cost?
+## What did registration cost her?
 
 [Rule 8 of the CGST Rules](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter3/rule8_v1.00.html) sets out the application and prescribes no fee for a normal taxpayer. The [GST portal’s registration manual](https://tutorial.gst.gov.in/userguide/registration/Apply_for_Registration_Normal_Taxpayer.htm) has no payment step either. (Casual taxable persons differ: they make an advance tax deposit.)
 
-What people pay for is help from a CA or GST practitioner. That fee is between you and them, so we won’t quote amounts.
+That explained the quotes: what people pay for is help from a CA or GST practitioner. That fee is between you and them, so we won’t quote amounts.
 
-## What documents do you need for GST registration?
+## Which documents did the portal ask for?
 
-The portal’s manual and FAQs list these:
+Ananya registered as a proprietor. The portal’s manual and FAQs list these:
 
 | Who | What the portal asks for |
 | --- | --- |
@@ -65,7 +76,9 @@ Also from the portal:
 - **Rented:** the rent or lease agreement, plus an ownership document of the landlord.
 - **Neither (say, a relative’s home):** a consent letter, plus the owner’s ownership document.
 
-## What documents are required for an additional place of business?
+Ananya’s studio was rented, so she needed the agreement and her landlord’s ownership document.
+
+## What did she need to add the godown?
 
 A warehouse or godown in the same State goes in the **Additional Places of Business** tab of the same application. Per the [portal’s FAQ](https://tutorial.gst.gov.in/userguide/registration/Additional_Places_of_Business.htm), you pick the nature of possession and the portal shows the uploads for it:
 
@@ -78,9 +91,11 @@ A warehouse or godown in the same State goes in the **Additional Places of Busin
 | Consent based | Consent letter plus up to two supporting documents |
 | Co-working space | Membership agreement (plus the lease, if the provider rents the space) |
 
-A warehouse in **another State** needs its own registration there ([portal FAQ](https://tutorial.gst.gov.in/userguide/registration/Landing_Page.htm)). To add a same-State place after registration, file an amendment; under [Rule 19](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter3/rule19_v1.00.html), it’s approved after verification within 15 working days.
+Ananya’s godown had a registered rent agreement, and she was already registered. To add a same-State place after registration, file an amendment; under [Rule 19](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter3/rule19_v1.00.html), it’s approved after verification within 15 working days.
 
-## How does the registration process work?
+Had the godown been in another State, the answer would differ: a warehouse in **another State** needs its own registration there ([portal FAQ](https://tutorial.gst.gov.in/userguide/registration/Landing_Page.htm)).
+
+## How did the registration process go?
 
 1. **Part A of REG-01:** on gst.gov.in, under **Services > Registration > New Registration**, enter your State, legal name, PAN, email and mobile. Verify both OTPs.
 2. **TRN:** you get a Temporary Reference Number, valid for 15 days. Finish Part B within that time.
@@ -96,16 +111,18 @@ The application also offers a Rule 14A option if your output tax on supplies to 
 
 “GST kaise banta hai” means “how do I get a GST number”. Keep your PAN, Aadhaar, a photo and address proof ready, fill the form on gst.gov.in, verify with OTPs and Aadhaar, and wait for approval.
 
-## How to handle it on Shopify
+## How Ananya handles it on Shopify
 
 Shopify calculates tax at checkout. Its [India GST guide](https://help.shopify.com/en/manual/taxes/india-gst) says it doesn’t create a GST-compliant bill or file your taxes, and asks you to review its default Indian tax rates.
 
-Two places to note your new GSTIN:
+Once her GSTIN came through, Ananya added it in two places:
 
-- **Shopify billing:** in **Settings > Billing > Billing profile**, add your GSTIN in the Tax ID section. Per Shopify’s help center, this concerns GST on Shopify’s own fees, from invoices issued after you add it.
-- **GST Pro:** add your GSTIN and registered address when you set up the app, so they print on every invoice. See our [GST Pro setup guide](/blog/gst-pro-setup-guide-shopify).
+- **Shopify billing:** in **Settings > Billing > Billing profile**, she added her GSTIN in the Tax ID section. Per Shopify’s help center, this concerns GST on Shopify’s own fees, from invoices issued after you add it.
+- **GST Pro:** she added her GSTIN and registered address when she set up the app, so they print on every invoice. See our [GST Pro setup guide](/blog/gst-pro-setup-guide-shopify).
 
 GST Pro then creates a GST invoice for every order, splitting CGST+SGST or IGST by place of supply, with [HSN codes set per product](/blog/gst-pro-hsn-codes-gst-rates) and [buyers’ GSTINs collected for B2B](/blog/gst-pro-collect-gstin-b2b). For the fields, see the [GST invoice format](/blog/gst-invoice-format).
+
+If you sell the same way, gather your documents before Part A, check the Section 24 rules with your CA before relying on the turnover threshold, and list any same-State godown as an additional place of business.
 
 ## Good to know
 

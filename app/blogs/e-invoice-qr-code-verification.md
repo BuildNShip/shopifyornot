@@ -2,34 +2,43 @@
 title: "Verify an E-Invoice QR Code and IRN"
 description: "E-invoice QR code verification: what an IRN and signed QR code hold, how to scan one with GSTN’s app or check it on the e-invoice portal, and what it proves."
 date: "2026-12-08"
+updated: "2026-12-08"
 author: "Team ShopifyOrNot"
 category: "GST for Shopify Sellers"
 tags: ["GST", "Shopify India", "E-Invoicing", "GST Pro"]
 keywords: ["e-invoice qr code verification", "e invoice scanner", "irn verification", "digital invoice"]
-readingTime: "7 min read"
+readingTime: "8 min read"
 cover:
     url: "/blog/e-invoice-qr-code-verification.webp"
     alt: "Poster-style cover: an e-invoice with its IRN and a signed QR code to scan"
 ---
 
-For e-invoice QR code verification, scan the code with GSTN’s official **GSTN e-Services** app, or look up the IRN on the e-invoice portal’s **Verify B2B e-Invoice** page. Either one tells you whether the invoice was really registered on an Invoice Registration Portal (IRP) and whether its IRN is still active.
+Ananya’s fabric supplier started sending invoices with a QR code, and her bookkeeper asked how to tell a genuine one from a copy. E-invoice QR code verification takes a minute: scan the code with GSTN’s official **GSTN e-Services** app, or look up the IRN on the e-invoice portal’s **Verify B2B e-Invoice** page. Either one tells you whether the invoice was really registered on an Invoice Registration Portal (IRP) and whether its IRN is still active.
 
 We’re a Shopify agency that runs stores for Indian brands, and we build [GST Pro](https://apps.shopify.com/gst-invoice-pro), a GST invoice app for Shopify. This guide covers the rules first and the app second.
 
 **Rules checked against CBIC and GST portal sources on December 8, 2026.**
 
-## What are an IRN and a signed QR code?
+## Ananya’s problem
 
-E-invoicing doesn’t mean the government creates your invoice. GSTN’s [e-invoicing overview](https://tutorial.gst.gov.in/downloads/news/pamphlet_e_invoice_overview_updated_on_17_08_2023_approved_final.pdf) describes it this way: you still make invoices in your own billing system, then report them to one of six authorized IRPs. Reporting is free.
+*Ananya is a fictional composite, not a real client: we made her up to show the GST questions a typical Indian D2C store on Shopify runs into.*
+
+Ananya Rao runs Saanjh Cotton Co., a Shopify brand in Bengaluru selling cotton kurtas, T-shirts and bed linen. Her fabric supplier, a much larger business, now puts an IRN and a QR code on each invoice. Her turnover is under ₹5 crore, so she doesn’t e-invoice her own sales and had never looked closely at one.
+
+Her bookkeeper wanted to know what the QR code proves, and how to check that an invoice is genuine and hasn’t been cancelled since.
+
+## What are the IRN and QR code on her supplier’s invoice?
+
+The government didn’t create the supplier’s invoice. GSTN’s [e-invoicing overview](https://tutorial.gst.gov.in/downloads/news/pamphlet_e_invoice_overview_updated_on_17_08_2023_approved_final.pdf) describes it this way: a supplier still makes invoices in its own billing system, then reports them to one of six authorized IRPs. Reporting is free.
 
 When the IRP accepts the invoice, it returns a signed e-invoice (as JSON) with two things:
 
-- **IRN (Invoice Reference Number):** a unique 64-character hash, according to the [e-invoice portal’s FAQs](https://einvoice.gst.gov.in/faqs). It isn’t your invoice number. The IRP rejects a document already reported with the same supplier GSTIN, document number, document type and financial year.
+- **IRN (Invoice Reference Number):** a unique 64-character hash, according to the [e-invoice portal’s FAQs](https://einvoice.gst.gov.in/faqs). It isn’t the supplier’s invoice number. The IRP rejects a document already reported with the same supplier GSTIN, document number, document type and financial year.
 - **Signed QR code:** the IRP’s digital signature over key invoice details, which anyone can scan to check.
 
-[Rule 46(r) of the CGST Rules](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter6/rule46_v1.00.html) requires the QR code, with the IRN embedded, on every invoice issued this way. The IRP doesn’t send a PDF, so your billing software prints the QR code on the invoice.
+[Rule 46(r) of the CGST Rules](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter6/rule46_v1.00.html) requires the QR code, with the IRN embedded, on every invoice issued this way. The IRP doesn’t send a PDF, so the supplier’s billing software prints the QR code on the invoice.
 
-## What does an e-invoice QR code contain?
+## What does the QR code contain?
 
 Per the e-invoice portal’s FAQs, the QR code holds:
 
@@ -45,9 +54,9 @@ Per the e-invoice portal’s FAQs, the QR code holds:
 | IRN | The 64-character hash |
 | IRN generation date | |
 
-GSTN’s app also shows the document type and the issuing IRP. The code doesn’t carry every line, so compare the scan with the invoice in your hand.
+GSTN’s app also shows the document type and the issuing IRP. The code doesn’t carry every line, so Ananya’s bookkeeper compares the scan with the invoice in hand.
 
-## How do you verify an e-invoice QR code?
+## How does she verify the invoice?
 
 ### 1. Scan it with the GSTN e-Services app
 
@@ -69,21 +78,21 @@ GSTN’s FAQ suggests this lookup when an invoice still looks suspicious after a
 
 ### 3. Upload the signed JSON on an IRP
 
-If the supplier sent you the signed JSON file, use **Verify Signed Invoice** on [einvoice1.gst.gov.in](https://einvoice1.gst.gov.in/Others/VSignedInvoice). It checks both the signature and the invoice content. The page asks for a mobile number and OTP before the upload.
+If the supplier sent the signed JSON file, use **Verify Signed Invoice** on [einvoice1.gst.gov.in](https://einvoice1.gst.gov.in/Others/VSignedInvoice). It checks both the signature and the invoice content. The page asks for a mobile number and OTP before the upload.
 
 ### If the check fails
 
-GSTN’s FAQ says a failed verification means the data in the QR code doesn’t match what’s expected, or something is wrong with the e-invoice. Contact the supplier first, and the tax authorities if it isn’t resolved.
+GSTN’s FAQ says a failed verification means the data in the QR code doesn’t match what’s expected, or something is wrong with the e-invoice. For Ananya, that means calling the supplier first, and the tax authorities if it isn’t resolved.
 
-## Who should verify, and why?
+## Why does it matter to her?
 
-Mainly **businesses that receive B2B e-invoices**. E-invoicing covers B2B invoices, credit and debit notes, supplies to SEZs, exports and deemed exports, per GSTN’s overview. It applies to a supplier whose aggregate turnover exceeded ₹5 crore in any financial year from 2017-18 onward (see [the GST invoice format](/blog/gst-invoice-format) for the notification).
+Verification is mainly for **businesses that receive B2B e-invoices**, which is exactly Ananya’s position as a buyer. E-invoicing covers B2B invoices, credit and debit notes, supplies to SEZs, exports and deemed exports, per GSTN’s overview. It applies to a supplier whose aggregate turnover exceeded ₹5 crore in any financial year from 2017-18 onward (see [the GST invoice format](/blog/gst-invoice-format) for the notification).
 
 It matters because of [Rule 48(5)](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter6/rule48_v1.00.html): if a supplier who must e-invoice issues an invoice any other way, it “shall not be treated as an invoice”. Scanning confirms the supplier registered it.
 
-The status check matters too. A supplier can cancel an IRN within 24 hours of reporting, per the portal FAQs, so an invoice that scanned fine on day one can later show as cancelled. Ask your CA how this affects any input tax credit you claim.
+The status check matters too. A supplier can cancel an IRN within 24 hours of reporting, per the portal FAQs, so an invoice that scanned fine on day one can later show as cancelled. Ananya asked her CA how this affects the input tax credit she claims on fabric, and you should ask yours too.
 
-## Digital invoice vs e-invoice
+## Is the PDF she emails customers an e-invoice?
 
 A **digital invoice** is any invoice in electronic form: a PDF attached to an order email, or a download link in a customer account. Rule 46 even waives the signature for an electronic invoice issued under the IT Act, 2000.
 
@@ -93,17 +102,19 @@ An **e-invoice** in the GST sense is narrower. It’s an invoice reported to an 
 
 That’s a different rule. The e-invoice portal’s FAQs explain that Notification 14/2020–Central Tax requires a **dynamic QR code** on B2C invoices only for businesses with aggregate turnover above ₹500 crore in any financial year from 2017-18. The FAQs add that it has no connection to B2B e-invoicing.
 
-An invoice can carry more than one QR code, for example a UPI payment code next to the IRN code. The FAQs ask that each be clearly labelled so they’re easy to tell apart.
+An invoice can carry more than one QR code, for example a UPI payment code next to the IRN code. The FAQs ask that each be clearly labeled so they’re easy to tell apart.
 
-## How to handle it on Shopify
+## How Ananya handles it on Shopify
 
-Shopify calculates tax at checkout, but its [India GST guide](https://help.shopify.com/en/manual/taxes/india-gst) says it doesn’t create a GST-compliant bill. It doesn’t connect to an IRP either.
+GST Pro doesn’t verify e-invoices you receive from suppliers, so her bookkeeper scans each new one with GSTN’s app and checks the IRN on the portal if anything looks off.
 
-GST Pro generates e-invoices through the IRP from your Shopify orders. Once the IRP accepts one, you print the invoice with its IRN and QR code, so your B2B buyers can scan it with the methods above. For refunds, the app’s docs set an order: generate the original order’s e-invoice first, then issue the refund, then push the refund to the IRP too. Our [e-invoicing setup guide](/blog/gst-pro-e-invoice-setup) has the steps.
+On the selling side, Shopify calculates tax at checkout, but its [India GST guide](https://help.shopify.com/en/manual/taxes/india-gst) says it doesn’t create a GST-compliant bill. It doesn’t connect to an IRP either. Ananya uses GST Pro for her invoices, and since she isn’t required to e-invoice, they go out as ordinary tax invoices.
+
+If her turnover ever crosses the threshold, GST Pro generates e-invoices through the IRP from Shopify orders. Once the IRP accepts one, she’d print the invoice with its IRN and QR code, so her B2B buyers, like the boutiques in Kochi and Pune, could scan it with the methods above. For refunds, the app’s docs set an order: generate the original order’s e-invoice first, then issue the refund, then push the refund to the IRP too. Our [e-invoicing setup guide](/blog/gst-pro-e-invoice-setup) has the steps.
 
 GST Pro can also print a UPI QR code on B2B invoices. If you use both, label each code on [your invoice template](/blog/gst-pro-customize-invoice-template).
 
-GST Pro doesn’t verify e-invoices you receive from suppliers; use GSTN’s app or portal for those.
+If you buy from suppliers who e-invoice, make the scan part of filing each bill.
 
 ## Good to know
 
@@ -116,7 +127,7 @@ GST Pro doesn’t verify e-invoices you receive from suppliers; use GSTN’s app
 
 ### Is an IRN the same as an invoice number?
 
-No. You assign the invoice number; the IRP generates the IRN, a 64-character hash, when it registers the invoice.
+No. The supplier assigns the invoice number; the IRP generates the IRN, a 64-character hash, when it registers the invoice.
 
 ### Which app verifies e-invoice QR codes?
 

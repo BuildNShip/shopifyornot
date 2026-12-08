@@ -47,6 +47,7 @@ With a new team member taking over daily work, she needed one GST handbook: what
 - **A tax invoice with the [Rule 46](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter6/rule46_v1.00.html) fields.** An order confirmation isn’t one. See [the GST invoice format](/blog/gst-invoice-format).
 - **Clean number series.** Up to 16 characters, unique for the financial year; a separate pop-up counter series is fine. Typing invoices by hand in an invoice-maker app is where series break. See [invoice maker apps vs automatic Shopify invoices](/blog/gst-invoice-maker-app-vs-shopify).
 - **B2B GSTINs, checked.** Capture the GSTIN and company name, and search it on the portal before a large first order. See [how to verify a GSTIN](/blog/verify-gstin-online).
+- **Discounts on the invoice, gifts with care.** A discount shown on the invoice lowers the taxable value; credit on free samples is blocked. See [GST on discounts, free gifts and samples](/blog/gst-on-discounts-free-gifts-shopify) and [GST on gift cards and vouchers](/blog/gst-on-gift-cards-vouchers-shopify).
 - **A credit note for each refund.** Not an edited invoice. Declare it by November 30 after the financial year ends, or the annual return date if earlier. See [revised tax invoices and credit notes](/blog/revised-tax-invoice-credit-note-shopify).
 - **Counter sales.** Sales under ₹200 to unregistered buyers who don’t ask for a bill can share one end-of-day invoice. See [GST billing on Shopify POS](/blog/gst-billing-software-shopify-pos).
 - **E-invoices, if turnover requires.** Required once aggregate turnover passed ₹5 crore in any year from 2017-18. Ananya isn’t there, but checks suppliers’ QR codes. See [verifying an e-invoice QR code](/blog/e-invoice-qr-code-verification).
@@ -56,7 +57,7 @@ With a new team member taking over daily work, she needed one GST handbook: what
 
 ## 4. Monthly: the filing cycle
 
-Ananya files monthly because her boutiques want monthly credit. QRMP filers use quarterly dates.
+Ananya files monthly because her boutiques want monthly credit. QRMP filers use quarterly dates; see [the QRMP scheme](/blog/qrmp-scheme-gst-shopify).
 
 | When | Task | Guide |
 | --- | --- | --- |
@@ -71,9 +72,11 @@ Behind that table:
 
 - **GSTR-1 sets your liability.** From the July 2025 tax period, GSTR-3B’s auto-filled liability can’t be edited, per [GSTN’s advisory](https://www.mahagst.gov.in/public/uploads/gstnadvisory/1760596521_352%20Advisory%20regarding%20non-editable%20of%20auto-populated%20liability%20in%20GSTR-3B.pdf) (copy hosted by Maharashtra GST).
 - **No sales still means a return.** File a nil return, online or by SMS to 14409.
+- **Answer notices on time.** Check View Notices and Orders on the portal, and reply in the form and window the notice gives. See [what to do with a GST notice](/blog/gst-notice-reply-online-sellers).
 - **Late costs money.** Section 47 charges a late fee and Section 50 interest. See [GST filing charges and late fees](/blog/gst-filing-charges-late-fees).
 
 - **Claim only eligible credit.** Input tax credit needs the supplier’s invoice in your GSTR-2B, and some purchases are blocked. See [input tax credit for Shopify sellers](/blog/input-tax-credit-shopify-sellers).
+- **Reverse credit on lost or written-off stock.** RTO parcels usually need a credit note; goods lost or written off lose their input tax credit. See [lost, damaged and RTO shipments](/blog/gst-lost-damaged-rto-shipments).
 - **Pay reverse charge in cash.** Rent from an unregistered landlord and imported services can put the GST on you. See [reverse charge for Shopify sellers](/blog/reverse-charge-gst-shopify-sellers).
 
 Selling on a marketplace too? Claim its TCS each month; see [TCS and TDS under GST](/blog/tcs-tds-under-gst-sellers).

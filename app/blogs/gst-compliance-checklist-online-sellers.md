@@ -29,6 +29,7 @@ With a new team member taking over daily work, she needed one GST handbook: what
 - **Register when the law says.** [Section 24 of the CGST Act](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter6/section24_v1.00.html) requires registration for inter-state taxable supplies, whatever the turnover, so a store shipping across India usually needs a GSTIN from day one. See [GST registration for online sellers](/blog/gst-registration-online-sellers).
 - **Book the biometric check if asked.** Some applications need Aadhaar authentication at a GST Suvidha Kendra. See [GST Suvidha Kendra and biometric checks](/blog/gst-suvidha-kendra-biometric).
 - **List every place of business.** A same-State godown goes on the same registration by a REG-14 amendment; a warehouse in another State needs its own GSTIN. See [adding a godown](/blog/gst-registration-amendment-add-godown) and [a warehouse in another State](/blog/gst-warehouse-another-state-shopify).
+- **Two States, shared bills: check ISD.** Since April 1, 2025, an office receiving service bills for several GSTINs must register as an Input Service Distributor and file GSTR-6. See [Input Service Distributor under GST](/blog/input-service-distributor-isd-gst).
 - **Composition only if you sell locally.** The flat-rate scheme bars inter-State supplies of goods, so a store shipping across India usually can’t use it. See [the GST composition scheme for online sellers](/blog/gst-composition-scheme-online-sellers).
 - **Keep the login yours.** The registered mobile and email should be the owner’s; passwords expire after 120 days. See the [GST portal login guide](/blog/gst-portal-login-guide).
 - **Closing down? Cancel properly.** File returns first, apply in REG-16, then file GSTR-10. See [how to cancel GST registration](/blog/cancel-gst-registration-online).
@@ -58,6 +59,7 @@ With a new team member taking over daily work, she needed one GST handbook: what
 - **Job work on a challan, reported in ITC-04.** Fabric sent to a tailor travels without tax if it comes back within a year. See [job work under GST](/blog/gst-job-work-itc-04-shopify).
 - **A delivery challan when stock moves.** Moving your own stock between the godown and a pop-up isn’t a sale, so it travels on a delivery challan, not an invoice. See [stock transfers and delivery challans](/blog/stock-transfer-delivery-challan-shopify).
 - **Your GSTIN on purchase bills.** Gateway, courier, app and equipment invoices need your GSTIN for input tax credit. See [GST on payment gateway fees](/blog/gst-on-payment-gateway-charges-shopify) and [GST on phones and laptops](/blog/gst-on-mobile-phones-laptops-business).
+- **Shopify and app bills from abroad.** Add your GSTIN to your Shopify billing profile; foreign software bills without GST usually mean reverse charge for you. See [GST on Shopify fees and app subscriptions](/blog/gst-on-shopify-fees-app-subscriptions).
 
 ## 4. Monthly: the filing cycle
 
@@ -81,10 +83,12 @@ Behind that table:
 - **Late costs money.** Section 47 charges a late fee and Section 50 interest. See [GST filing charges and late fees](/blog/gst-filing-charges-late-fees).
 
 - **Claim only eligible credit.** Input tax credit needs the supplier’s invoice in your GSTR-2B, and some purchases are blocked. See [input tax credit for Shopify sellers](/blog/input-tax-credit-shopify-sellers).
+- **Work through IMS before GSTR-3B.** Accept, reject or keep supplier records pending; anything left alone is deemed accepted. See [the Invoice Management System](/blog/gst-invoice-management-system-ims).
 - **Reverse credit on lost or written-off stock.** RTO parcels usually need a credit note; goods lost or written off lose their input tax credit. See [lost, damaged and RTO shipments](/blog/gst-lost-damaged-rto-shipments).
 - **Imported stock: credit from the bill of entry.** IGST paid at customs is claimable; customs duty isn’t. See [importing stock](/blog/import-goods-igst-shopify).
 - **Watch for blocked credit.** An officer can block suspect credit under Rule 86A. See [blocked ITC under Rule 86A](/blog/blocked-itc-rule-86a-shopify).
 - **Pay reverse charge in cash.** Rent from an unregistered landlord and imported services can put the GST on you. See [reverse charge for Shopify sellers](/blog/reverse-charge-gst-shopify-sellers).
+- **Credit piling up? Check for inverted duty.** If inputs carry a higher rate than sales, the excess can be refunded in RFD-01 within two years. See [inverted duty refunds](/blog/inverted-duty-refund-shopify).
 
 Selling on a marketplace too? Claim its TCS each month; see [TCS and TDS under GST](/blog/tcs-tds-under-gst-sellers).
 
@@ -94,6 +98,7 @@ Selling on a marketplace too? Claim its TCS each month; see [TCS and TDS under G
 - **November 30 cut-offs.** The last date for the previous year’s credit notes and, under [Section 16(4)](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter5/section16_v1.00.html), its input tax credit, unless the annual return is filed earlier.
 - **Nothing left unfiled.** GSTR-1, GSTR-3B and GSTR-9 can’t be filed more than three years after their due date.
 - **Selling old equipment is a sale.** Laptops and machines you sell carry GST, at least the credit you took less 5 points a quarter. See [selling business assets](/blog/sell-business-assets-gst).
+- **Gifts lose their credit.** Staff gifts up to ₹50,000 a year aren’t a supply, but credit on anything given away is blocked. See [GST on Diwali gifts](/blog/gst-on-employee-gifts-diwali).
 - **Watch the ₹5 crore line.** Crossing it brings e-invoicing and 6-digit HSN from the next April. See [when your store crosses ₹5 crore](/blog/crossing-5-crore-gst-shopify).
 - **April 1 resets.** Start the new year’s invoice series, and recheck HSN digits and e-invoicing against last year’s turnover.
 - **Rate changes, whenever they come.** Update checkout and invoices from the same date, then place a test order.

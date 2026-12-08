@@ -48,6 +48,7 @@ With a new team member taking over daily work, she needed one GST handbook: what
 - **SEZ buyers are zero-rated too.** A sale to an SEZ unit is inter-State even within Karnataka, and needs your LUT and proof it’s for authorised operations. See [selling to an SEZ unit](/blog/gst-supply-to-sez-shopify).
 - **Pre-orders, bundles and hampers.** Advances for goods generally carry no GST until the invoice; a hamper at one price is usually a mixed supply at the highest rate. See [GST on pre-orders](/blog/gst-pre-orders-advance-payment-shopify) and [GST on bundles and hampers](/blog/gst-bundles-gift-hampers-shopify).
 - **Digital products are services.** Downloads and online courses need a SAC code and their own place-of-supply check. See [GST on digital products](/blog/gst-digital-products-shopify).
+- **Tailoring and alterations need their own code.** Made-to-measure garments from your fabric are usually goods; alterations on a customer’s own clothes are a service with a SAC code. See [custom stitching and alterations](/blog/gst-custom-stitching-alterations).
 - **Tools for each layer.** Invoicing, filing and accounting are separate jobs. See [GST software for a Shopify store](/blog/gst-software-shopify-store) and [accounting software for Shopify in India](/blog/accounting-software-shopify-india).
 
 ## 3. Invoicing: every order, every refund
@@ -58,6 +59,7 @@ With a new team member taking over daily work, she needed one GST handbook: what
 - **Discounts on the invoice, gifts with care.** A discount shown on the invoice lowers the taxable value; credit on free samples is blocked. See [GST on discounts, free gifts and samples](/blog/gst-on-discounts-free-gifts-shopify) and [GST on gift cards and vouchers](/blog/gst-on-gift-cards-vouchers-shopify).
 - **A credit note for each refund.** Not an edited invoice. Declare it by November 30 after the financial year ends, or the annual return date if earlier. See [revised tax invoices and credit notes](/blog/revised-tax-invoice-credit-note-shopify).
 - **A debit note when you undercharged.** Price or freight left off an invoice goes on a debit note, taxed in the month you issue it. See [debit notes under GST](/blog/debit-note-gst-shopify).
+- **Free replacements, no new tax.** A free replacement for a defective item under your warranty carries no further GST and no credit reversal. See [free replacements for defective goods](/blog/gst-free-replacement-defective-goods).
 - **Fees you keep stay taxable.** Restocking, return-shipping and cancellation fees kept from a refund carry GST like the original sale. See [GST on cancellation and restocking fees](/blog/gst-on-cancellation-restocking-fees).
 - **Recharges at actuals.** Costs you pay for a buyer stay out of your taxable value only if the Rule 33 pure agent conditions are met. See [pure agent and reimbursements](/blog/pure-agent-reimbursement-gst).
 - **Counter sales.** Sales under ₹200 to unregistered buyers who don’t ask for a bill can share one end-of-day invoice. See [GST billing on Shopify POS](/blog/gst-billing-software-shopify-pos).
@@ -68,6 +70,7 @@ With a new team member taking over daily work, she needed one GST handbook: what
 - **Job work on a challan, reported in ITC-04.** Fabric sent to a tailor travels without tax if it comes back within a year. See [job work under GST](/blog/gst-job-work-itc-04-shopify).
 - **A delivery challan when stock moves.** Moving your own stock between the godown and a pop-up isn’t a sale, so it travels on a delivery challan, not an invoice. See [stock transfers and delivery challans](/blog/stock-transfer-delivery-challan-shopify).
 - **Sale-or-return stock on a challan.** Goods sent to boutiques on approval need an invoice when they sell, or six months after they left, whichever is earlier. See [sale or return with boutiques](/blog/sale-or-return-boutiques-gst).
+- **Scrap sales need a bill.** Offcuts and old cartons sold to a dealer are taxable supplies at their own HSN rate. See [GST on fabric offcuts and scrap](/blog/gst-on-fabric-scrap-offcuts).
 - **Your GSTIN on purchase bills.** Gateway, courier, app and equipment invoices need your GSTIN for input tax credit. See [GST on payment gateway fees](/blog/gst-on-payment-gateway-charges-shopify) and [GST on phones and laptops](/blog/gst-on-mobile-phones-laptops-business).
 - **Shopify and app bills from abroad.** Add your GSTIN to your Shopify billing profile; foreign software bills without GST usually mean reverse charge for you. See [GST on Shopify fees and app subscriptions](/blog/gst-on-shopify-fees-app-subscriptions).
 - **Ad accounts and freelancers.** Add your GSTIN to Meta and Google ad billing before you spend; unregistered freelancers usually mean no GST and no credit. See [GST on Meta and Google ads](/blog/gst-on-meta-google-ads-india) and [paying freelancers](/blog/gst-on-payments-to-freelancers).
@@ -93,8 +96,10 @@ Behind that table:
 - **Appeal within three months if you disagree.** APL-01 needs a pre-deposit; audits come with an ADT-01 notice. See [GST appeals](/blog/gst-appeal-apl-01-online-sellers) and [department audits](/blog/gst-department-audit-section-65).
 - **Answer notices on time.** Check View Notices and Orders on the portal, and reply in the form and window the notice gives. See [what to do with a GST notice](/blog/gst-notice-reply-online-sellers).
 - **Late costs money.** Section 47 charges a late fee and Section 50 interest. See [GST filing charges and late fees](/blog/gst-filing-charges-late-fees).
+- **Found a shortfall? Pay it in DRC-03.** Paying tax and interest before a notice avoids a penalty in most cases. See [voluntary payment with DRC-03](/blog/drc-03-voluntary-gst-payment).
 
 - **Claim only eligible credit.** Input tax credit needs the supplier’s invoice in your GSTR-2B, and some purchases are blocked. See [input tax credit for Shopify sellers](/blog/input-tax-credit-shopify-sellers).
+- **Reconcile purchases with GSTR-2B monthly.** Claim the GSTR-2B figure, not the purchase register, and chase suppliers for the gap. See [GSTR-2B reconciliation](/blog/gstr-2b-purchase-reconciliation).
 - **Work through IMS before GSTR-3B.** Accept, reject or keep supplier records pending; anything left alone is deemed accepted. See [the Invoice Management System](/blog/gst-invoice-management-system-ims).
 - **Supplier never paid? Rule 37A.** If a supplier hasn’t filed GSTR-3B by September 30 after the year ends, reverse that credit by November 30. See [Rule 37A reversals](/blog/rule-37a-itc-reversal).
 - **Reverse credit on lost or written-off stock.** RTO parcels usually need a credit note; goods lost or written off lose their input tax credit. See [lost, damaged and RTO shipments](/blog/gst-lost-damaged-rto-shipments).

@@ -18,6 +18,7 @@ const categorySections = [
     { id: "merchant-stories", title: "Merchant Stories" },
     { id: "apps-and-builders", title: "Apps & Builders" },
     { id: "gst-pro-guides", title: "GST Pro Guides" },
+    { id: "gst-for-shopify-sellers", title: "GST for Shopify Sellers" },
     { id: "pixi-guides", title: "Pixi Guides" },
     { id: "bfcm-guides", title: "BFCM Guides" },
     { id: "shopify-flow-email-guides", title: "Shopify Flow Email Guides" },

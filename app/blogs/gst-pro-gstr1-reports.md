@@ -2,10 +2,11 @@
 title: "How to Generate GSTR-1 from Shopify with GST Pro"
 description: "Part nine of our GST Pro series: generate GSTR-1 and GSTR-3B reports from Shopify orders, build custom reports for your CA, and upload B2B data offline."
 date: "2026-12-07"
+updated: "2026-12-08"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["GST Pro", "GSTR-1", "GST Returns", "Reports", "Tutorial"]
-keywords: ["GST Pro invoice GSTR-1", "Shopify GSTR-1 report", "Shopify GST report"]
+keywords: ["GST Pro invoice GSTR-1", "Shopify GSTR-1 report", "GSTR-1 format", "Shopify GST report"]
 readingTime: "7 min read"
 cover:
     url: "/blog/gst-pro-gstr1-reports.webp"
@@ -38,6 +39,22 @@ Go to **Reports** in GST Pro. Four presets are ready:
 | GSTR-1 B2B | Invoices to registered buyers |
 | GSTR-1 B2C | Sales to consumers |
 | GSTR-3B Supply Summary | Totals for the monthly summary return |
+
+## GSTR-1 format: what the return asks for
+
+GSTR-1 is the return for outward supplies, filed in a fixed table format. These are the tables a typical Shopify store fills in, and where its orders land:
+
+| GSTR-1 table | What goes in it | Shopify orders that land here |
+| --- | --- | --- |
+| 4 · B2B | Invoices to registered buyers, invoice by invoice | Orders with a buyer GSTIN |
+| 5 · B2C (Large) | Inter-state invoices to unregistered buyers above ₹1 lakh, invoice by invoice | Large orders shipped to another state |
+| 6 · Exports | Export invoices, including zero-rated supplies | International orders |
+| 7 · B2C (Others) | All other consumer sales, summarized by state and rate | Most D2C orders |
+| 9B · Credit and debit notes | Notes issued against earlier invoices | Refunds and returns |
+| 12 · HSN summary | Totals by HSN code, split into B2B and B2C | Every taxable order |
+| 13 · Documents issued | Invoice and credit note number ranges | Your invoice series |
+
+The ₹1 lakh line for Table 5 was lowered from ₹2.5 lakh by Notification 12/2024–Central Tax. GST Pro’s GSTR-1 Full Report is laid out along these tables, so your CA can copy each section across. For the full list of returns and dates, see [GST return due dates](/blog/gst-return-filing-dates).
 
 ## Generate a report
 

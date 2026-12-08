@@ -1,0 +1,121 @@
+---
+title: "GST on Payment Gateway Fees for Shopify Stores"
+description: "GST on payment gateway charges applies to the gateway’s fee, not your customer’s payment. The rate, input tax credit, COD fees and TCS for Shopify sellers."
+date: "2026-12-08"
+author: "Team ShopifyOrNot"
+category: "GST for Shopify Sellers"
+tags: ["GST", "Shopify India", "Payment Gateways", "GST Pro"]
+keywords: ["gst on payment gateway charges", "gst on online payment", "shopify payments gst india", "input tax credit on gateway fees"]
+readingTime: "6 min read"
+cover:
+    url: "/blog/gst-on-payment-gateway-charges-shopify.webp"
+    alt: "Poster-style cover: how a payment gateway fee carries GST and input tax credit"
+---
+
+GST on payment gateway charges applies to the fee the gateway takes from you, not to the money your customer pays. You charge GST on your sale as usual; the gateway charges GST on its service to you, and if you’re registered you can usually claim that back as input tax credit.
+
+We’re a Shopify agency that runs stores for Indian brands, and we build [GST Pro](https://apps.shopify.com/gst-invoice-pro), a GST invoice app for Shopify. This guide covers the rules first and the app second.
+
+**Rules checked against CBIC and GST portal sources on December 8, 2026.**
+
+## Is GST charged on online payments?
+
+Not on the payment itself. When a customer pays ₹1,000 for an order, that ₹1,000 is the price of your goods. Under [Section 15(1) of the CGST Act](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter4/section15_v1.00.html), the value of your supply is the price actually paid or payable, so your GST is worked out on the sale. The way the money travels doesn’t add a second tax.
+
+What carries GST is the gateway’s **service** to you: processing the payment and settling it to your bank. That’s a separate supply, from the gateway to your business, and the gateway charges GST on its fee.
+
+The fee also doesn’t reduce your own taxable value. If the gateway keeps ₹20 of a ₹1,000 payment, you still charge GST on the full sale.
+
+## What is the GST rate on payment gateway fees?
+
+Payment processing falls under financial and related services (heading 9971). [Notification 11/2017-Central Tax (Rate)](https://cbic-gst.gov.in/hindi/pdf/central-tax-rate/Notification11-CGST.pdf) puts financial and related services not listed elsewhere at **9% CGST plus 9% SGST, or 18% IGST**. The government’s [FAQs on the September 2025 rate changes](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/sep/doc202593627501.pdf) don’t list a change for these services.
+
+Your gateway’s tax invoice is the final word on what was charged. Check it each month, and ask your CA if a rate on it looks wrong.
+
+**Shopify Payments in India.** Shopify’s help center doesn’t list India among the [countries where Shopify Payments is available](https://help.shopify.com/en/manual/payments/shopify-payments/supported-countries), so Indian stores use a third-party payment provider. The GST on fees comes from that provider.
+
+## Can you claim input tax credit on gateway fees?
+
+Usually yes, since the fee is a business expense. [Section 16(2)](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter5/section16_v1.00.html) sets the conditions. In plain terms:
+
+1. **You hold a tax invoice** from the gateway. For it to be a B2B invoice in your name, the gateway needs your GSTIN, so add it in your gateway account.
+2. **The invoice appears in your GSTR-2B.** [Rule 36(4)](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter5/rule36_v1.00.html) allows credit only for invoices the supplier has reported in GSTR-1 and that reach you in GSTR-2B.
+3. **You received the service**, the gateway has paid the tax, and you’ve filed your return.
+
+If the gateway’s invoice is missing from your GSTR-2B, ask the gateway to check how it reported it before you claim.
+
+**Deadline:** under [Section 16(4)](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter5/section16_v1.00.html), you can’t take credit on an invoice after November 30 following the end of the financial year, or after you file the annual return, whichever is earlier.
+
+### Example: a ₹1,000 order
+
+Example: the customer pays ₹1,000. The gateway’s fee is an illustrative 2% (not any real gateway’s rate).
+
+| Line | Amount |
+| --- | --- |
+| Customer pays | ₹1,000 |
+| Gateway fee (2%) | ₹20 |
+| GST on the fee (18%) | ₹3.60 |
+| Settled to your bank | ₹976.40 |
+
+Your output GST is worked out on the ₹1,000 sale, unchanged. The ₹3.60 is input tax you can claim once the gateway’s invoice is in your GSTR-2B. The ₹20 fee is a business expense in your books.
+
+## Is GST charged on a COD fee?
+
+Yes, when you charge it to the customer. [Section 15(2)(c)](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter4/section15_v1.00.html) includes in the value of supply incidental expenses and “any amount charged for anything done by the supplier” at or before delivery. A cash-on-delivery fee you add to the order is part of what you sell, not a separate fee.
+
+The rate follows the same logic as delivery. Under the composite-supply rule in [Section 8](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter3/section8_v1.00.html), it generally takes the rate of the goods. Our guide to [GST on shipping charges](/blog/gst-on-shipping-charges-shopify) covers mixed-rate orders. Confirm the method with your CA.
+
+A fee the courier charges you for collecting cash is different: that’s the courier’s service to your business, billed on the courier’s own invoice.
+
+## Does TCS apply to a Shopify store?
+
+[Section 52](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter10/section52_v1.00.html) makes an **electronic commerce operator** collect tax at source on supplies made through it **by other suppliers**, where the operator collects the payment. [Section 2(45)](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter1/section2_v1.00.html) defines an operator as anyone who owns, operates or manages a digital platform for e-commerce. In practice, that’s a marketplace selling other sellers’ goods.
+
+On your own Shopify store, you sell your own goods and the payment comes to you through your gateway, so you generally aren’t in that position. If you also sell on marketplaces, TCS collected there appears in your GST records and is credited to your cash ledger. Ask your CA to confirm how this applies to your setup.
+
+## What about Shopify’s own fees?
+
+Shopify bills you for your plan and apps. Its help center says that if your store is in India, [you’re charged GST on your Shopify fees](https://help.shopify.com/en/manual/your-account/manage-billing/billing-charges/types-of-charges/taxes/billing-taxes-india-malaysia-singapore-thailand), and that adding your GSTIN under **Settings → Billing → Billing profile** exempts you from that charge on invoices issued afterward, not earlier ones. How to treat these bills in your GST records is a question for your CA.
+
+## How to handle it on Shopify
+
+Shopify calculates tax at checkout, but [it doesn’t issue GST-compliant invoices or file returns](https://help.shopify.com/en/manual/taxes/india-gst). Gateway fees sit entirely outside the order: they show up in your gateway’s settlement reports and tax invoices.
+
+GST Pro works on the sales side:
+
+- **Customer invoices.** A GST invoice for every Shopify order, with CGST and SGST or IGST by place of supply. See our [setup guide](/blog/gst-pro-setup-guide-shopify).
+- **Shipping GST.** Set in the app, for delivery fees you charge. See our [shipping GST guide](/blog/gst-on-shipping-charges-shopify).
+- **Reports.** The **GSTR 1 Full Report and Summary** and **GSTR 3B Supply Summary** give your CA the output side. See our [GSTR-1 reports guide](/blog/gst-pro-gstr1-reports).
+
+GST Pro doesn’t calculate or record gateway fees, reconcile GSTR-2B, or post journal entries. Those belong in your books; our guide to [GST journal entries](/blog/gst-journal-entries-shopify) shows one way to record a gateway fee with input tax credit.
+
+## Good to know
+
+- **We’re a Shopify agency, not chartered accountants.** This explains the rules and the app; your CA should confirm how they apply to your business.
+- **Give your GSTIN to every business that bills you** (gateway, courier, apps). Without it, the supplier can’t report the invoice against your GSTIN, so it won’t reach your GSTR-2B.
+- **Refunds.** Check your gateway’s terms on whether fees are returned on refunded orders; this varies by provider.
+- **Match settlements to orders.** Our guide to [reconciling Shopify sales with GSTR-1](/blog/reconcile-shopify-gstr1-excel) covers payouts.
+
+## FAQ
+
+### Is GST charged on online payments?
+
+No GST is charged on the payment itself. GST applies to your sale and, separately, to the fee the gateway charges you.
+
+### What is the GST rate on payment gateway charges?
+
+18% (9% CGST plus 9% SGST, or 18% IGST), the rate for financial and related services not listed elsewhere. Your gateway’s invoice shows what was charged.
+
+### Can I claim input tax credit on gateway fees?
+
+Yes, if the invoice carries your GSTIN, it appears in your GSTR-2B, and the other Section 16 conditions are met.
+
+### Do I charge GST on a COD fee?
+
+Yes. A COD fee you charge the customer is part of the value of your supply and generally takes the rate of the goods.
+
+### Does GST Pro handle gateway fees?
+
+No. GST Pro invoices the customer’s order and reports your sales. Gateway fees and their credit belong in your accounts.
+
+**Related:** [GST Invoice Format: What a Tax Invoice Must Show](/blog/gst-invoice-format) · [GST Return Due Dates for Online Sellers in India](/blog/gst-return-filing-dates) · [GST Journal Entries for Shopify Sales and Refunds](/blog/gst-journal-entries-shopify).

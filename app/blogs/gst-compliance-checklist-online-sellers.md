@@ -36,6 +36,7 @@ With a new team member taking over daily work, she needed one GST handbook: what
 - **Keep the login yours.** The registered mobile and email should be the owner’s; passwords expire after 120 days. See the [GST portal login guide](/blog/gst-portal-login-guide).
 - **Closing down? Cancel properly.** File returns first, apply in REG-16, then file GSTR-10. See [how to cancel GST registration](/blog/cancel-gst-registration-online).
 - **Becoming a company? New GSTIN.** A new PAN means a fresh registration; move unused credit with ITC-02, then cancel the old GSTIN. See [proprietorship to private limited](/blog/proprietorship-to-company-gst).
+- **Directors’ fees under reverse charge.** A director’s salary with salary TDS is outside GST; other fees and sitting fees usually put reverse charge on the company. See [GST on director remuneration](/blog/gst-on-director-remuneration).
 - **Know where to get help.** Portal errors go to the helpdesk; a payment debited but not credited goes in FORM GST PMT-07. See [GST helpdesk and complaints](/blog/gst-helpdesk-grievance).
 
 ## 2. Store set-up: before the next order
@@ -61,6 +62,7 @@ With a new team member taking over daily work, she needed one GST handbook: what
 - **A debit note when you undercharged.** Price or freight left off an invoice goes on a debit note, taxed in the month you issue it. See [debit notes under GST](/blog/debit-note-gst-shopify).
 - **Free replacements, no new tax.** A free replacement for a defective item under your warranty carries no further GST and no credit reversal. See [free replacements for defective goods](/blog/gst-free-replacement-defective-goods).
 - **Fees you keep stay taxable.** Restocking, return-shipping and cancellation fees kept from a refund carry GST like the original sale. See [GST on cancellation and restocking fees](/blog/gst-on-cancellation-restocking-fees).
+- **Charged too much GST? Pay it or refund it.** Tax collected must reach the government even if it wasn’t due, unless you refund the customer with a credit note. See [Section 76 and excess GST](/blog/charged-too-much-gst-section-76).
 - **Recharges at actuals.** Costs you pay for a buyer stay out of your taxable value only if the Rule 33 pure agent conditions are met. See [pure agent and reimbursements](/blog/pure-agent-reimbursement-gst).
 - **Counter sales.** Sales under ₹200 to unregistered buyers who don’t ask for a bill can share one end-of-day invoice. See [GST billing on Shopify POS](/blog/gst-billing-software-shopify-pos).
 - **DM and WhatsApp sales count too.** An order paid by UPI outside checkout still needs an invoice and a place in GSTR-1; record it as a Shopify draft order. See [GST on Instagram and WhatsApp orders](/blog/gst-instagram-whatsapp-sales).
@@ -74,6 +76,7 @@ With a new team member taking over daily work, she needed one GST handbook: what
 - **Your GSTIN on purchase bills.** Gateway, courier, app and equipment invoices need your GSTIN for input tax credit. See [GST on payment gateway fees](/blog/gst-on-payment-gateway-charges-shopify) and [GST on phones and laptops](/blog/gst-on-mobile-phones-laptops-business).
 - **Shopify and app bills from abroad.** Add your GSTIN to your Shopify billing profile; foreign software bills without GST usually mean reverse charge for you. See [GST on Shopify fees and app subscriptions](/blog/gst-on-shopify-fees-app-subscriptions).
 - **Ad accounts and freelancers.** Add your GSTIN to Meta and Google ad billing before you spend; unregistered freelancers usually mean no GST and no credit. See [GST on Meta and Google ads](/blog/gst-on-meta-google-ads-india) and [paying freelancers](/blog/gst-on-payments-to-freelancers).
+- **Rent: check the landlord’s GSTIN.** A registered landlord charges GST; rent from an unregistered one for a commercial space is on reverse charge. See [GST on commercial rent](/blog/gst-on-commercial-rent).
 
 ## 4. Monthly: the filing cycle
 
@@ -94,9 +97,11 @@ Behind that table:
 - **Fix GSTR-1 mistakes the right way.** Correct the same period in GSTR-1A before GSTR-3B, or amend in a later GSTR-1 by November 30 after the year ends. See [how to fix GSTR-1 after filing](/blog/amend-gstr-1-gstr-1a).
 - **No sales still means a return.** File a nil return, online or by SMS to 14409.
 - **Appeal within three months if you disagree.** APL-01 needs a pre-deposit; audits come with an ADT-01 notice. See [GST appeals](/blog/gst-appeal-apl-01-online-sellers) and [department audits](/blog/gst-department-audit-section-65).
+- **Unsure of a rate? An advance ruling binds.** A State authority answers classification and valuation questions for a fee, usually within 90 days. See [GST advance rulings](/blog/gst-advance-ruling-small-sellers).
 - **Answer notices on time.** Check View Notices and Orders on the portal, and reply in the form and window the notice gives. See [what to do with a GST notice](/blog/gst-notice-reply-online-sellers).
 - **Late costs money.** Section 47 charges a late fee and Section 50 interest. See [GST filing charges and late fees](/blog/gst-filing-charges-late-fees).
 - **Found a shortfall? Pay it in DRC-03.** Paying tax and interest before a notice avoids a penalty in most cases. See [voluntary payment with DRC-03](/blog/drc-03-voluntary-gst-payment).
+- **Instalments only for demands.** A confirmed demand can be paid in up to 24 monthly instalments through DRC-20; GSTR-3B tax can’t. See [paying GST in instalments](/blog/gst-payment-in-instalments).
 
 - **Claim only eligible credit.** Input tax credit needs the supplier’s invoice in your GSTR-2B, and some purchases are blocked. See [input tax credit for Shopify sellers](/blog/input-tax-credit-shopify-sellers).
 - **Reconcile purchases with GSTR-2B monthly.** Claim the GSTR-2B figure, not the purchase register, and chase suppliers for the gap. See [GSTR-2B reconciliation](/blog/gstr-2b-purchase-reconciliation).

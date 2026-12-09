@@ -51,7 +51,6 @@ export const metadata: Metadata = {
         ],
         site: "@shopifyornot",
     },
-    themeColor: "#1a1a1a",
     icons: {
         icon: [
             { url: "/favicon.ico", type: "image/x-icon" },
@@ -80,6 +79,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
+    themeColor: "#1a1a1a",
     width: "device-width",
     initialScale: 1,
 };

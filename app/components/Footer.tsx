@@ -4,7 +4,8 @@ import React from "react";
 import { motion } from "framer-motion";
 import { Heart, Sparkles } from "lucide-react";
 
-const COPYRIGHT_YEAR = 2025;
+// Set when the site is built, so it stays current with each deploy.
+const COPYRIGHT_YEAR = new Date().getFullYear();
 
 export default function Footer() {
     return (

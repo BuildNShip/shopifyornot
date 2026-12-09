@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { blogPath, blogPostPath, editorialTeam, siteUrl } from "./lib/blog-seo";
 import { getAllBlogPosts } from "./lib/blogs";
+import { blogCategoryPath, groupPostsByCategory } from "./lib/blog-categories";
 
 const markdownImage = /!\[[^\]]*\]\((\/[^)\s]+)\)/g;
 
@@ -19,6 +20,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         { url: new URL(blogPath, siteUrl).href },
         { url: new URL("/api-docs", siteUrl).href },
         { url: new URL(editorialTeam.path, siteUrl).href },
+        ...groupPostsByCategory(posts).map(({ id }) => ({ url: new URL(blogCategoryPath(id), siteUrl).href })),
         ...posts.map(({ slug, frontmatter, content }) => {
             const images = postImages(frontmatter.cover?.url, content);
             return {

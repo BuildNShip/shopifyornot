@@ -103,7 +103,6 @@
 
 .contents summary {
     cursor: pointer;
-    margin-bottom: 0.5rem;
     color: var(--brand-dark);
     font-weight: 700;
 }
@@ -125,7 +124,8 @@
 .article {
     min-width: 0;
     width: 100%;
-    max-width: 46rem;
+    /* About 70 characters a line at 18px: easier to read than the old 46rem. */
+    max-width: 40rem;
     font-size: clamp(16px, 2vw, 18px);
     line-height: 1.7;
     overflow-wrap: anywhere;
@@ -336,7 +336,7 @@
 
 @media (min-width: 60rem) {
     .readingLayout {
-        grid-template-columns: minmax(12rem, 15rem) minmax(0, 46rem);
+        grid-template-columns: minmax(12rem, 15rem) minmax(0, 40rem);
         align-items: start;
         justify-content: center;
     }
@@ -372,4 +372,66 @@
     border-radius: var(--radius-lg);
     color: var(--neutral-dark-gray);
     font-size: 0.9375rem;
+}
+
+/* Contents: collapsed on phones and tablets, an open sidebar list on wide screens */
+.contentsCompact[open] summary,
+.contentsTitle {
+    margin-bottom: 0.5rem;
+}
+
+.contentsTitle {
+    color: var(--brand-dark);
+    font-weight: 700;
+}
+
+.contentsWide {
+    display: none;
+}
+
+@media (min-width: 60rem) {
+    .contentsCompact {
+        display: none;
+    }
+
+    .contentsWide {
+        display: block;
+    }
+}
+
+/* Pointer to our own app at the end of its guides */
+.appPromo {
+    margin-top: 2.5rem;
+    padding: 1.25rem;
+    border: 1px solid var(--brand-primary);
+    border-radius: var(--radius-lg);
+    background: var(--accent-mint);
+    font-size: 1rem;
+}
+
+.appPromo p {
+    margin: 0 0 0.75rem;
+}
+
+.appPromo .appPromoTitle {
+    margin-bottom: 0.375rem;
+    color: var(--brand-dark);
+    font-size: 1.125rem;
+    font-weight: 700;
+}
+
+.appPromo a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.375rem;
+    padding: 0.625rem 1rem;
+    border-radius: var(--radius-md);
+    background: var(--brand-dark);
+    color: var(--neutral-white);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.appPromo a:hover {
+    background: var(--brand-primary);
 }

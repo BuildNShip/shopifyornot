@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { blogPostMarkdownPath, feedPath } from "../../lib/ai-discovery";
+import { blogCategoryPath, categoryForTitle } from "../../lib/blog-categories";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
@@ -110,9 +111,11 @@ export default async function BlogPage({ params }: BlogPageProps) {
 
     const { author, category, cover, date, description, keywords, readingTime, tags, title, updated } = post.frontmatter;
     const canonicalUrl = new URL(blogPostPath(slug), siteUrl).href;
+    const categoryPage = categoryForTitle(category);
     const breadcrumbs = [
         { name: "Home", path: "/" },
         { name: "Blog", path: blogPath },
+        ...(categoryPage ? [{ name: categoryPage.title, path: blogCategoryPath(categoryPage.id) }] : []),
         { name: title, path: blogPostPath(slug) },
     ];
     const articlePage = pageSchema(blogPostPath(slug), title, description ?? title);
@@ -202,6 +205,24 @@ export default async function BlogPage({ params }: BlogPageProps) {
         ...(mentionsEssentialCountdown ? [essentialCountdownApp] : []),
         ...(mentionsCookieYes ? [cookieYesApp] : []),
     ];
+    // Our own apps get a short pointer at the end of the guides written about them.
+    const appPromo = category === "GST for Shopify Sellers" || category === "GST Pro Guides"
+        ? {
+            name: "GST Pro",
+            title: "GST invoices from your Shopify orders",
+            text: "GST Pro, our Shopify app, turns each order into a GST invoice with HSN codes and the right CGST, SGST or IGST split, and gives you GSTR-1 and GSTR-3B reports.",
+            cta: "See GST Pro on the Shopify App Store",
+            url: "https://apps.shopify.com/gst-invoice-pro",
+        }
+        : category === "Pixi Guides"
+            ? {
+                name: "Pixi",
+                title: "Print invoices and packing slips from Shopify",
+                text: "Pixi, our Shopify app, prints invoices, packing slips and order PDFs from your own templates.",
+                cta: "See Pixi on the Shopify App Store",
+                url: "https://apps.shopify.com/pixi-order-printer",
+            }
+            : null;
     const sections = getArticleSections(post.content);
     const sectionIds = new Map(sections.map(({ line, id }) => [line, id]));
     const sharedTags = new Set(tags);
@@ -266,14 +287,24 @@ export default async function BlogPage({ params }: BlogPageProps) {
                 <div className={styles.readingLayout}>
                     {sections.length > 0 && (
                         <nav className={styles.contents} aria-label="On this page">
-                            <details open>
-                                <summary>On this page</summary>
+                            {/* Phones: collapsed, so the article starts on the first screen. */}
+                            <details className={styles.contentsCompact}>
+                                <summary>On this page ({sections.length} sections)</summary>
                                 <ol>
                                     {sections.map(({ id, label }) => (
                                         <li key={id}><a href={`#${id}`}>{label}</a></li>
                                     ))}
                                 </ol>
                             </details>
+                            {/* Wide screens: always open in the sticky sidebar. */}
+                            <div className={styles.contentsWide}>
+                                <p className={styles.contentsTitle}>On this page</p>
+                                <ol>
+                                    {sections.map(({ id, label }) => (
+                                        <li key={id}><a href={`#${id}`}>{label}</a></li>
+                                    ))}
+                                </ol>
+                            </div>
                         </nav>
                     )}
                     <div className={styles.article}>
@@ -300,6 +331,15 @@ export default async function BlogPage({ params }: BlogPageProps) {
                         >
                             {post.content}
                         </ReactMarkdown>
+                        {appPromo && (
+                            <aside className={styles.appPromo} aria-label={`About ${appPromo.name}`}>
+                                <p className={styles.appPromoTitle}>{appPromo.title}</p>
+                                <p>{appPromo.text}</p>
+                                <a href={appPromo.url} target="_blank" rel="noopener">
+                                    {appPromo.cta}<ArrowUpRight aria-hidden="true" size={16} />
+                                </a>
+                            </aside>
+                        )}
                         {author === editorialTeam.name && (
                             <p className={styles.authorNote}>
                                 <strong>About the authors.</strong> {editorialTeam.bio}{" "}

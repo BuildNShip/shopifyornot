@@ -22,7 +22,7 @@ export default function ShopifyHero() {
     return (
         <motion.div
             className="text-center mb-6"
-            initial="initial"
+            initial={false}
             animate="animate"
             variants={heroVariants}
         >
@@ -33,7 +33,7 @@ export default function ShopifyHero() {
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-2 px-3 py-1.5 bg-[#F6F6F6] rounded-full mb-2"
-                    initial={{ opacity: 0, scale: 0.9 }}
+                    initial={false}
                     animate={{ opacity: 1, scale: 1 }}
                     transition={{ duration: 0.5 }}
                     whileHover={{ scale: 1.03 }}
@@ -49,7 +49,7 @@ export default function ShopifyHero() {
             {/* Marketing Badge */}
             <motion.div
                 className="inline-flex items-center gap-2 px-3 py-1.5 bg-[#E6F7F1] rounded-full mb-3 ml-2"
-                initial={{ opacity: 0, scale: 0.8 }}
+                initial={false}
                 animate={{ opacity: 1, scale: 1 }}
                 transition={{ duration: 0.5 }}
             >
@@ -62,7 +62,7 @@ export default function ShopifyHero() {
             {/* Main Headline */}
             <motion.h1
                 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-3"
-                initial={{ opacity: 0, y: 30 }}
+                initial={false}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.6, delay: 0.1 }}
             >
@@ -76,7 +76,7 @@ export default function ShopifyHero() {
             {/* Subtitle */}
             <motion.p
                 className="text-sm md:text-base text-[#424242] mb-4 max-w-2xl mx-auto"
-                initial={{ opacity: 0, y: 20 }}
+                initial={false}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.6, delay: 0.2 }}
             >
@@ -86,7 +86,7 @@ export default function ShopifyHero() {
             {/* Trust Indicators */}
             <motion.div
                 className="flex items-center justify-center gap-4 mb-6"
-                initial={{ opacity: 0 }}
+                initial={false}
                 animate={{ opacity: 1 }}
                 transition={{ duration: 0.6, delay: 0.3 }}
             >
@@ -98,7 +98,7 @@ export default function ShopifyHero() {
                     <motion.div
                         key={item.text}
                         className="flex items-center gap-2 text-sm text-[#666666]"
-                        initial={{ opacity: 0, x: -10 }}
+                        initial={false}
                         animate={{ opacity: 1, x: 0 }}
                         transition={{ delay: 0.4 + index * 0.1 }}
                     >

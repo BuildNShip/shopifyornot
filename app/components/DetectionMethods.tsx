@@ -62,7 +62,7 @@ export default function DetectionMethods() {
             <motion.div
                 className="grid grid-cols-1 md:grid-cols-3 gap-4 max-w-5xl mx-auto"
                 variants={containerVariants}
-                initial="initial"
+                initial={false}
                 animate="animate"
             >
                 {methods.map((method) => (

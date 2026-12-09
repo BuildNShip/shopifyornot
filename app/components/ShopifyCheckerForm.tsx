@@ -69,7 +69,7 @@ export default function ShopifyCheckerForm({
         <motion.div
             className="w-full max-w-2xl mx-auto"
             variants={formVariants}
-            initial="initial"
+            initial={false}
             animate="animate"
         >
             <form onSubmit={onSubmit} className="relative">
@@ -191,7 +191,7 @@ export default function ShopifyCheckerForm({
                     {/* Helper Text */}
                     <motion.p
                         className="mt-3 text-sm text-[#666666] text-center font-medium"
-                        initial={{ opacity: 0 }}
+                        initial={false}
                         animate={{ opacity: 1 }}
                         transition={{ delay: 0.3 }}
                     >

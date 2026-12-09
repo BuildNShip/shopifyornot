@@ -1,0 +1,66 @@
+/* Same motion as the old framer-motion version, in CSS. */
+.gradient {
+    background-size: 200% 200%;
+    animation: drift 40s linear infinite;
+}
+
+.glow {
+    transform-origin: 600px 400px;
+    animation: glow 8s ease-in-out infinite;
+}
+
+.ray {
+    transform-origin: 600px 400px;
+    opacity: 0.3;
+    animation-name: ray;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+    animation-fill-mode: backwards;
+}
+
+.beam {
+    opacity: var(--low);
+    animation-name: beam;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+    animation-fill-mode: backwards;
+}
+
+.particle {
+    opacity: 0;
+    animation-name: float;
+    animation-timing-function: ease-out;
+    animation-iteration-count: infinite;
+    animation-fill-mode: backwards;
+}
+
+@keyframes drift {
+    0%, 100% { background-position: 0% 0%; }
+    50% { background-position: 100% 100%; }
+}
+
+@keyframes glow {
+    0%, 100% { opacity: 0.3; transform: scale(1); }
+    50% { opacity: 0.5; transform: scale(1.167); }
+}
+
+@keyframes ray {
+    0%, 100% { opacity: 0.3; transform: scale(1) rotate(0deg); }
+    50% { opacity: 0.6; transform: scale(1.1) rotate(3deg); }
+}
+
+@keyframes beam {
+    0%, 100% { opacity: var(--low); }
+    50% { opacity: var(--high); }
+}
+
+@keyframes float {
+    0%, 100% { opacity: 0; transform: translate(0, -20px); }
+    50% { opacity: 0.6; transform: translate(var(--x), -100px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .gradient, .glow, .ray, .beam, .particle {
+        animation: none;
+    }
+}

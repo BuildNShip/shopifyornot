@@ -102,13 +102,13 @@ export default function ApiDocsPage() {
                 <section className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
                     <motion.div
                         className="text-center mb-12"
-                        initial={{ opacity: 0, y: 20 }}
+                        initial={false}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ duration: 0.5 }}
                     >
                         <motion.div
                             className="inline-flex items-center gap-2 px-3 py-1.5 bg-[#E6F7F1] rounded-full mb-4"
-                            initial={{ opacity: 0, scale: 0.8 }}
+                            initial={false}
                             animate={{ opacity: 1, scale: 1 }}
                             transition={{ duration: 0.5 }}
                         >
@@ -132,7 +132,7 @@ export default function ApiDocsPage() {
                         {/* Trust Indicators */}
                         <motion.div
                             className="flex items-center justify-center gap-6 mt-6"
-                            initial={{ opacity: 0 }}
+                            initial={false}
                             animate={{ opacity: 1 }}
                             transition={{ duration: 0.6, delay: 0.3 }}
                         >
@@ -144,7 +144,7 @@ export default function ApiDocsPage() {
                                 <motion.div
                                     key={item.text}
                                     className="flex items-center gap-2 text-xs text-[#666666]"
-                                    initial={{ opacity: 0, x: -10 }}
+                                    initial={false}
                                     animate={{ opacity: 1, x: 0 }}
                                     transition={{ delay: 0.4 + index * 0.1 }}
                                 >
@@ -158,7 +158,7 @@ export default function ApiDocsPage() {
                     {/* Endpoint Section */}
                     <motion.div
                         className="mb-12"
-                        initial={{ opacity: 0, y: 20 }}
+                        initial={false}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ delay: 0.2 }}
                     >
@@ -213,7 +213,7 @@ export default function ApiDocsPage() {
                     {/* Example Request */}
                     <motion.div
                         className="mb-12"
-                        initial={{ opacity: 0, y: 20 }}
+                        initial={false}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ delay: 0.3 }}
                     >
@@ -250,7 +250,7 @@ export default function ApiDocsPage() {
                     {/* Response Fields */}
                     <motion.div
                         className="mb-12"
-                        initial={{ opacity: 0, y: 20 }}
+                        initial={false}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ delay: 0.4 }}
                     >
@@ -315,7 +315,7 @@ export default function ApiDocsPage() {
                     {/* Example Response */}
                     <motion.div
                         className="mb-12"
-                        initial={{ opacity: 0, y: 20 }}
+                        initial={false}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ delay: 0.5 }}
                     >
@@ -333,7 +333,7 @@ export default function ApiDocsPage() {
                     {/* Integration Examples */}
                     <motion.div
                         className="mb-12"
-                        initial={{ opacity: 0, y: 20 }}
+                        initial={false}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ delay: 0.6 }}
                     >
@@ -363,7 +363,7 @@ export default function ApiDocsPage() {
                                 <motion.div
                                     key={integration.title}
                                     className="p-4 bg-white/40 backdrop-blur-md border border-white/20 rounded-lg"
-                                    initial={{ opacity: 0, y: 20 }}
+                                    initial={false}
                                     animate={{ opacity: 1, y: 0 }}
                                     transition={{ delay: 0.7 + index * 0.1 }}
                                 >
@@ -390,7 +390,7 @@ export default function ApiDocsPage() {
                     {/* Rate Limits */}
                     <motion.div
                         className="mb-12 relative overflow-hidden"
-                        initial={{ opacity: 0, y: 20 }}
+                        initial={false}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ delay: 0.8 }}
                     >
@@ -431,7 +431,7 @@ export default function ApiDocsPage() {
                     {/* CTA Section */}
                     <motion.div
                         className="text-center py-8"
-                        initial={{ opacity: 0, y: 20 }}
+                        initial={false}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ delay: 0.9 }}
                     >

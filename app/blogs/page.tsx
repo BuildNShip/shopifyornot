@@ -69,7 +69,10 @@ function PostCard({ post, featured = false }: { post: BlogPost; featured?: boole
                         src={cover.url}
                         alt={cover.alt}
                         fill
-                        loading={featured ? "eager" : "lazy"}
+                        // The featured cover is the LCP element on this page.
+                        preload={featured}
+                        fetchPriority={featured ? "high" : undefined}
+                        loading={featured ? undefined : "lazy"}
                         sizes={featured
                             ? "(max-width: 640px) calc(100vw - 32px), (max-width: 900px) calc(100vw - 48px), (max-width: 1199px) 50vw, 600px"
                             : "(max-width: 640px) calc(100vw - 32px), (max-width: 790px) calc(100vw - 48px), (max-width: 1143px) 50vw, 370px"}

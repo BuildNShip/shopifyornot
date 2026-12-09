@@ -7,13 +7,13 @@ export default function MarketingCopy() {
     return (
         <motion.div
             className="text-center mt-6 max-w-sm mx-auto"
-            initial={{ opacity: 0, y: 10 }}
+            initial={false}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.3 }}
         >
             <motion.p
                 className="text-[11px] md:text-[13px] text-[#666666] leading-relaxed"
-                initial={{ opacity: 0 }}
+                initial={false}
                 animate={{ opacity: 1 }}
                 transition={{ duration: 0.4, delay: 0.4 }}
             >

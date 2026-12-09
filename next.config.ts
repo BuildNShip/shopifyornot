@@ -3,6 +3,8 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   async redirects() {
     return [
+      // /blog on its own is a natural guess for the blog index.
+      { source: "/blog", destination: "/blogs", permanent: true },
       {
         source: "/blog/9-best-shopify-stores",
         destination: "/blog/shopify-detector-tools-compared",

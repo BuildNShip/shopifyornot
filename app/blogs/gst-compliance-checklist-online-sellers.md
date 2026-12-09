@@ -48,6 +48,7 @@ With a new team member taking over daily work, she needed one GST handbook: what
 - **Zero-rated exports.** File an LUT in Form GST RFD-11 before the year’s first export and ship without IGST; the IGST-paid route is now open only to notified cases. See [LUT and export invoices](/blog/export-invoice-lut-shopify) and [zero GST on export orders](/blog/zero-gst-export-orders-shopify).
 - **SEZ buyers are zero-rated too.** A sale to an SEZ unit is inter-State even within Karnataka, and needs your LUT and proof it’s for authorised operations. See [selling to an SEZ unit](/blog/gst-supply-to-sez-shopify).
 - **Pre-orders, bundles and hampers.** Advances for goods generally carry no GST until the invoice; a hamper at one price is usually a mixed supply at the highest rate. See [GST on pre-orders](/blog/gst-pre-orders-advance-payment-shopify) and [GST on bundles and hampers](/blog/gst-bundles-gift-hampers-shopify).
+- **Subscriptions: invoice each shipment.** A prepaid plan is an advance for goods; each box that ships gets its own invoice. See [GST on subscription orders](/blog/gst-on-subscription-orders-shopify).
 - **Digital products are services.** Downloads and online courses need a SAC code and their own place-of-supply check. See [GST on digital products](/blog/gst-digital-products-shopify).
 - **Tailoring and alterations need their own code.** Made-to-measure garments from your fabric are usually goods; alterations on a customer’s own clothes are a service with a SAC code. See [custom stitching and alterations](/blog/gst-custom-stitching-alterations).
 - **Tools for each layer.** Invoicing, filing and accounting are separate jobs. See [GST software for a Shopify store](/blog/gst-software-shopify-store) and [accounting software for Shopify in India](/blog/accounting-software-shopify-india).
@@ -58,6 +59,7 @@ With a new team member taking over daily work, she needed one GST handbook: what
 - **Clean number series.** Up to 16 characters, unique for the financial year; a separate pop-up counter series is fine. Typing invoices by hand in an invoice-maker app is where series break. See [invoice maker apps vs automatic Shopify invoices](/blog/gst-invoice-maker-app-vs-shopify).
 - **B2B GSTINs, checked.** Capture the GSTIN and company name, and search it on the portal before a large first order. See [how to verify a GSTIN](/blog/verify-gstin-online).
 - **Discounts on the invoice, gifts with care.** A discount shown on the invoice lowers the taxable value; credit on free samples is blocked. See [GST on discounts, free gifts and samples](/blog/gst-on-discounts-free-gifts-shopify) and [GST on gift cards and vouchers](/blog/gst-on-gift-cards-vouchers-shopify).
+- **Points, tips and pre-loved resale.** Redeemed points act as a discount; tips you keep are usually taxable; resold used goods may use the margin scheme. See [loyalty points and store credit](/blog/gst-on-loyalty-points-store-credit), [tips and donations](/blog/gst-on-tips-donations-checkout) and [the margin scheme](/blog/gst-margin-scheme-preloved-resale).
 - **A credit note for each refund.** Not an edited invoice. Declare it by November 30 after the financial year ends, or the annual return date if earlier. See [revised tax invoices and credit notes](/blog/revised-tax-invoice-credit-note-shopify).
 - **A debit note when you undercharged.** Price or freight left off an invoice goes on a debit note, taxed in the month you issue it. See [debit notes under GST](/blog/debit-note-gst-shopify).
 - **Free replacements, no new tax.** A free replacement for a defective item under your warranty carries no further GST and no credit reversal. See [free replacements for defective goods](/blog/gst-free-replacement-defective-goods).
@@ -112,6 +114,7 @@ Behind that table:
 - **Watch for blocked credit.** An officer can block suspect credit under Rule 86A. See [blocked ITC under Rule 86A](/blog/blocked-itc-rule-86a-shopify).
 - **Pay reverse charge in cash.** Rent from an unregistered landlord and imported services can put the GST on you. See [reverse charge for Shopify sellers](/blog/reverse-charge-gst-shopify-sellers).
 - **Credit piling up? Check for inverted duty.** If inputs carry a higher rate than sales, the excess can be refunded in RFD-01 within two years. See [inverted duty refunds](/blog/inverted-duty-refund-shopify).
+- **Exempt sales cut shared credit.** Rule 42 reverses a share of common credit for exempt supplies; fixed-deposit interest is left out. See [Rule 42 reversals](/blog/rule-42-common-credit-reversal).
 
 Selling on a marketplace too? Claim its TCS each month; see [TCS and TDS under GST](/blog/tcs-tds-under-gst-sellers).
 

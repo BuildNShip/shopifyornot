@@ -20,6 +20,9 @@ export const metadata: Metadata = {
     },
     alternates: {
         canonical: "/",
+        types: {
+            "application/rss+xml": [{ url: "/feed.xml", title: "ShopifyOrNot blog" }],
+        },
     },
     openGraph: {
         type: "website",
@@ -88,6 +91,9 @@ export default function RootLayout({
 }>) {
     return (
         <html lang="en" data-scroll-behavior="smooth">
+            <head>
+                <link rel="ard" type="application/json" href="/.well-known/ard.json" />
+            </head>
             <Script
                 id="gtm-script"
                 strategy="beforeInteractive"

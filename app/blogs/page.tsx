@@ -36,7 +36,10 @@ export const metadata: Metadata = {
     title,
     description: blogDescription,
     keywords: [],
-    alternates: { canonical: blogPath },
+    alternates: {
+        canonical: blogPath,
+        types: { "application/rss+xml": [{ url: "/feed.xml", title: "ShopifyOrNot blog" }] },
+    },
     openGraph: {
         type: "website",
         url: blogPath,

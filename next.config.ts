@@ -10,6 +10,17 @@ const nextConfig: NextConfig = {
       },
     ];
   },
+  async rewrites() {
+    return {
+      // Before page routes, so /blog/[slug] doesn't catch the .md path.
+      beforeFiles: [
+        // Markdown copy of each post for LLM readers (see app/blog-md).
+        { source: "/blog/:slug.md", destination: "/blog-md/:slug" },
+      ],
+      afterFiles: [],
+      fallback: [],
+    };
+  },
 };
 
 export default nextConfig;

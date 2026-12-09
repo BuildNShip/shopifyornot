@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { blogPostMarkdownPath, feedPath } from "../../lib/ai-discovery";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
@@ -72,7 +73,13 @@ export async function generateMetadata({ params }: BlogPageProps): Promise<Metad
         authors: author ? [{ name: author, url: author === editorialTeam.name ? editorialTeam.path : undefined }] : [],
         keywords: [...new Set([...(keywords ?? []), ...(tags ?? [])])],
         robots: { index: true, follow: true, "max-image-preview": "large" },
-        alternates: { canonical: path },
+        alternates: {
+            canonical: path,
+            types: {
+                "text/markdown": blogPostMarkdownPath(slug),
+                "application/rss+xml": [{ url: feedPath, title: "ShopifyOrNot blog" }],
+            },
+        },
         openGraph: {
             title,
             description,

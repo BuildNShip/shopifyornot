@@ -11,7 +11,9 @@ export default function Navbar() {
   return (
     <motion.nav
       className="bg-transparent"
-      initial="hidden"
+      // No slide-in on first load: the server-rendered nav would sit off-screen until
+      // JavaScript runs, which delays the first full paint.
+      initial={false}
       animate="visible"
       variants={navbarVariants}
     >

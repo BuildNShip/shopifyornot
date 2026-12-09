@@ -255,6 +255,10 @@ export default async function BlogPage({ params }: BlogPageProps) {
                             src={cover.url}
                             alt={cover.alt}
                             fill
+                            // The cover is the largest thing above the fold (the LCP element):
+                            // load it eagerly with a preload link instead of lazily.
+                            preload
+                            fetchPriority="high"
                             sizes="(max-width: 640px) calc(100vw - 32px), (max-width: 1199px) calc(100vw - 48px), 1152px"
                         />
                     </div>

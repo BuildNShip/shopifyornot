@@ -51,7 +51,7 @@ Blocks need the **Hype: Bundles** app embed, and nothing shows on your store unt
 
 ## Hype Bundles is separate from Hype Discounts
 
-Hype is four separate Shopify apps: **Hype Discounts** runs discount campaigns, **Hype Bundles** sells products together, **Hype Upsell** offers one more product after or at checkout, and **Hype Cart Drawer** replaces your theme’s cart with a slide-out drawer. Each one installs on its own and has its own setup, permissions and plan.
+Hype is four separate Shopify apps: **Hype Discounts** runs discount campaigns, **Hype Bundles** sells products together, **Hype Upsell** offers one more product after or at checkout, and **[Hype Cart Drawer](/blog/hype-cart-drawer-review)** replaces your theme’s cart with a slide-out drawer. Each one installs on its own and has its own setup, permissions and plan.
 
 Hype Discounts and Hype Bundles can both run volume discounts. The docs say to use one app per product so two discounts don’t target the same items. Bundles show in the Hype Cart Drawer as one line, with nothing to set up.
 

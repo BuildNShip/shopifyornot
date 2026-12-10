@@ -43,7 +43,7 @@ On your store’s pages, the **Progress banner** block shows your goals. The blo
 
 ## What you need first
 
-Hype is four separate Shopify apps, each with its own install, permissions and plan. The one with the drawer is listed as **Hype Cart Drawer**: it replaces your theme’s cart with a slide-out drawer that has a progress bar, product recommendations and trust badges. The Cart Goals help pages call it Hype Cart for short.
+Hype is four separate Shopify apps, each with its own install, permissions and plan. The one with the drawer is listed as **Hype Cart Drawer** (see our [Hype Cart Drawer guides](/blog/hype-cart-drawer-review)): it replaces your theme’s cart with a slide-out drawer that has a progress bar, product recommendations and trust badges. The Cart Goals help pages call it Hype Cart for short.
 
 Before the block can show anything, you need:
 

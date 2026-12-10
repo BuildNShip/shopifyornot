@@ -13,6 +13,7 @@ export const blogCategories = [
     { id: "bfcm-guides", title: "BFCM Guides" },
     { id: "discount-guides", title: "Discount Guides" },
     { id: "bundle-guides", title: "Bundle Guides" },
+    { id: "cart-drawer-guides", title: "Cart Drawer Guides" },
     { id: "shopify-flow-email-guides", title: "Shopify Flow Email Guides" },
     { id: "loyalty-program-guides", title: "Loyalty Program Guides" },
     { id: "customer-retention-guides", title: "Customer Retention Guides" },

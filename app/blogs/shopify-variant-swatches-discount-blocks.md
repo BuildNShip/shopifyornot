@@ -2,6 +2,7 @@
 title: "Variant Swatches in Shopify Discount Blocks"
 description: "Add Shopify variant swatches to Hype’s gift and volume discount pickers: set-up steps, the four swatch types, size and shape, and the name-matching rules."
 date: "2026-12-08"
+updated: "2026-12-10"
 author: "Team ShopifyOrNot"
 category: "Discount Guides"
 tags: ["Hype Discounts", "Discounts", "Swatches", "Tutorial"]
@@ -16,7 +17,7 @@ Shopify variant swatches let shoppers pick a color by tapping a circle instead o
 
 We’re a Shopify agency, and we don’t build Hype Discounts or have any tie to its developer. This guide is an independent walkthrough based on [Hype’s public documentation](https://discount-docs.usehype.com/).
 
-**Steps checked against the Hype Discounts docs on December 8, 2026.** This is one of our [Hype Discounts guides](/blog/hype-discounts-review).
+**Steps checked against the Hype Discounts docs on December 10, 2026.** This is one of our [Hype Discounts guides](/blog/hype-discounts-review).
 
 ## Dana’s story
 
@@ -68,7 +69,7 @@ To make only some variants of a gift free, click the edit icon on the gift and p
 4. Under **Option**, pick the option to style, such as Color.
 5. Set **Display** to **Swatch**.
 6. Under **Variants**, set the **Type** for each value.
-7. Under **Settings**, set **Swatch size** and **Swatch shape**.
+7. Under **Settings**, set **Swatch size**, **Swatch shape** and **Sold-out values**.
 8. Check the **Preview**, then click **Apply**.
 
 ## Swatch types, size and shape
@@ -80,6 +81,9 @@ Each value of the option gets its own **Type**, so one option can mix types:
 | **Type** | **Text**, **Color**, **Image** or **Product image** |
 | **Swatch size** | 8px to 96px; starts at 32px |
 | **Swatch shape** | **Circle** or **Square** |
+| **Sold-out values** | **Cross out** strikes a value through; **Hide** removes it |
+
+**Sold-out values** decides how a value shows when it’s sold out with the options picked before it. For a mug that comes in three glazes and two sizes, picking Large first can cross out (or hide) a glaze that has no Large left.
 
 The docs describe the result as color circles, images or text chips. They don’t go into more detail on each type, so check the **Preview** before you click **Apply**.
 
@@ -93,9 +97,43 @@ Options and values are matched by name. In the docs’ examples, **Color** and *
 
 So if one product says “Color” and another says “Colour”, or one mug’s value is “Slate” and another’s is “Slate Grey”, you’ll style them separately. Tidy the names in Shopify first if you want one set of swatches to cover them all.
 
-## Styling the picker with Custom CSS
+## Styling swatches with Custom CSS
 
-The Gift with Purchase page documents a variable for the picker’s corners, `--hype-control-radius` (default 8px), and a part called `select` for the variant picker. Both go in the block’s **Custom CSS** section, which shows the block’s class. CSS selectors can’t reach inside a block, so use the documented variables and `::part()`. For banner text and other styling, see our [announcement bar guide](/blog/shopify-black-friday-announcement-bar).
+Open the block’s **Custom CSS** section. It shows the block’s class, and your CSS goes there. CSS selectors can’t reach inside a block, so use the documented variables and `::part()` names.
+
+| Variable | What it changes | Default |
+| --- | --- | --- |
+| `--hype-swatch-sold-out-opacity` | How faded a sold-out swatch is | 0.45 |
+| `--hype-swatch-sold-out-line` | Color of the line across a sold-out swatch; use `transparent` for no line | The text color |
+
+| Part | What it is |
+| --- | --- |
+| `swatches` | One option’s row of swatches |
+| `swatch` | Every swatch |
+| `swatch-fill`, `swatch-text` | A swatch with a color or image, and a swatch that shows text |
+| `swatch-selected` | The chosen swatch |
+| `swatch-sold-out` | A swatch that is crossed out |
+
+The docs’ example, with a red sold-out line and a dashed border:
+
+```css
+.hype-block-k3v9x2p0ab {
+  --hype-swatch-sold-out-line: #d92d20;
+}
+.hype-block-k3v9x2p0ab::part(swatch-sold-out) {
+  border-style: dashed;
+}
+hype-bundle-options-modal {
+  --hype-swatch-sold-out-line: #d92d20;
+}
+hype-bundle-options-modal::part(swatch-sold-out) {
+  border-style: dashed;
+}
+```
+
+Replace `k3v9x2p0ab` with the class shown in your block’s **Custom CSS**. The volume discount popup opens outside the block, so it’s styled with `hype-bundle-options-modal` instead of the block’s class.
+
+The Gift with Purchase page also documents `--hype-control-radius` (default 8px) for the picker’s corners and a `select` part for the dropdown. For banner text and other styling, see our [announcement bar guide](/blog/shopify-black-friday-announcement-bar).
 
 ## Good to know
 

@@ -2,7 +2,7 @@
 title: "Shopify Black Friday Sale: A BFCM Discount Playbook"
 description: "Plan a Shopify Black Friday sale with Hype Discounts: a BFCM checklist, which discount type fits each offer, and a 15-part walkthrough from set-up to results."
 date: "2026-12-07"
-updated: "2026-12-08"
+updated: "2026-12-10"
 author: "Team ShopifyOrNot"
 category: "BFCM Guides"
 tags: ["Hype Discounts", "Discounts", "Black Friday", "BFCM", "Tutorial"]
@@ -17,7 +17,7 @@ A Shopify Black Friday sale looks simple from the outside: pick a percentage, tu
 
 We’re a Shopify agency, and we don’t build Hype Discounts or have any tie to its developer. This series is an independent walkthrough based on [Hype’s public documentation](https://discount-docs.usehype.com/).
 
-**Steps checked against the Hype Discounts docs on December 7, 2026.** Hype Discounts is on the [Shopify App Store](https://apps.shopify.com/hype-discounts).
+**Steps checked against the Hype Discounts docs on December 10, 2026.** Hype Discounts is on the [Shopify App Store](https://apps.shopify.com/hype-discounts).
 
 ## Dana’s story
 
@@ -52,7 +52,7 @@ Hype Discounts runs discount campaigns. A campaign is one or more discounts plus
 | **Gift with Purchase** | A free or discounted product when the shopper buys enough, including buy X get Y |
 | **Cart Goals** | A ladder of spend goals that earn gifts, an amount off the cart or free shipping |
 
-**Blocks** show the campaign on your store: an Announcement Bar, a Toast (Pop-up), a Progress banner, a product-page Banner, a Gift banner and two volume blocks. They need the **Hype: Discounts** app embed turned on in your theme.
+**Blocks** show the campaign on your store: an Announcement Bar, a Toast (Pop-up), a Progress banner, a product-page Banner, a Gift banner, two volume blocks, and a block for the Hype Cart drawer. They need the **Hype: Discounts** app embed turned on in your theme.
 
 **Live pricing** shows the campaign price on your product, collection and home pages, with the original price struck through. It works with Order Discount, Multi Products Discount and Volume Discount.
 
@@ -148,7 +148,7 @@ No. An automatic campaign applies with no code, while a code or link campaign su
 
 ### Does Hype Discounts have a countdown timer?
 
-No. Its blocks are the Announcement Bar, Toast, Progress banner, Banner, Gift banner and two volume blocks, plus a block for Hype Cart.
+No. The docs list no countdown block. Its blocks are the Announcement Bar, Toast, Progress banner, Banner, Gift banner and two volume blocks, plus a block for Hype Cart.
 
 ### How many automatic discounts can a Shopify store have?
 

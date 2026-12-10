@@ -89,7 +89,7 @@ Add {{pending_amount}} more for free US shipping
 
 Then a **Final success message** such as “You’ve got free US shipping.” Leave `{{next_discount}}` out of the final message and the last goal’s text, because there’s no next goal. With one tier, that’s every goal field. Spell variables exactly: a typo puts stray text, such as “undefined”, on your store.
 
-![A Hype Discounts progress-bar block shown in three design styles.](/blog/hype/block-design.webp)
+![A Hype Discounts progress bar with three goals, shown in three accent colors.](/blog/hype/block-design.webp)
 
 *Image: Hype Discounts App Store listing.*
 

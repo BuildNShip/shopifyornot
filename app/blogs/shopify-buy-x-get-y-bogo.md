@@ -2,6 +2,7 @@
 title: "Shopify Buy X Get Y and BOGO Offers That Add Free Items"
 description: "Part 5 of our Black Friday discounts series: set up a Shopify buy X get Y or BOGO deal that adds the free item to the cart, with variant tracking and tiers."
 date: "2026-12-07"
+updated: "2026-12-10"
 author: "Team ShopifyOrNot"
 category: "BFCM Guides"
 tags: ["Hype Discounts", "Discounts", "Black Friday", "BOGO", "Tutorial"]
@@ -16,7 +17,7 @@ A Shopify buy X get Y offer is easy to explain on a banner and easy to get wrong
 
 We’re a Shopify agency, and we don’t build Hype Discounts or have any tie to its developer. This series is an independent walkthrough based on [Hype’s public documentation](https://discount-docs.usehype.com/).
 
-**Steps checked against the Hype Discounts docs on December 7, 2026.** This is part 5 of our [Black Friday discounts series](/blog/shopify-black-friday-sale-guide).
+**Steps checked against the Hype Discounts docs on December 10, 2026.** This is part 5 of our [Black Friday discounts series](/blog/shopify-black-friday-sale-guide).
 
 ## Dana’s story
 
@@ -83,15 +84,9 @@ Gift with Purchase needs the app embed: see [part 2](/blog/shopify-automatic-dis
 
 ### Buy one get one vs buy two get one
 
-With no tiers, Hype’s rule is that each full **Quantity** earns one free unit. So the number you type in **Minimum quantity of items** is how many a shopper buys to earn one free:
+With no tiers, Hype’s rule is that each full **Quantity** earns one free unit, and the docs’ one example is “Quantity 2: buy 4, get 2”. That’s buy two, get one free, repeated. For a buy one, get one, the same rule suggests a quantity of 1, but the docs don’t show that case, so place a test order to check how many free units a cart of 2 or 4 gets before you launch.
 
-| Offer | Minimum quantity of items | A shopper who buys 4 gets |
-| --- | --- | --- |
-| Buy one, get one free (BOGO) | 1 | 4 free |
-| Buy two, get one free | 2 | 2 free (the docs’ own example) |
-| Buy three, get one free | 3 | 1 free |
-
-For a BOGO at half price rather than free, keep the quantity at 1 and choose **Percentage** with 50 under **At a discounted value**.
+For a deal at half price rather than free, choose **Percentage** with 50 under **At a discounted value** instead of **Free**.
 
 ### Minimum purchase amount works differently
 
@@ -122,7 +117,7 @@ Dana set a **Minimum quantity of items** of 2, kept **Track by variant** so two 
 
 ### How do I set up a BOGO discount on Shopify?
 
-In Hype, create a Gift with Purchase discount, set **Minimum quantity of items** to 1 under **Customer buys**, tick **Gifts will be the same as selected products (BXGY)** and choose **Free**. Each item bought then earns one free unit.
+In Hype, create a Gift with Purchase discount, tick **Gifts will be the same as selected products (BXGY)** and choose **Free**. Each full **Quantity** earns one free unit; the docs’ example is quantity 2 (buy 4, get 2). They don’t show a quantity of 1, so place a test order before launch.
 
 ### Can Shopify buy X get Y add the free item to the cart automatically?
 

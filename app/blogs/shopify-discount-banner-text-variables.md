@@ -2,6 +2,7 @@
 title: "Shopify Discount Banner Text, Variables and Styling"
 description: "Write Shopify discount banner text that fills in live values: every Hype Discounts block variable, where each one works, plus the Design and placement options."
 date: "2026-12-08"
+updated: "2026-12-10"
 author: "Team ShopifyOrNot"
 category: "Discount Guides"
 tags: ["Hype Discounts", "Discounts", "Banners", "Tutorial"]
@@ -16,7 +17,7 @@ A Shopify discount banner goes stale fast when its amounts are typed in by hand.
 
 We’re a Shopify agency, and we don’t build Hype Discounts or have any tie to its developer. This guide is an independent walkthrough based on [Hype’s public documentation](https://discount-docs.usehype.com/).
 
-**Steps checked against the Hype Discounts docs on December 8, 2026.** This is one of our [Hype Discounts guides](/blog/hype-discounts-review).
+**Steps checked against the Hype Discounts docs on December 10, 2026.** This is one of our [Hype Discounts guides](/blog/hype-discounts-review).
 
 ## Dana’s story
 
@@ -155,11 +156,11 @@ Each block also has a **Custom CSS** section with its own class, CSS variables s
 - **One bar and one Toast per campaign.** Only the Announcement Bar and Toast are limited to one per campaign.
 - **A banner shows only while the discount under Discount this block is for is running.**
 - **Changes can take a few minutes** to show on your store.
-- **Translations** aren’t covered on Hype’s block text page.
+- **Translations:** block text can be shown in each shopper’s storefront language. See [translating discount banners](/blog/shopify-translate-discount-banners).
 
 ## How Dana uses it now
 
-Dana’s Progress banner header now reads “Add {{pending_amount}} more for {{next_discount}}”, with goal names written as gifts. She moved the gift banner to the Soft theme with the Teal accent, and copied her Banner text to the second campaign with **Copy form values**.
+Dana’s Progress banner header now reads “Add {{pending_amount}} more for {{next_discount}}”, with goal names written as gifts. She moved the gift banner to the Soft theme with the Teal accent, and copied her Banner text into another Banner with **Copy form values**.
 
 ## FAQ
 

@@ -2,7 +2,7 @@
 title: "Reading Your Shopify BFCM Discount Results"
 description: "Part 15 of our Black Friday discounts series: read your Shopify discount results in Hype, avoid the double counts, try Growth Ideas and plan for the bill."
 date: "2026-12-07"
-updated: "2026-12-08"
+updated: "2026-12-10"
 author: "Team ShopifyOrNot"
 category: "BFCM Guides"
 tags: ["Hype Discounts", "Discounts", "Black Friday", "Analytics", "Tutorial"]
@@ -17,7 +17,7 @@ Your Shopify Black Friday results are in, and the first question is simple: whic
 
 We’re a Shopify agency, and we don’t build Hype Discounts or have any tie to its developer. This series is an independent walkthrough based on [Hype’s public documentation](https://discount-docs.usehype.com/).
 
-**Steps checked against the Hype Discounts docs on December 7, 2026.** This is part 15 of our [Black Friday discounts series](/blog/shopify-black-friday-sale-guide).
+**Steps checked against the Hype Discounts docs on December 10, 2026.** This is part 15 of our [Black Friday discounts series](/blog/shopify-black-friday-sale-guide).
 
 ## Dana’s story
 
@@ -59,7 +59,7 @@ The card shows **No data yet** until a campaign has its first order. You can als
 
 ![Hype Discounts campaign analytics and Growth ideas cards](/blog/hype/analytics-growth-ideas.webp)
 
-*Image: Hype Discounts App Store listing.*
+*Image: Hype Discounts App Store listing. This is marketing art, so some labels differ from the app: the docs list Total Orders and Total Revenue, and a Growth idea opens with **Create New Campaign**.*
 
 ## The caveats that change the story
 

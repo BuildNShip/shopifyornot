@@ -2,6 +2,7 @@
 title: "Hype Discounts Review: Features, Pricing and Limits"
 description: "A docs-based Hype Discounts review: five discount types, pricing by paid orders, the free trial, Hype Suite, refunds, data access and the limits to know first."
 date: "2026-12-08"
+updated: "2026-12-10"
 author: "Team ShopifyOrNot"
 category: "Discount Guides"
 tags: ["Hype Discounts", "Discounts", "Pricing", "Review"]
@@ -16,7 +17,7 @@ This Hype Discounts review is for Shopify merchants deciding whether to keep, st
 
 We’re a Shopify agency, and we don’t build Hype Discounts or have any tie to its developer. This guide is an independent walkthrough based on [Hype’s public documentation](https://discount-docs.usehype.com/).
 
-**Steps checked against the Hype Discounts docs on December 8, 2026.** Hype Discounts is on the [Shopify App Store](https://apps.shopify.com/hype-discounts). For a sale-by-sale walkthrough, see our [Black Friday discounts series](/blog/shopify-black-friday-sale-guide).
+**Steps checked against the Hype Discounts docs on December 10, 2026.** Hype Discounts is on the [Shopify App Store](https://apps.shopify.com/hype-discounts). For a sale-by-sale walkthrough, see our [Black Friday discounts series](/blog/shopify-black-friday-sale-guide).
 
 ## Dana’s story
 
@@ -58,7 +59,7 @@ It suits stores that want several kinds of offer in one app, stores that also se
 
 It’s a weaker fit if you need:
 
-- **A countdown timer.** Hype has no countdown block.
+- **A countdown timer.** Hype’s docs list no countdown block.
 - **“2 for $50”, a percentage off shipping, or one variant discounted.** The docs list these as things Hype can’t do.
 - **An all-or-nothing bundle.** That’s Hype Bundles, a separate app.
 - **A bill tied to discounted orders.** Every paid order counts, whether or not it used a campaign.
@@ -167,6 +168,7 @@ These come from the documentation, not from running the app.
 5. [Shopify Discount Banner Text, Variables and Styling](/blog/shopify-discount-banner-text-variables)
 6. [Show Live Discount Prices on a Custom Shopify Theme](/blog/shopify-live-prices-custom-theme)
 7. [Hype Discounts JavaScript API for Shopify Developers](/blog/shopify-discount-javascript-api)
+8. [Translate Shopify Discount Banners Into Other Languages](/blog/shopify-translate-discount-banners)
 
 Planning a big sale? Our 15-part [Black Friday series](/blog/shopify-black-friday-sale-guide) covers each offer type step by step.
 

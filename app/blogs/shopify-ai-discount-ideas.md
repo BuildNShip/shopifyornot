@@ -2,6 +2,7 @@
 title: "AI Discount Ideas for Shopify: Hype Growth Ideas"
 description: "Get Shopify discount ideas from your own store data with Hype’s Growth Ideas: run a scan, read the score, turn a suggestion into a draft and edit it first."
 date: "2026-12-08"
+updated: "2026-12-10"
 author: "Team ShopifyOrNot"
 category: "Discount Guides"
 tags: ["Hype Discounts", "Discounts", "AI", "Tutorial"]
@@ -16,7 +17,7 @@ Shopify discount ideas are easy to find in general and hard to find for your own
 
 We’re a Shopify agency, and we don’t build Hype Discounts or have any tie to its developer. This guide is an independent walkthrough based on [Hype’s public documentation](https://discount-docs.usehype.com/).
 
-**Steps checked against the Hype Discounts docs on December 8, 2026.** This is one of our [Hype Discounts guides](/blog/hype-discounts-review).
+**Steps checked against the Hype Discounts docs on December 10, 2026.** This is one of our [Hype Discounts guides](/blog/hype-discounts-review).
 
 ## Dana’s story
 
@@ -41,7 +42,7 @@ The docs’ permissions page explains where the data comes from: **Reports** let
 
 ![Hype Discounts campaign analytics and Growth ideas cards](/blog/hype/analytics-growth-ideas.webp)
 
-*Image: Hype Discounts App Store listing.*
+*Image: Hype Discounts App Store listing. This is marketing art, so some labels differ from the app: the docs list Total Orders and Total Revenue, and a Growth idea opens with **Create New Campaign**.*
 
 ## How to run a Growth Ideas scan
 

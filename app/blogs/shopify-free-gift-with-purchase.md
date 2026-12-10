@@ -77,7 +77,7 @@ Check **Auto-remove gift when no longer eligible** before BFCM. Off, a shopper w
 
 The **Gift banner** has three states: **Pending state**, **Unlocked state** and **Added state**. Each takes variables, such as:
 
-`{{eligibility_pending}}` shows the spend still needed and `{{discount}}` the gift’s value, so a pending line could read “Add `{{eligibility_pending}}` more for a free mug.” Spell variables exactly, with no spaces inside the braces.
+`{{eligibility_pending}}` shows the spend still needed (with a minimum quantity of items, it shows the full minimum instead) and `{{discount}}` the gift’s value, so a pending line could read “Add `{{eligibility_pending}}` more for a free mug.” Spell variables exactly, with no spaces inside the braces.
 
 The banner shows only on product pages of products under **Customer buys**.
 

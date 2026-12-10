@@ -60,7 +60,7 @@ Hype Discounts runs discount campaigns. A campaign is one or more discounts plus
 
 *Image: Hype Discounts App Store listing.*
 
-Hype is four separate Shopify apps, each with its own setup and plan: **Hype Discounts** (this series), **Hype Bundles**, **Hype Upsell** and **Hype Cart Drawer**. Hype Discounts and Hype Bundles can both run volume discounts, so the docs say to use one app per product.
+Hype is four separate Shopify apps, each with its own setup and plan: **Hype Discounts** (this series), **Hype Bundles** (see our [Hype Bundles guides](/blog/hype-bundles-review)), **Hype Upsell** and **Hype Cart Drawer**. Hype Discounts and Hype Bundles can both run volume discounts, so the docs say to use one app per product.
 
 ## Your Shopify BFCM checklist
 

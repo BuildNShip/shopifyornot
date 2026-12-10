@@ -103,7 +103,7 @@ With **Amount** as the discount, **Applies to each item** appears. Ticked, a $5 
 ## Good to know
 
 - **A product in two discounts:** the blocks show the first one, so it’s simplest to keep each product in one volume discount.
-- **Hype Bundles also runs volume discounts.** If you use both apps, use one app per product so two discounts don’t target the same items.
+- **[Hype Bundles](/blog/shopify-quantity-breaks-hype-bundles) also runs volume discounts.** If you use both apps, use one app per product so two discounts don’t target the same items.
 - **Minimum purchase amount tiers** show in the selector as the fewest units of the chosen variant that reach the amount.
 
 ## How Dana uses it now

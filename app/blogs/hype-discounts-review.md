@@ -61,7 +61,7 @@ It’s a weaker fit if you need:
 
 - **A countdown timer.** Hype’s docs list no countdown block.
 - **“2 for $50”, a percentage off shipping, or one variant discounted.** The docs list these as things Hype can’t do.
-- **An all-or-nothing bundle.** That’s Hype Bundles, a separate app.
+- **An all-or-nothing bundle.** That’s [Hype Bundles](/blog/hype-bundles-review), a separate app.
 - **A bill tied to discounted orders.** Every paid order counts, whether or not it used a campaign.
 
 ## Hype Discounts pricing

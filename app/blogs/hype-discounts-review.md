@@ -107,7 +107,7 @@ Hype is four separate Shopify apps, each with its own setup and plan. **Hype Sui
 | **Hype Suite** | All four apps | $49 | $99 | $149 |
 | **Hype Discounts** | Run discount campaigns | $39 | $79 | $99 |
 | **Hype Bundles** | Sell products together | $19 | $39 | $79 |
-| **Hype Upsell** | Offer one more product after or at checkout | $19 | $39 | $79 |
+| **[Hype Upsell](/blog/hype-upsell-review)** | Offer one more product after or at checkout | $19 | $39 | $79 |
 | **[Hype Cart Drawer](/blog/hype-cart-drawer-review)** | Replace your cart with a slide-out drawer | $9 | $19 | $39 |
 
 If you already pay for one app, upgrade to Suite from that app, or you’ll pay for both. Upgrading has no free trial. Hype Discounts and Hype Bundles can both run volume discounts, so use one app per product.

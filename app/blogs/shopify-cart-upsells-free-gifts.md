@@ -43,7 +43,7 @@ Hype Cart Drawer is its own app, separate from Hype Discounts and Hype Bundles. 
 | Showing the gift so shoppers can add it | Hype Cart Drawer’s **Free gifts** module, once a campaign is linked |
 | Bundles shown as one line | Hype Bundles creates them; the drawer shows them with nothing to set up |
 
-Hype Upsell offers don’t show in the drawer. The docs point to the drawer’s own **Product recommendations** module instead.
+[Hype Upsell](/blog/hype-upsell-review) offers don’t show in the drawer. The docs point to the drawer’s own **Product recommendations** module instead.
 
 ## How to add product recommendations to your Shopify cart
 

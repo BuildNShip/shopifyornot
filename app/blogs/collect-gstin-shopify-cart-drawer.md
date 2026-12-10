@@ -2,7 +2,7 @@
 title: "Collect GSTIN in a Shopify Cart Drawer"
 description: "Add GSTIN and company name fields to a Shopify cart drawer with cart attributes, validate the GSTIN format, and get it onto GST invoices with GST Pro."
 date: "2026-12-06"
-updated: "2026-12-07"
+updated: "2026-12-10"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["GSTIN", "Cart Drawer", "Liquid", "B2B", "GST Pro"]
@@ -13,11 +13,11 @@ cover:
     alt: "Poster-style cover: a cart drawer with a GSTIN field for business purchases"
 ---
 
-GST Pro, the app we build, has a one-click app embed that adds GSTIN and company name fields to a Shopify cart page. Many modern themes skip the cart page and open a cart drawer instead, and the embed cannot always place fields inside a drawer. This guide shows how to add them by hand. It is written for developers and merchants comfortable editing theme code.
+GST Pro, the app we build, has a one-click app embed that adds GSTIN and company name fields to a Shopify cart page. Many modern themes skip the cart page and open a cart drawer instead. On the drawer themes we work with, the embed’s fields often don’t show inside the drawer, so we add them by hand. This guide shows how. It is written for developers and merchants comfortable editing theme code.
 
 We’re a Shopify agency running stores for Indian brands, and GST Pro is the GST invoice app we build and use across them. The steps below are the ones we follow on our clients’ stores.
 
-**Checked December 7, 2026.** Part of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify). Collecting GSTIN is on GST Pro’s Business plan and above.
+**Checked December 10, 2026.** Part of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify). Collecting GSTIN is on GST Pro’s Business plan and above.
 
 **Before editing:** duplicate your theme under **Online Store → Themes → ⋯ → Duplicate**, and work on the copy.
 
@@ -84,6 +84,14 @@ The pattern only checks the shape. A correctly shaped GSTIN can still belong to 
 
 Note that `pattern` checks lowercase input as invalid. If customers type lowercase, the browser will ask them to correct it.
 
+## What about GSTIN verification?
+
+GST Pro can check a GSTIN against the official GST registry: the customer clicks **Verify**, sees the registered legal name, and cancelled or suspended numbers can’t be saved. Verification is on the Business plan and above, and it works only on the Shopify cart page through the **Collect Customer GST** app embed. You turn it on in GST Pro under **Customers → Collect GST Number** with **Verify GSTINs against the GST registry**.
+
+The hand-coded snippet in this guide collects the GSTIN without a **Verify** button. If you need verification, use the app embed on the cart page.
+
+Verified orders also carry two extra note attributes: `gstin_verified` and `gstin_legal_name`. GST Pro keeps them on the order for reference only. They are set by the customer’s browser, so treat them as a hint rather than proof.
+
 ## If the field sits outside the form
 
 Some drawers place their footer outside the `<form>`. An input outside the form is not sent. Two fixes:
@@ -112,11 +120,15 @@ If editing theme code is not an option, GST Pro can collect the GSTIN through Sh
 
 ### Why don’t GST fields show in my cart drawer?
 
-The app embed places fields on cart pages and may not reach a drawer. Add the fields to the drawer’s form by hand.
+The app embed is built for the cart page. In our experience, drawers often need the fields added to the drawer’s form by hand, as shown above.
 
 ### Which attribute names does GST Pro read?
 
-`company_name` and `gstin_number`.
+`company_name` and `gstin_number`. Verified cart-page orders also store `gstin_verified` and `gstin_legal_name` for reference.
+
+### Can a cart drawer verify the GSTIN?
+
+Not with the hand-coded snippet. GST Pro’s **Verify** button works only on the Shopify cart page through the app embed, on the Business plan and above.
 
 ### How do I validate a GSTIN in the cart?
 

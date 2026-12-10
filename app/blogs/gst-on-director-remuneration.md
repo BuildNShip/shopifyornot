@@ -2,6 +2,7 @@
 title: "GST on Director Remuneration After Incorporation"
 description: "GST on director remuneration explained: when a director’s salary is outside GST, when fees go under reverse charge, and what Circular 140/10/2020 says."
 date: "2026-12-09"
+updated: "2026-12-10"
 author: "Team ShopifyOrNot"
 category: "GST for Shopify Sellers"
 tags: ["GST", "Shopify India", "Reverse Charge", "GST Pro"]
@@ -83,7 +84,7 @@ The cash comes back as credit, so the cost is mostly timing and paperwork.
 
 Director pay never touches the storefront. Shopify calculates tax at checkout but [doesn’t issue GST-compliant invoices or file returns](https://help.shopify.com/en/manual/taxes/india-gst), and payroll and board fees sit outside it entirely.
 
-[GST Pro](https://apps.shopify.com/gst-invoice-pro) isn’t involved either: it issues sales invoices, and from January 1 those carry the company’s name and new GSTIN under a fresh series (see our [invoice numbering guide](/blog/gst-pro-invoice-numbers) and the [incorporation steps](/blog/proprietorship-to-company-gst)). It doesn’t raise self-invoices, track purchases or file returns.
+[GST Pro](https://apps.shopify.com/gst-invoice-pro) isn’t involved either: it issues sales invoices, and from January 1 those carry the company’s name and new GSTIN under a fresh series (see our [invoice numbering guide](/blog/gst-pro-invoice-numbers) and the [incorporation steps](/blog/proprietorship-to-company-gst)). It doesn’t raise self-invoices, record reverse charge purchases or file returns.
 
 So the work splits like this:
 

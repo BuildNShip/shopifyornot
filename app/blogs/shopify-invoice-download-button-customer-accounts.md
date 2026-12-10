@@ -1,8 +1,8 @@
 ---
 title: "Add an Invoice Download Button to Shopify Accounts"
-description: "Let customers download GST invoices from their Shopify account order page. Setup for new and legacy customer accounts, and why it cuts support requests."
+description: "Let customers download GST invoices from their Shopify account order page. Setup for new customer accounts, and why it cuts support requests."
 date: "2026-12-04"
-updated: "2026-12-07"
+updated: "2026-12-10"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["Customer Accounts", "Invoices", "GST Pro", "Shopify"]
@@ -15,24 +15,17 @@ cover:
 
 “Can you send me the invoice again?” is one of the most common support emails an Indian store gets, usually at month-end when a business buyer is closing their books. A download button on the customer’s order page answers it before they ask.
 
-GST Pro, the app we build, adds a **Download GST Invoice** button to Shopify customer accounts. This guide covers both kinds of account.
+GST Pro, the app we build, adds a **Download GST Invoice** button to Shopify customer accounts. The button works on every GST Pro plan, including Free.
 
 We’re a Shopify agency running stores for Indian brands, and GST Pro is the GST invoice app we build and use across them. The steps below are the ones we follow on our clients’ stores.
 
-**Checked December 7, 2026.** Part of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify).
+**Checked December 10, 2026.** Part of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify).
 
-## New or legacy customer accounts?
+## Before you start
 
-Shopify has two customer account systems:
+The button needs Shopify’s new customer accounts, which GST Pro’s docs call Modern Customer Accounts. Check which you use under **Settings → Customer accounts** in Shopify admin. If your store is still on legacy accounts, switch to the new ones first.
 
-| | New customer accounts | Legacy customer accounts |
-| --- | --- | --- |
-| Sign in | One-time code by email, no password | Email and password |
-| Order pages | Built by Shopify | Built by your theme |
-
-Check which you use under **Settings → Customer accounts** in Shopify admin. The steps for the button are almost the same.
-
-## New customer accounts
+## Add the button
 
 1. Go to **Settings → Customer accounts** and make sure new customer accounts are on.
 
@@ -50,16 +43,6 @@ Check which you use under **Settings → Customer accounts** in Shopify admin. T
 
 6. Save.
 
-## Legacy customer accounts
-
-1. Make sure legacy customer accounts are on in Shopify’s settings.
-
-   ![Shopify’s customer accounts settings with Legacy selected.](/blog/gst-pro/adding-download-invoice-button-in-legacy-customer-accounts-0.webp)
-
-2. Go to **Settings → Checkout** and click **Customize** under configurations.
-3. Open **App embeds**, search for **GST Pro**, and add the **Download GST Invoice** button.
-4. Set the label and save.
-
 ## Test it
 
 1. Place a test order with an email you can check.
@@ -71,7 +54,9 @@ Check which you use under **Settings → Customer accounts** in Shopify admin. T
 
 - **Fewer support emails.** Customers help themselves.
 - **Always the current version.** If you correct an invoice, the download shows the corrected one, while an old email attachment does not.
-- **Works for every order.** Including orders placed before you set up invoice emails.
+- **Works for past orders too.** Including orders placed before you set up invoice emails.
+
+One limit to know: each GST Pro plan covers a set number of orders a month. Once a month’s orders pass your plan’s limit, invoices for the extra orders can’t be downloaded until you upgrade or the next month starts. Orders from earlier months are not affected.
 
 ## Combine it with emails
 
@@ -88,9 +73,9 @@ See [sending GST invoices](/blog/gst-pro-send-invoices-customers) for the other 
 
 Yes. Add GST Pro’s Download GST Invoice button through App embeds in the checkout and accounts editor.
 
-### Does it work with legacy customer accounts?
+### Does it work on the Free plan?
 
-Yes. The setup is the same once legacy accounts are on.
+Yes. The button is included on every plan. Orders beyond your plan’s monthly limit can’t be downloaded until you upgrade or the month resets.
 
 ### Can I change the button text?
 

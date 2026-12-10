@@ -2,6 +2,7 @@
 title: "B2CL vs B2CS in GSTR-1 for Shopify Orders"
 description: "B2CL vs B2CS in GSTR-1: which consumer orders go invoice by invoice in Table 5, which are summarized in Table 7, and where credit notes and fixes go."
 date: "2026-12-08"
+updated: "2026-12-10"
 author: "Team ShopifyOrNot"
 category: "GST for Shopify Sellers"
 tags: ["GST", "Shopify India", "GSTR-1", "GST Pro"]
@@ -132,6 +133,6 @@ In Table 9B, Credit/Debit Notes (Unregistered), with the type set to B2CL.
 
 ### Does GST Pro file GSTR-1?
 
-No. It prepares reports such as GSTR 1 B2C and GSTR 1 Full Report and Summary; you or your CA file on the GST portal.
+No. It prepares reports such as GSTR 1 B2C and GSTR 1 Full Report and Summary, and on its current version it can [save GSTR-1 to the GST portal as a draft](/blog/gst-pro-push-gstr1-gst-portal). You or your CA still submit and file on the portal.
 
 **Related:** [GST Invoice Format: What a Tax Invoice Must Show](/blog/gst-invoice-format) · [How to Generate GSTR-1 from Shopify with GST Pro](/blog/gst-pro-gstr1-reports) · [Reconcile Shopify Sales with GSTR-1 in Excel](/blog/reconcile-shopify-gstr1-excel).

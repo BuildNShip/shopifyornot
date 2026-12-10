@@ -2,6 +2,7 @@
 title: "Reverse Charge Under GST for Shopify Sellers"
 description: "Reverse charge mechanism under GST for Shopify sellers: RCM on rent from unregistered landlords, import of services, self-invoices and GSTR-3B reporting."
 date: "2026-12-08"
+updated: "2026-12-10"
 author: "Team ShopifyOrNot"
 category: "GST for Shopify Sellers"
 tags: ["GST", "Shopify India", "Reverse Charge", "GST Pro"]
@@ -73,7 +74,7 @@ Shopify calculates tax at checkout but [doesn’t issue GST invoices or file ret
 
 She uses [GST Pro](https://apps.shopify.com/gst-invoice-pro) for the sales side. It issues an invoice for every order with the CGST and SGST or IGST split, following the [GST invoice format](/blog/gst-invoice-format), and collects GSTIN and company name from her B2B boutiques in Kochi and Pune. At month end, her CA pulls the **GSTR 3B Supply Summary** and **GSTR 1 Full Report and Summary** presets from GST Pro’s **Reports** page for the outward supply figures.
 
-Those reports cover what she sells, not what she buys, so the reverse charge lines in Table 3.1(d) and Table 4(A) come from elsewhere. GST Pro doesn’t track purchases, raise self-invoices for reverse charge, reconcile GSTR-2B, do accounting or file returns. Her bookkeeper raises the self-invoice for the godown rent each month, records the import of services, and passes both to the CA with the GST Pro reports. [GST journal entries for Shopify sales and refunds](/blog/gst-journal-entries-shopify) shows how the cash payment and the matching credit are booked.
+Those reports cover what she sells, not what she buys, so the reverse charge lines in Table 3.1(d) and Table 4(A) come from elsewhere. GST Pro’s [Purchases section](/blog/gst-pro-purchases-input-tax-credit) doesn’t record reverse charge purchases, and it doesn’t raise self-invoices, reconcile GSTR-2B, do accounting or file returns. Her bookkeeper raises the self-invoice for the godown rent each month, records the import of services, and passes both to the CA with the GST Pro reports. [GST journal entries for Shopify sales and refunds](/blog/gst-journal-entries-shopify) shows how the cash payment and the matching credit are booked.
 
 For most online stores, a sales app handles the outward side of GSTR-3B, and reverse charge is the inward piece someone has to add by hand every month.
 

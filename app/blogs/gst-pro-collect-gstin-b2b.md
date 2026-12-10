@@ -2,6 +2,7 @@
 title: "How to Collect Customer GSTIN on Shopify with GST Pro"
 description: "Part seven of our GST Pro series: collect B2B customers’ GSTIN and company name in the cart, at checkout, on Shopify POS, or by hand, so it prints on invoices."
 date: "2026-12-07"
+updated: "2026-12-10"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["GST Pro", "GSTIN", "B2B", "Shopify POS", "Tutorial"]
@@ -16,7 +17,7 @@ A business buyer can only claim input tax credit if your invoice shows their GST
 
 We’re a Shopify agency running stores for Indian brands, and GST Pro is the GST invoice app we build and use across them. The steps below are the ones we follow on our clients’ stores.
 
-**Steps checked against the [GST Pro documentation](https://docs.gstproindia.com/) on December 7, 2026.** This is part 7 of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify).
+**Steps checked against the [GST Pro documentation](https://docs.gstproindia.com/) on December 10, 2026.** This is part 7 of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify).
 
 Under [Rule 46](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter6/rule46_v1.00.html), an invoice to a registered recipient must show their name, address, and GSTIN.
 
@@ -55,6 +56,16 @@ The quickest route on themes with a cart page.
 
 Company name and GST number fields now appear on the cart page. If your theme opens a cart drawer instead, the automatic placement may not work; use method 2.
 
+### Verify GSTINs against the GST registry
+
+On the Business plan and above, GST Pro can check the GSTIN a customer types against the official GST registry before the order is placed. To turn it on:
+
+1. In GST Pro, go to **Customers** and click **Collect GST Number**.
+2. In the **Cart page** card, make sure **Shopify cart (Online Store)** is selected and the app embed is enabled.
+3. Switch on **Verify GSTINs against the GST registry**, then click **Save**.
+
+A **Verify** button appears next to the GST Number field. The customer sees the registered legal name and clicks **Save GSTIN**. Cancelled or suspended numbers cannot be saved, but the customer can still check out as a regular B2C order; verification never blocks checkout. It works only with this cart page embed. The cart drawer code, the checkout field and POS collect the GSTIN without a Verify button.
+
 ## Method 2: Custom code in a cart drawer
 
 Add these fields inside your cart’s `<form>` tag, usually in the cart drawer’s Liquid file:
@@ -84,7 +95,7 @@ This puts the field at checkout, where it works on any theme.
 
    ![GST Pro’s Collect Customer/B2B GST Number page with the Checkout Page option selected.](/blog/gst-pro/how-to-collect-customer-b2b-gst-number-from-checkout-page-0.webp)
 
-2. In Shopify, go to **Settings → Checkout** and set **Company name** to **Optional**.
+2. In Shopify, go to **Settings → Checkout and Accounts** and set **Company name** to **Optional**.
 
    ![Shopify’s checkout settings with Company name set to Optional.](/blog/gst-pro/how-to-collect-customer-b2b-gst-number-from-checkout-page-1.webp)
 
@@ -92,9 +103,9 @@ This puts the field at checkout, where it works on any theme.
 
    ![A Shopify checkout with the Company and GST Number (Optional) field in the delivery address.](/blog/gst-pro/how-to-collect-customer-b2b-gst-number-from-checkout-page-5.webp)
 
-Customers type both into one field, such as “Astral Commerce & 11QYACZ4377F5Z6”. GST Pro splits it into a company name and a GST number on the invoice.
+Customers type both into one field, such as “Astral Commerce & 11QYACZ4377F5Z6”. GST Pro captures what they enter and includes it on the GST invoice.
 
-Tell customers the format in the label or nearby help text, and place a test order to confirm the split.
+Tell customers the format in the label or nearby help text, and place a test order to check how it prints.
 
 ## Method 4: Shopify POS
 
@@ -123,11 +134,11 @@ When a buyer emails their GSTIN after ordering:
 3. Click **Add B2B Customer**, search for the customer, and enter the GST number and company name.
 4. Save, and check the order page shows the details.
 
-Regenerate the invoice so the buyer gets a copy with their GSTIN.
+Then print or send the invoice again. GST Pro builds it fresh each time, so the new copy carries the buyer’s GSTIN. A PDF you sent earlier does not update on its own.
 
 ## Validate before you rely on it
 
-A mistyped GSTIN means the buyer cannot claim credit, and you may have to amend the invoice. A GSTIN is 15 characters: a 2-digit state code, the 10-character PAN, then three more characters. Check B2B GSTINs on the [GST portal’s taxpayer search](https://services.gst.gov.in/services/searchtp) before filing, especially for large orders.
+A mistyped GSTIN means the buyer cannot claim credit, and you may have to amend the invoice. Registry verification on the cart page catches most of these. For GSTINs collected any other way, remember a GSTIN is 15 characters: a 2-digit state code, the 10-character PAN, then three more characters. Check B2B GSTINs on the [GST portal’s taxpayer search](https://services.gst.gov.in/services/searchtp) before filing, especially for large orders.
 
 ## Go deeper
 
@@ -146,10 +157,14 @@ Add the two GST Pro fields with `company_name` and `gstin_number` attributes ins
 
 ### Can I add a customer’s GSTIN after the order?
 
-Yes. Use Add B2B Customer in GST Pro, then regenerate the invoice.
+Yes. Use Add B2B Customer in GST Pro, then print or send the invoice again.
 
 ### Which GST Pro plan collects GSTIN?
 
-Business and above.
+Business and above. Registry verification on the cart page is also on the Business plan and above.
+
+### Can GST Pro check that a GSTIN is valid?
+
+Yes, on the cart page embed. Turn on Verify GSTINs against the GST registry under Customers → Collect GST Number, and customers see the registered legal name before saving.
 
 **Next:** [Set up e-invoicing](/blog/gst-pro-e-invoice-setup).

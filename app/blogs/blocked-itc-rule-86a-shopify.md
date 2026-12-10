@@ -2,6 +2,7 @@
 title: "Input Tax Credit Blocked Under Rule 86A: What Now"
 description: "Rule 86A lets a GST officer block ITC in your electronic credit ledger for up to a year. What triggers it, where it shows, and how a Shopify seller responds."
 date: "2026-12-08"
+updated: "2026-12-10"
 author: "Team ShopifyOrNot"
 category: "GST for Shopify Sellers"
 tags: ["GST", "Shopify India", "Input Tax Credit", "GST Pro"]
@@ -92,7 +93,7 @@ She can’t control a supplier, but she can lower the odds:
 
 Shopify calculates tax at checkout, but its [India GST guide](https://help.shopify.com/en/manual/taxes/india-gst) says it doesn’t issue GST-compliant invoices or file returns. Blocked credit sits entirely on the GST portal, on the purchase side of her books, so nothing in her Shopify admin changes.
 
-[GST Pro](https://apps.shopify.com/gst-invoice-pro) doesn’t track purchases, credit or ledgers either. What it gives her is the other half of the sum. Each month she downloads the **GSTR 3B Supply Summary** and **GSTR 1 Full Report and Summary** from **Reports** and sends them to her CA ([GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports)). With the output tax known early, her CA can work out how much cash to deposit while part of her credit is blocked, instead of finding out on the due date.
+[GST Pro](https://apps.shopify.com/gst-invoice-pro) doesn’t see her electronic credit ledger either: its [Purchases section](/blog/gst-pro-purchases-input-tax-credit) records vendor bills and the credit on them, but a Rule 86A block lives on the portal. What it gives her is the other half of the sum. Each month she downloads the **GSTR 3B Supply Summary** and **GSTR 1 Full Report and Summary** from **Reports** and sends them to her CA ([GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports)). With the output tax known early, her CA can work out how much cash to deposit while part of her credit is blocked, instead of finding out on the due date.
 
 Her sales invoices aren’t affected. Her boutiques in Kochi and Pune still get GST Pro invoices in the [GST invoice format](/blog/gst-invoice-format), and their credit depends on her filing GSTR-1 on time, not on her credit ledger.
 

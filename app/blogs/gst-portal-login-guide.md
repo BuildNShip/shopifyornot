@@ -2,6 +2,7 @@
 title: "GST Portal Login: First Login, Username and Password"
 description: "GST portal login explained: first-time login with your GSTIN, creating a username, Forgot Username and Forgot Password by OTP, and keeping your own access."
 date: "2026-12-08"
+updated: "2026-12-10"
 author: "Team ShopifyOrNot"
 category: "GST for Shopify Sellers"
 tags: ["GST", "Shopify India", "GST Portal", "GST Pro"]
@@ -125,7 +126,7 @@ Ananya uses [GST Pro](https://apps.shopify.com/gst-invoice-pro) for a GST invoic
 - **After filing:** she logs in and [checks the return and payment status](/blog/gst-return-payment-status).
 - **When a boutique asks about credit:** she checks that their GSTIN on her invoice is right, then that the invoice went into her GSTR-1. See [collecting GSTIN for B2B orders](/blog/gst-pro-collect-gstin-b2b).
 
-GST Pro doesn’t log in to the portal or file for her; it gives her the figures to check against.
+GST Pro doesn’t file for her. On its current version it can connect to the portal’s API with an OTP to [save GSTR-1 to the GST portal as a draft](/blog/gst-pro-push-gstr1-gst-portal); she or her CA still log in to submit and file, and its reports give her the figures to check against.
 
 If you’ve handed your login to someone else, take ten minutes this week to log in yourself and confirm the registered mobile and email are yours.
 

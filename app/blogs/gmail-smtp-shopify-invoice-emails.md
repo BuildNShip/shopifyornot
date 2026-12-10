@@ -2,7 +2,7 @@
 title: "Gmail SMTP Setup for Shopify Invoice Emails"
 description: "Send Shopify GST invoices from your own Gmail or Google Workspace address: create an app password, enter the SMTP settings, and stay within Google’s limits."
 date: "2026-12-03"
-updated: "2026-12-07"
+updated: "2026-12-10"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["Gmail", "SMTP", "Email", "GST Pro", "Invoices"]
@@ -17,7 +17,7 @@ When a customer receives their invoice, the sender should be you: `orders@yourbr
 
 We’re a Shopify agency running stores for Indian brands, and GST Pro is the GST invoice app we build and use across them. The steps below are the ones we follow on our clients’ stores.
 
-**Checked December 7, 2026.** Part of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify).
+**Checked December 10, 2026.** Part of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify). Sending invoice emails through your own SMTP is on GST Pro’s Startup plan and above.
 
 ## Why an app password
 
@@ -48,9 +48,9 @@ Google does not let apps sign in with your normal password. Instead you create a
 
 ## Step 3: Enter the settings in GST Pro
 
-1. In GST Pro, open the **Email** page and turn on **Send from my own mail**.
+1. In GST Pro, open the **Automation** page and turn on **Send from My Own Email**.
 
-   ![GST Pro’s Email page with Send from my own mail turned on, the SMTP settings filled in, and the Test Email button.](/blog/gst-pro/email-automation-using-smtp-0.webp)
+   ![GST Pro’s Send from my own Email setting turned on, with the SMTP settings filled in and the Test Email button. The page is now called Automation.](/blog/gst-pro/email-automation-using-smtp-0.webp)
 
 2. Enter:
 
@@ -70,7 +70,7 @@ Google does not let apps sign in with your normal password. Instead you create a
 
 Google limits how many emails an account can send per day. For Google Workspace, Google’s [sending limits page](https://support.google.com/a/answer/166852) sets **2,000 messages per user per day**, with lower limits for trial accounts. Personal Gmail accounts have lower limits.
 
-If you send more invoices than that, or close to it during a sale, use a dedicated provider, or send from a second address. When a limit is hit, Google pauses sending for up to 24 hours, and invoices queue or fail in the meantime.
+If you send more invoices than that, or close to it during a sale, use a dedicated provider, or send from a second address. When a limit is hit, Google pauses sending for up to 24 hours, and sending may fail until the limit resets.
 
 ## Getting invoices into the inbox
 

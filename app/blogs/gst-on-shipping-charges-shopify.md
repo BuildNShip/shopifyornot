@@ -2,7 +2,7 @@
 title: "GST on Shipping Charges for Shopify Stores in India"
 description: "Which GST rate applies to the delivery fee on a Shopify order, why the highest rate in the order is the usual answer, and how to set shipping GST in GST Pro."
 date: "2026-12-01"
-updated: "2026-12-07"
+updated: "2026-12-10"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["GST", "Shipping", "GST Pro", "Shopify India"]
@@ -19,7 +19,7 @@ We build GST Pro, the GST invoice app for Shopify India, and this guide explains
 
 We’re a Shopify agency running stores for Indian brands, and GST Pro is the GST invoice app we build and use across them. The steps below are the ones we follow on our clients’ stores.
 
-**Checked December 7, 2026.** Part of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify).
+**Checked December 10, 2026.** Part of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify).
 
 ## A typical case
 
@@ -50,7 +50,7 @@ If a third-party courier bills the customer directly for delivery, that is the c
 
 ## Set shipping GST in GST Pro
 
-Go to **GST Pro → Settings → Tax Settings** and find **Shipping GST**.
+Go to **GST Pro → Settings → Taxes** and find **Shipping GST**.
 
 ![The shipping GST options in GST Pro’s tax settings: Automatic Shipping GST and a Shipping GST field.](/blog/gst-pro/how-to-add-or-edit-shipping-gst-using-gst-pro-app-0.webp)
 
@@ -76,7 +76,9 @@ Use Manual only if your CA has advised a fixed rate, for example because you sel
 
 GST Pro decides how shipping tax appears on the invoice. Shopify decides how much tax the customer pays at checkout. Shopify’s [India GST guide](https://help.shopify.com/en/manual/taxes/india-gst) covers its tax settings, including whether shipping is taxed and whether prices include tax.
 
-If the two disagree, the invoice will not match what the customer paid. Place a test order with shipping and compare the checkout total with the invoice.
+If the two use different rates, the order total does not change. GST Pro treats the amount the customer paid as final and splits it into taxable value and GST at its own rate, so the GST lines on the invoice can differ from the tax Shopify showed at checkout. Place a test order with shipping and compare the tax at checkout with the invoice.
+
+If you want the invoice to follow Shopify’s tax exactly, stores whose **Settings → Taxes** page has a **Tax Behaviour** option can switch to **Invoice only mode**. GST Pro recommends Default Mode, and Invoice only mode has limited features and no reports, so read its trade-offs first.
 
 ## Free shipping
 

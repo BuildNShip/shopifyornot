@@ -2,6 +2,7 @@
 title: "How to Set Up E-Invoicing on Shopify with GST Pro"
 description: "Part eight of our GST Pro series: who needs e-invoicing, how to connect IRP credentials, generate an IRN for Shopify B2B orders, and handle refunds."
 date: "2026-12-07"
+updated: "2026-12-10"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["GST Pro", "E-Invoicing", "IRN", "B2B", "Tutorial"]
@@ -16,7 +17,7 @@ E-invoicing means reporting each B2B invoice to the government’s Invoice Regis
 
 We’re a Shopify agency running stores for Indian brands, and GST Pro is the GST invoice app we build and use across them. The steps below are the ones we follow on our clients’ stores.
 
-**Steps checked against the [GST Pro documentation](https://docs.gstproindia.com/) on December 7, 2026.** This is part 8 of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify).
+**Steps checked against the [GST Pro documentation](https://docs.gstproindia.com/) on December 10, 2026.** This is part 8 of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify).
 
 ## A typical case
 
@@ -24,7 +25,7 @@ We’re a Shopify agency running stores for Indian brands, and GST Pro is the GS
 
 A brand crosses ₹5 crore turnover and its B2B orders now need e-invoices. It sells from two warehouses in different states, with a GSTIN for each. The first e-invoice attempts fail at the IRP, even though the credentials validated.
 
-What we do in a case like this: start with the two settings people skip: multiple locations with the right GSTIN on each, and **Use supplier address from Shopify**. Most first failures come from supplier details, not credentials. Then we clear the errors GST Pro highlights in the preview, usually a missing HSN code or a buyer GSTIN with a typo, and set a rule to generate e-invoices daily rather than at month-end.
+What we do in a case like this: start with the two settings people skip: multiple locations with the right GSTIN on each, and **Use supplier address from Shopify**. Most first failures come from supplier details, not credentials. Then we clear the errors GST Pro highlights in the preview, usually a missing HSN code or a buyer GSTIN with a typo, and turn on **Automatically generate e-invoices** so new orders do not wait until month-end.
 
 ## Who needs e-invoicing
 
@@ -45,63 +46,76 @@ Per the [GST e-invoice overview](https://tutorial.gst.gov.in/downloads/news/pamp
 
 ## Step 1: Enable e-invoicing
 
-Go to **GST Pro → Settings → Integrations** and turn on e-invoicing.
+Go to **GST Pro → Settings → Integrations**. Under **E-Invoicing**, turn on **Enable e-Invoicing** and save.
 
 ![The Integrations page in GST Pro settings with the Enable e-invoicing toggle.](/blog/gst-pro/how-to-setup-e-invoice-1.webp)
 
 ## Step 2: Turn on locations and supplier address
 
-E-invoices need the correct supplier details for each registration. Two settings are essential:
+E-invoices are filed for each GSTIN, so each location you invoice from needs its GST number, and the seller details must match it. Which screens you use depends on your settings menu.
 
-1. **GST Pro → Settings → Locations:** turn on multiple locations, and set the GSTIN for each location.
+**If your settings show a Locations page:**
+
+1. **GST Pro → Settings → Locations:** turn on **My store has multiple GST Numbers**, then set the GST Number for each location.
 
    ![The Locations page in GST Pro settings with the My store has multiple GST Numbers checkbox.](/blog/gst-pro/how-to-setup-e-invoice-2.webp)
 
-2. **GST Pro → Settings → General:** turn on **Use supplier address from Shopify**.
+2. **GST Pro → Settings → General:** tick **Use supplier address from Shopify**.
 
    ![The Use supplier address from Shopify checkbox in GST Pro’s general settings.](/blog/gst-pro/how-to-setup-e-invoice-3.webp)
 
-If you are registered in one state only, you still need these on, with your one location set up.
+**If your settings show an Addresses page:**
+
+1. **GST Pro → Settings → Addresses:** set the GST Number for each location.
+2. On the same page, turn off **Override supplier address from Shopify**.
 
 ## Step 3: Connect your IRP credentials
 
 1. Create API credentials for GST Pro on the e-invoice portal. GST Pro’s documentation includes a step-by-step file for this.
 2. Copy the credentials.
-3. In **GST Pro → Settings → Integrations**, paste them in.
+3. In **GST Pro → Settings → Integrations**, click **Connect** on the GSTIN in the e-invoicing table, and enter the **Username** and **Password**.
 
    ![GST Pro’s e-invoicing integration listing a GSTIN with a Connect button.](/blog/gst-pro/how-to-setup-e-invoice-4.webp)
 
-4. Click **Save & validate**. GST Pro checks the credentials before connecting to the IRP.
+4. Click **Save and Validate**. GST Pro checks the credentials before connecting to the IRP.
 
    ![The Enter IRP Credentials dialog in GST Pro with username and password fields and a Save and Validate button.](/blog/gst-pro/how-to-setup-e-invoice-5.webp)
 
+5. Check that the GSTIN shows **Connected**. If it shows **Not connected**, the portal rejected the credentials: open the **⋮** menu, choose **Edit** and enter them again. Use **Test** to check the connection at any time.
+
+You do this once for each GSTIN.
+
 ## Step 4: Generate an e-invoice
 
-1. Go to **GST Pro → B2B & E-invoicing**.
-2. Find the order and click **Generate E-invoice**.
+1. Go to **GST Pro → B2B & e-Invoicing** and open the **Orders** tab.
+2. Find the order and click **Generate e-Invoice**.
 
    ![GST Pro’s B2B orders and e-invoicing page with a Generate e-invoice button on each order.](/blog/gst-pro/how-to-setup-e-invoice-6.webp)
 
-3. **Verify details.** Review the order, and edit the **Bill to** details if needed.
-4. **Preview and push to IRP.** GST Pro highlights any errors, such as a missing HSN code or an invalid GSTIN. Go back, fix them, and continue.
-5. **Print.** Once the IRP accepts it, print the e-invoice with its IRN and QR code.
+3. **Verify details.** Check the seller, bill-to, item and value details. You can edit the **Bill to** details here, and use **Edit HSN & GST** to correct an item’s HSN code or GST rate. Fix any errors shown, then click **Proceed to Step 2**.
+4. **Preview & push to IRP.** Click **Push to IRP**. If the portal returns an error, click **Go Back & Make Changes**, fix it and push again.
+5. **Download e-Invoice.** The IRN, Ack No. and Ack Date are shown. Click **Print** to print or download the e-invoice.
 
    ![A generated e-invoice in GST Pro with its QR code, ready to print.](/blog/gst-pro/e-invoice-onboarding-7.webp)
 
+To generate e-invoices automatically for new domestic B2B orders, turn on **Automatically generate e-invoices** in **Settings → Integrations**.
+
 ## Refunds and returns
 
-Order matters here. If an order needs a refund:
+**Within 24 hours** of generating an e-invoice, you can cancel it: on the order, open the **⋮** menu and choose **Cancel**. After 24 hours it can no longer be cancelled, so issue a credit note instead.
+
+For a refund, order matters:
 
 1. Generate the e-invoice for the original order first, as above.
-2. Then issue the refund in Shopify.
-3. Push the refund to the IRP by generating its e-invoice too.
+2. Then refund the order in Shopify.
+3. Open the **Credit Notes** tab on **B2B & e-Invoicing** and click **Generate Credit Note**. It follows the same three steps and is pushed to the IRP as a credit note.
 
-The credit note has to reference an invoice the IRP already knows. Doing it the other way round leaves a credit note with nothing to point to. Credit notes also have a deadline under [section 34 of the CGST Act](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter7/section34_v1.00.html): November 30 after the financial year ends, or the annual return date if earlier.
+The credit note has to reference an invoice the IRP already knows. Doing it the other way round leaves a credit note with nothing to point to. For how GST Pro handles credit notes on all orders, see [credit notes and cancelled orders](/blog/gst-pro-credit-notes-refunds). Credit notes also have a deadline under [section 34 of the CGST Act](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter7/section34_v1.00.html): November 30 after the financial year ends, or the annual return date if earlier.
 
 ## Common errors
 
 - **Invalid GSTIN.** Check the buyer’s GSTIN on the GST portal and correct it under Add B2B Customer.
-- **Missing HSN.** Filter GST Pro’s Products page for products missing HSN.
+- **Missing HSN.** Use **Edit HSN & GST** in step 1, then filter GST Pro’s Products page for products missing HSN so the next order is right.
 - **Wrong supplier details.** Check the location’s GSTIN and that Use supplier address from Shopify is on.
 - **Too late.** For turnover of ₹10 crore or more, invoices older than 30 days are rejected. Speak to your CA about the correct treatment.
 
@@ -117,10 +131,10 @@ No. E-invoicing covers B2B invoices, exports, and SEZ supplies, not B2C.
 
 ### How do I connect GST Pro to the IRP?
 
-Create API credentials on the e-invoice portal, paste them under Settings → Integrations, and click Save & validate.
+Create API credentials on the e-invoice portal, click Connect on your GSTIN under Settings → Integrations, enter them, and click Save and Validate.
 
 ### How do I e-invoice a refund?
 
-Generate the original order’s e-invoice first, issue the refund, then generate the refund’s e-invoice.
+Generate the original order’s e-invoice first, refund the order in Shopify, then click Generate Credit Note on the Credit Notes tab under B2B & e-Invoicing. Within 24 hours of generating the e-invoice, you can cancel it instead.
 
 **Next:** [Generate GSTR-1 and GST reports](/blog/gst-pro-gstr1-reports).

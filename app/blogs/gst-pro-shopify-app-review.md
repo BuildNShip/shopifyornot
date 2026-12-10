@@ -2,6 +2,7 @@
 title: "GST Pro Review: Our GST Invoice App for Shopify India"
 description: "An honest maker’s review of GST Pro, the GST invoice app we build for Shopify India: features, use cases, pricing by plan, what it lacks, and the alternatives."
 date: "2026-12-05"
+updated: "2026-12-10"
 author: "Team ShopifyOrNot"
 category: "Apps & Builders"
 tags: ["Shopify Apps", "GST", "Invoices", "India", "App Review"]
@@ -116,7 +117,7 @@ GST Pro works with Shopify POS, Shopify Flow, Order Printer, and Shopflo. It als
 We would rather you hear this from us than find it after installing:
 
 - **English only in the app.** Invoice text can be translated, but the app interface is in English.
-- **It does not file your returns.** GST Pro prepares the reports. You or your accountant still file them on the GST portal.
+- **It does not file your returns.** GST Pro prepares the reports and, on its current version, can [save GSTR-1 to the GST portal as a draft](/blog/gst-pro-push-gstr1-gst-portal). You or your accountant still submit and file on the GST portal.
 
 ## Pricing
 

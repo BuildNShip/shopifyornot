@@ -2,7 +2,7 @@
 title: "GST Invoices on Shopify POS: GSTIN and Printing"
 description: "Issue GST invoices from Shopify POS: add a GSTIN and company name at the counter, print with GST Pro, and when a daily invoice for sales under ₹200 is allowed."
 date: "2026-12-05"
-updated: "2026-12-08"
+updated: "2026-12-10"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["Shopify POS", "Retail", "GSTIN", "GST Pro", "Invoices"]
@@ -19,7 +19,7 @@ GST Pro, the app we build, works inside Shopify POS: it adds a tile for GSTIN an
 
 We’re a Shopify agency running stores for Indian brands, and GST Pro is the GST invoice app we build and use across them. The steps below are the ones we follow on our clients’ stores.
 
-**Checked December 7, 2026.** Part of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify).
+**Checked December 10, 2026.** Part of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify).
 
 ## A typical case
 
@@ -60,7 +60,7 @@ The tile now appears on the POS home screen.
 
    ![The Shopify POS home screen with the Add GSTIN and Company Name tile.](/blog/gst-pro/collect-gstin-and-company-name-on-pos-7.webp)
 
-4. Enter the GSTIN and company name.
+4. Enter the GSTIN and company name, then tap **Submit**.
 
    ![The GSTIN and company name form in Shopify POS.](/blog/gst-pro/collect-gstin-and-company-name-on-pos-8.webp)
 
@@ -90,7 +90,7 @@ You can do the same from the order in Shopify admin on the web.
 
 ## Online and in-store together
 
-The same invoice series, HSN codes, and reports cover POS and online orders. A business buyer can order online and collect in store, or buy in store and download the invoice later from their account.
+POS orders are Shopify orders, so after the sale you can also open the order in Shopify admin on the web and print its GST Pro invoice from there, the same way you would for an online order.
 
 ## FAQ
 

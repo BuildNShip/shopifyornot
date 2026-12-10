@@ -2,7 +2,7 @@
 title: "How to Add a UPI QR Code to Shopify GST Invoices"
 description: "Put a dynamic UPI QR code on Shopify GST invoices so B2B buyers can scan and pay the exact amount. How UPI payment links work and how to set one up in GST Pro."
 date: "2026-12-02"
-updated: "2026-12-07"
+updated: "2026-12-10"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["UPI", "QR Code", "B2B", "GST Pro", "Invoices"]
@@ -19,7 +19,7 @@ We build GST Pro, the GST invoice app for Shopify India, which can print a dynam
 
 We’re a Shopify agency running stores for Indian brands, and GST Pro is the GST invoice app we build and use across them. The steps below are the ones we follow on our clients’ stores.
 
-**Checked December 7, 2026.** Part of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify).
+**Checked December 10, 2026.** Part of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify).
 
 ## A typical case
 
@@ -60,6 +60,8 @@ The parts in `{{ }}` are Liquid variables that GST Pro fills in for each order. 
 
 Merchant UPI codes from your bank can carry more fields, such as a merchant code and a GST breakdown. GST Pro’s documentation has a full example that includes the CGST, SGST, or IGST split and your GSTIN, using variables such as `{{order.o_total_tax}}` and `{{order.store_gst_number}}`. That format follows NPCI’s merchant QR specification; your bank can confirm which fields it supports.
 
+The full example also sets an expiry date on the QR code: by default, 4 days after the order. The `QRexpire` part of the link adds `345600` seconds (4 days) to the order date. If your buyers pay on credit terms, raise that number to match, for example `1296000` for 15 days, or the code may expire before the invoice is due. GST Pro’s docs only show the 4-day value, so scan a test invoice after changing it.
+
 ## Set it up in GST Pro
 
 1. Go to **Templates → Customize → Overview**.
@@ -84,7 +86,7 @@ A wrong UPI ID sends money to someone else, so this step is not optional.
 ## Things to keep in mind
 
 - **Use it for B2B or pay-later orders.** Orders already paid at checkout do not need a payment QR, and it can confuse customers into paying twice. Consider a separate template for B2B.
-- **Amounts in the code should match the invoice total.** If you edit an order, regenerate the invoice.
+- **Amounts in the code should match the invoice total.** GST Pro builds the invoice fresh each time you print, download, or send it, so an edited order shows the new amount next time. A PDF you already downloaded or sent keeps the old amount, so send the invoice again.
 - **Large businesses have a separate QR rule.** Businesses with aggregate turnover above ₹500 crore must show a dynamic QR code on B2C invoices. That rule does not apply to most Shopify stores, but if it applies to you, talk to your CA about the format.
 
 ## FAQ

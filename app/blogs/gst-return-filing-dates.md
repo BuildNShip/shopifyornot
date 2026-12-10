@@ -2,7 +2,7 @@
 title: "GST Return Due Dates for Online Sellers in India"
 description: "GST return filing dates for Shopify sellers: GSTR-1 and GSTR-3B due dates for monthly and QRMP filers, PMT-06, GSTR-9, and a simple monthly filing routine."
 date: "2026-12-08"
-updated: "2026-12-08"
+updated: "2026-12-10"
 author: "Team ShopifyOrNot"
 category: "GST for Shopify Sellers"
 tags: ["GST", "Shopify India", "GST Returns", "GST Pro"]
@@ -141,6 +141,6 @@ Yes. GSTR-1, GSTR-3B and GSTR-9, among others, can’t be filed more than three 
 
 ### Does GST Pro file my GST returns?
 
-No. GST Pro prepares GSTR-1 and GSTR-3B reports from your Shopify orders; you or your CA file them on the GST portal.
+No. GST Pro prepares GSTR-1 and GSTR-3B reports from your Shopify orders, and on its current version it can [save GSTR-1 to the GST portal as a draft](/blog/gst-pro-push-gstr1-gst-portal). You or your CA still submit and file on the portal.
 
 **Related:** [GST Invoice Format: What a Tax Invoice Must Show](/blog/gst-invoice-format) · [GST Journal Entries for Shopify Sales and Refunds](/blog/gst-journal-entries-shopify) · [How to Generate GSTR-1 from Shopify with GST Pro](/blog/gst-pro-gstr1-reports).

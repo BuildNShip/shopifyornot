@@ -2,6 +2,7 @@
 title: "GST on Facebook, Instagram and Google Ads"
 description: "GST on Facebook ads and Google Ads in India: who bills Indian advertisers, where to add your GSTIN, and when you can claim input tax credit on ad spend."
 date: "2026-12-08"
+updated: "2026-12-10"
 author: "Team ShopifyOrNot"
 category: "GST for Shopify Sellers"
 tags: ["GST", "Shopify India", "Input Tax Credit", "GST Pro"]
@@ -89,7 +90,7 @@ Shopify calculates tax at checkout but [doesn’t issue GST-compliant invoices o
 3. **Check each document** is a tax invoice showing both GSTINs, not just a payment receipt or statement. If it isn’t, she asks her CA before claiming.
 4. **Send them to her bookkeeper** with the card statement. The bookkeeper matches each invoice against IMS and GSTR-2B, and flags any bill from abroad for reverse charge.
 
-[GST Pro](https://apps.shopify.com/gst-invoice-pro) handles the other side of the ledger. It issues GST invoices for her Shopify orders, with CGST+SGST or IGST split by place of supply. Its **GSTR 3B Supply Summary** report gives her CA the output tax that the ad credit is set against (see [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports)). GST Pro doesn’t track purchase bills or reconcile GSTR-2B, so that stays with her bookkeeper and CA.
+[GST Pro](https://apps.shopify.com/gst-invoice-pro) handles the other side of the ledger. It issues GST invoices for her Shopify orders, with CGST+SGST or IGST split by place of supply. Its **GSTR 3B Supply Summary** report gives her CA the output tax that the ad credit is set against (see [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports)). GST Pro’s [Purchases section](/blog/gst-pro-purchases-input-tax-credit) can log an Indian entity’s ad invoices and the credit on them, but it doesn’t record reverse charge imports of services or reconcile GSTR-2B, so those stay with her bookkeeper and CA.
 
 If you advertise from India, put your GSTIN on every ad account before you spend, and collect the invoices every month.
 

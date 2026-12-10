@@ -2,6 +2,7 @@
 title: "GST on Phones and Laptops You Buy for Your Business"
 description: "GST on mobile phones and laptops is 18% after GST 2.0. See when your business can claim input tax credit, what blocks it, and the depreciation rule."
 date: "2026-12-08"
+updated: "2026-12-10"
 author: "Team ShopifyOrNot"
 category: "GST for Shopify Sellers"
 tags: ["GST", "Shopify India", "Input Tax Credit", "GST Pro"]
@@ -107,7 +108,7 @@ These are purchases, so Shopify isn’t part of them. Shopify’s [India GST gui
 
 Her bookkeeper records both purchase invoices, with the input CGST, SGST and IGST in separate ledgers. Before her CA claims the credit in GSTR-3B, the CA checks that both invoices appear in GSTR-2B. Our [GST journal entries guide](/blog/gst-journal-entries-shopify) shows the ledger side.
 
-[GST Pro](https://apps.shopify.com/gst-invoice-pro) sits on the other side of her books. It creates the GST invoices for her Shopify orders, and its **GSTR 3B Supply Summary** report under **Reports** gives her CA the sales figures for GSTR-3B. It doesn’t track purchases or input tax credit; that comes from GSTR-2B and her books. See [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports).
+[GST Pro](https://apps.shopify.com/gst-invoice-pro) sits on the other side of her books. It creates the GST invoices for her Shopify orders, and its **GSTR 3B Supply Summary** report under **Reports** gives her CA the sales figures for GSTR-3B. Its [Purchases section](/blog/gst-pro-purchases-input-tax-credit) can record the laptop bill as **Capital goods** and show the claimable credit in a GSTR-3B Table 4 summary; her CA still checks that against GSTR-2B and her books. See [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports).
 
 If you’re buying equipment for your own store, get the GSTIN on the invoice at the counter. Fixing it later is much harder.
 

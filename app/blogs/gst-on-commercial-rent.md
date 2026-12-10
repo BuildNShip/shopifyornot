@@ -2,6 +2,7 @@
 title: "GST on Rent for Your Shop or Godown"
 description: "GST on commercial rent for online sellers: registered vs unregistered landlords, RCM on godown rent, security deposits, place of supply and claiming the credit."
 date: "2026-12-09"
+updated: "2026-12-10"
 author: "Team ShopifyOrNot"
 category: "GST for Shopify Sellers"
 tags: ["GST", "Shopify India", "Rent", "GST Pro"]
@@ -89,7 +90,7 @@ The studio does touch her sales, though. Once she stocks and sells from it, it�
 
 [GST Pro](https://apps.shopify.com/gst-invoice-pro) handles the sales side: an invoice for every online and POS order with the CGST+SGST or IGST split, following the [GST invoice format](/blog/gst-invoice-format) (see [GST invoices for Shopify POS](/blog/gst-invoice-shopify-pos)). Each month her CA pulls the **GSTR 3B Supply Summary** and **GSTR 1 Full Report and Summary** from **Reports** for her outward supplies.
 
-The rent lines come from elsewhere. GST Pro doesn’t track purchases, raise reverse charge self-invoices, reconcile GSTR-2B or keep books. Her bookkeeper records both leases, raises the godown self-invoice, and checks that the studio landlord’s invoices reach her GSTR-2B before her CA claims the credit.
+The rent lines mostly come from elsewhere. GST Pro’s [Purchases section](/blog/gst-pro-purchases-input-tax-credit) can log the studio landlord’s bills and show the claimable credit, but it doesn’t record reverse charge purchases, raise self-invoices, reconcile GSTR-2B or keep books. Her bookkeeper records both leases, raises the godown self-invoice, and checks that the studio landlord’s invoices reach her GSTR-2B before her CA claims the credit.
 
 For most online sellers, rent is one of the few purchases where GST needs a monthly habit: check who the landlord is, and know which side of the invoice the tax sits on.
 
@@ -119,6 +120,6 @@ The place of supply is where the property is. Whether that makes the invoice IGS
 
 ### Does GST Pro handle GST on rent?
 
-No. GST Pro covers sales invoices and reports; rent, reverse charge and purchase credit are handled by your bookkeeper and CA.
+Only partly. GST Pro covers sales invoices and reports, and its Purchases section can log ordinary rent bills from a registered landlord with their credit. Reverse charge rent, self-invoices and the GSTR-2B check stay with your bookkeeper and CA.
 
 **Related:** [Reverse Charge Under GST for Shopify Sellers](/blog/reverse-charge-gst-shopify-sellers) · [Input Tax Credit for Shopify Sellers: What to Claim](/blog/input-tax-credit-shopify-sellers) · [Add a Godown to Your GST Registration (REG-14)](/blog/gst-registration-amendment-add-godown).

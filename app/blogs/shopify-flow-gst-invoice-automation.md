@@ -2,7 +2,7 @@
 title: "Automate GST Invoices with Shopify Flow and GST Pro"
 description: "Use Shopify Flow to send GST invoices, estimates, credit notes, and packing slips automatically. Setup steps and five workflows we would build first."
 date: "2026-12-03"
-updated: "2026-12-07"
+updated: "2026-12-10"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["Shopify Flow", "Automation", "GST Pro", "Invoices"]
@@ -15,11 +15,11 @@ cover:
 
 Shopify Flow is Shopify’s free automation app: when something happens in your store, it checks conditions and runs actions. GST Pro, the app we build, adds a **Send document** action to Flow, so invoices and other documents go to the right people without anyone opening the order.
 
-This needs GST Pro’s Business plan or above.
+This needs GST Pro’s Startup plan or higher.
 
 We’re a Shopify agency running stores for Indian brands, and GST Pro is the GST invoice app we build and use across them. The steps below are the ones we follow on our clients’ stores.
 
-**Checked December 7, 2026.** Part of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify).
+**Checked December 10, 2026.** Part of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify).
 
 ## A typical case
 
@@ -56,8 +56,9 @@ Every Flow workflow has three parts, described in [Shopify’s Flow guide](https
    ![Shopify Flow’s action search showing GST Pro’s Send document action.](/blog/gst-pro/flow-integration-5.webp)
 
 6. **Fill in the form:**
-   - **Document type:** invoice, estimate, credit note, or packing slip.
-   - **Send to email**, **Email subject**, **Email body.** Tick **Email body contains HTML** to format the body with HTML.
+   - **Document type:** type one of `invoice`, `estimate`, `credit-note`, or `packing-slip`, exactly as written.
+   - **Send to email:** use `{{order.email}}` to send to the customer on the order. To send to several people, separate the addresses with commas.
+   - **Email subject** and **Email body.** Tick **Email body contains HTML** to format the body with HTML.
    - **CC** and **BCC** recipients.
    - **Include PDF attachment**, and a **custom file name** for the PDF.
    - For draft-order triggers, set **Draft order ID** to `{{draftOrder.id}}`.
@@ -87,9 +88,9 @@ Wholesale buyers get a formal quote the moment your team creates the draft order
 ### 3. Credit note on refund
 
 - **Trigger:** Refund created
-- **Action:** send the credit note to the customer
+- **Action:** send the `credit-note` document to the customer
 
-The customer gets a record of the refund. Credit notes matter for GST: they reduce your tax liability and must be declared on time, under [section 34 of the CGST Act](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter7/section34_v1.00.html).
+The customer gets a record of the refund. If that is all you need, you can skip Flow: GST Pro’s email automation has a refund document option that sends the credit note automatically when a refund is created (Startup plan and above). Credit notes matter for GST: they reduce your tax liability and must be declared on time, under [section 34 of the CGST Act](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter7/section34_v1.00.html).
 
 ### 4. Packing slip to the warehouse
 
@@ -105,7 +106,7 @@ Useful when a third-party warehouse fulfils some orders.
 - **Condition:** order total above an amount you choose, such as ₹50,000
 - **Action:** send the invoice to the owner
 
-Above ₹50,000, goods movements may also need an e-way bill under [Rule 138](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter16/rule138_v1.00.html), so an alert on large orders is a useful prompt.
+Above ₹50,000, goods movements may also need an e-way bill under [Rule 138](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter16/rule138_v1.00.html), so an alert on large orders is a useful prompt. On the current version of GST Pro (V2), you can then generate the e-way bill from the order on GST Pro’s **Orders** page. See [e-way bills with GST Pro](/blog/gst-pro-e-way-bill-shopify).
 
 ## Before you turn it on
 
@@ -117,11 +118,11 @@ Above ₹50,000, goods movements may also need an e-way bill under [Rule 138](ht
 
 ### Can Shopify Flow send GST invoices?
 
-Yes, with GST Pro’s Send document action, on GST Pro’s Business plan and above.
+Yes, with GST Pro’s Send document action, on GST Pro’s Startup plan and above.
 
 ### Which documents can GST Pro send through Flow?
 
-Invoices, estimates, credit notes, and packing slips.
+Invoices, estimates, credit notes, and packing slips. In the Document type field, type `invoice`, `estimate`, `credit-note`, or `packing-slip`.
 
 ### How do I send an estimate for a draft order?
 

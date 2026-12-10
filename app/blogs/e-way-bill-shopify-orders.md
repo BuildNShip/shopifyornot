@@ -2,6 +2,7 @@
 title: "E-Way Bills for Shopify Orders: When You Need One"
 description: "E-way bill rules for Shopify orders: the ₹50,000 limit and how value is counted, Part A and Part B, who generates it, validity by distance and cancellation."
 date: "2026-12-08"
+updated: "2026-12-10"
 author: "Team ShopifyOrNot"
 category: "GST for Shopify Sellers"
 tags: ["GST", "Shopify India", "E-Way Bill", "GST Pro"]
@@ -110,7 +111,7 @@ None covers Ananya’s taxable cotton goods, so the value test decides.
 
 Shopify calculates tax at checkout, but its [India GST guide](https://help.shopify.com/en/manual/taxes/india-gst) says it doesn’t create a GST-compliant bill or file your taxes; it doesn’t mention e-way bills. The invoice comes first, because the e-way bill quotes its number, date and value.
 
-[GST Pro](https://apps.shopify.com/gst-invoice-pro) creates a GST invoice for every Shopify order, with IGST for Pune and CGST+SGST within Karnataka. The Pune boutique’s GSTIN, collected at checkout (see [collecting GSTIN for B2B](/blog/gst-pro-collect-gstin-b2b)), goes on the invoice and into Part A. As our [GST Pro review](/blog/gst-pro-shopify-app-review) notes, GST Pro also generates e-way bills from the order.
+[GST Pro](https://apps.shopify.com/gst-invoice-pro) creates a GST invoice for every Shopify order, with IGST for Pune and CGST+SGST within Karnataka. The Pune boutique’s GSTIN, collected at checkout (see [collecting GSTIN for B2B](/blog/gst-pro-collect-gstin-b2b)), goes on the invoice and into Part A. GST Pro also generates the e-way bill from the order itself, using the invoice’s number, addresses and HSN codes; see [e-way bills in GST Pro](/blog/gst-pro-e-way-bill-shopify) for the setup.
 
 Her routine for big orders:
 

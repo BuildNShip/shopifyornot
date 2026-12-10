@@ -2,6 +2,7 @@
 title: "Reconciling GSTR-2B With Your Purchase Register"
 description: "GSTR-2B reconciliation for Shopify sellers: why your purchase register shows more ITC than GSTR-2B, the usual mismatches, and a monthly check before GSTR-3B."
 date: "2026-12-08"
+updated: "2026-12-10"
 author: "Team ShopifyOrNot"
 category: "GST for Shopify Sellers"
 tags: ["GST", "Shopify India", "Input Tax Credit", "GST Pro"]
@@ -94,7 +95,7 @@ If a supplier files GSTR-1 but doesn’t pay its tax through GSTR-3B, the record
 
 Shopify calculates tax at checkout but doesn’t issue GST-compliant invoices or file returns ([Shopify’s India GST guide](https://help.shopify.com/en/manual/taxes/india-gst)). Purchase bills don’t pass through Shopify at all.
 
-[GST Pro](https://apps.shopify.com/gst-invoice-pro) isn’t part of this either. It doesn’t track purchases, reconcile GSTR-2B or file returns. Her bookkeeper keeps the purchase register in her accounting software ([accounting software for Shopify stores](/blog/accounting-software-shopify-india)), and her CA does the match.
+[GST Pro](https://apps.shopify.com/gst-invoice-pro) isn’t part of this either. Its [Purchases section](/blog/gst-pro-purchases-input-tax-credit) records vendor bills and gives a month-wise GSTR-3B Table 4 summary to cross-check, but it doesn’t reconcile GSTR-2B or file returns. Her bookkeeper keeps the purchase register in her accounting software ([accounting software for Shopify stores](/blog/accounting-software-shopify-india)), and her CA does the match.
 
 GST Pro’s role is the sales side of the same return. It issues a GST invoice for every order, and her CA pulls the **GSTR 1 Full Report and Summary** and **GSTR 1 B2B** reports from **Reports** each month for GSTR-1 ([GSTR-1 reports in GST Pro](/blog/gst-pro-gstr1-reports)). Those B2B invoices are what reach the GSTR-2B of her boutiques in Kochi and Pune. When they reconcile their own credit, her invoices match because the GSTIN and HSN codes were right from the start. Our guide to [reconciling Shopify sales with GSTR-1](/blog/reconcile-shopify-gstr1-excel) covers that side.
 

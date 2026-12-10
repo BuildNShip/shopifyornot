@@ -2,6 +2,7 @@
 title: "Switching GST Invoice Apps on Shopify Mid-Year"
 description: "How to move to a new GST invoice app on Shopify without breaking your invoice series: continue numbering, handle old invoices, refunds, and GSTR-1."
 date: "2026-12-07"
+updated: "2026-12-10"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["Invoice Numbers", "GST", "GST Pro", "Migration"]
@@ -18,7 +19,7 @@ We build GST Pro, so we see stores switching to it at every point in the year. T
 
 We’re a Shopify agency running stores for Indian brands, and GST Pro is the GST invoice app we build and use across them. The steps below are the ones we follow on our clients’ stores.
 
-**Checked December 7, 2026.** Part of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify).
+**Checked December 10, 2026.** Part of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify).
 
 ## A typical case
 
@@ -50,18 +51,17 @@ Both are acceptable. What is not acceptable is a gap or a repeated number within
 
 ## Continue the series in GST Pro
 
-1. Go to **GST Pro → Settings → General**.
-2. Under **Invoice number format**, choose **Custom Invoice Numbers**.
+1. Go to **GST Pro → Settings → General > Custom invoice numbers**.
 
    ![The Invoice number format setting in GST Pro with Custom Invoice Numbers selected and a table of financial years.](/blog/gst-pro/customize-invoice-number-1.webp)
 
-3. Select the current financial year.
-4. Set the **prefix** and **suffix** to match the old app’s format exactly.
-5. Set the **first invoice number** so the first new order gets the next number in the series.
+2. Select the current financial year.
+3. Set the **prefix** and **suffix** to match the old app’s format exactly.
+4. Set the **first invoice number** so the first new order gets the next number in the series.
 
-   ![The Edit financial year dialog in GST Pro with prefix, suffix, and the First invoice number for financial year field.](/blog/gst-pro/how-to-customize-the-starting-invoice-number-for-a-specific-order-0.webp)
+   ![The financial year dialog in GST Pro with prefix, suffix, and first invoice number fields.](/blog/gst-pro/how-to-customize-the-starting-invoice-number-for-a-specific-order-0.webp)
 
-GST Pro numbers the nth order of the year as the starting number + (n − 1). So:
+GST Pro always counts forward from the first order in April: the number you enter goes to that order, and each order after it gets the next number. So:
 
 > **Starting number = next invoice number − (order position − 1)**
 
@@ -73,6 +73,8 @@ Enter **−58**. Negative numbers are allowed for this.
 
 Check by opening the invoice for that order. Then check the order after it gets the following number.
 
+Because the count starts in April, orders from before the switch also get GST Pro numbers, here −58 to 540. Those numbers clash with the invoices your old app already issued. Do not print, download or send GST Pro invoices for orders the old app has already invoiced.
+
 More on the settings: [customizing GST invoice numbers](/blog/gst-pro-invoice-numbers).
 
 ## Starting a new series instead
@@ -82,7 +84,7 @@ If the old format cannot be matched, start a new series with a different prefix,
 ## Old invoices and refunds
 
 - **Old invoices stay valid.** You do not reissue them in the new app.
-- **Refunds on old orders.** The credit note must refer to the original invoice. Issue it in whichever app holds that invoice, or ask GST Pro support how to reference an invoice issued elsewhere.
+- **Refunds on old orders.** The credit note must refer to the original invoice. GST Pro prepares a credit note for every order refunded, partially refunded or voided in Shopify, including orders your old app invoiced. If the old app also issues one, you have two credit notes for the same refund. Issue and send it from one app only, and tell your CA so the refund is reported once. See [credit notes in GST Pro](/blog/gst-pro-credit-notes-refunds).
 - **Credit note deadline.** November 30 after the financial year ends, or the annual return date if earlier, under [section 34](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter7/section34_v1.00.html).
 
 ## Reports for the switching month
@@ -93,7 +95,9 @@ In the month you switch, part of your invoices are in each app. For that month:
 2. Generate [GST Pro’s GSTR-1 report](/blog/gst-pro-gstr1-reports) from the switch date.
 3. Give both to your CA, and check the invoice ranges join up.
 
-From the next month, GST Pro covers everything.
+Do not use GST Pro’s [Automatic Filing](/blog/gst-pro-push-gstr1-gst-portal) for the switching month. It builds the GSTR-1 for the whole month from all your Shopify orders, including those the old app invoiced, so its numbers would not match the invoices customers actually received.
+
+From the next month, GST Pro covers everything. Watch for refunds on old-app orders in later months, which GST Pro reports as credit notes in the month of the refund.
 
 ## FAQ
 

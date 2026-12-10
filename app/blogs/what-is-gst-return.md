@@ -2,6 +2,7 @@
 title: "What Is a GST Return? A Guide for Shopify Sellers"
 description: "What is a GST return? GSTR-1, GSTR-3B and GSTR-9 explained for new Shopify sellers: what each reports, nil returns, who files and which store data feeds them."
 date: "2026-12-08"
+updated: "2026-12-10"
 author: "Team ShopifyOrNot"
 category: "GST for Shopify Sellers"
 tags: ["GST", "Shopify India", "GST Returns", "GST Pro"]
@@ -117,7 +118,7 @@ Shopify calculates tax at checkout, but its [India GST guide](https://help.shopi
 - **Custom Report**, for order or refund listings over a date range.
 - A **GSTR-1 B2B** CSV for the government’s Returns Offline Tool. See [the offline tool guide](/blog/gstr1-b2b-offline-tool-shopify).
 
-GST Pro doesn’t file returns or track purchase credit. The GSTR-2B side stays with her bookkeeper and CA. Walkthrough: [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports).
+GST Pro doesn’t file returns. Its [Purchases section](/blog/gst-pro-purchases-input-tax-credit) can track purchase credit if she records her bills there, but the GSTR-2B check stays with her bookkeeper and CA. Walkthrough: [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports).
 
 Her advice to her cousin, and to you if you’re starting out: get the invoices right from day one, because every return after that is built from them.
 
@@ -148,6 +149,6 @@ Yes, with your portal login and an EVC or DSC. Many sellers use a CA, but respon
 
 ### Does GST Pro file my GST returns?
 
-No. It prepares GSTR-1 and GSTR-3B sales reports from your Shopify orders; you or your CA file on the portal.
+No. It prepares GSTR-1 and GSTR-3B sales reports from your Shopify orders, and on its current version it can [save GSTR-1 to the GST portal as a draft](/blog/gst-pro-push-gstr1-gst-portal). You or your CA still submit and file on the portal.
 
 **Related:** [GST Invoice Format: What a Tax Invoice Must Show](/blog/gst-invoice-format) · [GST Return Due Dates for Online Sellers in India](/blog/gst-return-filing-dates) · [How to Generate GSTR-1 from Shopify with GST Pro](/blog/gst-pro-gstr1-reports).

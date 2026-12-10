@@ -2,7 +2,7 @@
 title: "Zero GST on Shopify Export Orders: A Setup Guide"
 description: "Exports from India are zero-rated under GST. Here is what that means for a Shopify store shipping abroad, the LUT route, and how to zero GST on export invoices."
 date: "2026-12-01"
-updated: "2026-12-08"
+updated: "2026-12-10"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["GST", "Exports", "LUT", "GST Pro", "Shopify India"]
@@ -19,7 +19,7 @@ We build GST Pro, the GST invoice app for Shopify India. This guide covers the r
 
 We’re a Shopify agency running stores for Indian brands, and GST Pro is the GST invoice app we build and use across them. The steps below are the ones we follow on our clients’ stores.
 
-**Checked December 7, 2026.** Part of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify).
+**Checked December 10, 2026.** Part of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify).
 
 ## A typical case
 
@@ -44,20 +44,20 @@ One condition worth knowing: if payment for exported goods is not received in ti
 
 ## Set it up in GST Pro
 
-1. Go to **GST Pro → Settings → Tax Settings**.
+1. Go to **GST Pro → Settings → Taxes**.
 2. Turn on **International / Export orders should have zero GST**.
 
    ![The International / Export orders should have zero GST checkbox in GST Pro’s tax settings.](/blog/gst-pro/disable-gst-for-international-orders-0.webp)
 
 3. Save.
 
-Every order shipped outside India now shows GST as zero on the invoice.
+Every order shipped outside India, based on the shipping address country, now shows GST as zero on the invoice. GST Pro notes that the setting does not affect other charges, such as shipping or duties, so check how those appear on a test invoice.
 
 If you export with payment of IGST instead, leave this off and check with your CA how the IGST should appear.
 
 ## What to add to an export invoice
 
-Under the LUT route, export invoices typically carry a statement that the supply is meant for export under LUT without payment of IGST, with your LUT reference. You can add text like this to your template using [GST Pro’s translations and template settings](/blog/gst-pro-customize-invoice-template). Your CA can give you the exact wording they want.
+Under the LUT route, export invoices typically carry a statement that the supply is meant for export under LUT without payment of IGST, with your LUT reference. You can add text like this with the custom note or footer note in [GST Pro’s template editor](/blog/gst-pro-customize-invoice-template). Your CA can give you the exact wording they want.
 
 Also check:
 
@@ -67,6 +67,10 @@ Also check:
 ## Check Shopify’s checkout
 
 The invoice setting does not change what Shopify charges at checkout. Make sure customers in other countries are not charged Indian GST at checkout either, under your tax settings in Shopify. Its [India GST guide](https://help.shopify.com/en/manual/taxes/india-gst) explains them. Place a test order to an international address and compare the checkout with the invoice.
+
+## Export orders and GSTR-1
+
+If you use GST Pro’s Automatic Filing to push GSTR-1 to the portal, note that it doesn’t handle export orders yet: an export order in the period stops generation. Exports (EXP) are not generated, so you or your CA add them directly on the GST portal before filing. See [pushing GSTR-1 to the GST portal](/blog/gst-pro-push-gstr1-gst-portal).
 
 ## Exports by courier
 
@@ -84,7 +88,7 @@ A Letter of Undertaking lets you export without paying IGST. It is filed online 
 
 ### How do I zero GST on export invoices in GST Pro?
 
-Turn on “International / Export orders should have zero GST” under Settings → Tax Settings.
+Turn on “International / Export orders should have zero GST” under Settings → Taxes.
 
 ### Can I still claim input tax credit on exports?
 

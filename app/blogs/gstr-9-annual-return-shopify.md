@@ -2,6 +2,7 @@
 title: "GSTR-9 Annual Return for Shopify Sellers"
 description: "GSTR-9 annual return for Shopify sellers: who must file, the ₹2 crore exemption, GSTR-9C above ₹5 crore, the December 31 due date, late fees and what goes in."
 date: "2026-12-08"
+updated: "2026-12-10"
 author: "Team ShopifyOrNot"
 category: "GST for Shopify Sellers"
 tags: ["GST", "Shopify India", "GSTR-9", "GST Pro"]
@@ -116,7 +117,7 @@ What she can do is hand over clean sales figures. She uses [GST Pro](https://app
 
 She also built a **Custom Report** as a refund report for the same dates, so the CA could see every refund and match the credit notes to the returns they were declared in. See [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports) for the steps.
 
-GST Pro doesn’t file GSTR-9 or track purchases, so the ITC tables come from her bookkeeper’s purchase register and GSTR-2B. If your monthly returns were built from the same invoice data, the annual return is mostly a check that the twelve months add up, so start that check before the last week of December.
+GST Pro doesn’t file GSTR-9. If she records vendor bills in its [Purchases section](/blog/gst-pro-purchases-input-tax-credit), its month-wise ITC summaries help with the ITC tables, but those still have to agree with her bookkeeper’s purchase register and GSTR-2B. If your monthly returns were built from the same invoice data, the annual return is mostly a check that the twelve months add up, so start that check before the last week of December.
 
 ## Good to know
 

@@ -2,7 +2,7 @@
 title: "How to Customize GST Invoice Numbers in GST Pro"
 description: "Part four of our GST Pro series: set a GST invoice number series with prefixes, suffixes, and a new series each financial year, and start from any number."
 date: "2026-12-06"
-updated: "2026-12-07"
+updated: "2026-12-10"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["GST Pro", "Invoice Numbers", "GST", "Tutorial"]
@@ -13,11 +13,11 @@ cover:
     alt: "Poster-style cover: an invoice number format with prefix, starting number and yearly reset"
 ---
 
-A Shopify order number is not a GST invoice number. GST law needs a consecutive series that is unique for each financial year, and most businesses want their own prefix on it. GST Pro, the app we build, lets you set that series, restart it every April, and start from any number you choose.
+A Shopify order number is not a GST invoice number. GST law needs a consecutive series that is unique for each financial year, and most businesses want their own prefix on it. GST Pro, the app we build, lets you set a series for each financial year and start it from any number you choose.
 
 We’re a Shopify agency running stores for Indian brands, and GST Pro is the GST invoice app we build and use across them. The steps below are the ones we follow on our clients’ stores.
 
-**Steps checked against the [GST Pro documentation](https://docs.gstproindia.com/) on December 7, 2026.** This is part 4 of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify).
+**Steps checked against the [GST Pro documentation](https://docs.gstproindia.com/) on December 10, 2026.** This is part 4 of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify).
 
 ## What the law asks for
 
@@ -31,15 +31,13 @@ Keep that 16-character limit in mind when you choose a prefix. `INV/2026-27/0000
 
 ## Set up your invoice series
 
-1. Go to **GST Pro → Settings → General**.
-2. Under **Invoice number format**, choose **Custom Invoice Numbers**.
+1. Go to **GST Pro → Settings → General > Custom invoice numbers**.
 
    ![The Invoice number format setting in GST Pro with Custom Invoice Numbers selected and a table of financial years.](/blog/gst-pro/customize-invoice-number-1.webp)
 
-3. Pick the financial year to edit, or click **Add** to set up a new one.
-4. Tick **Start with custom number every financial year** if you want the count to restart each April.
-5. Enter a **prefix** and **suffix**, and the first invoice number.
-6. Check the **preview** and adjust until the sample looks right, then save.
+2. Pick the financial year to edit, or click **Add** to set up a new one.
+3. Enter a **prefix** and **suffix**, and the first invoice number.
+4. Check the **preview** and adjust until the sample looks right, then save.
 
    ![The Add new invoice format dialog in GST Pro with prefix, suffix, first invoice number, and a preview.](/blog/gst-pro/customize-invoice-number-2.webp)
 
@@ -49,14 +47,14 @@ Because each financial year has its own settings, you can set next year’s pref
 
 Sometimes the series has to begin at a particular order: you installed GST Pro mid-year, or your previous tool already issued invoices up to a number.
 
-By default GST Pro starts at **#1001**, so the nth order of the year gets invoice number 1000 + n. To make a particular order land on a particular number, use:
+GST Pro always counts forward from the first order in April. Whatever you enter as the first invoice number goes to that first April order, and every order after it gets the next number in sequence. To make a particular order land on a particular number, work backwards:
 
 > **Starting number = desired number − (order position − 1)**
 
 **Example.** You want the 1,235th order of the year to be invoice #1.
 
 - Starting number = 1 − (1,235 − 1) = **−1,233**
-- Enter −1233 as the **First invoice number for financial year**.
+- Enter −1233 as the **First invoice number**.
 
 Negative numbers are allowed for exactly this case. Earlier orders get numbers below 1, which you will not issue, and the 1,235th becomes #1.
 
@@ -69,9 +67,9 @@ Print the invoice for that order to confirm before going live.
 ## Tips
 
 - **Do not change the series mid-year** once invoices are out. Gaps and repeats are what an auditor looks for.
-- **Refunds have their own documents.** Credit notes are issued against the original invoice; see [section 34 of the CGST Act](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter7/section34_v1.00.html).
+- **Refunds have their own documents.** Credit notes are issued against the original invoice; see [section 34 of the CGST Act](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter7/section34_v1.00.html) and our guide to [credit notes in GST Pro](/blog/gst-pro-credit-notes-refunds).
 - **Several GSTINs.** If you are registered in more than one state, each registration needs its own series. Plan prefixes per location.
-- **Ignore the legacy guide.** GST Pro’s older method lives under “Customise Invoice numbers (Legacy)” in the docs. The financial-year settings above replace it.
+- **Ignore the legacy guide.** GST Pro’s older method lives under “Customize Invoice Numbers (Legacy)” in the docs. The financial-year settings above replace it.
 
 ## Go deeper
 
@@ -81,15 +79,15 @@ Print the invoice for that order to confirm before going live.
 
 ### Can I add a prefix to GST invoice numbers in GST Pro?
 
-Yes. Choose Custom Invoice Numbers under Settings → General and add a prefix and suffix.
+Yes. Go to Settings → General > Custom invoice numbers and add a prefix and suffix.
 
 ### Can the invoice number restart every financial year?
 
-Yes. Tick “Start with custom number every financial year” and set a series for each year.
+Yes. Each financial year has its own format, and the count runs forward from the first order in April. Set up a series for each year.
 
-### What is the default starting invoice number?
+### Which order gets the first invoice number?
 
-#1001, unless you change it.
+The first order in April. The number you enter goes to that order, and the count runs forward from there.
 
 ### How long can a GST invoice number be?
 

@@ -2,6 +2,7 @@
 title: "Input Tax Credit for Shopify Sellers: What to Claim"
 description: "Input tax credit for Shopify sellers: which purchases qualify, why GSTR-2B decides your ITC claim, blocked credits, the 180-day rule and set-off order."
 date: "2026-12-08"
+updated: "2026-12-10"
 author: "Team ShopifyOrNot"
 category: "GST for Shopify Sellers"
 tags: ["GST", "Shopify India", "Input Tax Credit", "GST Pro"]
@@ -86,7 +87,7 @@ Where Shopify matters for ITC is the other direction. Her boutiques in Kochi and
 
 At month end, her CA pulls the **GSTR 1 B2B** report from GST Pro’s **Reports** page, along with **GSTR 1 Full Report and Summary**, to file GSTR-1 on time. If a boutique returns stock, she issues a credit note from GST Pro, reports it in GSTR-1, and the boutique’s credit drops to match. [Reconciling Shopify sales with GSTR-1 in Excel](/blog/reconcile-shopify-gstr1-excel) shows how her CA checks the totals.
 
-GST Pro doesn’t track purchases, reconcile GSTR-2B, compute gateway fees, do accounting or file returns. Her bookkeeper keeps the purchase register, and her CA matches it against GSTR-2B before filing GSTR-3B. [GST journal entries for Shopify sellers](/blog/gst-journal-entries-shopify) shows how those credits are booked.
+GST Pro’s [Purchases section](/blog/gst-pro-purchases-input-tax-credit) records vendor bills, works out the claimable credit with blocked and reversed credit flagged, and gives a month-wise GSTR-3B Table 4 summary and purchase register. It doesn’t reconcile GSTR-2B for you, compute gateway fees, do accounting or file returns, so her CA still matches the summary against GSTR-2B before filing GSTR-3B. [GST journal entries for Shopify sellers](/blog/gst-journal-entries-shopify) shows how those credits are booked.
 
 Credit you claim depends on your suppliers’ filing, and credit your buyers claim depends on yours, so clean invoices and on-time returns help both sides.
 

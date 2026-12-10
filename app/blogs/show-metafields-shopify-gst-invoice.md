@@ -2,7 +2,7 @@
 title: "How to Show Shopify Metafields on GST Invoices"
 description: "Print product and variant metafields such as size, material, or batch number on Shopify GST invoices: create the metafield, then add it in GST Pro."
 date: "2026-12-02"
-updated: "2026-12-07"
+updated: "2026-12-10"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["Metafields", "Invoices", "GST Pro", "Shopify"]
@@ -19,7 +19,7 @@ We build GST Pro, the GST invoice app for Shopify India. This guide covers both 
 
 We’re a Shopify agency running stores for Indian brands, and GST Pro is the GST invoice app we build and use across them. The steps below are the ones we follow on our clients’ stores.
 
-**Checked December 7, 2026.** Part of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify).
+**Checked December 10, 2026.** Part of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify).
 
 ## A typical case
 
@@ -68,7 +68,7 @@ For many products, fill values in bulk with Shopify’s bulk editor or a CSV imp
 
    ![Metafields entered as Size | custom.size in GST Pro’s product and variant metafield boxes.](/blog/gst-pro/how-to-show-product-and-variant-metafield-in-gst-pro-invoice-3.webp)
 
-5. Click **Save Template**.
+5. Click **Save**.
 
    ![A GST Pro invoice with the size metafield printed under the item name.](/blog/gst-pro/how-to-show-product-and-variant-metafield-in-gst-pro-invoice-5.webp)
 
@@ -87,6 +87,10 @@ Size | custom.size, Fabric | custom.fabric, Batch | custom.batch_number
 ```
 
 Open an order and view its invoice to check.
+
+**Don’t see these settings?** The settings in the Customize panel depend on the template you chose, so some templates have no metafield boxes. For those, ask **GST Pro AI** in the template editor (paid plans) to add the metafield, or turn on the **Code Editor** and add it in Liquid. GST Pro’s Liquid has three filters for this: `metafield_value` (the formatted value), `metafield_label` (its label), and `metafield_has_value` (whether it has a value, so you can skip empty ones).
+
+**Order metafields.** GST Pro can also show order metafields, for details that belong to the whole order rather than a line item. Use the same routes: a setting if your template has one, otherwise GST Pro AI or the Code Editor.
 
 ## Ideas by store type
 

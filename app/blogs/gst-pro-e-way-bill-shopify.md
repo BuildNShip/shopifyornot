@@ -2,6 +2,7 @@
 title: "Generate E-Way Bills from Shopify Orders in GST Pro"
 description: "Part 11 of our GST Pro series: create an e-way bill API user, connect your GSTIN, generate an e-way bill from a Shopify order, and fix common validation errors."
 date: "2026-12-10"
+updated: "2026-12-10"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["GST Pro", "E-Way Bill", "Shipping", "B2B", "Tutorial"]
@@ -44,7 +45,7 @@ Example: 650 km by road gives four days (200 + 200 + 200 + 50 km).
 ## Before you start
 
 - GST Pro on the current version (V2).
-- At least one location with a GSTIN. Location GSTINs are set under **Settings → Addresses**. Editing them needs the Locations feature, which is on the Business plan and above. If the **E-Way Bill portal** card shows **No GSTINs found on your locations**, add a GSTIN to a location first.
+- At least one location with a GSTIN, set under **Settings → Addresses**. E-way bills themselves are on every GST Pro plan, including Free, for stores on GST Pro V2. If the **E-Way Bill portal** card shows **No GSTINs found on your locations**, add a GSTIN to a location first.
 - HSN codes on every product. See [HSN codes and GST rates](/blog/gst-pro-hsn-codes-gst-rates).
 - E-invoicing is not required. If an order has an IRN, the e-way bill shows it.
 

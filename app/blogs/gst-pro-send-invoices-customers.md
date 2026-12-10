@@ -142,7 +142,7 @@ You can select more than 50 orders at a time.
 
 ## And WhatsApp?
 
-Invoices can also go out on WhatsApp through Wavy, a separate WhatsApp app that connects to GST Pro. WhatsApp’s own rules on consent and message templates apply; our guide to [WhatsApp order updates on Shopify](/blog/whatsapp-order-updates-shopify) explains them.
+Invoices can also go out on WhatsApp through Wavy, a third-party WhatsApp app that connects to GST Pro. We don’t build Wavy. WhatsApp’s own rules on consent and message templates apply; our guide to [WhatsApp order updates on Shopify](/blog/whatsapp-order-updates-shopify) explains them.
 
 ## Go deeper
 

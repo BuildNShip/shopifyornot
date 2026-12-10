@@ -92,7 +92,7 @@ There is a deadline to keep in mind. Since April 1, 2025, businesses with turnov
 
 ### E-way bills
 
-Moving goods worth more than ₹50,000 in one consignment needs an e-way bill under [Rule 138](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter16/rule138_v1.00.html), and e-commerce shipments are not exempt. The value counts tax and leaves out exempt goods. GST Pro generates e-way bills from the order, so high-value and bulk B2B shipments do not need a separate trip to the e-way bill portal.
+Moving goods worth more than ₹50,000 in one consignment needs an e-way bill under [Rule 138](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter16/rule138_v1.00.html), and e-commerce shipments are not exempt. The value counts tax and leaves out exempt goods. GST Pro generates e-way bills from the order on every plan, including Free, for stores on its current version (V2), so high-value and bulk B2B shipments do not need a separate trip to the e-way bill portal.
 
 ### Several locations, several GSTINs
 
@@ -106,7 +106,7 @@ Returns and refunds need credit notes, under [section 34 of the CGST Act](https:
 
 Invoices can be emailed automatically through your own SMTP account, such as Gmail. You can add an invoice link to Shopify’s order emails, and customers can download invoices from their account.
 
-Invoices can also go out on WhatsApp through Wavy, a separate WhatsApp app that connects to GST Pro. Wavy is its own install with its own plan, so count it in the cost if you want WhatsApp delivery. WhatsApp’s rules on consent and templates still apply; see our guide to [WhatsApp order updates on Shopify](/blog/whatsapp-order-updates-shopify).
+Invoices can also go out on WhatsApp through Wavy, a third-party WhatsApp app that connects to GST Pro. We don’t build Wavy. It is its own install with its own plan, so count it in the cost if you want WhatsApp delivery. WhatsApp’s rules on consent and templates still apply; see our guide to [WhatsApp order updates on Shopify](/blog/whatsapp-order-updates-shopify).
 
 ### Integrations
 
@@ -190,11 +190,11 @@ Yes, on the Business plan and above. E-invoicing is required once aggregate turn
 
 ### Does GST Pro generate e-way bills?
 
-Yes. E-way bills are needed for consignments above ₹50,000, and GST Pro generates them from the order.
+Yes, on every plan including Free, for stores on GST Pro V2. E-way bills are needed for consignments above ₹50,000, and GST Pro generates them from the order; see [e-way bills in GST Pro](/blog/gst-pro-e-way-bill-shopify).
 
 ### Can GST Pro send invoices on WhatsApp?
 
-Yes, through Wavy, a separate WhatsApp app that connects to GST Pro. Without it, invoices go by email and customers can download them from their account.
+Yes, through Wavy, a third-party WhatsApp app (not ours) that connects to GST Pro. Without it, invoices go by email and customers can download them from their account.
 
 ### Does GST Pro work with Tally?
 

@@ -16,7 +16,7 @@ When orders come in faster than you can open them, printing each one by hand bec
 
 We’re a Shopify agency running stores for Indian brands, and we build Pixi Order Printer, the invoice and order document app this series covers.
 
-**Steps checked against the [Pixi documentation](https://pixi.rldocs.com/) on December 7, 2026.** This is part 9 of our [Pixi series](/blog/pixi-order-printer-shopify-guide).
+**Steps checked against the [Pixi documentation](https://pixi.rldocs.com/) on December 10, 2026.** This is part 9 of our [Pixi series](/blog/pixi-order-printer-shopify-guide).
 
 ## Nisha’s story
 

@@ -2,6 +2,7 @@
 title: "Custom Pixi Templates With Liquid and Schema"
 description: "Part 15 of our Pixi series: build a custom Shopify invoice template with Liquid and a schema, so your team gets no-code settings in the Customize panel."
 date: "2026-12-07"
+updated: "2026-12-10"
 author: "Team ShopifyOrNot"
 category: "Pixi Guides"
 tags: ["Pixi", "Liquid", "Schema", "Tutorial"]
@@ -16,7 +17,7 @@ A fully custom invoice template is great until someone on your team needs to cha
 
 We’re a Shopify agency running stores for Indian brands, and we build Pixi Order Printer, the invoice and order document app this series covers.
 
-**Steps checked against the [Pixi documentation](https://pixi.rldocs.com/) on December 7, 2026.** This is part 15 of our [Pixi series](/blog/pixi-order-printer-shopify-guide).
+**Steps checked against the [Pixi documentation](https://pixi.rldocs.com/) on December 10, 2026.** This is part 15 of our [Pixi series](/blog/pixi-order-printer-shopify-guide).
 
 ## Nisha’s story
 
@@ -54,7 +55,7 @@ Filters change how a value is shown without changing the underlying data:
 {{ variable_name | filter_name: parameter }}
 ```
 
-LiquidJS’s 52 built-in filters are available, including `date`, `default`, number filters like `round`, `plus`, `minus` and `times`, and text filters such as `upcase`, `replace`, `truncate` and `strip_html`. Pixi adds two of its own: **Barcode** and **QR Code** (see [part 13](/blog/pixi-barcode-qr-code-shopify-invoice)).
+LiquidJS’s 52 built-in filters are available, including `date`, `default`, number filters like `round`, `plus`, `minus` and `times`, and text filters such as `upcase`, `replace`, `truncate` and `strip_html`. Pixi’s docs list two of its own: **Barcode** and **QR Code** (see [part 13](/blog/pixi-barcode-qr-code-shopify-invoice)). Its templates also use money filters such as `money_format` (see [part 14](/blog/pixi-currency-format-international-orders)).
 
 ## When a template says “No-code customizations unavailable”
 

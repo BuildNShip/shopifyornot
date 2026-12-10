@@ -2,6 +2,7 @@
 title: "Currency Formats for International Shopify Orders"
 description: "Part 14 of our Pixi series: set the currency and currency format on Shopify invoices in Pixi Settings, and use money_format in code for a custom format."
 date: "2026-12-07"
+updated: "2026-12-10"
 author: "Team ShopifyOrNot"
 category: "Pixi Guides"
 tags: ["Pixi", "Currency", "International", "Tutorial"]
@@ -16,7 +17,7 @@ The first time a customer abroad orders from you, the invoice suddenly matters i
 
 We’re a Shopify agency running stores for Indian brands, and we build Pixi Order Printer, the invoice and order document app this series covers.
 
-**Steps checked against the [Pixi documentation](https://pixi.rldocs.com/) on December 7, 2026.** This is part 14 of our [Pixi series](/blog/pixi-order-printer-shopify-guide).
+**Steps checked against the [Pixi documentation](https://pixi.rldocs.com/) on December 10, 2026.** This is part 14 of our [Pixi series](/blog/pixi-order-printer-shopify-guide).
 
 ## Nisha’s story
 
@@ -41,11 +42,10 @@ Pixi gives you two levels of control: a store-wide setting for the currency and 
 ## Set the currency and format in Settings
 
 1. Click **Settings** in the left sidebar of the Pixi app.
-2. In the currency field, choose the currency you want on the invoice.
-3. In the currency format, replace the default value `{{amount}}` with the format you want. The available formats are listed under **See available variables**.
-4. Press **Save** in the top-right corner.
+2. Under **Standards & Currency**, find **Currency format**. The currency symbol is part of the format, so type the symbol you want with a variable from **See available variables**, for example `Rs. {{amount}}`.
+3. Press **Save** in the top-right corner.
 
-   ![The Standards & Currency settings in Pixi with currency and currency format fields.](/blog/pixi/currency-0.webp)
+   ![Pixi’s Standards & Currency settings with the Date format and Currency format fields.](/blog/pixi/currency-0.webp)
 
 The docs also refer to this setting as **Settings → Standards & Currency → Currency format**.
 
@@ -100,7 +100,7 @@ Nisha set her currency format in Settings using one of the listed variables, and
 
 ### How do I change the currency on a Shopify invoice?
 
-In Pixi Order Printer, click Settings, change the currency field to the currency you want on the invoice, and press Save.
+In Pixi Order Printer, click Settings, set **Currency format** under Standards & Currency to the symbol and variable you want (for example `Rs. {{amount}}`), and press Save.
 
 ### How do I change the currency format on invoices?
 

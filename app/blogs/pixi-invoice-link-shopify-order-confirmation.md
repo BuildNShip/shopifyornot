@@ -2,6 +2,7 @@
 title: "Add an Invoice Link to Shopify Order Confirmation"
 description: "Part 6 of our Pixi series: add an invoice PDF link to Shopify’s order confirmation email with Pixi’s Send via Shopify snippet, so customers get just one email."
 date: "2026-12-07"
+updated: "2026-12-10"
 author: "Team ShopifyOrNot"
 category: "Pixi Guides"
 tags: ["Pixi", "Invoices", "Email", "Shopify Notifications", "Tutorial"]
@@ -16,7 +17,7 @@ Your customer already gets an order confirmation email from Shopify. Sending a s
 
 We’re a Shopify agency running stores for Indian brands, and we build Pixi Order Printer, the invoice and order document app this series covers.
 
-**Steps checked against the [Pixi documentation](https://pixi.rldocs.com/) on December 7, 2026.** This is part 6 of our [Pixi series](/blog/pixi-order-printer-shopify-guide).
+**Steps checked against the [Pixi documentation](https://pixi.rldocs.com/) on December 10, 2026.** This is part 6 of our [Pixi series](/blog/pixi-order-printer-shopify-guide).
 
 ## Nisha’s story
 
@@ -49,8 +50,6 @@ Send via Shopify is available on the **Pro** plan and above. Draft order templat
 
 1. Click **Email** in the Pixi sidebar, then **Create new automation**.
 2. Under **Select Sender**, choose **Send via Shopify**.
-
-   ![Pixi’s Create email automation page with Send via Shopify selected.](/blog/pixi/enable-smtp-connection-0.webp)
 
 3. Pick the **Order Type** (**Final Order** or **Draft Order**) and the **Order template** to link to.
 4. Set the **Link text**, for example “Download PDF version”, and, if you like, a **Font Color**.

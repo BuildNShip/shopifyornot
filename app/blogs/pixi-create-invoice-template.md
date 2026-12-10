@@ -16,7 +16,7 @@ An invoice is often the only document a customer files from your store, and a pl
 
 We’re a Shopify agency running stores for Indian brands, and we build Pixi Order Printer, the invoice and order document app this series covers.
 
-**Steps checked against the [Pixi documentation](https://pixi.rldocs.com/) on December 7, 2026.** This is part 2 of our [Pixi series](/blog/pixi-order-printer-shopify-guide).
+**Steps checked against the [Pixi documentation](https://pixi.rldocs.com/) on December 10, 2026.** This is part 2 of our [Pixi series](/blog/pixi-order-printer-shopify-guide).
 
 ## Nisha’s story
 

@@ -16,7 +16,7 @@ Sooner or later a buyer asks for a proper invoice, and a screenshot of the Shopi
 
 We’re a Shopify agency running stores for Indian brands, and we build Pixi Order Printer, the invoice and order document app this series covers.
 
-**Steps checked against the [Pixi documentation](https://pixi.rldocs.com/) on December 7, 2026.**
+**Steps checked against the [Pixi documentation](https://pixi.rldocs.com/) on December 10, 2026.**
 
 ## Nisha’s story
 

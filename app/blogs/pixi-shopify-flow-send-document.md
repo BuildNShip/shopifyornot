@@ -2,6 +2,7 @@
 title: "Email Invoices with Shopify Flow and Pixi"
 description: "Part 8 of our Pixi series: use Shopify Flow and Pixi’s Send document action to email invoices by rule, such as B2B orders to a buyer’s accounts team."
 date: "2026-12-07"
+updated: "2026-12-10"
 author: "Team ShopifyOrNot"
 category: "Pixi Guides"
 tags: ["Pixi", "Shopify Flow", "Email", "B2B", "Tutorial"]
@@ -16,7 +17,7 @@ Some invoices need to go somewhere specific: a wholesale buyer’s accounts inbo
 
 We’re a Shopify agency running stores for Indian brands, and we build Pixi Order Printer, the invoice and order document app this series covers.
 
-**Steps checked against the [Pixi documentation](https://pixi.rldocs.com/) on December 7, 2026.** This is part 8 of our [Pixi series](/blog/pixi-order-printer-shopify-guide).
+**Steps checked against the [Pixi documentation](https://pixi.rldocs.com/) on December 10, 2026.** This is part 8 of our [Pixi series](/blog/pixi-order-printer-shopify-guide).
 
 ## Nisha’s story
 
@@ -107,6 +108,8 @@ Each field accepts typed text or Flow variables (use **Add variable** next to th
 | **Draft order ID** | Only for draft order triggers. Enter `{{draftOrder.id}}`. |
 
 When you’re done, click **Turn on workflow**.
+
+![A Shopify Flow workflow with the Send document action filled in and the Turn on workflow button.](/blog/pixi/flow-integration-8.webp)
 
 For Nisha, **Send to email** is `{{order.email}}`, **CC recipients** is the boutique’s accounts address, and **Sent via SMTP** is ticked so the email comes from her Gmail.
 

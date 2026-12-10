@@ -2,6 +2,7 @@
 title: "Show Shopify Metafields on Invoices With Pixi"
 description: "Part 12 of our Pixi series: show product, variant and order metafields on Shopify invoices and packing slips, the no-code way or by editing the GraphQL query."
 date: "2026-12-07"
+updated: "2026-12-10"
 author: "Team ShopifyOrNot"
 category: "Pixi Guides"
 tags: ["Pixi", "Metafields", "GraphQL", "Tutorial"]
@@ -16,7 +17,7 @@ Your products carry details that matter to customers, like materials, sizes or c
 
 We’re a Shopify agency running stores for Indian brands, and we build Pixi Order Printer, the invoice and order document app this series covers.
 
-**Steps checked against the [Pixi documentation](https://pixi.rldocs.com/) on December 7, 2026.** This is part 12 of our [Pixi series](/blog/pixi-order-printer-shopify-guide).
+**Steps checked against the [Pixi documentation](https://pixi.rldocs.com/) on December 10, 2026.** This is part 12 of our [Pixi series](/blog/pixi-order-printer-shopify-guide).
 
 ## Nisha’s story
 
@@ -123,7 +124,7 @@ In Pixi Order Printer, open the template, click Customize and use Add Metafield 
 
 ### Can I show variant metafields on a packing slip?
 
-Yes. Use the Variant Metafields setting, or in the query use `item.variant.<name>` inside the line-item loop.
+Yes. Use the Variant Metafields setting, or add the metafield inside `variant { ... }` in the **Query** tab and show it with `item.variant.<name>` in the **Liquid** tab.
 
 ### Does editing the GraphQL query need a paid plan in Pixi?
 

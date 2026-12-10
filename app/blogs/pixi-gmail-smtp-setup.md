@@ -2,6 +2,7 @@
 title: "Gmail SMTP Setup for Pixi Invoice Emails"
 description: "Part 5 of our Pixi series: send Shopify invoice emails from your own Gmail address with SMTP, a Google app password, and the right host, port and security."
 date: "2026-12-07"
+updated: "2026-12-10"
 author: "Team ShopifyOrNot"
 category: "Pixi Guides"
 tags: ["Pixi", "Email", "Gmail", "SMTP", "Tutorial"]
@@ -16,7 +17,7 @@ Customers trust an email from an address they recognise. If your invoices arrive
 
 We’re a Shopify agency running stores for Indian brands, and we build Pixi Order Printer, the invoice and order document app this series covers.
 
-**Steps checked against the [Pixi documentation](https://pixi.rldocs.com/) on December 7, 2026.** This is part 5 of our [Pixi series](/blog/pixi-order-printer-shopify-guide).
+**Steps checked against the [Pixi documentation](https://pixi.rldocs.com/) on December 10, 2026.** This is part 5 of our [Pixi series](/blog/pixi-order-printer-shopify-guide).
 
 ## Nisha’s story
 
@@ -92,7 +93,7 @@ Draft order templates and templates set as the POS default need the Plus plan.
 - **Can’t find App passwords:** 2-Step Verification has to be on first. Then search for “App passwords” in your Google Account.
 - **Port and security don’t match:** use 587 with TLS, or 465 with SSL.
 - **Wrong password:** use the app password, not your normal Gmail password.
-- **Wrong From Email:** it must be your username, or another address already set up in your Gmail account.
+- **Wrong From Email:** use your username, or another address already set up in your Gmail account.
 
 ## How Nisha uses it now
 

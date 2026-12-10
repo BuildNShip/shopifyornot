@@ -2,6 +2,7 @@
 title: "How to Email Shopify Invoices Automatically with Pixi"
 description: "Part 4 of our Pixi series: set up an automation that emails invoices to Shopify customers, choose a sender, a trigger, subject, CC, BCC and attachment name."
 date: "2026-12-07"
+updated: "2026-12-10"
 author: "Team ShopifyOrNot"
 category: "Pixi Guides"
 tags: ["Pixi", "Invoices", "Email", "Automation", "Tutorial"]
@@ -16,7 +17,7 @@ If customers keep writing in to ask for their invoice, the fix is to send it bef
 
 We’re a Shopify agency running stores for Indian brands, and we build Pixi Order Printer, the invoice and order document app this series covers.
 
-**Steps checked against the [Pixi documentation](https://pixi.rldocs.com/) on December 7, 2026.** This is part 4 of our [Pixi series](/blog/pixi-order-printer-shopify-guide).
+**Steps checked against the [Pixi documentation](https://pixi.rldocs.com/) on December 10, 2026.** This is part 4 of our [Pixi series](/blog/pixi-order-printer-shopify-guide).
 
 ## Nisha’s story
 
@@ -70,7 +71,13 @@ These steps cover **Send via Pixi** and **Send via SMTP Configuration**, which b
 5. Under **When to send email?**, choose one:
    - **Send automatically on trigger event:** pick the event that sends the email, such as order created or order fulfilled.
    - **I’ll send manually:** send it yourself with quick send.
+
+   ![Pixi’s email automation settings: Select Receiver (Customer or Specific Email), Order type, Order template and When to send email?](/blog/pixi/smtp-email-configuration-3.webp)
+
 6. Fill in the email details: **Subject**, **Reply to**, **CC**, **BCC**, **Message** and **Attachment name**.
+
+   ![The Email details section with Subject, Reply to, CC, BCC and a Message that uses variables for the invoice number and download link.](/blog/pixi/smtp-email-configuration-5.webp)
+
 7. Use the variables listed on the right to add order and customer details, such as the invoice number or customer name.
 
    ![The Variables panel in Pixi’s email automation editor.](/blog/pixi/smtp-email-configuration-6.webp)

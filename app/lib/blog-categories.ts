@@ -21,6 +21,7 @@ export const blogCategories = [
     { id: "size-chart-guides", title: "Size Chart Guides" },
     { id: "preorder-restock-guides", title: "Pre-order & Restock Guides" },
     { id: "countdown-timer-guides", title: "Countdown Timer Guides" },
+    { id: "seasonal-effects-guides", title: "Seasonal Effects Guides" },
     { id: "privacy-consent-guides", title: "Privacy & Consent Guides" },
     { id: "whatsapp-commerce", title: "WhatsApp Commerce" },
 ] as const;

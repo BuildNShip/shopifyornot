@@ -22,6 +22,7 @@ export const blogCategories = [
     { id: "preorder-restock-guides", title: "Pre-order & Restock Guides" },
     { id: "countdown-timer-guides", title: "Countdown Timer Guides" },
     { id: "seasonal-effects-guides", title: "Seasonal Effects Guides" },
+    { id: "checkout-link-guides", title: "Checkout Link Guides" },
     { id: "privacy-consent-guides", title: "Privacy & Consent Guides" },
     { id: "whatsapp-commerce", title: "WhatsApp Commerce" },
 ] as const;

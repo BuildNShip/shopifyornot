@@ -17,7 +17,7 @@ A Shopify Black Friday sale looks simple from the outside: pick a percentage, tu
 
 We’re a Shopify agency, and we don’t build Hype Discounts or have any tie to its developer. This series is an independent walkthrough based on [Hype’s public documentation](https://discount-docs.usehype.com/).
 
-**Steps checked against the Hype Discounts docs on December 10, 2026.** Hype Discounts is on the [Shopify App Store](https://apps.shopify.com/hype-discounts).
+**Steps checked against the Hype Discounts docs on December 11, 2026.** Hype Discounts is on the [Shopify App Store](https://apps.shopify.com/hype-discounts).
 
 ## Dana’s story
 
@@ -91,7 +91,7 @@ These rows are adapted from Hype’s own “Which discount type should I use?”
 | Spend $50 for free shipping, $100 for a gift | Cart Goals | [Part 8](/blog/shopify-tiered-discount-spend-more-save-more) |
 | Buy 3 save 10%, buy 6 save 20% | Volume Discount | [Part 9](/blog/shopify-volume-quantity-discounts) |
 
-Some offers Hype can’t do. The docs list a fixed price for a quantity (“2 for $50”), a percentage off shipping, “whichever is worth more” rewards, all-or-nothing bundles and a discount on a single variant. Hype also has no countdown timer block, so if you want one, that’s outside this series.
+Some offers Hype can’t do. The docs list a fixed price for a quantity (“2 for $50”), a percentage off shipping, “whichever is worth more” rewards, all-or-nothing bundles and a discount on a single variant. Hype Discounts also has no countdown timer block. [Hype Cart Drawer](/blog/hype-cart-drawer-review), a separate app, has a countdown in its cart **Announcement bar** (1 to 720 minutes). It shows only inside the drawer while the cart has items, and it starts when the first item goes in, not at your sale’s end time ([docs](https://cart-docs.usehype.com/docs/announcement-bar-22436416-2ab2-492e-94fd-b6731f5e5b69)). A countdown to the end of the sale is outside this series.
 
 ## A note on pricing
 
@@ -148,7 +148,7 @@ No. An automatic campaign applies with no code, while a code or link campaign su
 
 ### Does Hype Discounts have a countdown timer?
 
-No. The docs list no countdown block. Its blocks are the Announcement Bar, Toast, Progress banner, Banner, Gift banner and two volume blocks, plus a block for Hype Cart.
+Not as a block. The docs list no countdown block. Its blocks are the Announcement Bar, Toast, Progress banner, Banner, Gift banner and two volume blocks, plus a block for Hype Cart. Hype Cart Drawer, a separate app, has a countdown in its cart **Announcement bar**, but it only shows inside the drawer and counts down from when the first item goes in the cart.
 
 ### How many automatic discounts can a Shopify store have?
 

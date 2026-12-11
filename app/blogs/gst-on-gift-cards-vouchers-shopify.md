@@ -80,12 +80,12 @@ Shopify’s [gift card overview](https://help.shopify.com/en/manual/products/gif
 
 On [redeeming gift cards](https://help.shopify.com/en/manual/products/gift-card-products/redeem-gift-card), Shopify says customers enter the card’s code at checkout, the balance “can be spent on more than one order”, and gift card balances “apply to the whole order total, including taxes and shipping.” That matches GST: the card pays for the order, and the order carries the tax.
 
-Shopify calculates tax at checkout but, per its [India GST guide](https://help.shopify.com/en/manual/taxes/india-gst), doesn’t create a GST-compliant bill or file returns. For invoices, Ananya uses [GST Pro](https://apps.shopify.com/gst-invoice-pro), which creates a GST invoice for every Shopify order. GST Pro’s docs don’t cover gift cards, so she ran checks:
+Shopify calculates tax at checkout but, per its [India GST guide](https://help.shopify.com/en/manual/taxes/india-gst), doesn’t create a GST-compliant bill or file returns. For invoices, Ananya uses [GST Pro](https://apps.shopify.com/gst-invoice-pro), which creates a GST invoice for every Shopify order. GST Pro’s docs mention gift cards only as an example: with **Tax only “Taxable” products**, gift cards marked non-taxable get no GST ([GST Pro docs](https://docs.gstproindia.com/docs/difference-between-tax-all-products-and-tax-only-taxable-products-2d404c51-b470-4586-9370-731412625373)). So she ran checks:
 
 - **Taxing options:** GST Pro’s **Taxes** settings offer **Tax all products** or **Tax only “Taxable” products**, the second following Shopify’s “Charge tax on this product” setting. She checked how her gift card product is set and which option she uses. See the [GST Pro setup guide](/blog/gst-pro-setup-guide-shopify).
 - **A test gift card order:** she bought a ₹1,000 card herself, checked whether any GST was added at checkout, and looked at what document GST Pro produced for it. She showed both to her CA.
 - **A test redemption:** she paid for a T-shirt with the card and checked the invoice showed the T-shirt’s full taxable value and GST.
-- **Reports:** at month end, her CA gets the **GSTR 1 Full Report and Summary** from **Reports**. She asked the CA to confirm that gift card sales stay out of her outward supplies. See [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports).
+- **Reports:** at month end, her CA gets the **GSTR 1 Full Report and Summary** from **Reports & Filing** (**Reports** on older versions). She asked the CA to confirm that gift card sales stay out of her outward supplies. See [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports).
 
 If you sell gift cards, run the same two test orders before the festive rush and let your CA see the results.
 

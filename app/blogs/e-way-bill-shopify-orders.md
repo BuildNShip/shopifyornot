@@ -111,14 +111,14 @@ None covers Ananya’s taxable cotton goods, so the value test decides.
 
 Shopify calculates tax at checkout, but its [India GST guide](https://help.shopify.com/en/manual/taxes/india-gst) says it doesn’t create a GST-compliant bill or file your taxes; it doesn’t mention e-way bills. The invoice comes first, because the e-way bill quotes its number, date and value.
 
-[GST Pro](https://apps.shopify.com/gst-invoice-pro) creates a GST invoice for every Shopify order, with IGST for Pune and CGST+SGST within Karnataka. The Pune boutique’s GSTIN, collected at checkout (see [collecting GSTIN for B2B](/blog/gst-pro-collect-gstin-b2b)), goes on the invoice and into Part A. GST Pro also generates the e-way bill from the order itself, on every plan including Free (GST Pro V2), using the invoice’s number, addresses and HSN codes; see [e-way bills in GST Pro](/blog/gst-pro-e-way-bill-shopify) for the setup.
+[GST Pro](https://apps.shopify.com/gst-invoice-pro) creates a GST invoice for every Shopify order, with IGST for Pune and CGST+SGST within Karnataka. The Pune boutique’s GSTIN, collected at checkout (see [collecting GSTIN for B2B](/blog/gst-pro-collect-gstin-b2b)), goes on the invoice and into Part A. GST Pro also generates the e-way bill from the order itself, using the invoice’s number, addresses and HSN codes. On the current version (V2) there’s no extra cost, but it needs a location with a GSTIN, and editing location GSTINs needs the Business plan or above. It makes one e-way bill per order, for single-shipment orders only. See [e-way bills in GST Pro](/blog/gst-pro-e-way-bill-shopify) for the setup.
 
 Her routine for big orders:
 
 1. Check the invoice total, tax included, against ₹50,000.
 2. Generate the e-way bill before the courier arrives, and share the number with them.
 3. Send the invoice and e-way bill number with the parcel.
-4. If the order is cancelled before dispatch, cancel the e-way bill within 24 hours.
+4. If the order is cancelled before dispatch, cancel the e-way bill within 24 hours. In GST Pro, cancelling, updating Part B and extending validity are done on the e-way bill portal, and a cancelled bill can’t be printed from the app ([GST Pro docs](https://docs.gstproindia.com/docs/generate-e-way-bills-from-orders-dfbdcf2c-d1e0-4cba-a142-33ea57c577f1)).
 
 If you sell wholesale like a distributor, make the e-way bill a step in your billing routine for every high-value order.
 

@@ -16,7 +16,7 @@ A Shopify slide cart keeps shoppers on the page they’re browsing: the cart ope
 
 We’re a Shopify agency, and we don’t build Hype Cart Drawer or have any tie to its developer. This guide is an independent walkthrough based on [Hype Cart Drawer’s public documentation](https://cart-docs.usehype.com/).
 
-**Steps checked against the Hype Cart Drawer docs on December 10, 2026.** This is one of our [Hype Cart Drawer guides](/blog/hype-cart-drawer-review).
+**Steps checked against the Hype Cart Drawer docs on December 11, 2026.** This is one of our [Hype Cart Drawer guides](/blog/hype-cart-drawer-review).
 
 ## Dana’s story
 
@@ -105,6 +105,8 @@ Every new cart starts as a **Draft**, hidden from shoppers.
 5. Click **Save**. The badge changes to **Active**.
 
 Times use your store’s time zone, in half-hour steps. Several carts can be active at once, but each shopper sees one: a **Scheduled** cart during its window, otherwise an **Always active** cart, with a cart for the shopper’s market ahead of an **All markets** cart.
+
+Two carts conflict when both are **All markets** or share a market, and both are **Always active** or have overlapping windows. Activating one then opens **Deactivate conflicting carts?**, and **Deactivate and continue** turns the others off. On **Home**, **Activate** and **Deactivate** are also in each cart’s **Cart actions** menu ([docs](https://cart-docs.usehype.com/docs/activate-and-schedule-a-cart-113f484c-8d01-43b5-8d50-4aa3ed93a73b)).
 
 ## Manage your carts
 

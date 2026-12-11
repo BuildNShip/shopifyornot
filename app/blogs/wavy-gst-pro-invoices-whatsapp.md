@@ -14,7 +14,7 @@ cover:
 
 Indian customers often want the GST invoice where they already read everything: WhatsApp. If your store uses GST Pro for invoices and Wavy for WhatsApp order updates, Wavy can attach the GST Pro PDF to the order message itself. This guide covers turning that on, which document fits which event, and why a message with a document sometimes doesn’t go out.
 
-We’re a Shopify agency, and we don’t build Wavy. This guide is an independent walkthrough based on [Wavy’s public documentation](https://wavy.rldocs.com/). GST Pro, the invoice app the PDFs come from, is ours: we build it. Wavy is a separate app from a different team.
+We’re a Shopify agency, and we don’t build Wavy. This guide is an independent walkthrough based on [Wavy’s public documentation](https://wavy.rldocs.com/). GST Pro, the invoice app the PDFs come from, is ours: we build it.
 
 **Steps checked against the Wavy docs on December 11, 2026.** This is one of our [Wavy guides](/blog/wavy-whatsapp-order-updates-review).
 

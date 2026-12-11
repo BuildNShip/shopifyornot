@@ -16,7 +16,7 @@ A Shopify bundle not showing on the product page, or showing the wrong price in 
 
 We’re a Shopify agency, and we don’t build Hype Bundles or have any tie to its developer. This guide is an independent walkthrough based on [Hype Bundles’ public documentation](https://bundle-docs.usehype.com/).
 
-**Steps checked against the Hype Bundles docs on December 10, 2026.** This is one of our [Hype Bundles guides](/blog/hype-bundles-review).
+**Steps checked against the Hype Bundles docs on December 11, 2026.** This is one of our [Hype Bundles guides](/blog/hype-bundles-review).
 
 ## Dana’s story
 
@@ -122,7 +122,7 @@ Don’t uninstall first: uninstalling deletes your setup, and reinstalling doesn
 
 - **Hype Bundles is its own app,** separate from Hype Discounts, so check its own app embed, settings and offers.
 - **Blocks only show on your online store,** so bundles aren’t sold on POS.
-- **There are no start or end dates** in the offer editor, and no discount codes.
+- **There are no start or end dates** in the offer editor, and no discount codes. Shopify Sidekick can set dates on a volume discount ([docs](https://bundle-docs.usehype.com/docs/use-hype-with-shopify-sidekick-4018ac38-48ed-4c8b-ae9d-15ad49aa1bbc)).
 
 ## How Dana uses it now
 

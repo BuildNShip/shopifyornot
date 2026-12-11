@@ -105,9 +105,9 @@ Ananya moved her store invoices to [GST Pro](https://apps.shopify.com/gst-invoic
 - **Numbering:** a series she can customize per financial year. See [invoice numbering](/blog/gst-pro-invoice-numbers).
 - **HSN and rates:** set once per product, individually, by bulk edit or by CSV, or synced from Shopify’s HS codes. See [HSN codes and GST rates in GST Pro](/blog/gst-pro-hsn-codes-gst-rates).
 - **Buyer GSTIN:** collected from B2B buyers like the Kochi and Pune boutiques at the cart drawer, checkout or POS. See [collecting GSTIN for B2B](/blog/gst-pro-collect-gstin-b2b).
-- **Refunds:** credit note templates and refund reports.
+- **Refunds:** a credit note prepared automatically for each refunded or voided order, plus refund reports.
 - **Delivery:** invoices emailed through her own SMTP, a download button in customer accounts, and bulk printing.
-- **For her CA:** the **GSTR 1 Full Report and Summary** and **GSTR 3B Supply Summary** from **Reports**. See [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports).
+- **For her CA:** the **GSTR 1 Full Report and Summary** and **GSTR 3B Supply Summary** from **Reports & Filing** (**Reports** on older versions). See [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports).
 
 GST Pro doesn’t file her returns; her CA does, from those reports. Her pop-up counter bills through Shopify POS, covered in [GST invoices on Shopify POS](/blog/gst-invoice-shopify-pos).
 

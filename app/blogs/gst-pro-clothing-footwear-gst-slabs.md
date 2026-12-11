@@ -55,6 +55,8 @@ GST Pro compares the threshold with the selling price of one unit after discount
 
    ![The I sell clothes and/or footwear setting in GST Pro, with selling price thresholds for before and after September 22, 2025.](/blog/gst-pro/new-gst-slabs-september-22-2025-1.webp)
 
+   *The help center example uses 2500. Enter 2501, as explained in Step 2.*
+
 ## Step 2: Set the threshold carefully
 
 This is the step to get exactly right. The law gives 5% to items **up to and including** ₹2,500. GST Pro switches to the higher rate when the price is **equal to or above** the threshold.

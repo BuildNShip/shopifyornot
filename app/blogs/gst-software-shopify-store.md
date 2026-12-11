@@ -108,12 +108,14 @@ Shopify calculates tax at checkout, but its [India GST guide](https://help.shopi
 - A GST invoice for every Shopify order, split into CGST+SGST or IGST by place of supply.
 - [HSN codes and rates per product](/blog/gst-pro-hsn-codes-gst-rates), set one by one, by bulk edit or by CSV, plus price-based rates for clothing.
 - Buyer GSTIN and company name [collected for B2B orders](/blog/gst-pro-collect-gstin-b2b) at the cart drawer, checkout or POS.
-- [Invoice numbers](/blog/gst-pro-invoice-numbers) customizable per financial year, and credit note templates.
-- Under **Reports**: **GSTR 1 Full Report and Summary**, **GSTR 1 B2B**, **GSTR 1 B2C** and **GSTR 3B Supply Summary**, plus a **Custom Report** for orders or refunds. See [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports).
+- [Invoice numbers](/blog/gst-pro-invoice-numbers) customizable per financial year, and credit notes created automatically when an order is refunded or voided.
+- Under **Reports & Filing** (**Reports** on older versions): **GSTR 1 Full Report and Summary**, **GSTR 1 B2B**, **GSTR 1 B2C** and **GSTR 3B Supply Summary**, plus a **Custom Report** for orders or refunds. See [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports).
 - A GSTR-1 B2B CSV for the Returns Offline Tool.
 - E-invoices through the IRP, if she ever needs them. See [e-invoicing setup](/blog/gst-pro-e-invoice-setup).
+- On the current version (V2): [Automatic Filing](https://docs.gstproindia.com/docs/push-gstr-1-to-the-gst-portal-automatic-filing-1643baef-046b-4486-84d4-1839a7b5cebc), which saves a monthly GSTR-1 to the portal as a draft; e-way bills from the order; and a [Purchases section](/blog/gst-pro-purchases-input-tax-credit) with a GSTR-3B Table 4 summary of input tax credit.
+- A [Tally integration](https://docs.gstproindia.com/docs/tally-integration-9519b782-dc30-473c-8bb7-9cc026bd18a8) that imports sales and credit note vouchers into Tally Prime.
 
-What GST Pro doesn’t do: it doesn’t file returns, keep accounts or post journal entries, reconcile GSTR-2B, or calculate payment gateway fees. Her CA files on the GST portal, and her bookkeeper keeps the books in accounting software.
+What GST Pro doesn’t do: it doesn’t file returns (the GSTR-1 draft still needs filing on the portal), keep accounts, reconcile GSTR-2B, or calculate payment gateway fees. Her CA files on the GST portal, and her bookkeeper keeps the books in accounting software.
 
 Before you buy anything called GST software, write down which layer you’re missing, and pick a tool that covers it.
 
@@ -140,7 +142,7 @@ Not usually. An invoicing app creates invoices and reports from your orders; fil
 
 ### Can GST Pro file my GST returns?
 
-No. GST Pro creates invoices, credit notes and GSTR-1 and GSTR-3B reports; your CA or you file on the GST portal.
+No. GST Pro creates invoices, credit notes and GSTR-1 and GSTR-3B reports, and on V2 it can save GSTR-1 to the portal as a draft. Your CA or you still file on the GST portal.
 
 ### How long can a filing tool access my GST account?
 

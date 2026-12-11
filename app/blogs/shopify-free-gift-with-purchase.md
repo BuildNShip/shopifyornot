@@ -16,7 +16,7 @@ A Shopify free gift with purchase works best when the shopper doesn’t have to 
 
 We’re a Shopify agency, and we don’t build Hype Discounts or have any tie to its developer. This series is an independent walkthrough based on [Hype’s public documentation](https://discount-docs.usehype.com/).
 
-**Steps checked against the Hype Discounts docs on December 7, 2026.** This is part 6 of our [Black Friday discounts series](/blog/shopify-black-friday-sale-guide).
+**Steps checked against the Hype Discounts docs on December 11, 2026.** This is part 6 of our [Black Friday discounts series](/blog/shopify-black-friday-sale-guide).
 
 ## Dana’s story
 
@@ -79,11 +79,11 @@ The **Gift banner** has three states: **Pending state**, **Unlocked state** and 
 
 `{{eligibility_pending}}` shows the spend still needed (with a minimum quantity of items, it shows the full minimum instead) and `{{discount}}` the gift’s value, so a pending line could read “Add `{{eligibility_pending}}` more for a free mug.” Spell variables exactly, with no spaces inside the braces.
 
-The banner shows only on product pages of products under **Customer buys**.
+The banner shows only on product pages of products under **Customer buys**, and lists the first rule with that product.
 
 ## More than one gift rule
 
-With **Multiple rules** on, Hype auto-adds only the gifts of the first **Auto-add to cart** rule the cart meets, so add the rule with the highest minimum first.
+With **Multiple rules** on, Hype auto-adds only the gifts of the first **Auto-add to cart** rule the cart meets, so add the rule with the highest minimum first. If a shopper adds the gift of another rule the cart also meets, checkout discounts it too ([docs](https://discount-docs.usehype.com/docs/gift-with-purchase-89e7ed6a-54cf-4b5d-befe-fc7f0adf7857)).
 
 ## Gifts on code and link campaigns
 

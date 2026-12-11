@@ -88,9 +88,9 @@ Shopify’s [tax override settings](https://help.shopify.com/en/manual/taxes/tax
 
 **GST Pro.** Her invoices come from [GST Pro](https://apps.shopify.com/gst-invoice-pro), and the app’s guide to the new slabs takes three steps:
 
-1. Go to **Settings → Tax settings**.
-2. Find **I sell cloths / footwear**.
-3. Enable the lower slab for after September 22, 2025, and add a threshold.
+1. Go to **Settings → Taxes**.
+2. Find **I sell clothes / footwear**.
+3. Enable **Selling price – Lower slab (After Sept 22, 2025)**, and add a threshold.
 
 The **Products** page then shows a **GST** field and a **Min GST** field for each product. If the selling price is below the threshold, the invoice uses Min GST, and at or above it, GST. So she set GST to 18 and Min GST to 5 on her apparel and bed linen.
 
@@ -100,7 +100,7 @@ For products whose rate doesn’t depend on price, she updated both fields to th
 
 With shipping GST on automatic, shipping takes the highest product rate in the order, so it moved with her rates (see [GST on shipping charges](/blog/gst-on-shipping-charges-shopify)).
 
-Finally, she pulled the **GSTR 1 Full Report and Summary** from **Reports** for September 2025 so her CA could check the orders either side of the date (see [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports)).
+Finally, she pulled the **GSTR 1 Full Report and Summary** from **Reports & Filing** (**Reports** on older versions) for September 2025 so her CA could check the orders either side of the date (see [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports)).
 
 Whenever rates change, update the rate in two places, your checkout and your invoices, from the same date, and test an order before the first real one goes through.
 

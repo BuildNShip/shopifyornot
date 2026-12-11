@@ -16,7 +16,7 @@ A Shopify POS discount doesn’t always behave like the same discount online, an
 
 We’re a Shopify agency, and we don’t build Hype Discounts or have any tie to its developer. This series is an independent walkthrough based on [Hype’s public documentation](https://discount-docs.usehype.com/).
 
-**Steps checked against the Hype Discounts docs on December 7, 2026.** This is part 13 of our [Black Friday discounts series](/blog/shopify-black-friday-sale-guide).
+**Steps checked against the Hype Discounts docs on December 11, 2026.** This is part 13 of our [Black Friday discounts series](/blog/shopify-black-friday-sale-guide).
 
 ## Dana’s story
 
@@ -93,14 +93,16 @@ Hype discounts run wherever Shopify supports discount apps, which isn’t every 
 
 | Where | Works? | What to know |
 | --- | --- | --- |
-| Online store cart and checkout | Yes | Tick **Online Store (and other sales channels)** under **Sales Channels** |
+| Online store cart and checkout, including accelerated checkout | Yes | Tick **Online Store (and other sales channels)** under **Sales Channels** |
+| Headless storefronts | Yes | |
 | Shopify POS | Yes | Automatic campaigns run only at POS Pro locations |
 | B2B | Yes | Choose who qualifies with **B2B customers** under **Customer eligibility** |
-| Draft orders | Partly | Automatic campaigns don’t apply on their own: click **Apply all eligible automatic discounts**. Shipping and Buy X get Y codes aren’t supported |
+| Draft orders | Partly | Automatic campaigns don’t apply on their own: click **Apply all eligible automatic discounts**. An order takes up to 5 codes. Shipping and Buy X get Y codes aren’t supported |
 | A subscription’s first order | Yes | Set **Purchase type** to **Subscription** or **Both** |
 | A subscription’s recurring orders | Partly | The discount isn’t worked out again. A shipping discount on the first order becomes 100% off shipping on every renewal |
 | Order edits at checkout | Partly | The discount isn’t worked out again |
 | Order edits in the admin | No | |
+| Orders from the Create Order API | No | |
 | Pre-orders and Try Before You Buy | No | |
 | Post-purchase page | No | Shopify’s automatic discounts and codes don’t apply there |
 

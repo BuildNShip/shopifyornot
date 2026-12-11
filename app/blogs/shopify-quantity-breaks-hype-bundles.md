@@ -16,7 +16,7 @@ Shopify quantity breaks reward a shopper for buying more of the same product: on
 
 We’re a Shopify agency, and we don’t build Hype Bundles or have any tie to its developer. This guide is an independent walkthrough based on [Hype Bundles’ public documentation](https://bundle-docs.usehype.com/).
 
-**Steps checked against the Hype Bundles docs on December 10, 2026.** This is one of our [Hype Bundles guides](/blog/hype-bundles-review).
+**Steps checked against the Hype Bundles docs on December 11, 2026.** This is one of our [Hype Bundles guides](/blog/hype-bundles-review).
 
 ## Dana’s story
 
@@ -35,7 +35,7 @@ She already runs sales in Hype Discounts, which has its own volume discount. Sin
 
 ## Hype Bundles vs Hype Discounts volume discounts
 
-Hype Bundles is its own app, separate from Hype Discounts, with its own install, setup and plan. The Hype docs say both apps can run volume discounts and advise using one app per product, so two discounts don’t target the same items.
+Hype Bundles is its own app, separate from Hype Discounts, with its own install, setup and plan. Before you approve a plan, the docs suggest comparing it with **Hype Suite**, one subscription for all four Hype apps ([docs](https://bundle-docs.usehype.com/docs/the-hype-apps-f591e016-385f-4a98-ae77-e01a5d7c6a93)). The Hype docs say both apps can run volume discounts and advise using one app per product, so two discounts don’t target the same items.
 
 ## How to set up quantity breaks in Hype Bundles
 
@@ -107,9 +107,10 @@ A volume discount leaves cart lines as they are. Each product stays on its own l
 
 - **Hype Bundles is its own app,** separate from Hype Discounts. Use one app’s volume discount per product.
 - **Each active volume discount uses one of Shopify’s 25 automatic discounts.**
-- **Amount off and Set price can be customized by market;** a percentage is one number.
+- **Amount off and Set price can be customized by market;** a percentage is one number. An offer runs in every market unless you limit it with **Target markets**. Per-market amounts need **Customize amounts for each market** ticked, and unticking it on a volume discount removes them ([docs](https://bundle-docs.usehype.com/docs/sell-in-specific-markets-e244eec4-4e78-4cae-a546-ea6de6cd60f6)).
 - **To combine with other discounts,** tick the types under **Combinations**. Both discounts must allow each other’s type.
 - **A volume discount doesn’t apply to bundles in the cart.**
+- **The editor has no start or end dates.** To schedule a volume discount, ask Shopify Sidekick. It can create one or change its quantity breaks, name or dates, and pause or resume it. You confirm in Hype Bundles with **Create and activate**, **Create draft and continue** or **Save changes** ([docs](https://bundle-docs.usehype.com/docs/use-hype-with-shopify-sidekick-4018ac38-48ed-4c8b-ae9d-15ad49aa1bbc)).
 
 ## How Dana uses it now
 

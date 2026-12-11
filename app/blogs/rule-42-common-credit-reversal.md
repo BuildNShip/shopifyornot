@@ -103,11 +103,11 @@ Example: across the year, her monthly D1 and D2 add up to ₹60,000. Recomputed 
 
 Shopify calculates tax at checkout, but it doesn’t issue GST-compliant invoices or file returns ([Shopify Help Center](https://help.shopify.com/en/manual/taxes/india-gst)). Rule 42 happens in her books and returns.
 
-[GST Pro](https://apps.shopify.com/gst-invoice-pro) isn’t involved in the reversal itself. It doesn’t do accounting, reconcile purchases or compute ITC. What it does give her CA is clean sales data, which is the F side of the formula:
+[GST Pro](https://apps.shopify.com/gst-invoice-pro) doesn’t work out the reversal itself. It doesn’t do accounting or run the Rule 42 formula. Its [Purchases section](/blog/gst-pro-purchases-input-tax-credit) works out claimable credit per bill, and a bill can be marked **Ineligible: permanent reversal (Rules 38/42/43, other)**, which lands in 4(B)(1) of its ITC summary. What it mainly gives her CA is clean sales data, which is the F side of the formula:
 
-- **Reports:** each month she downloads the **GSTR 3B Supply Summary** and **GSTR 1 Full Report and Summary** from **Reports**. See [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports).
+- **Reports:** each month she downloads the **GSTR 3B Supply Summary** and **GSTR 1 Full Report and Summary** from **Reports & Filing** (**Reports** on older versions). See [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports).
 - **Custom Report:** for the annual true-up, an order report with a full-year date range gives her CA turnover for the year.
-- **Product rates:** if she ever adds an exempt product, she sets its HSN code and rate per product. See [HSN codes and GST rates in GST Pro](/blog/gst-pro-hsn-codes-gst-rates). She places a test order to check the invoice.
+- **Product rates:** if she ever adds an exempt product, she sets its HSN code and rate per product, or per HSN code on stores whose menu shows **Products & HSN**. See [HSN codes and GST rates in GST Pro](/blog/gst-pro-hsn-codes-gst-rates). She places a test order to check the invoice.
 
 Her bookkeeper tags each purchase invoice as taxable-only, common or personal, and books FD interest to its own income account, so the CA can see it’s outside E. If you hold deposits alongside a taxable store, keep the interest separate in your books, and let your CA confirm E is zero before anyone reverses credit.
 
@@ -138,6 +138,6 @@ In Table 4(B)(1), as a permanent reversal under Circular 170/02/2022. Rule 42 al
 
 ### Does GST Pro calculate Rule 42 reversal?
 
-No. GST Pro handles invoices and sales reports; the reversal is worked out in your books and filed by your CA.
+No. GST Pro handles invoices and sales reports; the reversal is worked out in your books and filed by your CA. Once your CA has the figure, a bill can be marked **Ineligible: permanent reversal (Rules 38/42/43, other)** in GST Pro’s Purchases section so its ITC summary shows it in 4(B)(1).
 
 **Related:** [Input Tax Credit for Shopify Sellers: What to Claim](/blog/input-tax-credit-shopify-sellers) · [GST Cash Ledger, Credit Ledger and Liability Ledger](/blog/gst-electronic-cash-credit-ledger) · [GST Invoice Format: What a Tax Invoice Must Show](/blog/gst-invoice-format).

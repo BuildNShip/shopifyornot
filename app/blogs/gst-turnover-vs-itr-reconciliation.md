@@ -104,13 +104,13 @@ If a GST figure turns out wrong, the fix is in GST, not in the spreadsheet. Sinc
 
 Shopify calculates tax at checkout, but its [India GST guide](https://help.shopify.com/en/manual/taxes/india-gst) says it doesn’t create GST-compliant bills or file returns. Its **Total sales by order** finance report lists each sale and return with gross sales, discounts, net sales, shipping charges and taxes, which gives the bookkeeper the Shopify side of the shipping and discount lines.
 
-[GST Pro](https://apps.shopify.com/gst-invoice-pro) holds the invoice side. Under **Reports**, Ananya generated these for April 1, 2025 to March 31, 2026:
+[GST Pro](https://apps.shopify.com/gst-invoice-pro) holds the invoice side. Under **Reports & Filing** (**Reports** on older versions), Ananya generated these for April 1, 2025 to March 31, 2026:
 
 - **GSTR 1 Full Report and Summary**, for the outward supplies as invoiced;
 - **GSTR 3B Supply Summary**, for totals by tax head to match against the returns; and
 - a **Custom Report** as an order report, with the fields her bookkeeper asked for, and a second as a refund report, so every credit note can be dated against the year it was declared in.
 
-Each report can be downloaded or sent by email, so she emailed them straight to her bookkeeper. GST Pro doesn’t keep books, post journal entries or file returns, so the matching happens in the bookkeeper’s [accounting software](/blog/accounting-software-shopify-india) and the CA’s working papers.
+Each report can be downloaded or sent by email, so she emailed them straight to her bookkeeper. GST Pro doesn’t keep books, post journal entries or file returns, so the matching happens in the bookkeeper’s [accounting software](/blog/accounting-software-shopify-india) and the CA’s working papers. If that software is Tally Prime, GST Pro’s [Tally integration](https://docs.gstproindia.com/docs/tally-integration-9519b782-dc30-473c-8bb7-9cc026bd18a8) can import sales and credit note vouchers for a date range.
 
 If your figures don’t agree, start from your books and add one explained line at a time; whatever’s left is the part worth chasing.
 

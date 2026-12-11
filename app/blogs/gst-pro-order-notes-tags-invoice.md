@@ -45,6 +45,8 @@ Plan details are on GST Pro’s [plans page](https://docs.gstproindia.com/docs/g
 
 Use **Search settings** at the top of the panel and type “note”, “tag” or “metafield”. Settings vary by template, and GST Pro’s docs don’t list a ready-made toggle for the order note or tags, so you may not find one.
 
+The PO number is the exception. GST Pro’s [Purchases guide](https://docs.gstproindia.com/docs/purchases-record-vendor-bills-and-track-input-tax-credit-89c2a56f-d244-4225-b9ab-8e5e68c36826) says the template editor has a **Show PO Number** toggle under **Order Information**. It prints the PO number captured on the Shopify order. Try it before writing any code.
+
 Don’t confuse two similar-sounding settings. The **custom note** and **footer note** in the Customize panel are fixed text you type once, such as a licence number or terms. They print the same on every invoice. They don’t pull in the customer’s order note.
 
 Product and variant metafields are different: some templates have boxes for them under **Line items**. That’s covered step by step in [showing Shopify metafields on GST invoices](/blog/show-metafields-shopify-gst-invoice).
@@ -85,7 +87,7 @@ GST Pro templates are written in Liquid. In its [Liquid reference](https://docs.
 {{ order.tags | join: ", " }}
 ```
 
-To print only one kind of tag, such as a PO number you tag as `PO-4471`:
+If you keep the PO number in an order tag instead, such as `PO-4471`, print only that kind of tag:
 
 ```liquid
 {% for tag in order.tags %}
@@ -131,7 +133,7 @@ Ask GST Pro AI to show the order note on the invoice, or add `{{ order.note }}` 
 
 ### Can I print only one tag, like the PO number?
 
-Yes. Loop through `order.tags` and print only the tag that starts with your prefix, or ask GST Pro AI to do it.
+Yes. First try the **Show PO Number** toggle under **Order Information** in the template editor. If your PO number lives in a tag, loop through `order.tags` and print only the tag that starts with your prefix, or ask GST Pro AI to do it.
 
 ### Custom field from the cart page not showing on invoice?
 

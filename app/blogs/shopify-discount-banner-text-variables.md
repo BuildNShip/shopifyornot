@@ -17,7 +17,7 @@ A Shopify discount banner goes stale fast when its amounts are typed in by hand.
 
 We’re a Shopify agency, and we don’t build Hype Discounts or have any tie to its developer. This guide is an independent walkthrough based on [Hype’s public documentation](https://discount-docs.usehype.com/).
 
-**Steps checked against the Hype Discounts docs on December 10, 2026.** This is one of our [Hype Discounts guides](/blog/hype-discounts-review).
+**Steps checked against the Hype Discounts docs on December 11, 2026.** This is one of our [Hype Discounts guides](/blog/hype-discounts-review).
 
 ## Dana’s story
 
@@ -34,6 +34,7 @@ She decided to rewrite each block with variables and restyle it in **Design**, w
 - **You want a product-page banner, gift banner, progress banner or volume block to show live amounts.** Use the variables below.
 - **You only need a sitewide strip of text:** our [announcement bar guide](/blog/shopify-black-friday-announcement-bar) covers the Announcement Bar and Toast, which take plain text only.
 - **Your banner is about free shipping:** set the goal first with the [free shipping progress bar guide](/blog/shopify-free-shipping-progress-bar).
+- **You want Cart Goals inside Hype Cart’s drawer:** that’s the **Hype progress bar (in Hype Cart)** block. Hype’s docs list no variables for it; see our [cart drawer progress bar guide](/blog/shopify-cart-drawer-progress-bar).
 
 ## How block variables work
 

@@ -89,7 +89,7 @@ Shopify’s [India GST guide](https://help.shopify.com/en/manual/taxes/india-gst
 
 [GST Pro](https://apps.shopify.com/gst-invoice-pro) already creates her invoices and collects boutique GSTINs at checkout. For April 1, 2027, she works through three things in Q4:
 
-1. **E-invoicing through the IRP.** GST Pro generates e-invoices for B2B orders once her IRP credentials are connected under **Integrations** (see [e-invoicing with GST Pro](/blog/gst-pro-e-invoice-setup)). She checks her plan includes it and tests with a boutique order. For a refund on an e-invoiced order, GST Pro’s docs say to generate the original e-invoice first, then issue the refund and push it to the IRP too.
+1. **E-invoicing through the IRP.** GST Pro generates e-invoices for B2B orders once her IRP credentials are connected under **Integrations** (see [e-invoicing with GST Pro](/blog/gst-pro-e-invoice-setup)). E-invoicing needs the Business plan or above, so she checks her plan, then tests with a boutique order. An **Automatically generate e-invoices** toggle in **Settings → Integrations** covers new domestic B2B orders. For a refund on an e-invoiced order, GST Pro’s docs say to generate the original e-invoice first, then issue the refund and push it to the IRP too.
 2. **6-digit HSN codes.** HSN codes and rates are set per product, so she updates them in bulk by CSV (see [bulk HSN updates by CSV](/blog/bulk-update-hsn-codes-csv-shopify)).
 3. **Reports for GSTR-9C.** Her CA uses the **GSTR 1 Full Report and Summary** and **GSTR 3B Supply Summary** reports for FY 2026-27 when reconciling. GST Pro prepares reports; it doesn’t file GSTR-9 or GSTR-9C.
 

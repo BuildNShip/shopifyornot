@@ -94,13 +94,13 @@ The later route has limits. [Section 37(3)](https://taxinformation.cbic.gov.in/c
 
 Shopify calculates tax at checkout, but it doesn’t issue GST-compliant invoices or file returns, as its [India GST guide](https://help.shopify.com/en/manual/taxes/india-gst) says. Sorting B2C sales into Tables 5 and 7 happens outside Shopify.
 
-Ananya uses [GST Pro](https://apps.shopify.com/gst-invoice-pro) to create a GST invoice for every order, with IGST on her Delhi order and CGST plus SGST on Karnataka orders. Each month, under **Reports**, she generates:
+Ananya uses [GST Pro](https://apps.shopify.com/gst-invoice-pro) to create a GST invoice for every order, with IGST on her Delhi order and CGST plus SGST on Karnataka orders. Each month, under **Reports & Filing** (**Reports** on older versions), she generates:
 
 - **GSTR 1 Full Report and Summary** for her CA’s full working;
 - **GSTR 1 B2C** for her consumer sales;
 - **GSTR 1 B2B** for her boutique buyers.
 
-GST Pro’s documentation doesn’t describe a separate B2CL report. Her CA works from the B2C report instead, picking out inter-State invoices over ₹1 lakh for Table 5 and summarizing the rest by State and rate for Table 7. If her CA wants extra columns, she builds a **Custom Report** (an order report or a refund report) with the fields they choose, for the month’s date range. Refunds come through as credit notes, which her CA matches against Table 9B or nets into Table 7.
+The downloadable reports don’t include a separate B2CL report. GST Pro’s [Automatic Filing](https://docs.gstproindia.com/docs/push-gstr-1-to-the-gst-portal-automatic-filing-1643baef-046b-4486-84d4-1839a7b5cebc) does split them: its review page shows **B2C Large (Table 5)** and **B2C Small (Table 7)** as separate tables before it saves the draft. Without it, her CA works from the B2C report, picking out inter-State invoices over ₹1 lakh for Table 5 and summarizing the rest by State and rate for Table 7. If her CA wants extra columns, she builds a **Custom Report** (an order report or a refund report) with the fields they choose, for the month’s date range. Refunds come through as credit notes, which her CA matches against Table 9B or nets into Table 7.
 
 Two settings help. Collecting the buyer’s GSTIN at checkout moves business buyers into B2B; see [collecting GSTIN with GST Pro](/blog/gst-pro-collect-gstin-b2b). Invoice numbers run per financial year, so each B2CL invoice has a unique number; see [invoice numbering](/blog/gst-pro-invoice-numbers). The report steps are in [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports).
 

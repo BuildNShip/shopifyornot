@@ -105,11 +105,13 @@ Your CA files returns on the GST portal from those books. Each layer should hand
 
 Shopify’s [India GST guide](https://help.shopify.com/en/manual/taxes/india-gst) says Shopify calculates tax but doesn’t create GST-compliant bills or file returns. From the **Orders** page she can also [export orders as a CSV](https://help.shopify.com/en/manual/orders/export-orders).
 
-[GST Pro](https://apps.shopify.com/gst-invoice-pro) is her invoicing layer. It isn’t accounting software, and it doesn’t post journal entries, reconcile GSTR-2B or calculate gateway fees. What it gives her bookkeeper as inputs, from **Reports**:
+[GST Pro](https://apps.shopify.com/gst-invoice-pro) is her invoicing layer. It isn’t accounting software, and it doesn’t reconcile GSTR-2B or calculate gateway fees. What it gives her bookkeeper as inputs, from **Reports & Filing** (called **Reports** on older versions of the app):
 
 - **GSTR 1 Full Report and Summary**, **GSTR 1 B2B** and **GSTR 1 B2C**: sales by invoice, with CGST, SGST and IGST.
 - **GSTR 3B Supply Summary**: monthly sales totals by tax head.
 - **Custom Report**: an order report or a refund report with the fields she picks, for a date range, downloaded or emailed.
+
+Two more inputs help. The [Tally integration](https://docs.gstproindia.com/docs/tally-integration-9519b782-dc30-473c-8bb7-9cc026bd18a8) imports sales and credit note vouchers into Tally Prime 3.0 or above, for a date range or one order at a time. [Purchases](https://docs.gstproindia.com/docs/purchases-record-vendor-bills-and-track-input-tax-credit-89c2a56f-d244-4225-b9ab-8e5e68c36826) records vendor bills, splits their GST and gives a month-wise ITC summary laid out like GSTR-3B Table 4, plus a purchase register CSV.
 
 Each month her bookkeeper imports the order and refund reports, matches them to gateway and courier settlements, and posts purchases against GSTR-2B. See [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports) and [reconciling Shopify sales with GSTR-1](/blog/reconcile-shopify-gstr1-excel).
 
@@ -138,6 +140,6 @@ Section 35 allows electronic accounts. Rule 57 still needs back-ups and records 
 
 ### Can GST Pro replace accounting software?
 
-No. GST Pro issues GST invoices and sales reports; it doesn’t keep books or reconcile GSTR-2B.
+No. GST Pro issues GST invoices and sales reports, sends vouchers to Tally and tracks purchase-side ITC. It doesn’t keep books or reconcile GSTR-2B.
 
 **Related:** [GST Invoice Format: What a Tax Invoice Must Show](/blog/gst-invoice-format) · [GST Journal Entries for Shopify Sales and Refunds](/blog/gst-journal-entries-shopify) · [Reconcile Shopify Sales with GSTR-1 in Excel](/blog/reconcile-shopify-gstr1-excel).

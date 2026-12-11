@@ -20,7 +20,7 @@ If you haven’t set up invoice emails yet, start with [how to send GST invoices
 
 ## First: which route are you using?
 
-GST Pro can get an invoice to the customer in four ways, and each fails differently.
+GST Pro can email an invoice to the customer in four ways, and each fails differently. Customers can also download it with the **Download GST Invoice** button, and it can go out on WhatsApp through [Wavy](https://docs.gstproindia.com/docs/send-gst-invoices-on-whatsapp-with-wavy-e3bf4f83-b61d-4bbf-9171-26382aac1247), a separate app we don’t build. This post covers the four email routes.
 
 | Route | Sent from | Plan in GST Pro |
 | --- | --- | --- |

@@ -93,8 +93,8 @@ Shopify’s help center says it doesn’t calculate tax on restocking fees, and 
 
 [GST Pro](https://apps.shopify.com/gst-invoice-pro) handles those documents:
 
-- **Credit notes.** She issues a credit note against the original invoice from GST Pro’s credit note templates when she refunds. She checked a test return: the credit note should show the net refund (₹3,780 above), not the full order.
-- **Reports.** At month end she pulls a **Custom Report** set as a **refund report** for the month, plus the **GSTR 1 Full Report and Summary** from **Reports**, so her CA sees every refund and the amount kept. See [GSTR-1 reports in GST Pro](/blog/gst-pro-gstr1-reports).
+- **Credit notes.** When she refunds in Shopify, GST Pro prepares a credit note against the original invoice automatically, for the refunded amount only. She finds it on **Orders → Credit Notes**. She checked a test return: the credit note should show the net refund (₹3,780 above), not the full order.
+- **Reports.** At month end she pulls a **Custom Report** set as a **refund report** for the month, plus the **GSTR 1 Full Report and Summary** from **Reports & Filing** (**Reports** on older versions), so her CA sees every refund and the amount kept. See [GSTR-1 reports in GST Pro](/blog/gst-pro-gstr1-reports).
 - **Cancelled pre-orders.** Her CA reviews these separately, since the ₹200 she keeps needs its own treatment.
 
 If you add return fees, check one refund end to end: Shopify’s refund, the credit note and your CA’s report should show the same figure.

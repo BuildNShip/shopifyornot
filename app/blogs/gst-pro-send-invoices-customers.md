@@ -13,7 +13,7 @@ cover:
     alt: "Poster-style cover: an email to a customer with a GST invoice PDF to download"
 ---
 
-An invoice only helps if the customer can get it. GST Pro, the app we build, gives you five ways to deliver invoices, and most stores use two or three together. This guide covers each one and when to use it.
+An invoice only helps if the customer can get it. GST Pro, the app we build, gives you five ways to deliver invoices, and most stores use two or three together. This guide covers each one and when to use it. Invoices can also go out on WhatsApp through Wavy, covered at the end.
 
 Automatic invoice emails, Shopify Flow and bulk print need the Startup plan or above. On the Free plan you can still add the download button to customer accounts, or download the invoice PDF from the order and share it yourself by email or WhatsApp.
 
@@ -43,7 +43,7 @@ GST Pro can send invoice emails through your own mail account using SMTP, so cus
 
 1. Go to the **Automation** page in GST Pro and turn on **Send from My Own Email**.
 
-   ![GST Pro’s Send from My Own Email setting turned on, with the SMTP settings filled in and the Test Email button.](/blog/gst-pro/email-automation-using-smtp-0.webp)
+   ![GST Pro’s Automation page with Send from my own Email enabled, the SMTP Configuration panel and the Test Email button.](/blog/gst-pro/email-automation-using-smtp-0.webp)
 
 2. Enter your SMTP settings (below).
 3. Customize the email subject and body.
@@ -142,7 +142,7 @@ You can select more than 50 orders at a time.
 
 ## And WhatsApp?
 
-Invoices can also go out on WhatsApp through Wavy, a third-party WhatsApp app that connects to GST Pro. We don’t build Wavy. WhatsApp’s own rules on consent and message templates apply; our guide to [WhatsApp order updates on Shopify](/blog/whatsapp-order-updates-shopify) explains them.
+Invoices can also go out on WhatsApp through Wavy, a third-party WhatsApp app that connects to GST Pro. We don’t build Wavy. GST Pro’s [Wavy guide](https://docs.gstproindia.com/docs/send-gst-invoices-on-whatsapp-with-wavy-e3bf4f83-b61d-4bbf-9171-26382aac1247) covers the setup. WhatsApp’s own rules on consent and message templates apply; our guide to [WhatsApp order updates on Shopify](/blog/whatsapp-order-updates-shopify) explains them.
 
 ## Go deeper
 

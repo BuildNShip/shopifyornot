@@ -93,12 +93,12 @@ Shopify’s [location setup guide](https://help.shopify.com/en/manual/fulfillmen
 
 Ananya names the location “Godown 2”, matching her REG-14 entry, so her bookkeeper can tie stock records to the address on the certificate. Moving stock between her two godowns stays a non-taxable movement under one GSTIN, on a delivery challan (see [stock transfers and delivery challans](/blog/stock-transfer-delivery-challan-shopify)).
 
-[GST Pro](https://apps.shopify.com/gst-invoice-pro) has no part in the registration itself. It creates a GST invoice for every Shopify order, with her GSTIN and the CGST+SGST or IGST split by place of supply. Its docs show two invoice address options under settings:
+[GST Pro](https://apps.shopify.com/gst-invoice-pro) has no part in the registration itself. It creates a GST invoice for every Shopify order, with her GSTIN and the CGST+SGST or IGST split by place of supply. Its [docs](https://docs.gstproindia.com/docs/set-up-and-generate-e-invoices-37874fe7-0845-4b24-a1bc-98fce2e375b1) set the invoice’s supplier address in one of two places, depending on the layout:
 
-- a **Store address**, which the app says will appear on invoices; and
-- **Use supplier address from shopify**, which takes the address from the Shopify location.
+- **Settings → Addresses**, where turning off **Override supplier address from Shopify** takes the address from the Shopify location; or
+- on older layouts, **Use supplier address from Shopify** under **Settings → General**, with per-location GSTINs under **Settings → Locations**.
 
-If Ananya turns on the second option, orders packed at Godown 2 would show that address on the invoice, which is one more reason to get it onto her registration first. For the full list of invoice fields, see [what a GST invoice must show](/blog/gst-invoice-format).
+Multiple locations are a Business plan feature. If Ananya uses the Shopify location address, orders packed at Godown 2 would show that address on the invoice, which is one more reason to get it onto her registration first. For the full list of invoice fields, see [what a GST invoice must show](/blog/gst-invoice-format).
 
 If you’re adding a warehouse in your own State, file REG-14 as soon as the lease is signed, then mirror the same address in Shopify.
 

@@ -94,7 +94,7 @@ Ananya uses [GST Pro](https://apps.shopify.com/gst-invoice-pro) on the sales sid
 - **Shipping GST.** Set in the app, for delivery fees she charges. See our [shipping GST guide](/blog/gst-on-shipping-charges-shopify).
 - **Reports.** The **GSTR 1 Full Report and Summary** and **GSTR 3B Supply Summary** give her CA the output side. See our [GSTR-1 reports guide](/blog/gst-pro-gstr1-reports).
 
-GST Pro doesn’t calculate or record gateway fees, reconcile GSTR-2B, or post journal entries. Those belong in her books, kept by her bookkeeper; our guide to [GST journal entries](/blog/gst-journal-entries-shopify) shows one way to record a gateway fee with input tax credit.
+GST Pro doesn’t calculate gateway fees, reconcile GSTR-2B, or post journal entries. Its [Purchases](https://docs.gstproindia.com/docs/purchases-record-vendor-bills-and-track-input-tax-credit-89c2a56f-d244-4225-b9ab-8e5e68c36826) section can record the gateway’s GST invoice as a Services bill from a registered vendor, and shows the claimable credit in a GSTR-3B Table 4 summary. The rest belongs in her books, kept by her bookkeeper; our guide to [GST journal entries](/blog/gst-journal-entries-shopify) shows one way to record a gateway fee with input tax credit.
 
 If your settlements also come in short, read them as two supplies: your sale to the customer, and the gateway’s service to you.
 
@@ -125,6 +125,6 @@ Yes. A COD fee you charge the customer is part of the value of your supply and g
 
 ### Does GST Pro handle gateway fees?
 
-No. GST Pro invoices the customer’s order and reports your sales. Gateway fees and their credit belong in your accounts.
+Partly. GST Pro invoices the customer’s order and reports your sales. You can log the gateway’s GST invoice under **Purchases** to track the input tax credit, but the fee itself belongs in your accounts.
 
 **Related:** [GST Invoice Format: What a Tax Invoice Must Show](/blog/gst-invoice-format) · [GST Return Due Dates for Online Sellers in India](/blog/gst-return-filing-dates) · [GST Journal Entries for Shopify Sales and Refunds](/blog/gst-journal-entries-shopify).

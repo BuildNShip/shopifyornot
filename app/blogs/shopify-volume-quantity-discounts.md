@@ -16,7 +16,7 @@ A Shopify volume discount lowers the price as the shopper buys more: buy 3 and s
 
 We’re a Shopify agency, and we don’t build Hype Discounts or have any tie to its developer. This series is an independent walkthrough based on [Hype’s public documentation](https://discount-docs.usehype.com/).
 
-**Steps checked against the Hype Discounts docs on December 7, 2026.** This is part 9 of our [Black Friday discounts series](/blog/shopify-black-friday-sale-guide).
+**Steps checked against the Hype Discounts docs on December 11, 2026.** This is part 9 of our [Black Friday discounts series](/blog/shopify-black-friday-sale-guide).
 
 ## Dana’s story
 
@@ -76,7 +76,7 @@ Two blocks show the tiers on product pages:
 | | Volume discount selector | Volume discount table |
 | --- | --- | --- |
 | What shoppers see | Tiers to pick from, and a button that adds the chosen tier | A read-only list of tiers |
-| Settings | **Layout** (**Tiles** or **Stack**), **Header**, **Strike off original price**, and a **Title** per tier | **Header**, and **Eligibility** and **Discount** text per tier |
+| Settings | **Layout** (**Tiles, side by side** or **Stack, one option per row**), **Header**, **Strike off original price**, and a **Title** per tier | **Header**, and **Eligibility** and **Discount** text per tier |
 | Badge | **Show badge on tier**, with **Badge text** and **Tier** | None |
 | Add to cart | Has its own button. Your theme’s button stays on the page | Adds nothing to the cart |
 

@@ -16,7 +16,7 @@ When a Shopify discount is not working on Black Friday, every minute it stays br
 
 We’re a Shopify agency, and we don’t build Hype Discounts or have any tie to its developer. This series is an independent walkthrough based on [Hype’s public documentation](https://discount-docs.usehype.com/).
 
-**Steps checked against the Hype Discounts docs on December 7, 2026.** This is part 14 of our [Black Friday discounts series](/blog/shopify-black-friday-sale-guide).
+**Steps checked against the Hype Discounts docs on December 11, 2026.** This is part 14 of our [Black Friday discounts series](/blog/shopify-black-friday-sale-guide).
 
 ## Dana’s story
 
@@ -46,9 +46,10 @@ Hype’s docs end almost every fix the same way: place a test order and look at 
 | No discount at all | The campaign is Draft, Scheduled or Expired | Check its status on **Home** and its **Active dates** |
 | It starts or ends at the wrong hour | **Start Time** and **End Time** use your computer’s time zone, not your store’s | Check the time zone shown in the label ([part 3](/blog/shopify-schedule-black-friday-sale)) |
 | One discount in a campaign never applies | It’s disabled | Choose **Enable discount** from its menu on the **Campaign name & type** step |
-| A second discount is missing | The two aren’t set to combine | Allow it on both ([part 10](/blog/shopify-combine-multiple-discounts)) |
+| A second discount is missing | The two aren’t set to combine. A store with `checkout.liquid` customizations or the Licensify app also can’t combine product and order discounts | Allow it on both ([part 10](/blog/shopify-combine-multiple-discounts)) |
 | No discount in another country | The shopper’s market isn’t in **Target markets** | Add it |
-| Some products aren’t discounted | They’re excluded, or outside the discount’s products. Collection discounts skip gift cards | Check products and exclusions |
+| Some products aren’t discounted | They’re excluded, or outside the discount’s products. Collection discounts skip gift cards | Check products and exclusions. For a gift card, select the product itself |
+| Subscription items aren’t discounted | **Purchase type** is **One-time purchase**, the default | Change it to **Subscription** or **Both** in **Common settings** |
 | The minimum isn’t reached | Shipping doesn’t count, and each minimum counts the product discounts above it | Check the order of discounts |
 | A logged-out shopper or company buyer gets nothing | **Logged-in customers only** is on, or **B2B customers** is **Excluded** | Change it under **Customer eligibility** |
 | A first-time buyer can’t use a code | Shopify adds customers to a segment only after their first order | Set **Customer eligibility** to **All customers**, or give these buyers another code |

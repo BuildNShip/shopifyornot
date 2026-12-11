@@ -76,13 +76,13 @@ You set an HSN code and GST rate per product, edit them in bulk, or sync them fr
 
 ### GSTR reports
 
-GSTR-1 covers B2B, B2C, HSN, and document summaries, with a CSV for offline orders. There is also a GSTR-3B report. Reports run on custom date ranges and export to Excel or PDF.
+GSTR-1 covers B2B, B2C, HSN, and document summaries, with a separate B2B Offline CSV for the GST Returns Offline Tool. There is also a GSTR-3B report. Reports run on custom date ranges and download as Excel files.
 
 This matters more since May 2025. GSTR-1 Table 12 is now split into B2B and B2C tabs, and HSN codes must be picked from a dropdown, per the [GSTN advisory](https://tutorial.gst.gov.in/downloads/news/updated_advisory_hsn_table12_25042025.pdf). An HSN summary already separated by B2B and B2C saves a step at filing time.
 
 ### B2B buyers and GSTIN capture
 
-On the Business plan and above, GST Pro collects a buyer’s GSTIN and company name at checkout, in customer accounts, and on Shopify POS, so the invoice shows the recipient details Rule 46 requires and the buyer can claim input tax credit.
+On the Business plan and above, GST Pro collects a buyer’s GSTIN and company name on the cart page, in the checkout company field, and on Shopify POS, so the invoice shows the recipient details Rule 46 requires and the buyer can claim input tax credit. You can also add a B2B customer’s GSTIN by hand under **Customers**. On the cart page, GST Pro can [check the GSTIN against the GST registry](https://docs.gstproindia.com/docs/verify-customer-gstins-on-the-cart-page-91bc337c-ea5a-4a01-b945-e2d1c81882a8) and refuse cancelled or suspended numbers.
 
 ### E-invoicing (IRN)
 
@@ -92,7 +92,7 @@ There is a deadline to keep in mind. Since April 1, 2025, businesses with turnov
 
 ### E-way bills
 
-Moving goods worth more than ₹50,000 in one consignment needs an e-way bill under [Rule 138](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter16/rule138_v1.00.html), and e-commerce shipments are not exempt. The value counts tax and leaves out exempt goods. GST Pro generates e-way bills from the order on every plan, including Free, for stores on its current version (V2), so high-value and bulk B2B shipments do not need a separate trip to the e-way bill portal.
+Moving goods worth more than ₹50,000 in one consignment needs an e-way bill under [Rule 138](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter16/rule138_v1.00.html), and e-commerce shipments are not exempt. The value counts tax and leaves out exempt goods. GST Pro generates e-way bills from the order at no extra cost for stores on its current version (V2), so high-value and bulk B2B shipments do not need a separate trip to the e-way bill portal. You need a location with a GSTIN, and editing location GSTINs needs the Business plan or above.
 
 ### Several locations, several GSTINs
 
@@ -100,17 +100,21 @@ A business registered in more than one state has a separate GSTIN in each. On th
 
 ### Credit notes
 
-Returns and refunds need credit notes, under [section 34 of the CGST Act](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter7/section34_v1.00.html). GST Pro has credit note templates and reports. A credit note must be declared by November 30 after the end of the financial year, or by the annual return date if earlier, so issue them as refunds happen.
+Returns and refunds need credit notes, under [section 34 of the CGST Act](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter7/section34_v1.00.html). GST Pro creates the credit note automatically when an order is refunded, partially refunded or voided, and lists it under **Orders → Credit Notes**, where you can download them in bulk or email them automatically. A credit note must be declared by November 30 after the end of the financial year, or by the annual return date if earlier, so issue them as refunds happen.
 
 ### Delivery to customers
 
-Invoices can be emailed automatically through your own SMTP account, such as Gmail. You can add an invoice link to Shopify’s order emails, and customers can download invoices from their account.
+Invoices can be emailed automatically through your own SMTP account, such as Gmail, or sent by GST Pro without any SMTP setup. You can add an invoice link to Shopify’s order emails, and customers can download invoices from their account.
 
 Invoices can also go out on WhatsApp through Wavy, a third-party WhatsApp app that connects to GST Pro. We don’t build Wavy. It is its own install with its own plan, so count it in the cost if you want WhatsApp delivery. WhatsApp’s rules on consent and templates still apply; see our guide to [WhatsApp order updates on Shopify](/blog/whatsapp-order-updates-shopify).
 
 ### Integrations
 
 GST Pro works with Shopify POS, Shopify Flow, Order Printer, and Shopflo. It also connects to Tally, so invoices reach your books without re-keying. Tally is one of the integrations merchants mention most in our App Store reviews.
+
+### Purchases, AI and filing
+
+On V2, the **Purchases** section records vendor bills and gives a month-wise input tax credit summary laid out like GSTR-3B Table 4 ([Purchases in GST Pro](/blog/gst-pro-purchases-input-tax-credit)). **Automatic Filing** builds the month’s GSTR-1 and saves it to the GST portal as a draft. On paid plans, [GST Pro AI](https://docs.gstproindia.com/docs/edit-invoice-templates-with-gst-pro-ai-77e92962-1c90-451c-9517-7deae5ca3ac8) edits invoice templates from a plain-English request, and an [MCP connector](https://docs.gstproindia.com/docs/connect-claude-or-chatgpt-to-gst-pro-mcp-e0488749-9ab3-4cbc-bb03-9f952116639f) lets you edit the same templates from Claude or ChatGPT.
 
 ## What it does not do
 
@@ -121,13 +125,13 @@ We would rather you hear this from us than find it after installing:
 
 ## Pricing
 
-As listed on the [App Store](https://apps.shopify.com/gst-invoice-pro) for an Indian store, billed in your store’s currency every 30 days. Order limits are based on the previous month’s orders. Every paid plan has a 7-day free trial.
+As listed on the [App Store](https://apps.shopify.com/gst-invoice-pro) for an Indian store, billed in your store’s currency every 30 days. Order limits are based on the previous month’s orders. Every paid plan has a 7-day free trial, given once per store.
 
 | Plan | Monthly | Yearly | Orders a month | Adds |
 | --- | --- | --- | --- | --- |
-| Free | ₹0 | – | 50 | Automatic invoices, multiple templates, tax by address |
-| Startup | ₹925.53 | ₹6,543.20 | 300 | Bulk printing, automatic invoice emails, GST reports |
-| Business | ₹1,867.88 | ₹18,604.04 | 2,500 | GSTIN capture, several locations, integrations, e-invoicing |
+| Free | ₹0 | – | 50 | Automatic invoices, invoice templates, tax by address |
+| Startup | ₹925.53 | ₹6,543.20 | 300 | Bulk printing, automatic invoice emails, GST reports, Shopify Flow, GST Pro AI |
+| Business | ₹1,867.88 | ₹18,604.04 | 2,500 | GSTIN capture, several locations, integrations, e-invoicing, multiple templates |
 | Advanced | ₹6,542.27 | ₹51,418.21 | Unlimited | POS printing, priority WhatsApp and phone support |
 
 Paid yearly, the plans work out to about ₹545, ₹1,550, and ₹4,285 a month.
@@ -190,7 +194,7 @@ Yes, on the Business plan and above. E-invoicing is required once aggregate turn
 
 ### Does GST Pro generate e-way bills?
 
-Yes, on every plan including Free, for stores on GST Pro V2. E-way bills are needed for consignments above ₹50,000, and GST Pro generates them from the order; see [e-way bills in GST Pro](/blog/gst-pro-e-way-bill-shopify).
+Yes, at no extra cost for stores on GST Pro V2. You need a location with a GSTIN, and editing location GSTINs needs the Business plan or above. E-way bills are needed for consignments above ₹50,000, and GST Pro generates them from the order; see [e-way bills in GST Pro](/blog/gst-pro-e-way-bill-shopify).
 
 ### Can GST Pro send invoices on WhatsApp?
 
@@ -202,11 +206,11 @@ Yes. GST Pro connects to Tally, so invoices reach your accounts without re-enter
 
 ### Can customers add their GSTIN at checkout?
 
-Yes, on the Business plan and above, at checkout, in customer accounts, and on Shopify POS.
+Yes, on the Business plan and above, on the cart page, in the checkout company field, and on Shopify POS.
 
 ### Does GST Pro file my GST returns?
 
-No. It prepares GSTR-1 and GSTR-3B reports. Filing is done on the GST portal by you or your accountant.
+No. It prepares GSTR-1 and GSTR-3B reports, and on V2 it can save GSTR-1 to the GST portal as a draft. Filing is done on the GST portal by you or your accountant.
 
 ### Do I need 4-digit or 6-digit HSN codes?
 

@@ -16,7 +16,7 @@ A Shopify automatic discount applies on its own, a code waits for the customer t
 
 We’re a Shopify agency, and we don’t build Hype Discounts or have any tie to its developer. This series is an independent walkthrough based on [Hype’s public documentation](https://discount-docs.usehype.com/).
 
-**Steps checked against the Hype Discounts docs on December 7, 2026.** This is part 2 of our [Black Friday discounts series](/blog/shopify-black-friday-sale-guide).
+**Steps checked against the Hype Discounts docs on December 11, 2026.** This is part 2 of our [Black Friday discounts series](/blog/shopify-black-friday-sale-guide).
 
 ## Dana’s story
 
@@ -118,6 +118,7 @@ For the strictest limit, also turn on **Logged-in customers only** under **Custo
 - **Choose the type before you save Common settings.** An automatic campaign’s type locks once its **Common settings** are saved. The lock is on automatic campaigns, so a code campaign can still be switched.
 - **Switching between a code and Automatic replaces the Shopify discount.** Usage limits reset, and the switch can fail if the code or title was already used.
 - **To move a saved automatic offer to a code,** create a new code campaign and click **Disable Campaign** on the automatic one.
+- **Bulk codes from another app work too.** If an app adds bulk codes to the campaign’s discount, **Home** shows a count such as **500 Codes**. The **Discount code** field locks, with a link to **View codes in Shopify**, and blocks show each customer’s own code ([docs](https://discount-docs.usehype.com/docs/automatic-code-and-link-campaigns-eafd70e7-62ba-4896-9668-141446d5ddf8)).
 
 ## How Dana uses it now
 

@@ -17,7 +17,7 @@ An e-way bill is the electronic record GST requires before goods worth more than
 
 We’re a Shopify agency running stores for Indian brands, and GST Pro is the GST invoice app we build and use across them. The steps below are the ones we follow on our clients’ stores.
 
-**Steps checked against the [GST Pro documentation](https://docs.gstproindia.com/) on December 10, 2026.** This is part 11 of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify).
+**Steps checked against the [GST Pro documentation](https://docs.gstproindia.com/) on December 11, 2026.** This is part 11 of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify).
 
 ## A typical case
 
@@ -45,7 +45,7 @@ Example: 650 km by road gives four days (200 + 200 + 200 + 50 km).
 ## Before you start
 
 - GST Pro on the current version (V2).
-- At least one location with a GSTIN, set under **Settings → Addresses**. E-way bills themselves are on every GST Pro plan, including Free, for stores on GST Pro V2. If the **E-Way Bill portal** card shows **No GSTINs found on your locations**, add a GSTIN to a location first.
+- At least one location with a GSTIN, set under **Settings → Addresses**. Generating e-way bills has no extra cost on GST Pro V2, but editing location GSTINs needs the **Locations** feature, which is on the **Business** plan and above. If the **E-Way Bill portal** card shows **No GSTINs found on your locations**, add a GSTIN to a location first.
 - HSN codes on every product. See [HSN codes and GST rates](/blog/gst-pro-hsn-codes-gst-rates).
 - E-invoicing is not required. If an order has an IRN, the e-way bill shows it.
 

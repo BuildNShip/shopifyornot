@@ -127,7 +127,7 @@ Shopify’s [India GST guide](https://help.shopify.com/en/manual/taxes/india-gst
 
 - **Shipping GST:** set in the app. See [GST on shipping charges](/blog/gst-on-shipping-charges-shopify).
 - **Exports:** turn on zero GST for international orders.
-- **Reports:** each month she sends her CA the **GSTR 1 Full Report and Summary** and **GSTR 3B Supply Summary** from **Reports**, with totals by head. See [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports).
+- **Reports:** each month she sends her CA the **GSTR 1 Full Report and Summary** and **GSTR 3B Supply Summary** from **Reports & Filing** (**Reports** on older versions), with totals by head. See [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports).
 
 After setup, she placed a test order to Karnataka and one to another State, and checked that the first showed CGST + SGST and the second IGST. If you sell the same way, run that two-order test before trusting the split.
 

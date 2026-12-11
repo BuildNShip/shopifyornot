@@ -16,7 +16,7 @@ A Shopify sitewide discount is the simplest Black Friday offer: one percentage o
 
 We’re a Shopify agency, and we don’t build Hype Discounts or have any tie to its developer. This series is an independent walkthrough based on [Hype’s public documentation](https://discount-docs.usehype.com/).
 
-**Steps checked against the Hype Discounts docs on December 7, 2026.** This is part 4 of our [Black Friday discounts series](/blog/shopify-black-friday-sale-guide).
+**Steps checked against the Hype Discounts docs on December 11, 2026.** This is part 4 of our [Black Friday discounts series](/blog/shopify-black-friday-sale-guide).
 
 ## Dana’s story
 
@@ -109,6 +109,7 @@ Both limits are under **Usage limits** and start off:
 - **An Order Discount’s Amount comes off once,** not off each item. If every item in the cart is excluded, no discount applies.
 - **Hype can’t discount a single variant.** Campaigns target products and collections, so a match covers every variant.
 - **A long list of individual products can stop a discount** with no error. Put them in a collection and use that instead ([part 14](/blog/shopify-discount-not-working)).
+- **A campaign can use up to 100 collections,** counting included and excluded ones across all its discounts. That’s a Shopify limit listed in Hype’s [discount limits](https://discount-docs.usehype.com/docs/shopify-discount-limits-a106bf9c-09f5-4b4e-a77e-c2358af9f05a).
 
 ## How Dana uses it now
 

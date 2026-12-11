@@ -17,7 +17,7 @@ A business buyer can only claim input tax credit if your invoice shows their GST
 
 We’re a Shopify agency running stores for Indian brands, and GST Pro is the GST invoice app we build and use across them. The steps below are the ones we follow on our clients’ stores.
 
-**Steps checked against the [GST Pro documentation](https://docs.gstproindia.com/) on December 10, 2026.** This is part 7 of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify).
+**Steps checked against the [GST Pro documentation](https://docs.gstproindia.com/) on December 11, 2026.** This is part 7 of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify).
 
 Under [Rule 46](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter6/rule46_v1.00.html), an invoice to a registered recipient must show their name, address, and GSTIN.
 
@@ -111,7 +111,7 @@ Tell customers the format in the label or nearby help text, and place a test ord
 
 **One-time setup:**
 
-1. Go to **Shopify admin → Sales channels → Point of Sale → Settings → POS apps**.
+1. Go to **Shopify admin → Point of Sale → Settings → POS apps**.
 2. Click **Add GSTIN and Company Name to Cart**.
 3. Click **Add** next to the Smart Grid tile.
 
@@ -129,10 +129,10 @@ Tell customers the format in the label or nearby help text, and place a test ord
 
 When a buyer emails their GSTIN after ordering:
 
-1. Open the order in Shopify.
-2. Scroll to the GST Pro section and find **Customers**.
-3. Click **Add B2B Customer**, search for the customer, and enter the GST number and company name.
-4. Save, and check the order page shows the details.
+1. Open GST Pro and go to **Customers**.
+2. Click **Add B2B Customer**, search for the customer, and enter the GST number and company name.
+3. Click **Submit**.
+4. Go back to the order page and check it shows the details.
 
 Then print or send the invoice again. GST Pro builds it fresh each time, so the new copy carries the buyer’s GSTIN. A PDF you sent earlier does not update on its own.
 

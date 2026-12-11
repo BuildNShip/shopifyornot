@@ -16,7 +16,7 @@ This Hype Upsell review is for Shopify merchants who want to offer one more prod
 
 We’re a Shopify agency, and we don’t build Hype Upsell or have any tie to its developer. This guide is an independent walkthrough based on [Hype Upsell’s public documentation](https://upsell-docs.usehype.com/).
 
-**Steps checked against the Hype Upsell docs on December 10, 2026.** Hype Upsell is on the [Shopify App Store](https://apps.shopify.com/hype-upsell).
+**Steps checked against the Hype Upsell docs on December 11, 2026.** Hype Upsell is on the [Shopify App Store](https://apps.shopify.com/hype-upsell).
 
 ## Dana’s story
 
@@ -113,6 +113,8 @@ A plan code from Hype’s team can lengthen the trial or lower your Hype bill. R
 | Scale: 2,501 and up | $149 | $79 |
 
 If you already pay for one Hype app, upgrade from that app, or you’ll pay for both. Upgrading has no free trial.
+
+If you cancel Hype Suite or uninstall the app that holds it, Suite access ends at once in that app. The other Hype apps keep it for 72 hours, and their **Plan** page shows **Cancellation grace**. The docs advise leaving the holding app installed ([docs](https://upsell-docs.usehype.com/docs/the-hype-suite-subscription-1f2ac13d-ac32-4f38-9d21-8660ebf7f6a0)).
 
 ## Cancel, uninstall and refunds
 

@@ -99,14 +99,14 @@ If a **supplier** of hers is suspended, the risk is hers. A suspended supplier s
 
 Shopify’s [India GST guide](https://help.shopify.com/en/manual/taxes/india-gst) says Shopify calculates tax at checkout but doesn’t issue GST-compliant invoices or file returns. A GSTIN’s status is something she checks herself, on the portal.
 
-For the Kochi order, she uses [GST Pro](https://apps.shopify.com/gst-invoice-pro), which collects the buyer’s GSTIN and company name on B2B orders. Before invoicing, she runs the GSTIN through the portal’s [Search Taxpayer](https://tutorial.gst.gov.in/userguide/taxpayersdashboard/Search_Taxpayer_manual.htm) tool; the manual notes that an auto-suspended GSTIN is shown with its effective date. She keeps a screenshot with the order. See [how to verify a GSTIN](/blog/verify-gstin-online).
+For the Kochi order, she uses [GST Pro](https://apps.shopify.com/gst-invoice-pro), which collects the buyer’s GSTIN and company name on B2B orders. Before invoicing, she runs the GSTIN through the portal’s [Search Taxpayer](https://tutorial.gst.gov.in/userguide/taxpayersdashboard/Search_Taxpayer_manual.htm) tool; the manual notes that an auto-suspended GSTIN is shown with its effective date. She keeps a screenshot with the order. On the Business plan and above, GST Pro can also [check GSTINs against the GST registry](https://docs.gstproindia.com/docs/verify-customer-gstins-on-the-cart-page-91bc337c-ea5a-4a01-b945-e2d1c81882a8) on the cart page, and it won’t save a cancelled or suspended one. That catches some of these before the order is placed. See [how to verify a GSTIN](/blog/verify-gstin-online).
 
-For her own missed returns, she downloads from **Reports**:
+For her own missed returns, she downloads from **Reports & Filing** (**Reports** on older versions):
 
 - the **GSTR 1 Full Report and Summary**, for each missing month;
 - the **GSTR 3B Supply Summary**, for each missing month.
 
-She sends them to her CA, so the returns go in without waiting for her to rebuild the numbers. GST Pro doesn’t file returns; her CA does. See [GSTR-1 reports in GST Pro](/blog/gst-pro-gstr1-reports).
+She sends them to her CA, so the returns go in without waiting for her to rebuild the numbers. GST Pro doesn’t file returns; her CA does. On the current version (V2), [Automatic Filing](https://docs.gstproindia.com/docs/push-gstr-1-to-the-gst-portal-automatic-filing-1643baef-046b-4486-84d4-1839a7b5cebc) can save a monthly GSTR-1 to the portal as a draft, using its own portal connection, but the filing itself stays on gst.gov.in. See [GSTR-1 reports in GST Pro](/blog/gst-pro-gstr1-reports).
 
 If her own registration were ever suspended, Rule 21A bars tax invoices for that period. GST Pro creates invoices for Shopify orders, so she’d ask her CA how to handle any orders during the suspension before they go out. Once the suspension is revoked, invoicing carries on as usual.
 

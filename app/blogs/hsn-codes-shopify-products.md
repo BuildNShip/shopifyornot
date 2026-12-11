@@ -146,6 +146,8 @@ Ananya uses [GST Pro](https://apps.shopify.com/gst-invoice-pro), where the HSN c
 - **CSV import**, for large catalogs like hers. See [bulk-updating HSN codes by CSV](/blog/bulk-update-hsn-codes-csv-shopify).
 - **HS code sync**, which pulls the codes already saved in Shopify.
 
+On stores whose GST Pro menu shows **Products & HSN**, it works the other way round. The GST rate belongs to the HSN code, added under the **All HSN's** tab, and each product takes the rate of the HSN assigned to it: by **Edit HSN Manually**, **Bulk edit as CSV**, **Collection Rules**, or **Apply Default HSN** as a fallback. A product with no HSN prints at 18% ([GST Pro’s docs](https://docs.gstproindia.com/docs/why-gst-pro-shows-18-gst-instead-of-the-shopify-tax-rate-c63f2a30-0971-46de-9228-c6e6061e16a9)).
+
 The step-by-step is in [HSN codes and GST rates in GST Pro](/blog/gst-pro-hsn-codes-gst-rates). GST Pro’s GSTR-1 reports then group her sales by these codes; see [GSTR-1 reports in GST Pro](/blog/gst-pro-gstr1-reports).
 
 If you sell the same way, map codes to product types, not SKUs, and have your CA confirm the doubtful ones.

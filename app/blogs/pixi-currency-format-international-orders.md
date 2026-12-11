@@ -17,7 +17,7 @@ The first time a customer abroad orders from you, the invoice suddenly matters i
 
 We’re a Shopify agency running stores for Indian brands, and we build Pixi Order Printer, the invoice and order document app this series covers.
 
-**Steps checked against the [Pixi documentation](https://pixi.rldocs.com/) on December 10, 2026.** This is part 14 of our [Pixi series](/blog/pixi-order-printer-shopify-guide).
+**Steps checked against the [Pixi documentation](https://pixi.rldocs.com/) on December 11, 2026.** This is part 14 of our [Pixi series](/blog/pixi-order-printer-shopify-guide).
 
 ## Nisha’s story
 
@@ -66,8 +66,8 @@ Pixi replaces each variable with the amount from Shopify.
 When one template needs its own format, change it in the code.
 
 1. Click **Templates** in the left sidebar.
-2. Select your template.
-3. Switch to the **Code** tab.
+2. Select your template and click **Customize**.
+3. Open the **Code editor** (on the **Liquid** tab).
 4. In the billing section of the invoice, add a money filter to the amount.
 
    ![Pixi’s code editor with a money_format filter on an amount, beside the invoice preview.](/blog/pixi/currency-1.webp)
@@ -112,7 +112,7 @@ Yes. Use `{{ amount_no_decimals }}` or `{{ amount_no_decimals_with_comma_separat
 
 ### How do I use money_format in a Pixi template?
 
-In the template’s Code tab, add `| money_format: '${{amount}}'` to an amount, as in the docs example for the order total.
+In the template’s Code editor (**Customize → Code editor**), add `| money_format: '${{amount}}'` to an amount, as in the docs example for the order total.
 
 ### Does a custom currency format in code need the Plus plan?
 

@@ -169,14 +169,14 @@ QRMP filers deposit tax through PMT-06 by the 25th for the first two months of a
 
 Shopify calculates tax at checkout, but it [doesn’t create a GST-compliant bill or file your taxes](https://help.shopify.com/en/manual/taxes/india-gst). It also isn’t an accounting system, so these entries live in her bookkeeper’s books.
 
-[GST Pro](https://apps.shopify.com/gst-invoice-pro), our app, doesn’t post journal entries either. What it gives her bookkeeper are the figures to post from:
+[GST Pro](https://apps.shopify.com/gst-invoice-pro), our app, isn’t accounting software either. If her bookkeeper uses Tally Prime 3.0 or above, its [Tally integration](https://docs.gstproindia.com/docs/tally-integration-9519b782-dc30-473c-8bb7-9cc026bd18a8) imports sales and credit note vouchers for a date range, or one order at a time. Otherwise it gives her bookkeeper the figures to post from:
 
 - a GST invoice for every Shopify order, with **CGST+SGST or IGST** split by place of supply, which feeds entries 1 and 2;
 - credit notes and refund data, which feed entry 5;
-- the **GSTR 1 Full Report and Summary** and **GSTR 3B Supply Summary** under **Reports**, which give monthly output tax totals by head for the set-off;
+- the **GSTR 1 Full Report and Summary** and **GSTR 3B Supply Summary** under **Reports & Filing** (**Reports** on older versions), which give monthly output tax totals by head for the set-off;
 - a **Custom Report** (order or refund report) for any date range, if the bookkeeper prefers to post summary entries.
 
-Input tax credit (entries 3 and 4) comes from her purchase bills and GSTR-2B, not from GST Pro. Before posting, Ananya checks the totals; see [reconciling Shopify sales with GSTR-1 in Excel](/blog/reconcile-shopify-gstr1-excel) and [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports).
+Input tax credit (entries 3 and 4) comes from her purchase bills and GSTR-2B. If she records those bills in GST Pro’s [Purchases](https://docs.gstproindia.com/docs/purchases-record-vendor-bills-and-track-input-tax-credit-89c2a56f-d244-4225-b9ab-8e5e68c36826) section, it adds a month-wise ITC summary and a purchase register CSV to post from. Before posting, Ananya checks the totals; see [reconciling Shopify sales with GSTR-1 in Excel](/blog/reconcile-shopify-gstr1-excel) and [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports).
 
 If you sell the same way, hand your bookkeeper these seven patterns and the monthly reports, and let your CA confirm the ledgers and the credit you can claim.
 
@@ -206,6 +206,6 @@ Generally yes, if the gateway’s invoice carries your GSTIN and appears in GSTR
 
 ### Does GST Pro post journal entries?
 
-No. GST Pro issues invoices and credit notes and produces GSTR-1 and GSTR-3B reports; your accountant posts the entries from those figures.
+Not into its own books. GST Pro issues invoices and credit notes and produces GSTR-1 and GSTR-3B reports. Its Tally integration can import sales and credit note vouchers into Tally Prime; otherwise your accountant posts the entries from those figures.
 
 **Related:** [GST Invoice Format: What a Tax Invoice Must Show](/blog/gst-invoice-format) · [GST Return Due Dates for Online Sellers in India](/blog/gst-return-filing-dates) · [GST on Payment Gateway Fees for Shopify Stores](/blog/gst-on-payment-gateway-charges-shopify).

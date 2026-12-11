@@ -98,14 +98,14 @@ The note reaches the boutique through the [Invoice Management System (IMS)](/blo
 
 Shopify calculates tax at checkout but doesn’t issue GST-compliant invoices or file returns, as [Shopify’s India GST help page](https://help.shopify.com/en/manual/taxes/india-gst) says. Debit notes are outside Shopify too.
 
-Ananya uses [GST Pro](https://apps.shopify.com/gst-invoice-pro), which created the original B2B invoices with each boutique’s GSTIN (see [collecting buyer GSTINs](/blog/gst-pro-collect-gstin-b2b)) and IGST by place of supply. Its documented features include credit note templates and reports, but not debit notes, so she handles those elsewhere.
+Ananya uses [GST Pro](https://apps.shopify.com/gst-invoice-pro), which created the original B2B invoices with each boutique’s GSTIN (see [collecting buyer GSTINs](/blog/gst-pro-collect-gstin-b2b)) and IGST by place of supply. It prepares credit notes automatically when an order is refunded, partially refunded or voided in Shopify, but its docs don’t describe debit notes, so she handles those elsewhere.
 
 What she does:
 
 1. **Finds the original invoices** in GST Pro, so each debit note quotes the right invoice number and date.
 2. **Has her CA or bookkeeper issue the debit notes** from their accounting software, in a separate series such as `DN/26-27/001`. Rule 53 allows more than one series, and her [invoice numbers](/blog/gst-pro-invoice-numbers) stay untouched.
 3. **Sends the notes to both boutiques** and collects the ₹5,250 and ₹1,050.
-4. **Gives her CA the details for Table 9B.** She still downloads **GSTR 1 B2B** from GST Pro’s **Reports** for her invoices (see [GSTR-1 reports in GST Pro](/blog/gst-pro-gstr1-reports)), but a note made outside the app won’t be in that export, so her CA adds it separately.
+4. **Gives her CA the details for Table 9B.** She still downloads **GSTR 1 B2B** from GST Pro’s **Reports & Filing** (**Reports** on older versions) for her invoices (see [GSTR-1 reports in GST Pro](/blog/gst-pro-gstr1-reports)), but a note made outside the app won’t be in that export, so her CA adds it separately.
 5. **Fixes the cause:** an updated price list, and freight agreed in writing.
 
 Whatever app you invoice with, check whether it issues debit notes; if not, issue them elsewhere and get them into Table 9B for the month of issue.

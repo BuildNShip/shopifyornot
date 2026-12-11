@@ -112,9 +112,9 @@ The money sits in the cash ledger until it’s used to pay the liability in GSTR
 
 Shopify calculates tax at checkout, but its [India GST guide](https://help.shopify.com/en/manual/taxes/india-gst) says it doesn’t file your taxes. Filing and paying happen on the GST portal, in Ananya’s case by her CA.
 
-[GST Pro](https://apps.shopify.com/gst-invoice-pro)’s part is the data behind those returns. Under **Reports**, it has **GSTR 1 Full Report and Summary**, **GSTR 1 B2B**, **GSTR 1 B2C** and **GSTR 3B Supply Summary**, plus a **Custom Report** for orders or refunds. The B2B report downloads as a CSV for the GST Returns Offline Tool. See [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports) and [the GSTR-1 B2B offline tool](/blog/gstr1-b2b-offline-tool-shopify).
+[GST Pro](https://apps.shopify.com/gst-invoice-pro)’s part is the data behind those returns. Under **Reports & Filing** (**Reports** on older versions), it has **GSTR 1 Full Report and Summary**, **GSTR 1 B2B**, **GSTR 1 B2C** and **GSTR 3B Supply Summary**, plus a **Custom Report** for orders or refunds. For the GST Returns Offline Tool, there’s a separate **GSTR-1 — B2B Offline (CSV)** preset. See [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports) and [the GSTR-1 B2B offline tool](/blog/gstr1-b2b-offline-tool-shopify).
 
-GST Pro doesn’t file returns, make payments or show your portal status. So after her CA files, Ananya runs the checks above: Track Return Status for the return, the challan’s CPIN for the payment, and the cash ledger for where the money went. If your CA files for you, a quick monthly check like this shows what was done on your behalf.
+GST Pro doesn’t file returns, make payments or show your portal status. On the current version (V2), its [Automatic Filing](https://docs.gstproindia.com/docs/push-gstr-1-to-the-gst-portal-automatic-filing-1643baef-046b-4486-84d4-1839a7b5cebc) can save a monthly GSTR-1 to the portal as a draft, through its own portal connection, but filing still happens on gst.gov.in. So after her CA files, Ananya runs the checks above: Track Return Status for the return, the challan’s CPIN for the payment, and the cash ledger for where the money went. If your CA files for you, a quick monthly check like this shows what was done on your behalf.
 
 ## Good to know
 

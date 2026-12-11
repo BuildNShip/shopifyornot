@@ -96,9 +96,9 @@ Her POS orders land in the same Shopify admin as her online orders.
 **Where [GST Pro](https://apps.shopify.com/gst-invoice-pro) fits.** Ananya already uses GST Pro, which creates a GST invoice for every Shopify order, POS included, with CGST+SGST or IGST split by place of supply. At her counter:
 
 - **GSTIN and company name:** when the boutique owner asks, staff add them during the sale through GST Pro’s POS tile, so she gets a proper invoice.
-- **Printing:** staff print the GST invoice from the POS order, or Ananya bulk-prints later.
+- **Printing:** staff print the GST invoice from the POS order, or Ananya bulk-prints later. POS print is on the Advanced plan and bulk print on Startup and above ([GST Pro plans](https://docs.gstproindia.com/docs/gst-pro-plans-eligibility-billing-and-cancellation-649578cb-a420-4e4c-a540-8e90934e9c98)).
 - **HSN codes and rates:** set per product, by bulk edit or CSV. See [HSN codes and GST rates in GST Pro](/blog/gst-pro-hsn-codes-gst-rates).
-- **One series, one set of reports:** her POS and online orders share one [invoice numbering](/blog/gst-pro-invoice-numbers) series and the reports under **Reports**, including **GSTR 1 B2B** and **GSTR 1 B2C**. See [GSTR-1 reports in GST Pro](/blog/gst-pro-gstr1-reports).
+- **One series, one set of reports:** her POS and online orders share one [invoice numbering](/blog/gst-pro-invoice-numbers) series and the reports under **Reports & Filing** (**Reports** on older versions), including **GSTR 1 B2B** and **GSTR 1 B2C**. See [GSTR-1 reports in GST Pro](/blog/gst-pro-gstr1-reports).
 
 For the setup and the counter workflow step by step, follow our [GST invoices on Shopify POS](/blog/gst-invoice-shopify-pos) guide.
 

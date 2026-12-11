@@ -85,7 +85,7 @@ GST Pro’s docs don’t say which date prints on the standard invoice, or wheth
 
 - **One rule for the team:** she invoices when the order is placed, so the invoice always exists before the parcel leaves and Section 31(1) is never missed.
 - **Month-end check:** on the last working day she exports orders and compares **Created at** with **Fulfilled at**, so her CA knows which invoices fall in this month but ship next month.
-- **Cancellations:** an order cancelled after its invoice gets a credit note, never a deleted invoice. Our [GST Pro credit notes guide](/blog/gst-pro-credit-notes-refunds) shows how.
+- **Cancellations:** an order cancelled after its invoice gets a credit note, never a deleted invoice. In GST Pro, cancelling alone doesn’t create one: the credit note appears once she refunds or voids the order in Shopify. Our [GST Pro credit notes guide](/blog/gst-pro-credit-notes-refunds) shows how.
 - **COD:** she doesn’t wait for the courier’s remittance; the invoice already exists.
 - **Test order:** she confirmed which date her GST Pro invoice prints before relying on it.
 

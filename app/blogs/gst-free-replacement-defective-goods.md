@@ -80,7 +80,7 @@ Shopify gives her two ways to send the free kurta:
 
 Shopify calculates tax at checkout, but it [doesn’t issue GST-compliant invoices or file returns](https://help.shopify.com/en/manual/taxes/india-gst).
 
-Ananya uses [GST Pro](https://apps.shopify.com/gst-invoice-pro) to create a GST invoice for every Shopify order. That’s the catch here: a replacement made as a new Shopify order may get its own invoice too. Before the batch went out, she placed one test replacement and checked what the app produced for a ₹0 order. She talked it through with her CA: a zero-value invoice for a free replacement, or a delivery challan and no invoice. For the ten refunds, she used GST Pro’s credit note templates, and each month she sends her CA the reports from **Reports** (see [GSTR-1 reports in GST Pro](/blog/gst-pro-gstr1-reports)).
+Ananya uses [GST Pro](https://apps.shopify.com/gst-invoice-pro) to create a GST invoice for every Shopify order. That’s the catch here: a replacement made as a new Shopify order may get its own invoice too. Before the batch went out, she placed one test replacement and checked what the app produced for a ₹0 order. She talked it through with her CA: a zero-value invoice for a free replacement, or a delivery challan and no invoice. For the ten refunds, GST Pro prepared a credit note automatically once each order was refunded in Shopify, listed under **Orders → Credit Notes**. Each month she sends her CA the reports from **Reports & Filing** (**Reports** on older versions; see [GSTR-1 reports in GST Pro](/blog/gst-pro-gstr1-reports)).
 
 If you sell your own products with a defect-replacement promise, write it into your policy and test one replacement end to end before you ship a batch.
 

@@ -16,7 +16,7 @@ This Hype Bundles review is for Shopify merchants deciding whether a bundle app 
 
 We’re a Shopify agency, and we don’t build Hype Bundles or have any tie to its developer. This guide is an independent walkthrough based on [Hype Bundles’ public documentation](https://bundle-docs.usehype.com/).
 
-**Steps checked against the Hype Bundles docs on December 10, 2026.** Hype Bundles is on the [Shopify App Store](https://apps.shopify.com/hype-bundles).
+**Steps checked against the Hype Bundles docs on December 11, 2026.** Hype Bundles is on the [Shopify App Store](https://apps.shopify.com/hype-bundles).
 
 ## Dana’s story
 
@@ -47,7 +47,7 @@ Blocks need the **Hype: Bundles** app embed, and nothing shows on your store unt
 
 ![Four offer types: fixed bundles, bought together, volume discounts, mix & match](/blog/hype-bundles/listing-offer-types.webp)
 
-*Image: Hype Bundles App Store listing.*
+*Image: Hype Bundles App Store listing. It shows four offer types; Bundle builder, the fifth, came later.*
 
 ## Hype Bundles is separate from Hype Discounts
 
@@ -62,7 +62,7 @@ It suits stores that want several kinds of bundle in one app and small stores: t
 It’s a weaker fit if you need:
 
 - **Bundles at the POS counter.** Blocks only show on your online store, so bundles aren’t sold on POS.
-- **Discount codes or scheduled offers.** There are no discount codes, and the offer editor has no start or end dates.
+- **Discount codes or scheduled offers.** There are no discount codes, and the offer editor has no start or end dates. Only a volume discount can get dates, by asking Shopify Sidekick.
 - **A different discount per product in a set.** One discount covers the whole bundle.
 - **A bill tied to bundle orders.** Every paid order counts, whether or not it included an offer.
 
@@ -97,6 +97,8 @@ A plan code from Hype’s team can lengthen the trial or lower your bill. Redeem
 
 If you already pay for one Hype app, upgrade to Suite from that app, or you’ll pay for both. Upgrading has no free trial. If another Hype app on your store holds Hype Suite, **Plan** shows **Included in Hype Suite** and there’s nothing to approve.
 
+If you cancel Hype Suite or uninstall the app that holds it, Suite access ends at once in that app. The other Hype apps keep it for 72 hours, and their **Plan** page shows **Cancellation grace**. The docs advise leaving the holding app installed ([docs](https://bundle-docs.usehype.com/docs/the-hype-suite-subscription-e6cbfa55-ac5e-44b2-8650-43802330be93)).
+
 ## Cancel, uninstall and refunds
 
 Canceling stops charges and keeps your offers; uninstalling deletes them. To cancel, click **Disable** on each offer, then open **Plan**, click **Cancel subscription** and **Cancel billing**. Access ends immediately. A cycle’s charge isn’t lowered or refunded within that cycle, even if you cancel, uninstall, or cancel or refund orders. You don’t need to cancel for a quiet month: a cycle with 100 paid orders or fewer is free.
@@ -111,7 +113,7 @@ It can change **Products** (for the hidden product each bundle needs), **Cart tr
 
 ## Shopify Sidekick
 
-You can ask Sidekick about your bundles, why one is paused, and their orders and revenue. It can create or change volume discounts (nothing changes until you confirm in Hype Bundles), but not fixed bundles, mix & match or frequently bought together.
+You can ask Sidekick about your bundles, why one is paused, and their orders and revenue. It can create or change volume discounts, including their quantity breaks, name and dates, and pause one or turn it back on. Nothing changes until you confirm in Hype Bundles. It can’t create or change fixed bundles, mix & match or frequently bought together ([docs](https://bundle-docs.usehype.com/docs/use-hype-with-shopify-sidekick-4018ac38-48ed-4c8b-ae9d-15ad49aa1bbc)).
 
 ## Pros and cons from the docs
 

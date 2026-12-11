@@ -17,7 +17,7 @@ A Shopify announcement bar has one job during Black Friday: tell shoppers the sa
 
 We’re a Shopify agency, and we don’t build Hype Discounts or have any tie to its developer. This series is an independent walkthrough based on [Hype’s public documentation](https://discount-docs.usehype.com/).
 
-**Steps checked against the Hype Discounts docs on December 10, 2026.** This is part 12 of our [Black Friday discounts series](/blog/shopify-black-friday-sale-guide).
+**Steps checked against the Hype Discounts docs on December 11, 2026.** This is part 12 of our [Black Friday discounts series](/blog/shopify-black-friday-sale-guide).
 
 ## Dana’s story
 
@@ -39,7 +39,7 @@ Blocks are optional in Hype: without them the discount still applies, but nothin
 - **You want a note on product pages the discount covers:** a Banner.
 - **You want the sale price itself on the page:** live pricing ([part 11](/blog/shopify-show-sale-price-product-page)).
 - **You want a free shipping or tier progress bar:** the Progress banner ([part 7](/blog/shopify-free-shipping-progress-bar)).
-- **You want a countdown timer:** Hype’s docs list no countdown timer block, so it can’t do this.
+- **You want a countdown timer:** Hype Discounts’ docs list no countdown timer block, so it can’t do this. [Hype Cart Drawer](/blog/hype-cart-drawer-review)’s cart **Announcement bar** has a countdown, but only inside the drawer while the cart has items ([docs](https://cart-docs.usehype.com/docs/announcement-bar-22436416-2ab2-492e-94fd-b6731f5e5b69)).
 
 ## Which blocks does Hype have?
 
@@ -103,7 +103,7 @@ The Announcement Bar and Toast use less of this table. On the bar, **Color** set
 
 ![Hype Discounts progress-bar block shown in three design styles](/blog/hype/block-design.webp)
 
-*Image: Hype Discounts App Store listing.*
+*Image: Hype Discounts App Store listing. Its style names (Fresh & natural, Clean & bold, Soft & playful) predate the Theme and Color options in the table above.*
 
 ## Where do the blocks show?
 
@@ -123,7 +123,7 @@ Each block’s **Custom CSS** section shows its class. You change its look with 
 
 ## Good to know
 
-- Hype’s docs list no countdown timer block.
+- Hype Discounts’ docs list no countdown timer block. The countdown in Hype Cart Drawer’s **Announcement bar** runs only inside the cart drawer, from when the first item goes in the cart.
 - For a code campaign, blocks show once the code is on the cart. For a link campaign, they show after the link is opened.
 - Duplicating a campaign doesn’t copy its blocks. Add them again to your Cyber Monday copy.
 
@@ -139,7 +139,7 @@ In Hype, open the campaign’s **Campaign blocks** step, choose the **Storewide*
 
 ### Does Hype Discounts have a countdown timer?
 
-No. None of the block types in Hype’s docs is a countdown timer.
+No. None of the block types in Hype Discounts’ docs is a countdown timer. Hype Cart Drawer’s cart **Announcement bar** has an optional countdown (`{timer}`, 1 to 720 minutes), but it shows only inside the drawer, not across your store.
 
 ### Can I show the discount code in my Shopify announcement bar?
 

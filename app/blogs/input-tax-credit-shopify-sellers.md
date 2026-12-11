@@ -83,9 +83,9 @@ Example: Ananya owes ₹30,000 IGST on sales to Kochi and Pune, plus ₹20,000 C
 
 Shopify calculates tax at checkout, but it [doesn’t issue GST invoices or file returns](https://help.shopify.com/en/manual/taxes/india-gst). And input tax credit lives entirely on the purchase side: Ananya’s credit comes from her suppliers’ invoices, which never pass through her Shopify admin.
 
-Where Shopify matters for ITC is the other direction. Her boutiques in Kochi and Pune claim credit on *her* invoices, so those invoices have to meet the [GST invoice format](/blog/gst-invoice-format) rules and reach the boutiques’ GSTR-2B. Ananya uses [GST Pro](https://apps.shopify.com/gst-invoice-pro) to issue an invoice for every order with the right CGST and SGST or IGST split. It collects the buyer’s GSTIN and company name at checkout for B2B orders, so the boutique’s details are on the invoice from the start. HSN codes and rates are set per product, and invoice numbers follow her own series for each financial year, so a boutique’s accountant can match her invoice line by line against what appears in their GSTR-2B.
+Where Shopify matters for ITC is the other direction. Her boutiques in Kochi and Pune claim credit on *her* invoices, so those invoices have to meet the [GST invoice format](/blog/gst-invoice-format) rules and reach the boutiques’ GSTR-2B. Ananya uses [GST Pro](https://apps.shopify.com/gst-invoice-pro) to issue an invoice for every order with the right CGST and SGST or IGST split. It collects the buyer’s GSTIN and company name at checkout for B2B orders, so the boutique’s details are on the invoice from the start. HSN codes and rates are set per product (or per HSN code, on stores whose menu shows **Products & HSN**), and invoice numbers follow her own series for each financial year, so a boutique’s accountant can match her invoice line by line against what appears in their GSTR-2B.
 
-At month end, her CA pulls the **GSTR 1 B2B** report from GST Pro’s **Reports** page, along with **GSTR 1 Full Report and Summary**, to file GSTR-1 on time. If a boutique returns stock, she issues a credit note from GST Pro, reports it in GSTR-1, and the boutique’s credit drops to match. [Reconciling Shopify sales with GSTR-1 in Excel](/blog/reconcile-shopify-gstr1-excel) shows how her CA checks the totals.
+At month end, her CA pulls the **GSTR 1 B2B** report from GST Pro’s **Reports & Filing** page (**Reports** on older versions), along with **GSTR 1 Full Report and Summary**, to file GSTR-1 on time. If a boutique returns stock, she refunds the order, GST Pro creates the credit note automatically, her CA reports it in GSTR-1, and the boutique’s credit drops to match. [Reconciling Shopify sales with GSTR-1 in Excel](/blog/reconcile-shopify-gstr1-excel) shows how her CA checks the totals.
 
 GST Pro’s [Purchases section](/blog/gst-pro-purchases-input-tax-credit) records vendor bills, works out the claimable credit with blocked and reversed credit flagged, and gives a month-wise GSTR-3B Table 4 summary and purchase register. It doesn’t reconcile GSTR-2B for you, compute gateway fees, do accounting or file returns, so her CA still matches the summary against GSTR-2B before filing GSTR-3B. [GST journal entries for Shopify sellers](/blog/gst-journal-entries-shopify) shows how those credits are booked.
 
@@ -114,7 +114,7 @@ No. CGST credit pays CGST and then IGST, and SGST credit pays SGST and then IGST
 
 ### Does GST Pro claim input tax credit for me?
 
-No. GST Pro issues sales invoices and GSTR-1 reports; purchase tracking, GSTR-2B matching and GSTR-3B filing stay with your bookkeeper and CA.
+No. GST Pro issues sales invoices and GSTR-1 reports, and its [Purchases section](/blog/gst-pro-purchases-input-tax-credit) records vendor bills and shows the claimable credit in a GSTR-3B Table 4 summary. GSTR-2B matching, the claim itself and GSTR-3B filing stay with your bookkeeper and CA.
 
 ### What if I pay a supplier after 180 days?
 

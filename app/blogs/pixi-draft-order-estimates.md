@@ -16,7 +16,7 @@ Wholesale buyers rarely order straight away. They want a quote first: the items,
 
 We’re a Shopify agency running stores for Indian brands, and we build Pixi Order Printer, the invoice and order document app this series covers.
 
-**Steps checked against the [Pixi documentation](https://pixi.rldocs.com/) on December 10, 2026.** This is part 10 of our [Pixi series](/blog/pixi-order-printer-shopify-guide).
+**Steps checked against the [Pixi documentation](https://pixi.rldocs.com/) on December 11, 2026.** This is part 10 of our [Pixi series](/blog/pixi-order-printer-shopify-guide).
 
 ## Nisha’s story
 
@@ -65,6 +65,8 @@ Your new template opens, ready to customise in the **Customize template** panel,
 7. Save the automation.
 
 Send via Pixi needs the Plus plan; Send via SMTP Configuration needs Pro and above, and the draft order template itself needs Plus. For SMTP, see [part 5](/blog/pixi-gmail-smtp-setup).
+
+There’s a third sender, **Send via Shopify**, which also takes **Draft Order** as the order type. Instead of a separate email, it gives you a link snippet to paste into a Shopify notification, so the PDF link rides along in an email Shopify sends (Pro and above; the draft order template still needs Plus). Pixi’s [Shopify Email guide](https://pixi.rldocs.com/docs/shopify-email-1d773ac5-cde0-4979-900c-f1b09704fc14) only shows pasting it into the order confirmation, so test it before you rely on it for quotes.
 
 ## Step 3: Send it when the quote is ready
 

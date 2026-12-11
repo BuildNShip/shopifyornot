@@ -50,7 +50,7 @@ Google does not let apps sign in with your normal password. Instead you create a
 
 1. In GST Pro, open the **Automation** page and turn on **Send from My Own Email**.
 
-   ![GST Pro’s Send from my own Email setting turned on, with the SMTP settings filled in and the Test Email button. The page is now called Automation.](/blog/gst-pro/email-automation-using-smtp-0.webp)
+   ![GST Pro’s Automation page with Send from my own Email enabled, the SMTP Configuration panel and the Test Email button.](/blog/gst-pro/email-automation-using-smtp-0.webp)
 
 2. Enter:
 

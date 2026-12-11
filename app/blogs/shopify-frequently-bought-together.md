@@ -16,7 +16,7 @@ Shopify frequently bought together offers put the obvious extras right next to t
 
 We’re a Shopify agency, and we don’t build Hype Bundles or have any tie to its developer. This guide is an independent walkthrough based on [Hype Bundles’ public documentation](https://bundle-docs.usehype.com/).
 
-**Steps checked against the Hype Bundles docs on December 10, 2026.** This is one of our [Hype Bundles guides](/blog/hype-bundles-review).
+**Steps checked against the Hype Bundles docs on December 11, 2026.** This is one of our [Hype Bundles guides](/blog/hype-bundles-review).
 
 ## Dana’s story
 
@@ -115,7 +115,7 @@ With **Add-ons**, the main product stays on its own line at full price, and the 
 
 ## Good to know
 
-- **Hype Bundles is its own app, separate from Hype Discounts,** with its own install, plan and app embed.
+- **Hype Bundles is its own app, separate from Hype Discounts,** with its own install, plan and app embed. Before you approve a plan, the docs suggest comparing it with **Hype Suite**, one subscription for all four Hype apps ([docs](https://bundle-docs.usehype.com/docs/the-hype-apps-f591e016-385f-4a98-ae77-e01a5d7c6a93)).
 - **One discount for the group.** No per-product discounts on suggestions.
 - **Sold-out extras can’t be ticked.** An extra is sold out when none of the variants the bundle allows is in stock.
 - **Storefront style** changes the style, and **Variant selection** sets how shoppers pick variants: **Inline picker** (default) or **Popup on add to cart**.

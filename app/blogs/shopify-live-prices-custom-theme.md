@@ -16,7 +16,7 @@ To show the discount price on a custom Shopify theme, the hard part is finding w
 
 We’re a Shopify agency, and we don’t build Hype Discounts or have any tie to its developer. This guide is an independent walkthrough based on [Hype’s public documentation](https://discount-docs.usehype.com/).
 
-**Steps checked against the Hype Discounts docs on December 8, 2026.** This is one of our [Hype Discounts guides](/blog/hype-discounts-review).
+**Steps checked against the Hype Discounts docs on December 11, 2026.** This is one of our [Hype Discounts guides](/blog/hype-discounts-review).
 
 ## Dana’s story
 
@@ -36,7 +36,7 @@ She asked Theo to write live pricing rules for the new cards, and to look at whe
 
 ## A quick recap of live pricing
 
-Live pricing shows the campaign price on product, collection and home pages, with the original struck through. It works with Order Discount, Multi Products Discount and Volume Discount, and needs the **Hype: Discounts** app embed. You turn on **Live storefront prices** in **Settings**, run **Auto set-up with AI**, then enable live pricing on a campaign from its three-dot menu on **Home**.
+Live pricing shows the campaign price on product, collection and home pages, with the original struck through. It works with Order Discount, Multi Products Discount and Volume Discount, including in a campaign with several discounts, and needs the **Hype: Discounts** app embed. You turn on **Live storefront prices** in **Settings**, run **Auto set-up with AI**, then enable live pricing on a campaign from its three-dot menu on **Home**.
 
 ![Hype Discounts live pricing on a Shopify product page, with the original price struck through](/blog/hype/live-sale-prices.webp)
 
@@ -140,6 +140,9 @@ Both can be on for one campaign, which helps when an app draws some prices (such
 - **One automatic campaign at a time.** Only one automatic campaign can have live pricing, and only one can have SSR live pricing. Enabling either on a second campaign turns it off on the first.
 - **Live pricing doesn’t check Minimum purchase requirements or Customer eligibility,** so a shopper can see a price they won’t get at checkout.
 - **Rerunning Auto set-up with AI replaces your rules,** so keep a copy.
+- **Auto set-up with AI isn’t available on Shopify partner development stores,** so on a dev store you write the rules yourself ([docs](https://discount-docs.usehype.com/docs/show-discounted-prices-on-your-store-8416dd23-125b-4699-aec2-aebeb3452f88)).
+- **Variants and cards differ.** On a product page the price follows the selected variant. Product cards always show the product’s own price ([docs](https://discount-docs.usehype.com/docs/show-live-prices-on-a-custom-theme-17fe1755-24e9-4b3b-b9b6-02667aceb877)).
+- **Fixed amounts come off every product in full.** A “$10 off your order” Order Discount shows a $30 product at $20. Use a percentage, or click **Disable live pricing**.
 - **SSR and fixed amounts:** a fixed-amount discount shows in your store’s currency and in markets set under **Customize amounts for each market**. Elsewhere, the full price shows until checkout.
 - **SSR follows Target markets, Active dates and B2B customers,** not **Logged-in customers only**.
 

@@ -17,7 +17,7 @@ This Hype Discounts review is for Shopify merchants deciding whether to keep, st
 
 We’re a Shopify agency, and we don’t build Hype Discounts or have any tie to its developer. This guide is an independent walkthrough based on [Hype’s public documentation](https://discount-docs.usehype.com/).
 
-**Steps checked against the Hype Discounts docs on December 10, 2026.** Hype Discounts is on the [Shopify App Store](https://apps.shopify.com/hype-discounts). For a sale-by-sale walkthrough, see our [Black Friday discounts series](/blog/shopify-black-friday-sale-guide).
+**Steps checked against the Hype Discounts docs on December 11, 2026.** Hype Discounts is on the [Shopify App Store](https://apps.shopify.com/hype-discounts). For a sale-by-sale walkthrough, see our [Black Friday discounts series](/blog/shopify-black-friday-sale-guide).
 
 ## Dana’s story
 
@@ -59,7 +59,7 @@ It suits stores that want several kinds of offer in one app, stores that also se
 
 It’s a weaker fit if you need:
 
-- **A countdown timer.** Hype’s docs list no countdown block.
+- **A countdown timer.** Hype Discounts’ docs list no countdown block. [Hype Cart Drawer](/blog/hype-cart-drawer-review)’s **Announcement bar** has an optional countdown, but only inside the cart drawer, and it starts when the shopper’s first item goes in the cart ([docs](https://cart-docs.usehype.com/docs/announcement-bar-22436416-2ab2-492e-94fd-b6731f5e5b69)).
 - **“2 for $50”, a percentage off shipping, or one variant discounted.** The docs list these as things Hype can’t do.
 - **An all-or-nothing bundle.** That’s [Hype Bundles](/blog/hype-bundles-review), a separate app.
 - **A bill tied to discounted orders.** Every paid order counts, whether or not it used a campaign.
@@ -112,6 +112,8 @@ Hype is four separate Shopify apps, each with its own setup and plan. **Hype Sui
 
 If you already pay for one app, upgrade to Suite from that app, or you’ll pay for both. Upgrading has no free trial. Hype Discounts and Hype Bundles can both run volume discounts, so use one app per product.
 
+If you cancel Hype Suite or uninstall the app that holds it, Suite access ends at once in that app. The other Hype apps keep it for 72 hours, and their **Plan** page shows **Cancellation grace**. The docs advise leaving the holding app installed ([docs](https://discount-docs.usehype.com/docs/the-hype-suite-subscription-ae3fb4f0-2dec-4273-99e8-f481fe61133e)).
+
 ## Cancel, uninstall and refunds
 
 Canceling stops charges and keeps your campaigns. To cancel:
@@ -150,7 +152,7 @@ These come from the documentation, not from running the app.
 
 - The bill counts every paid order, not only discounted ones.
 - No refunds within a cycle, and uninstalling deletes everything.
-- No countdown timer or “2 for $50” offers.
+- No countdown block (Hype Cart Drawer has a cart-only one) or “2 for $50” offers.
 - Live pricing doesn’t check minimums or customer eligibility, so a shopper can see a price they won’t get.
 
 ## Good to know

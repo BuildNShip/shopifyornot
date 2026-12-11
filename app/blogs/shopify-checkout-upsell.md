@@ -16,7 +16,7 @@ A Shopify checkout upsell puts one more product in front of the customer before 
 
 We’re a Shopify agency, and we don’t build Hype Upsell or have any tie to its developer. This guide is an independent walkthrough based on [Hype Upsell’s public documentation](https://upsell-docs.usehype.com/).
 
-**Steps checked against the Hype Upsell docs on December 10, 2026.** This is one of our [Hype Upsell guides](/blog/hype-upsell-review).
+**Steps checked against the Hype Upsell docs on December 11, 2026.** This is one of our [Hype Upsell guides](/blog/hype-upsell-review).
 
 ## Dana’s story
 
@@ -89,6 +89,8 @@ The **Trigger** section decides who sees an upsell, based on products: **All ord
 For checkout, Hype checks the cart when the offer loads. The post-purchase page checks the order the customer paid for, and the thank-you page checks the order they placed.
 
 Each surface shows one upsell per order: the most recently created **Active** upsell whose trigger matches. Create your broad upsell first and targeted ones after it. Editing an upsell doesn’t change its place; to move one ahead, create it again.
+
+Your **Active** checkout upsells can use 100 different collections between them. Past that, you’ll see a collection limit error. Remove collections from a **Trigger**, or disable an upsell, then click **Save** ([docs](https://upsell-docs.usehype.com/docs/upsell-faq-4853698f-3df3-4aa7-867b-07f1f425c7e9)).
 
 ## Good to know
 

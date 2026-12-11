@@ -81,7 +81,7 @@ How the broker presents it is the broker’s call, so check that the invoice sep
 
 Shopify calculates tax at checkout but [doesn’t issue GST-compliant invoices or file returns](https://help.shopify.com/en/manual/taxes/india-gst).
 
-[GST Pro](https://apps.shopify.com/gst-invoice-pro) issues the GST invoice for each Shopify order, with IGST for the Pune boutique because of the place of supply, and the boutique’s GSTIN on it ([collecting buyer GSTIN](/blog/gst-pro-collect-gstin-b2b)). Shipping GST is set under **Settings** > **Tax Settings**, with **Automatic Shipping GST** applying the highest product rate in the order; see [GST on shipping charges](/blog/gst-on-shipping-charges-shopify).
+[GST Pro](https://apps.shopify.com/gst-invoice-pro) issues the GST invoice for each Shopify order, with IGST for the Pune boutique because of the place of supply, and the boutique’s GSTIN on it ([collecting buyer GSTIN](/blog/gst-pro-collect-gstin-b2b)). Shipping GST is set under **Settings** > **Taxes**, with **Automatic Shipping GST** applying the highest product rate in the order; see [GST on shipping charges](/blog/gst-on-shipping-charges-shopify).
 
 GST Pro’s docs describe no separate reimbursement line. Under **Settings** > **Taxes**, a **Default GST Rate** applies to new and custom products, so a pure agent amount added to the order as a custom item would pick up GST on the invoice. Before showing a reimbursement on an order invoice, check with the app’s support and your CA how to present it. For now, Ananya bills taxable extras like the insurance as part of the order, and her CA advises on anything she treats as a pure agent cost.
 

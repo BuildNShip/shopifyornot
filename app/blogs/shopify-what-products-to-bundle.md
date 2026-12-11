@@ -111,7 +111,7 @@ Three or more “No” answers usually means you should try another pair.
 
 Shopify Bundles handles fixed bundles and multipacks. Shopify Search & Discovery lets you [manually choose up to 10 complementary products](https://help.shopify.com/en/manual/online-store/search-and-discovery/product-recommendations) per product, which compatible themes can show on product pages, without a discount.
 
-Hype’s apps are third-party; we don’t build them or have any tie to their developer. Hype Bundles’ docs describe fixed bundles, mix-and-match, and frequently bought together offers. Our [frequently bought together guide](/blog/shopify-frequently-bought-together) and [fixed bundle guide](/blog/shopify-fixed-bundle-hype-bundles) cover it as one option, and our [bundle app evaluation guide](/blog/choose-shopify-bundle-app) works for any app.
+Hype’s apps are third-party; we don’t build them or have any tie to their developer. Hype Bundles’ [docs](https://bundle-docs.usehype.com/docs/which-offer-type-should-i-use-59bbad69-f1e1-44fc-ad22-6518c3e378e7) describe fixed bundles, mix-and-match, frequently bought together, volume discounts (quantity breaks) and a full-page bundle builder. Our [frequently bought together guide](/blog/shopify-frequently-bought-together), [fixed bundle guide](/blog/shopify-fixed-bundle-hype-bundles), [quantity breaks guide](/blog/shopify-quantity-breaks-hype-bundles) and [bundle builder guide](/blog/shopify-bundle-builder-page) cover it as one option, and our [bundle app evaluation guide](/blog/choose-shopify-bundle-app) works for any app.
 
 ## Mistakes to avoid
 

@@ -107,7 +107,7 @@ A cancelled or suspended GSTIN is a situation for your CA, not something to sett
 
 Shopify’s checkout has no GSTIN field of its own, and its [India GST guide](https://help.shopify.com/en/manual/taxes/india-gst) says it doesn’t create GST-compliant bills. Ananya uses [GST Pro](https://apps.shopify.com/gst-invoice-pro) for invoices, and it collects the buyer’s GSTIN and company name in several places:
 
-- **Cart page:** turn on the app embed in your theme.
+- **Cart page:** turn on the app embed in your theme. On the Business plan and above, you can also switch on **Verify GSTINs against the GST registry** under **Customers → Collect GST Number**.
 - **Cart drawer:** add the fields with a short code snippet. See [collecting GSTIN in a cart drawer](/blog/collect-gstin-shopify-cart-drawer).
 - **Checkout:** use Shopify’s company field at checkout.
 - **POS:** collect it at the counter. See [GST invoices on Shopify POS](/blog/gst-invoice-shopify-pos).
@@ -115,7 +115,7 @@ Shopify’s checkout has no GSTIN field of its own, and its [India GST guide](ht
 
 Our guide to [collecting GSTIN for B2B](/blog/gst-pro-collect-gstin-b2b) has the steps for each. Once captured, the GSTIN and company name print on the invoice.
 
-What GST Pro doesn’t do is look up GSTINs on the GST portal. A cart-drawer field can check the format, but not whether the number is real, active or belongs to that buyer. So for large B2B orders, Ananya runs the Search Taxpayer check herself before the invoice goes out. Ananya doesn’t e-invoice her own sales; if you do, see our [e-invoicing setup guide](/blog/gst-pro-e-invoice-setup) for how GST Pro shows the errors to fix before pushing to the IRP.
+GST Pro can [check a GSTIN against the GST registry](https://docs.gstproindia.com/docs/verify-customer-gstins-on-the-cart-page-91bc337c-ea5a-4a01-b945-e2d1c81882a8), but only on the cart page and only on the Business plan and above. The customer sees the registered legal name, and a cancelled or suspended GSTIN can’t be saved. GSTINs from the cart drawer, checkout, POS or **Add B2B Customer** aren’t checked against the registry. A cart-drawer field can check the format, but not whether the number is real, active or belongs to that buyer. So for large B2B orders, Ananya runs the Search Taxpayer check herself before the invoice goes out. Ananya doesn’t e-invoice her own sales; if you do, see our [e-invoicing setup guide](/blog/gst-pro-e-invoice-setup) for how GST Pro shows the errors to fix before pushing to the IRP.
 
 If you sell wholesale the same way, make the portal check a fixed step between getting a buyer’s GSTIN and sending the first invoice.
 
@@ -146,6 +146,6 @@ The invoice may be reported against the wrong number, so your buyer may not get 
 
 ### Does GST Pro verify GSTINs automatically?
 
-No. It collects and prints the GSTIN but doesn’t check it against the portal, so verify large B2B orders manually.
+Only on the cart page, on the Business plan and above. There it checks the GSTIN against the GST registry and won’t save a cancelled or suspended one. GSTINs collected anywhere else aren’t checked, so verify large B2B orders manually.
 
 **Related:** [GST Invoice Format: What a Tax Invoice Must Show](/blog/gst-invoice-format) · [How to Collect Customer GSTIN on Shopify with GST Pro](/blog/gst-pro-collect-gstin-b2b) · [CGST, SGST and IGST: How GST Splits on Your Orders](/blog/cgst-sgst-igst-explained).

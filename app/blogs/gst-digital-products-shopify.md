@@ -91,12 +91,12 @@ Shopify’s help center says that to give customers a download link you need an 
 
 **Invoices:** [GST Pro](https://apps.shopify.com/gst-invoice-pro) issues an invoice for every Shopify order, so pattern and course orders get one too, with CGST + SGST or IGST by place of supply. She set up:
 
-- **Code and rate:** the SAC and rate her CA chose, entered on each digital product in GST Pro’s **Products** page, where she sets HSN codes. GST Pro’s docs call these HSN fields and don’t mention SAC codes, so she checked a test invoice. See [HSN codes and GST rates in GST Pro](/blog/gst-pro-hsn-codes-gst-rates).
+- **Code and rate:** the SAC and rate her CA chose, entered on each digital product in GST Pro’s **Products** page, where she sets HSN codes. If the menu shows **Products & HSN** instead, the rate belongs to the code: add it on the **All HSN’s** tab and assign it to each product. GST Pro’s docs call these HSN fields and don’t mention SAC codes, so she checked a test invoice. See [HSN codes and GST rates in GST Pro](/blog/gst-pro-hsn-codes-gst-rates).
 - **Taxing options:** she confirmed GST Pro’s choice between **Tax all products** and **Tax only “Taxable” products** matched her Shopify **Charge tax** settings.
-- **Foreign buyers:** **International / Export orders should have zero GST**, under **Settings → Tax Settings**, was already on for her clothing exports. See [zero GST on export orders](/blog/zero-gst-export-orders-shopify).
+- **Foreign buyers:** **International / Export orders should have zero GST**, under **Settings → Taxes**, was already on for her clothing exports. See [zero GST on export orders](/blog/zero-gst-export-orders-shopify).
 - **Test orders:** a digital-only order usually has no shipping address, so she placed test orders from a Karnataka and a Maharashtra billing address and checked each invoice’s split.
 
-Each month her CA gets the **GSTR 1 Full Report and Summary** from **Reports**, plus a **Custom Report** of orders to pick out digital and foreign sales; see [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports). GST Pro doesn’t choose SAC codes, file the LUT or file returns.
+Each month her CA gets the **GSTR 1 Full Report and Summary** from **Reports & Filing** (**Reports** on older versions), plus a **Custom Report** of orders to pick out digital and foreign sales; see [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports). GST Pro doesn’t choose SAC codes, file the LUT or file returns.
 
 If you’re adding digital products, settle the SAC and place of supply with your CA, then test one domestic and one overseas order before launch.
 

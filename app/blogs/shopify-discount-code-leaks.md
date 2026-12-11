@@ -73,6 +73,8 @@ The trade-off: Shopify’s [combinations page](https://help.shopify.com/en/manua
 
 Some discount apps can apply a code through a link so the shopper doesn’t type it. Hype’s apps are third-party; we don’t build them or have any tie to their developer. Hype Discounts’ documentation describes link campaigns, where a URL applies the campaign’s code while the customer browses. The same docs point out that a link doesn’t bypass the campaign’s other rules and that anyone with the code can still enter it at checkout. So a link is a convenience, not a lock: the usage limits and eligibility above still do the protecting.
 
+Two more points from Hype’s docs. For the strictest one-use limit, they suggest also turning on **Logged-in customers only**, so Shopify always knows who the customer is ([common settings](https://discount-docs.usehype.com/docs/common-settings-b5b9d5a8-7340-4566-9273-3fe00e724e52)). And if another app adds bulk unique codes to a campaign’s discount, Hype shows the count (such as **500 Codes**) and its blocks show each customer’s own code ([code and link campaigns](https://discount-docs.usehype.com/docs/automatic-code-and-link-campaigns-eafd70e7-62ba-4896-9668-141446d5ddf8)).
+
 ## How to spot a leak
 
 Shopify’s [Sales by discount codes report](https://help.shopify.com/en/manual/reports-and-analytics/shopify-reports/report-types/default-reports/sales-report#sales-by-discount) groups sales by discount name or code and shows orders and total sales for each. Check it weekly during a campaign. Signs worth a look:

@@ -16,7 +16,7 @@ This Hype Cart Drawer review is for Shopify merchants whose theme cart is a plai
 
 We’re a Shopify agency, and we don’t build Hype Cart Drawer or have any tie to its developer. This guide is an independent walkthrough based on [Hype Cart Drawer’s public documentation](https://cart-docs.usehype.com/).
 
-**Steps checked against the Hype Cart Drawer docs on December 10, 2026.** Hype Cart Drawer is on the [Shopify App Store](https://apps.shopify.com/hype-cart-drawer).
+**Steps checked against the Hype Cart Drawer docs on December 11, 2026.** Hype Cart Drawer is on the [Shopify App Store](https://apps.shopify.com/hype-cart-drawer).
 
 ## Dana’s story
 
@@ -109,6 +109,8 @@ A plan code from Hype’s team can lengthen the trial or lower your Hype bill. R
 | Scale: 2,501 and up | $149 | $39 |
 
 If you already pay for one Hype app, upgrade from that app, or you’ll pay for both. Upgrading has no free trial. If another Hype app holds the Suite, **Plan** shows **Included in Hype Suite**.
+
+If you cancel Hype Suite or uninstall the app that holds it, Suite access ends at once in that app. The other Hype apps keep it for 72 hours, and their **Plan** page shows **Cancellation grace**. The docs advise leaving the holding app installed ([docs](https://cart-docs.usehype.com/docs/the-hype-suite-subscription-b9dc020b-7235-4b34-b9fb-3dd11eb52f4d)).
 
 ## Cancel, uninstall and refunds
 

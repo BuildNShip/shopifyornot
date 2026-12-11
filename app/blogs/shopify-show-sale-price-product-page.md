@@ -16,7 +16,7 @@ If you want Shopify to show the sale price on the product page, an automatic dis
 
 We’re a Shopify agency, and we don’t build Hype Discounts or have any tie to its developer. This series is an independent walkthrough based on [Hype’s public documentation](https://discount-docs.usehype.com/).
 
-**Steps checked against the Hype Discounts docs on December 7, 2026.** This is part 11 of our [Black Friday discounts series](/blog/shopify-black-friday-sale-guide).
+**Steps checked against the Hype Discounts docs on December 11, 2026.** This is part 11 of our [Black Friday discounts series](/blog/shopify-black-friday-sale-guide).
 
 ## Dana’s story
 
@@ -34,7 +34,7 @@ During Black Friday, shoppers compare prices fast. If the product page shows the
 
 ## When to use it
 
-- **You run a percentage sale on Order Discount, Multi Products Discount or Volume Discount:** live pricing is the right tool.
+- **You run a percentage sale on Order Discount, Multi Products Discount or Volume Discount:** live pricing is the right tool, including in a campaign with several discounts.
 - **You want a line of text, not a new price:** use a product-page Banner ([part 12](/blog/shopify-black-friday-announcement-bar)).
 - **Your offer is a gift or a cart ladder:** Hype’s docs list live pricing for Order Discount, Multi Products Discount and Volume Discount. Gift with Purchase and Cart Goals aren’t on that list, so show those offers with blocks ([part 6](/blog/shopify-free-gift-with-purchase), [part 8](/blog/shopify-tiered-discount-spend-more-save-more)).
 
@@ -55,7 +55,7 @@ Live pricing needs the Hype: Discounts app embed ([part 2](/blog/shopify-automat
 7. Click **Enable**. The campaign shows a **Live pricing** badge.
 8. Go back to **Settings**, click **Test Live pricing**, enter a **Test Value** and click **Preview Theme**. Your store opens with that percentage off every product.
 
-If your store has a password, enter it in the new tab, then click **Open my store** again. If the set-up fails, click **Retry with AI**.
+If your store has a password, enter it in the new tab, then go back to Hype and click **Open my store again**. If the set-up fails, click **Retry with AI**. **Auto set-up with AI** isn’t available on Shopify partner development stores ([docs](https://discount-docs.usehype.com/docs/show-discounted-prices-on-your-store-8416dd23-125b-4699-aec2-aebeb3452f88)).
 
 ## Who sees the discounted price?
 
@@ -72,6 +72,7 @@ If your store has a password, enter it in the new tab, then click **Open my stor
 - **Minimums aren’t checked.** Live pricing doesn’t check **Minimum purchase requirements** or **Customer eligibility**, so a shopper can see a price they won’t get at checkout.
 - **Once per order on a Multi Products Discount:** live pricing only works as expected when one product is eligible.
 - **One discount only.** Live pricing shows the price from one Hype discount, so the final cart price can be lower than the one on the product page.
+- **A theme change needs a new set-up.** If Hype shows **Pricing schema differs from your current theme settings**, the theme under **Theme** changed. Run the set-up again.
 - **Duplicates don’t copy it.** A duplicated campaign doesn’t keep live pricing, so turn it on again on your Cyber Monday copy ([part 3](/blog/shopify-schedule-black-friday-sale)).
 
 ## Why the original price flashes first
@@ -84,7 +85,7 @@ Live pricing changes the price in the browser after your theme draws the page, s
 - You turn it on from the campaign’s three-dot menu on **Home** with **Enable SSR live pricing (Beta)**.
 - You duplicate your theme, paste a Liquid snippet from the docs into the file that sets the price (in Dawn, `snippets/price.liquid`), add a `data-hype-ssr` attribute around the price, preview the copy and publish it.
 
-The full snippet is in [Hype’s docs](https://discount-docs.usehype.com/). Only one automatic campaign can have SSR live pricing. Both kinds can be on together, for example when an app draws some prices, such as search results, that the theme code can’t reach.
+The full snippet is in [Hype’s docs](https://discount-docs.usehype.com/). Only one automatic campaign can have SSR live pricing. Both kinds can be on together, for example when an app draws some prices, such as search results, that the theme code can’t reach. Hype shows a warning about overlap when you do. Live pricing skips prices marked `data-hype-ssr`, so point its rules only at the prices the app draws ([docs](https://discount-docs.usehype.com/docs/ssr-live-pricing-316a2238-39b8-4ec4-a258-5194783ba49c)).
 
 ## What if the AI set-up can’t find your prices?
 

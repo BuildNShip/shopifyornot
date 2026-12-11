@@ -101,11 +101,11 @@ Shopify calculates tax at checkout, but it doesn’t issue GST-compliant invoice
 
 **Invoices:** [GST Pro](https://apps.shopify.com/gst-invoice-pro) issues her invoices. In it, she set:
 
-- **Zero GST for exports:** under **Settings → Tax Settings**, she turned on **International / Export orders should have zero GST**, so every order shipped outside India shows GST as zero.
+- **Zero GST for exports:** under **Settings → Taxes**, she turned on **International / Export orders should have zero GST**, so every order shipped outside India shows GST as zero.
 - **The endorsement:** the Rule 46 wording her CA approved, added to the invoice template. See [customizing the GST Pro invoice template](/blog/gst-pro-customize-invoice-template).
 - **HSN codes:** on every product. See [HSN codes and GST rates in GST Pro](/blog/gst-pro-hsn-codes-gst-rates).
 
-Each month, she sends her CA the **GSTR 1 Full Report and Summary** from **Reports**, and a **Custom Report** of orders for the month so the export invoices can be matched to Table 6A. See [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports). GST Pro doesn’t file the LUT, the returns or the refund claim; her CA does.
+Each month, she sends her CA the **GSTR 1 Full Report and Summary** from **Reports & Filing** (**Reports** on older versions), and a **Custom Report** of orders for the month so the export invoices can be matched to Table 6A. See [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports). GST Pro’s [Automatic Filing](https://docs.gstproindia.com/docs/push-gstr-1-to-the-gst-portal-automatic-filing-1643baef-046b-4486-84d4-1839a7b5cebc), which saves GSTR-1 to the portal as a draft, doesn’t support export orders yet. They stop the draft from generating, and EXP isn’t generated, so exports stay a manual entry on the portal. GST Pro doesn’t file the LUT, the returns or the refund claim; her CA does.
 
 If your store is starting to ship abroad, get the LUT filed before the first export, then make sure checkout, invoice and GSTR-1 all show the same zero.
 

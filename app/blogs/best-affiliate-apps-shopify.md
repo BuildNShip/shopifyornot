@@ -1,5 +1,5 @@
 ---
-title: "Best Affiliate Marketing App for Shopify (2026)"
+title: "Best Affiliate Marketing App for Shopify"
 description: "Looking for the best affiliate marketing app for Shopify? We compare Shopify Collabs, UpPromote, Refersion and Social Snowball by free plan, fees and use case."
 date: "2026-12-14"
 author: "Team ShopifyOrNot"

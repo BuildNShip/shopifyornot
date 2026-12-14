@@ -129,6 +129,8 @@ Next, collect reviews: our [review request email guide](/blog/judgeme-review-req
 
 Dana added the Review Widget and stars to her default product template, used the **Install** button for collection stars on her non-Horizon theme, and removed her theme’s own star block to stop the duplicates.
 
+Before you pick an app, our [Shopify product reviews guide](/blog/shopify-product-reviews-guide) covers what a full reviews setup needs and the rules on honest reviews.
+
 ## FAQ
 
 ### Is the Judge.me Review Widget free?

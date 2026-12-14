@@ -93,7 +93,7 @@ Birthday points can be awarded once every 365 days per customer.
 
 ## How to reward reviews and social actions
 
-**Product Review** (Growth and Established): add the rule, enter the points and optionally set limits such as one review per day. Flits documents a Judge.me integration. You set up the review rule in Flits first, then connect Judge.me under **Settings › Integration**.
+**Product Review** (Growth and Established): add the rule, enter the points and optionally set limits such as one review per day. Flits documents a Judge.me integration. You set up the review rule in Flits first, then connect Judge.me under **Settings › Integration**. For the reviews themselves, see our [Judge.me review](/blog/judgeme-review-shopify), which covers what its Free and Awesome plans include.
 
 **Social media:** choose the platform, enter the points, then the username or URL. Social points are click-based. Flits awards them when the customer clicks Like, Follow or Share and the link opens, because the platforms don’t let apps confirm the action. Like and follow earn once per customer; shares can be limited by time on Growth and above.
 

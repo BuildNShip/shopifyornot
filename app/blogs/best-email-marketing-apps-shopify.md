@@ -79,6 +79,10 @@ According to its App Store listing, December 2026, it has no permanent free tier
 
 Use it alongside one of the platforms above, not instead of one. Marketing emails need unsubscribe handling and consent tracking that a marketing platform provides.
 
+## Newer option: Judge.me Email
+
+Judge.me, best known for product reviews, also has an email marketing app. Its pricing page lists a Forever Free plan and a $15-a-month Awesome plan, each with 15,000 emails a month and then $0.15 per 1,000. It’s an independent app; we don’t build it. Our [Judge.me Email review](/blog/judgeme-email-review) covers its flows, popup and limits.
+
 ## How to choose the best email marketing platform for Shopify
 
 Start with your list size and your sending frequency, not with features.

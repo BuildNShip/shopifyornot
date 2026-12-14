@@ -128,6 +128,8 @@ On the documentation, Judge.me’s Free plan is unusually complete: unlimited re
 
 Dana started on Free with the Review Widget, stars and past-order requests, and set a calendar note to decide on Awesome before her trial would end.
 
+For how product reviews work on Shopify whichever app you choose, including Google stars and the FTC rules on fake reviews, see our [Shopify product reviews guide](/blog/shopify-product-reviews-guide).
+
 ## FAQ
 
 ### Is Judge.me free on Shopify?

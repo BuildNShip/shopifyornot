@@ -34,7 +34,7 @@ Whether it’s the best Shopify loyalty app for your store depends mostly on whi
 
 The loyalty app’s listing describes a program for loyalty rewards, referrals, VIP tiers and store credit, aimed at repeat purchases. Flits also makes a separate app, Flits Wishlist, with its own plans.
 
-The listing says it works with Checkout, Customer accounts, Shopify POS, Shopify Flow, Judge.me, Klaviyo, Loox and Vajro, and lists 40+ integrations. Flits says it’s trusted by more than 5,000 merchants in over 100 countries; that’s the company’s own claim.
+The listing says it works with Checkout, Customer accounts, Shopify POS, Shopify Flow, [Judge.me](/blog/judgeme-review-shopify), Klaviyo, Loox and Vajro, and lists 40+ integrations. Flits says it’s trusted by more than 5,000 merchants in over 100 countries; that’s the company’s own claim.
 
 ![Flits phone mockups showing refer a friend, earning and redeeming points, multiplier points and VIP tiers](/blog/flits/overview.webp)
 

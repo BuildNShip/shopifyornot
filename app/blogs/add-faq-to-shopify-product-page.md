@@ -25,7 +25,7 @@ An FAQ written from imagination answers questions nobody has. Take the questions
 - product reviews, especially the three-star ones,
 - your store’s search reports, including searches with no results.
 
-Our guide to [using support questions to fix your pages](/blog/shopify-support-questions-page-fixes) shows how to count and rank them. For one product, three to six questions is plenty. If a question comes up constantly, the answer belongs higher on the page, not hidden in an FAQ.
+Our guide to [using support questions to fix your pages](/blog/shopify-support-questions-page-fixes) shows how to count and rank them. If shoppers keep asking the same thing, a Q&A widget lets them ask on the page itself; see our guide to [Shopify product questions and answers with Judge.me](/blog/judgeme-questions-answers-widget). For one product, three to six questions is plenty. If a question comes up constantly, the answer belongs higher on the page, not hidden in an FAQ.
 
 ## Step 2: Add a collapsible row to the product template
 

@@ -79,7 +79,7 @@ A few practical steps:
 
 Flits’ guide claims BFCM generates more reviews in 72 hours than most brands collect in a full quarter, and that review text increasingly shapes what AI shopping assistants and search engines say about your products. The advice holds either way: ask while the purchase is fresh, not weeks later.
 
-The guide names Judge.me, Wiser Review and Loox as review apps that can do this. If your loyalty program gives points for reviews, mention it in the request.
+The guide names Judge.me, Wiser Review and Loox as review apps that can do this. If your loyalty program gives points for reviews, mention it in the request. With Judge.me, our [review request email guide](/blog/judgeme-review-request-emails) covers timing, reminders and requests for past orders, and [photo reviews](/blog/judgeme-photo-video-reviews) covers asking for photos and video.
 
 ## Doing this with a loyalty app
 

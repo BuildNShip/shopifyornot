@@ -101,6 +101,8 @@ One catch for Klaviyo users: the newsletter trigger fires only for your store’
 
 The review points rule is listed for Growth and Established.
 
+If Judge.me isn’t collecting reviews yet, start with [how to add reviews to Shopify with Judge.me](/blog/judgeme-setup-shopify). Its other loyalty, Klaviyo and Flow connections are in our [Judge.me Klaviyo and Shopify Flow guide](/blog/judgeme-klaviyo-shopify-flow).
+
 ## Other integrations
 
 Flits’ integration list covers point of sale, email and SMS, reviews (Judge.me, Loox and others), subscriptions, shipping and returns, checkout and mobile apps. Some are marked as available on request. Brands on Enterprise can ask for custom integrations.

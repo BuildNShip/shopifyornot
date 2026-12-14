@@ -140,6 +140,7 @@ Customers remember their balances. Moving apps without carrying points over is t
 Points nobody hears about don’t get used. Reminder emails and automations keep the program in front of members.
 
 - [Connect Shopify loyalty to Klaviyo and Flow](/blog/shopify-loyalty-klaviyo-flow-integration): points reminders in Klaviyo, points from Flow workflows and review points.
+- [Judge.me Klaviyo integration and Shopify Flow](/blog/judgeme-klaviyo-shopify-flow): the review side of the same connections, including Smile and other loyalty apps.
 
 ## Loyalty around BFCM
 

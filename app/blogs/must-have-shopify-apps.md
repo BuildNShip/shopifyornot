@@ -80,7 +80,7 @@ Shopify doesn’t list its own reviews app, so this is the one job where we poin
 
 Its one paid plan, Awesome, adds automatic review reminders, Q&A widgets, coupons and more integrations. Judge.me’s pricing page puts it at $15 a month; see our [Judge.me review](/blog/judgeme-review-shopify) for what each plan covers. Judge.me is an independent developer; we have no tie to it.
 
-To ask for reviews at the right moment, see our guide to a [review request email with a delay](/blog/shopify-review-request-email-flow), or set up [Judge.me’s own review request emails](/blog/judgeme-review-request-emails).
+To ask for reviews at the right moment, see our guide to a [review request email with a delay](/blog/shopify-review-request-email-flow), or set up [Judge.me’s own review request emails](/blog/judgeme-review-request-emails). Our [Shopify product reviews guide](/blog/shopify-product-reviews-guide) covers the whole job, app by app.
 
 ## Bundles: Shopify Bundles
 

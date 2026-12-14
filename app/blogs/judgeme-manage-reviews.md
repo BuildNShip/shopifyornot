@@ -121,6 +121,8 @@ Judge.me’s [account suspension policy](https://judge.me/help/en/articles/11389
 - **Hiding verified reviews to tidy your rating.** It may lower your Transparency medal, and the reasons list is built for genuine problems.
 - **Assuming you can verify a review by hand.** Verification is automatic only.
 
+For what the FTC’s fake reviews rule means for a Shopify store, see the honest reviews section of our [Shopify product reviews guide](/blog/shopify-product-reviews-guide).
+
 ## FAQ
 
 ### Can I delete a bad review in Judge.me?

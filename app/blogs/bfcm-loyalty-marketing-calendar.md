@@ -72,7 +72,7 @@ Get every asset ready well before launch week, so the final stretch is only abou
 
 - [ ] Finalize website copy, including the loyalty page and widget text.
 - [ ] Write tier-progress nudges, such as “You’re 200 points from VIP.”
-- [ ] Design social proof templates using real reviews or results from past loyalty members.
+- [ ] Design social proof templates using real reviews or results from past loyalty members. A reviews carousel on the homepage does the same job on-site ([review widgets guide](/blog/judgeme-review-widgets)).
 
 *Example: a hypothetical candle store writes three versions of its early-access email, one per tier, plus a short “points you can use this weekend” block that drops into every BFCM email. All four are approved by October 29.*
 

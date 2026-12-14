@@ -128,6 +128,7 @@ The rest of the series, grouped by the job in front of you. Some of these guides
 
 - [WhatsApp messaging limits and quality](/blog/whatsapp-messaging-limits-quality): how many people you can message a day and how the limit grows.
 - [Why WhatsApp messages are not delivered](/blog/whatsapp-messages-not-delivered): the common failures, Meta’s error codes and what to check first.
+- [WhatsApp account banned: a seller’s story](/blog/whatsapp-account-banned-shopify-india): what a ban does to a Shopify store, how people got numbers back, and how to protect yours.
 - [Wavy messages not sending?](/blog/wavy-messages-not-sending): templates, connection status, payment method, limits and phone numbers.
 
 ## FAQs

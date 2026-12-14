@@ -75,6 +75,9 @@ For most Shopify stores, throughput only matters for large campaigns.
 4. **Grow campaigns gradually** in the weeks before a peak like Black Friday, so the limit is high enough when you need it.
 5. **Watch template quality** after every campaign, and pause one that turns yellow before it turns red.
 
+
+On the WhatsApp Business app rather than the API, there are no quality ratings, but numbers can still be banned. Read one seller’s [WhatsApp account ban story](/blog/whatsapp-account-banned-shopify-india) for what that looks like and how to protect your store.
+
 ## FAQs
 
 ### How many WhatsApp messages can a new business send per day?

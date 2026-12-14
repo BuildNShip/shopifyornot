@@ -119,6 +119,8 @@ Changing three things in one week makes the result unreadable. A simple routine:
 - **Skipping cost per item.** Without it, Shopify’s profit reports can’t tell you whether a test worked.
 - **Building for Plus features on another plan.** Checkout page apps need Plus.
 
+To set up the recommendations themselves, see [Shopify Product Recommendations: Related and Complementary](/blog/shopify-product-recommendations).
+
 ## FAQ
 
 ### Does Shopify’s AOV include shipping and taxes?

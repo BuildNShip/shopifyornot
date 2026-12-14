@@ -107,6 +107,8 @@ If more orders cross the line but contribution per order falls, swap the add-on 
 - **Offering items with many variants.** A size picker in the cart slows people down.
 - **A progress message that disagrees with checkout.** Test with discounts applied.
 
+For setting related and complementary products step by step, see [Shopify Product Recommendations: Related and Complementary](/blog/shopify-product-recommendations).
+
 ## FAQ
 
 ### How do I find the right price for a cart add-on?

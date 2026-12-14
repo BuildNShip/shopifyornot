@@ -136,6 +136,8 @@ From Klaviyo’s [mobile popup guide](https://help.klaviyo.com/hc/en-us/articles
 
 Dana runs an exit-intent popup with a unique 10% Shopify coupon and Smart Opt-in on step two, an email-only footer embed, and **Show only one form per session**.
 
+Not on Klaviyo? Shopify’s free option is covered in [Shopify Forms Popup With a Discount: Step by Step](/blog/shopify-forms-popup-discount).
+
 ## FAQ
 
 ### How do I add a Klaviyo embed form to my Shopify footer?

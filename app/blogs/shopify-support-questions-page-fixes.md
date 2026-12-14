@@ -103,6 +103,8 @@ Note the date you made the change, then watch the same question over the followi
 
 Do this review on a schedule. New products bring new questions.
 
+If you answer these questions in chat, [Shopify Inbox AI Agent: Persona and Training](/blog/shopify-inbox-ai-agent) shows how to train the agent on the same content.
+
 ## FAQs
 
 ### Does Shopify Inbox show my most common customer questions?

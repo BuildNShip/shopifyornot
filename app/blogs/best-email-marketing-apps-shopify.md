@@ -96,6 +96,8 @@ Whatever you pick, set up three automations before your first campaign: welcome,
 
 For the other apps a new store needs, see our list of [must have Shopify apps](/blog/must-have-shopify-apps).
 
+For a free way to collect sign-ups first, see our [Shopify Forms review](/blog/shopify-forms-app).
+
 ## FAQ
 
 ### What is the best email marketing for Shopify?

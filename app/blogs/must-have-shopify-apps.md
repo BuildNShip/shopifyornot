@@ -56,11 +56,15 @@ If you outgrow it, our [comparison of email marketing apps for Shopify](/blog/be
 
 [Shopify Forms](https://apps.shopify.com/shopify-forms) is free, according to its App Store listing. It adds pop-ups and inline forms, tags new customers, can attach a discount, and works with Shopify Email. Pair the two and you have list building and sending without a third-party tool.
 
+Our [Shopify Forms review](/blog/shopify-forms-app) covers the setup and its limits in detail.
+
 ## Site search and recommendations: Search & Discovery
 
 [Search & Discovery](https://apps.shopify.com/search-and-discovery) is free, according to its App Store listing. It lets you add filters, set synonym groups so shoppers’ words match your product names, boost chosen products in search results, and show related and complementary products on product pages.
 
 Synonyms are the quick win. If your customers search “hoodie” and your products say “sweatshirt”, a synonym group fixes that in a minute.
+
+For a full walkthrough, see our [Search & Discovery review](/blog/shopify-search-and-discovery-app) and the [filters guide](/blog/shopify-search-filters).
 
 ## Automation and the best Shopify integrations: Shopify Flow
 
@@ -73,6 +77,8 @@ Flow is also how many other tools connect to your store. The listing names Slack
 [Shopify Inbox](https://apps.shopify.com/inbox) is free, according to its App Store listing. The listing describes an agent that answers shoppers using your catalog, inventory and policies, with a tone and rules you set, plus analytics on the chats.
 
 Set its rules before you turn it on. Anything it shouldn’t promise, such as delivery dates or refunds outside your policy, belongs in those rules.
+
+Our [Shopify Inbox review](/blog/shopify-inbox-app) covers setup and the AI agent.
 
 ## Product reviews: Judge.me
 

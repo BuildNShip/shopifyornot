@@ -131,6 +131,8 @@ The rest of the series, grouped by the job in front of you. Some of these guides
 - [WhatsApp account banned: a seller’s story](/blog/whatsapp-account-banned-shopify-india): what a ban does to a Shopify store, how people got numbers back, and how to protect yours.
 - [Wavy messages not sending?](/blog/wavy-messages-not-sending): templates, connection status, payment method, limits and phone numbers.
 
+Prefer chat on the store itself? See our [Shopify Inbox review](/blog/shopify-inbox-app).
+
 ## FAQs
 
 ### Does Shopify support WhatsApp natively?

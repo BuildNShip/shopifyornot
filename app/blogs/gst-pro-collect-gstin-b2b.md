@@ -1,19 +1,19 @@
 ---
-title: "How to Collect Customer GSTIN on Shopify with GST Pro"
-description: "Part seven of our GST Pro series: collect B2B customers’ GSTIN and company name in the cart, at checkout, on Shopify POS, or by hand, so it prints on invoices."
+title: "B2B GST Invoice on Shopify: Collect Customer GSTIN"
+description: "Issue a B2B GST invoice on Shopify: collect the buyer’s GSTIN and company name in the cart, at checkout, on Shopify POS or by hand with GST Pro, so it prints."
 date: "2026-12-07"
 updated: "2026-12-10"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["GST Pro", "GSTIN", "B2B", "Shopify POS", "Tutorial"]
-keywords: ["GST Pro invoice GSTIN", "Shopify GSTIN at checkout", "collect GST number Shopify", "Shopify B2B GST invoice"]
+keywords: ["b2b gst invoice shopify", "collect gstin shopify", "shopify gstin at checkout", "collect gst number shopify"]
 readingTime: "7 min read"
 cover:
     url: "/blog/gst-pro-collect-gstin-b2b.webp"
     alt: "Poster-style cover: a B2B tax invoice with the buyer’s GSTIN and place of supply"
 ---
 
-A business buyer can only claim input tax credit if your invoice shows their GSTIN. Shopify’s checkout has no GSTIN field of its own, so GST Pro, the app we build, adds ways to collect it. Once captured, the GSTIN and company name print on the invoice automatically. This needs GST Pro’s Business plan or above.
+A B2B GST invoice on Shopify is only useful to your buyer if it shows their GSTIN: without it, they can’t claim input tax credit. Shopify’s checkout has no GSTIN field of its own, so GST Pro, the app we build, adds ways to collect it. Once captured, the GSTIN and company name print on the invoice automatically. This needs GST Pro’s Business plan or above.
 
 We’re a Shopify agency running stores for Indian brands, and GST Pro is the GST invoice app we build and use across them. The steps below are the ones we follow on our clients’ stores.
 

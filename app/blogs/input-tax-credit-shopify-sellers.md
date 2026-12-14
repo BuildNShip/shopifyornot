@@ -97,6 +97,7 @@ Credit you claim depends on your suppliers’ filing, and credit your buyers cla
 - Under section 16(2)(c), credit can be questioned later if the supplier never actually paid the tax, so keep an eye on vendors who file late.
 - Import of goods credit comes from the bill of entry, not a supplier’s GSTR-1.
 - Credit is only for registered businesses using their GSTIN on the purchase invoice; bills in a personal name won’t show in GSTR-2B.
+- For how credit fits with registration, invoices and returns, see our [complete guide to Shopify GST](/blog/gst-for-shopify-sellers-guide).
 
 ## FAQ
 

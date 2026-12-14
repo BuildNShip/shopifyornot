@@ -77,6 +77,8 @@ Neither is needed to start. Both help customers trust that the message is really
 6. **Add a payment method.** Meta stopped service-message delivery for accounts without one when service messages became chargeable on October 1, 2026.
 7. **Submit your first templates.** See [WhatsApp message templates](/blog/whatsapp-message-templates).
 
+For the full setup order and every guide in this series, start with [WhatsApp for Shopify stores: where to start](/blog/whatsapp-for-shopify-stores).
+
 ## FAQs
 
 ### Do I need business verification to use the WhatsApp Business API?

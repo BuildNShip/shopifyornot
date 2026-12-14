@@ -87,6 +87,8 @@ See [choosing a WhatsApp provider for a Shopify store](/blog/choose-whatsapp-pro
 
 Run this before choosing which messages to send on WhatsApp at all. A shipping update that duplicates a free email may not be worth paying for. One that answers the question your support team gets most often probably is.
 
+For the rest of the setup, from consent to campaigns, see [our guide to WhatsApp for Shopify stores](/blog/whatsapp-for-shopify-stores).
+
 ## FAQs
 
 ### How much does a WhatsApp business message cost?

@@ -156,6 +156,7 @@ If you sell the same way, map codes to product types, not SKUs, and have your CA
 
 - **The code depends on the exact product.** Material, how it’s made and how it’s used can all move a product to a different heading. Treat the table above as a starting point.
 - **Shipping and other charges** on an invoice follow their own GST logic. See [GST on shipping charges](/blog/gst-on-shipping-charges-shopify).
+- **The full picture:** see our [Shopify GST guide](/blog/gst-for-shopify-sellers-guide) for registration, invoices, returns and credit.
 
 ## FAQ
 

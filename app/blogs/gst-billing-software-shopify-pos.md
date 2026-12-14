@@ -1,19 +1,19 @@
 ---
-title: "GST Billing for a Retail Shop with Shopify POS"
-description: "POS billing for an Indian retail shop: what GST billing must do, a checklist for choosing billing software, and how Shopify POS and GST Pro cover it."
+title: "Shopify POS Billing in India: GST at the Counter"
+description: "Shopify POS billing in India: what a GST counter bill must show, capturing a buyer’s GSTIN, daily invoices under ₹200, and how Shopify POS and GST Pro cover it."
 date: "2026-12-08"
 updated: "2026-12-08"
 author: "Team ShopifyOrNot"
 category: "GST for Shopify Sellers"
 tags: ["GST", "Shopify India", "Shopify POS", "GST Pro"]
-keywords: ["pos billing", "best billing software for retail shop in india", "mobile billing software", "offline billing software"]
+keywords: ["shopify pos billing india", "pos billing with gst", "retail counter gst invoice", "shopify pos offline billing"]
 readingTime: "8 min read"
 cover:
     url: "/blog/gst-billing-software-shopify-pos.webp"
     alt: "Poster-style cover: GST billing at a retail counter with Shopify POS and GST Pro"
 ---
 
-At Ananya’s weekend pop-up, a boutique owner asked for a GSTIN invoice while walk-in buyers queued. POS billing for a retail counter in India has to do more than ring up a sale: it has to produce a valid GST invoice or bill of supply, capture a business buyer’s GSTIN, and keep records your CA can file from. Whichever billing software you pick, check it against the rules below first.
+At Ananya’s weekend pop-up, a boutique owner asked for a GSTIN invoice while walk-in buyers queued. Shopify POS billing in India, like any counter billing, has to do more than ring up a sale: it has to produce a valid GST invoice or bill of supply, capture a business buyer’s GSTIN, and keep records your CA can file from. Whichever billing software you pick, check it against the rules below first.
 
 **Rules checked against CBIC and GST portal sources on December 8, 2026.**
 
@@ -60,7 +60,7 @@ For goods handed over at your counter to a registered buyer, [Section 10(1) of t
 
 Customers expect a printed bill for returns and warranties. Your records also feed GSTR-1: B2B invoices, B2C totals, the HSN summary and the range of invoice numbers issued. When a pop-up customer comes back to return a kurta, that needs a [credit note](/blog/revised-tax-invoice-credit-note-shopify), not an edited bill.
 
-## A checklist for choosing billing software for a retail shop
+## A checklist for POS billing at a retail counter
 
 There’s no single best billing software for a retail shop in India; the right one does these things for your business. Ask every option:
 
@@ -126,8 +126,8 @@ Only for sales under ₹200 to unregistered buyers who don’t ask for one (Sect
 
 Shopify’s help center says offline checkout accepts cash and custom manual payments, and syncs orders when the device reconnects.
 
-### What is the best billing software for a retail shop in India?
+### Is Shopify POS enough for GST billing in India?
 
-The one that meets the checklist above for your shop. We use Shopify POS with GST Pro because we build GST Pro, so test any option against the checklist yourself.
+With a GST invoice app, it can be, as long as the setup meets the checklist above for your shop. We use Shopify POS with GST Pro because we build GST Pro, so test any option against the checklist yourself.
 
 **Related:** [GST Invoice Format: What a Tax Invoice Must Show](/blog/gst-invoice-format) · [GST Invoices on Shopify POS: GSTIN and Printing](/blog/gst-invoice-shopify-pos) · [CGST, SGST and IGST: How GST Splits on Your Orders](/blog/cgst-sgst-igst-explained).

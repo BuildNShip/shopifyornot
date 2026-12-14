@@ -6,7 +6,7 @@ updated: "2026-12-08"
 author: "Team ShopifyOrNot"
 category: "GST for Shopify Sellers"
 tags: ["GST", "Shopify India", "GST Invoice", "GST Pro"]
-keywords: ["gst invoice format", "gst bill format", "gst format", "tax invoice format", "bill book format"]
+keywords: ["gst invoice format", "gst bill format", "gst format", "tax invoice format", "bill book format", "shopify tax invoice india"]
 readingTime: "10 min read"
 cover:
     url: "/blog/gst-invoice-format.webp"
@@ -171,6 +171,7 @@ If you sell to businesses the same way, check your invoice against the Rule 46 l
 - **Switching apps mid-year:** keep the numbering unique across the year. See [switching GST invoice apps](/blog/switch-gst-invoice-app-shopify).
 - **Fees you pay:** GST on your payment gateway’s fee is a separate matter. See [GST on payment gateway fees](/blog/gst-on-payment-gateway-charges-shopify).
 - **After invoicing:** see [GST return due dates](/blog/gst-return-filing-dates), [reconciling Shopify sales with GSTR-1](/blog/reconcile-shopify-gstr1-excel) and [GST journal entries](/blog/gst-journal-entries-shopify).
+- **Beyond the invoice:** see our [complete guide to GST for Shopify sellers](/blog/gst-for-shopify-sellers-guide).
 
 ## FAQ
 
@@ -185,6 +186,10 @@ For an unregistered buyer, the name, address, delivery address and state are req
 ### Is HSN mandatory on B2C invoices?
 
 If your previous year’s turnover was up to ₹5 crore, Notification 78/2020 lets you leave it off invoices to unregistered buyers. Above ₹5 crore, 6 digits are needed on all invoices.
+
+### Does Shopify create a tax invoice in India?
+
+No. Shopify calculates GST at checkout, but its India GST guide says it doesn’t create a GST-compliant bill. A Shopify tax invoice in India needs an app such as GST Pro, or your own process, to add the Rule 46 fields.
 
 ### Does a GST invoice need a signature?
 

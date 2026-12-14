@@ -148,6 +148,8 @@ A program aimed at second orders needs at least one full buying cycle before you
 
 For real programs to borrow from, see our [loyalty program examples](/blog/loyalty-program-examples-ecommerce).
 
+For every part of a Shopify rewards program in one place, from points and tiers to POS and BFCM, see our [complete guide to Shopify loyalty programs](/blog/shopify-loyalty-programs-guide).
+
 ## FAQ
 
 ### What is the best rewards program for small business?

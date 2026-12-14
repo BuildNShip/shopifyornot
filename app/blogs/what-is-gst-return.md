@@ -70,6 +70,8 @@ Two portal changes matter here:
 - **Liability comes from GSTR-1.** From the July 2025 tax period, the tax liability auto-filled in GSTR-3B from GSTR-1, GSTR-1A or IFF can’t be edited, per [GSTN’s advisory](https://www.mahagst.gov.in/public/uploads/gstnadvisory/1760596521_352%20Advisory%20regarding%20non-editable%20of%20auto-populated%20liability%20in%20GSTR-3B.pdf) (copy hosted by Maharashtra GST). Fix sales figures in GSTR-1A instead.
 - **Credit comes from GSTR-2B.** Under [Section 16(2)(aa)](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter5/section16_v1.00.html) and [Rule 36(4)](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter5/rule36_v1.00.html), you can claim credit on a purchase only if your supplier has reported it and it shows in your GSTR-2B.
 
+To see each GSTR-3B table and how Shopify sales map to it, read our [GSTR-3B report guide](/blog/gstr-3b-report-shopify).
+
 Example: assume a 5% rate, for illustration only. In a month, Saanjh’s taxable sales are ₹2,00,000, so output tax is ₹10,000. Its business purchases with GST of ₹3,000 appear in GSTR-2B. GSTR-3B sets the ₹3,000 credit against the ₹10,000, and Saanjh pays ₹7,000 in cash.
 
 ## Do you file if you sold nothing?
@@ -128,6 +130,7 @@ Her advice to her cousin, and to you if you’re starting out: get the invoices 
 - **Order matters:** [Section 39(10)](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter9/section39_v1.00.html) blocks a return if an earlier one, or that period’s GSTR-1, is still pending.
 - **Late fees:** [Section 47](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter9/section47_v1.00.html) charges a late fee per day; notifications have changed the amounts, so ask your CA.
 - **After filing:** [check return and payment status](/blog/gst-return-payment-status) and [reconcile Shopify with GSTR-1](/blog/reconcile-shopify-gstr1-excel).
+- **Where returns fit:** our [Shopify GST guide](/blog/gst-for-shopify-sellers-guide) covers registration, invoices and credit alongside returns.
 
 ## FAQ
 

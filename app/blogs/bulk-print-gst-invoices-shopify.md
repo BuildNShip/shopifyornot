@@ -1,19 +1,19 @@
 ---
 title: "How to Bulk Print GST Invoices on Shopify"
-description: "Print GST invoices for many Shopify orders at once from the Orders page, and set up a daily packing routine that never misses an invoice."
+description: "Bulk print GST invoices on Shopify: select orders on the Orders page, print them as one PDF with GST Pro, and set up a daily packing routine that misses none."
 date: "2026-12-04"
 updated: "2026-12-10"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["Bulk Print", "Invoices", "GST Pro", "Fulfillment"]
-keywords: ["GST Pro invoice bulk print", "Shopify bulk print invoices", "print GST invoices Shopify"]
+keywords: ["bulk gst invoice shopify", "bulk print invoices shopify", "print gst invoices", "print gst invoices for many orders"]
 readingTime: "5 min read"
 cover:
     url: "/blog/bulk-print-gst-invoices-shopify.webp"
     alt: "Poster-style cover: three selected orders ready to print as one PDF of GST invoices"
 ---
 
-Many Indian D2C stores pack a printed GST invoice in every box. Printing them one order at a time is slow, and it is easy to miss one. GST Pro, the app we build, adds a **GST Pro** print option to Shopify’s Orders page so you can print a whole batch at once. Bulk printing is on the Startup plan and above.
+Many Indian D2C stores pack a printed GST invoice in every box, which makes bulk GST invoice printing on Shopify a daily job. Printing them one order at a time is slow, and it is easy to miss one. GST Pro, the app we build, adds a **GST Pro** print option to Shopify’s Orders page so you can print a whole batch at once. Bulk printing is on the Startup plan and above.
 
 We’re a Shopify agency running stores for Indian brands, and GST Pro is the GST invoice app we build and use across them. The steps below are the ones we follow on our clients’ stores.
 

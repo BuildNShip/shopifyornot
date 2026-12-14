@@ -117,6 +117,8 @@ Under **Settings › Loyalty settings**:
 
 Maya set 100 points for **Sign Up**, 50 for the newsletter, 25 for an Instagram follow and a fixed 100 points per order. A fixed amount suits her refill buyers, since a small order counts as much as a big one. Next, she needed to decide what those points could buy, which is part 3.
 
+To see how a Shopify points program fits with tiers, referrals and store credit, read our [complete guide to Shopify loyalty programs](/blog/shopify-loyalty-programs-guide).
+
 ## FAQ
 
 ### How do customers earn loyalty points on Shopify?

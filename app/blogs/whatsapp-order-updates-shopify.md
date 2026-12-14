@@ -77,6 +77,8 @@ Speaking as app developers: the customer’s phone number is protected customer 
 
 Customers forgive a plain message. They do not forgive one that uses an order update as an excuse to sell.
 
+To see how order updates fit with consent, recovery and campaigns, read [WhatsApp for Shopify stores: where to start](/blog/whatsapp-for-shopify-stores).
+
 ## FAQs
 
 ### Does Shopify send order confirmations on WhatsApp?

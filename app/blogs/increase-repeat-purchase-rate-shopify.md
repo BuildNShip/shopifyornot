@@ -112,6 +112,8 @@ Flits is one option. Here is how its documented features map to the levers:
 
 Features vary by plan; the [series hub](/blog/shopify-loyalty-program-setup-guide) has the plan table. Flits’ help center also suggests checking loyalty analytics for participation and redemption rates, and making rewards more accessible if redemption is low.
 
+For the full picture of points, tiers, referrals and Shopify’s own retention reports, read our [Shopify loyalty programs guide](/blog/shopify-loyalty-programs-guide).
+
 ## FAQ
 
 ### How do I calculate repeat purchase rate on Shopify?

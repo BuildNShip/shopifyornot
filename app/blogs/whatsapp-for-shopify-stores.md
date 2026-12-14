@@ -1,23 +1,24 @@
 ---
 title: "WhatsApp for Shopify Stores: Where to Start"
-description: "What a Shopify store can do with WhatsApp in 2026, what Shopify now does natively, what still needs an app, and the order we would set things up in."
+description: "WhatsApp for Shopify stores: what Shopify Messaging does natively, what still needs an app, the order we would set it up in, and every guide in our WhatsApp series."
 date: "2026-11-03"
 author: "Team ShopifyOrNot"
 category: "WhatsApp Commerce"
 tags: ["WhatsApp", "Shopify Messaging", "Shopify Apps", "Conversational Commerce"]
-readingTime: "5 min read"
+keywords: ["whatsapp for shopify", "shopify whatsapp integration", "whatsapp marketing shopify", "whatsapp order updates shopify"]
+readingTime: "8 min read"
 cover:
     url: "/blog/whatsapp-for-shopify-stores.webp"
     alt: "Poster-style cover: a WhatsApp chat between a shopper and a Shopify store"
 ---
 
-In many markets, WhatsApp is where shoppers already message businesses. For a Shopify store, it can carry order updates, answer pre-sale questions, recover abandoned checkouts, and send offers to people who asked for them.
+In many markets, WhatsApp is where shoppers already message businesses. WhatsApp for Shopify stores can carry order updates, answer pre-sale questions, recover abandoned checkouts, and send offers to people who asked for them.
 
 The landscape changed in 2026. Shopify Messaging, formerly Shopify Email, [added WhatsApp marketing on July 29, 2026](https://changelog.shopify.com/posts/shopify-messaging-now-supports-whatsapp-marketing), and WhatsApp abandoned-cart automations followed in October. A store no longer needs a third-party app just to send WhatsApp campaigns. It still needs one for most other things.
 
 We build Shopify apps and work with merchants on their stores. This guide is the map we would draw before anyone signs up for a tool: what each piece does, what Shopify covers, and the order to set it up in.
 
-**Documentation checked December 5, 2026.**
+**Documentation checked December 5, 2026. Meta’s pricing and template pages rechecked December 14, 2026.**
 
 ## What WhatsApp can do for a Shopify store
 
@@ -84,6 +85,51 @@ We put order updates before marketing on purpose. A new number’s [quality rati
 
 WhatsApp is a channel, not a strategy. It will not rescue a product page that does not answer questions, a checkout with a shipping surprise, or an offer nobody wants. If conversion is the problem, start with [why a store with traffic isn’t getting sales](/blog/shopify-traffic-but-no-sales).
 
+## All our WhatsApp guides for Shopify
+
+The rest of the series, grouped by the job in front of you. Some of these guides cover third-party apps, such as Wavy, that we don’t build. GST Pro, the invoice app in one of them, is ours.
+
+### Getting started
+
+- [WhatsApp Business app vs API](/blog/whatsapp-business-app-vs-api): which version of WhatsApp a store needs, and why automation settles it.
+- [WhatsApp Business Platform setup](/blog/whatsapp-business-platform-setup): the business portfolio, number, display name and verification a store needs.
+- [WhatsApp coexistence](/blog/whatsapp-coexistence-shopify): run one number on the Business app and the API at once, and what switches off.
+
+### Choosing a provider
+
+- [How to choose a WhatsApp provider](/blog/choose-whatsapp-provider-shopify): Shopify Messaging, an app or direct API access, and the questions to ask each.
+- [How WhatsApp Business pricing works](/blog/whatsapp-business-pricing): per-message charges, categories, countries and how to budget.
+
+### Templates and opt-in
+
+- [WhatsApp opt-in rules](/blog/whatsapp-opt-in-policy-shopify): the consent Meta requires, banned products and where Shopify stores consent.
+- [WhatsApp message templates](/blog/whatsapp-message-templates): categories, review, pacing, pauses and the common rejection reasons.
+
+### Order updates and COD
+
+- [WhatsApp order and shipping updates](/blog/whatsapp-order-updates-shopify): what Shopify sends natively and what WhatsApp updates need.
+- [Confirm COD orders on WhatsApp](/blog/shopify-whatsapp-cod-confirmation): confirm-or-cancel buttons for cash on delivery orders, with order tags.
+
+### Recovery and marketing
+
+- [WhatsApp abandoned checkout recovery](/blog/whatsapp-abandoned-checkout-shopify): reminders from Shopify Messaging, who they reach and the consent gap.
+- [WhatsApp back-in-stock alerts](/blog/whatsapp-back-in-stock-shopify): restock alerts on a store with triggers but no native waitlist.
+- [WhatsApp product catalogs](/blog/whatsapp-catalog-shopify): show Shopify products inside chats with catalogs and product messages.
+- [Click-to-WhatsApp ads](/blog/click-to-whatsapp-ads): ads that open a chat instead of a product page, and the free window they open.
+
+### Wavy guides
+
+- [Wavy review](/blog/wavy-whatsapp-order-updates-review): the order events Wavy messages about, its plans and Meta’s separate charges.
+- [Connect your WhatsApp number to Wavy](/blog/wavy-connect-whatsapp-number): the Meta connection, its statuses and switching numbers.
+- [Create WhatsApp templates in Wavy](/blog/wavy-whatsapp-templates): ready-made templates, variables, review statuses and test sends.
+- [Send GST Pro invoices on WhatsApp with Wavy](/blog/wavy-gst-pro-invoices-whatsapp): invoices, packing slips and credit notes as PDFs.
+
+### Limits and troubleshooting
+
+- [WhatsApp messaging limits and quality](/blog/whatsapp-messaging-limits-quality): how many people you can message a day and how the limit grows.
+- [Why WhatsApp messages are not delivered](/blog/whatsapp-messages-not-delivered): the common failures, Meta’s error codes and what to check first.
+- [Wavy messages not sending?](/blog/wavy-messages-not-sending): templates, connection status, payment method, limits and phone numbers.
+
 ## FAQs
 
 ### Does Shopify support WhatsApp natively?
@@ -101,3 +147,11 @@ The Business app is free. The Business Platform charges per delivered message, v
 ### What should a Shopify store set up first on WhatsApp?
 
 Consent collection, then order and shipping updates. Marketing comes after the number has built a good quality record.
+
+### When does a store need a WhatsApp message template?
+
+Whenever it messages someone outside the 24-hour customer service window. Meta’s [template documentation](https://developers.facebook.com/docs/whatsapp/business-management-api/message-templates) says templates are the only message type allowed outside that window, and only approved templates can be sent.
+
+### Does Meta charge for WhatsApp messages that fail?
+
+No. Meta’s [pricing page](https://developers.facebook.com/docs/whatsapp/pricing) says businesses are charged only when a message is delivered, and messages customers send to you are free.

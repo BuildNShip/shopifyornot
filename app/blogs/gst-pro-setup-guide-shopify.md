@@ -136,6 +136,7 @@ The CGST/SGST versus IGST split follows the place of supply, which for goods is 
 
 - [GST on shipping charges](/blog/gst-on-shipping-charges-shopify)
 - [Zero GST on export orders](/blog/zero-gst-export-orders-shopify)
+- [Shopify GST: the complete guide for Indian sellers](/blog/gst-for-shopify-sellers-guide)
 
 ## FAQ
 

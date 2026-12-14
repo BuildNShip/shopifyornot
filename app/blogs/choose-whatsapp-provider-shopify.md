@@ -95,6 +95,8 @@ Ownership is the question we would ask first. A store that sends through a provi
 - A tool that imports every customer phone number for campaigns without checking consent.
 - Any promise of guaranteed delivery or open rates. Meta’s pacing and per-person limits make that impossible to guarantee.
 
+Once you have picked a provider, our [WhatsApp for Shopify starter guide](/blog/whatsapp-for-shopify-stores) sets out the order we would build things in.
+
 ## FAQs
 
 ### What is the best WhatsApp provider for Shopify?

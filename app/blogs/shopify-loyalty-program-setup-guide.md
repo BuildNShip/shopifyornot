@@ -5,14 +5,14 @@ date: "2026-12-07"
 author: "Team ShopifyOrNot"
 category: "Loyalty Program Guides"
 tags: ["Flits", "Loyalty Program", "Getting Started", "Tutorial"]
-keywords: ["shopify loyalty program", "shopify rewards program", "shopify loyalty program free", "shopify loyalty points", "Flits loyalty program setup"]
+keywords: ["set up loyalty program shopify", "how to set up a loyalty program on shopify", "shopify loyalty program setup", "Flits loyalty program setup"]
 readingTime: "7 min read"
 cover:
     url: "/blog/shopify-loyalty-program-setup-guide.webp"
     alt: "Poster-style cover: “Reward them, they come back” in red beside three cards for points, referrals and VIP tiers."
 ---
 
-A Shopify loyalty program gives customers a reason to come back: they earn points or perks for buying, signing up and referring friends, then spend them on later orders. This guide covers what a loyalty program is, what the Flits app includes, how to install it and which plan fits, then maps out the 15-part series that walks through each feature.
+To set up a loyalty program on Shopify, you install an app, turn on its theme embed and choose how customers earn and spend: points or perks for buying, signing up and referring friends, used on later orders. This guide covers what a loyalty program is, what the Flits app includes, how to install it and which plan fits, then maps out the 15-part series that walks through each feature.
 
 We’re a Shopify agency, and we don’t build Flits or have any tie to its developer. This series is an independent walkthrough based on [Flits’ public help center](https://getflits.freshdesk.com/support/solutions).
 
@@ -132,6 +132,8 @@ Strategy guides on keeping customers after a big sale:
 - [Rewards Program for Small Business: A Planning Guide](/blog/rewards-program-small-business)
 - [Free Loyalty Program for Small Business: What You Get](/blog/free-loyalty-program-small-business)
 - [Loyalty Program Examples: 9 Brands Worth Copying](/blog/loyalty-program-examples-ecommerce)
+
+For the bigger picture, including what Shopify covers natively with store credit, segments and Flow, see our [complete guide to Shopify loyalty programs](/blog/shopify-loyalty-programs-guide).
 
 ## FAQ
 

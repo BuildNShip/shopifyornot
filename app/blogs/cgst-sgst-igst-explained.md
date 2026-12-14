@@ -137,6 +137,7 @@ After setup, she placed a test order to Karnataka and one to another State, and 
 - **Refunds:** see [revised tax invoices and credit notes](/blog/revised-tax-invoice-credit-note-shopify).
 - **Invoice fields:** Rule 46 requires the place of supply with the State name on inter-state invoices. See [what a GST invoice must show](/blog/gst-invoice-format).
 - **Checking a buyer’s GSTIN:** see [how to verify a GSTIN](/blog/verify-gstin-online).
+- **The rest of GST on Shopify:** see our [complete Shopify GST guide](/blog/gst-for-shopify-sellers-guide) for registration, invoices, returns and credit.
 
 ## FAQ
 

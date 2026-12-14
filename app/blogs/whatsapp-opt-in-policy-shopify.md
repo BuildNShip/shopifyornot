@@ -84,6 +84,8 @@ Speaking as app developers: read the merchant’s Shopify consent field, rather 
 
 Opt-in shapes everything else in this cluster. It affects [abandoned checkout recovery](/blog/whatsapp-abandoned-checkout-shopify), [order updates](/blog/whatsapp-order-updates-shopify), and how quickly your [messaging limits](/blog/whatsapp-messaging-limits-quality) grow.
 
+For the wider setup plan, see [our WhatsApp for Shopify starter guide](/blog/whatsapp-for-shopify-stores).
+
 ## FAQs
 
 ### Can I message my Shopify customers on WhatsApp without their consent?

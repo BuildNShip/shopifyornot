@@ -1,19 +1,19 @@
 ---
-title: "GST Invoices on Shopify POS: GSTIN and Printing"
-description: "Issue GST invoices from Shopify POS: add a GSTIN and company name at the counter, print with GST Pro, and when a daily invoice for sales under ₹200 is allowed."
+title: "Shopify POS GST Invoice: Add a GSTIN and Print"
+description: "Issue a Shopify POS GST invoice at the counter: add the buyer’s GSTIN and company name, print the GST bill with GST Pro, and know when one daily invoice is allowed."
 date: "2026-12-05"
 updated: "2026-12-10"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["Shopify POS", "Retail", "GSTIN", "GST Pro", "Invoices"]
-keywords: ["GST Pro invoice POS", "Shopify POS GST invoice", "Shopify POS GSTIN", "POS billing with GST"]
+keywords: ["shopify pos gst invoice", "shopify pos gstin", "pos gst bill", "gst invoice at retail counter"]
 readingTime: "6 min read"
 cover:
     url: "/blog/gst-invoice-shopify-pos.webp"
     alt: "Poster-style cover: a POS tax invoice with GSTIN added and CGST and SGST split"
 ---
 
-Selling in person brings two GST questions online stores rarely face. A business customer at the counter wants their GSTIN on the bill, now. And a busy store wonders whether every walk-in purchase needs its own invoice.
+A Shopify POS GST invoice has to answer two questions online stores rarely face. A business customer at the counter wants their GSTIN on the bill, now. And a busy store wonders whether every walk-in purchase needs its own invoice.
 
 GST Pro, the app we build, works inside Shopify POS: it adds a tile for GSTIN and company name, and prints invoices from the POS order. This guide covers the setup, the counter workflow, and what the rules say.
 

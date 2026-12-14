@@ -102,6 +102,8 @@ A marketing template:
 
 We would leave the discount out of the first version and see what it recovers without one. See [WhatsApp abandoned checkout recovery](/blog/whatsapp-abandoned-checkout-shopify).
 
+For the other pieces a store needs around its templates, see [our WhatsApp for Shopify starter guide](/blog/whatsapp-for-shopify-stores).
+
 ## FAQs
 
 ### How long does WhatsApp template approval take?

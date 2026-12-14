@@ -126,6 +126,7 @@ If you sell the same way, gather your documents before Part A, check the Section
 
 - **Late application:** apply within 30 days of becoming liable and registration is effective from that date. Later than that, it’s effective from the date of grant (Rule 10).
 - **Next steps:** see [CGST, SGST and IGST explained](/blog/cgst-sgst-igst-explained) and [GST return due dates](/blog/gst-return-filing-dates).
+- **Everything after registration:** our [Shopify GST guide for online sellers](/blog/gst-for-shopify-sellers-guide) maps invoices, returns and input tax credit.
 
 ## FAQ
 

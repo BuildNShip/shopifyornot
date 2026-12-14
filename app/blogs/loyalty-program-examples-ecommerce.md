@@ -119,6 +119,8 @@ Our [setup guide](/blog/shopify-loyalty-program-setup-guide) walks through build
 
 If you’re weighing what to launch, our guides to [free loyalty programs for small businesses](/blog/free-loyalty-program-small-business) and [planning a rewards program](/blog/rewards-program-small-business) cover the next steps.
 
+To plan your own version, start with our [complete guide to Shopify loyalty programs](/blog/shopify-loyalty-programs-guide), which covers points, tiers, referrals and store credit.
+
 ## FAQ
 
 ### What are the four types of loyalty programs?

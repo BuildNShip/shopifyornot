@@ -153,6 +153,7 @@ Handing GST work to someone new? Write down the same five sections and put a nam
 - **Dates move.** Due dates are sometimes extended; check [GST portal](https://www.gst.gov.in) news before each deadline.
 - **Composition isn’t an option for most stores.** Sellers making inter-state supplies of goods can’t use it. See [what is a GST return?](/blog/what-is-gst-return)
 - **The figures stay yours.** Even when a CA files, [Section 48(3)](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter9/section48_v1.00.html) keeps responsibility with you.
+- **The bigger picture.** For how each item fits with what Shopify does and doesn’t do, see our [complete guide to Shopify GST](/blog/gst-for-shopify-sellers-guide).
 
 ## FAQ
 

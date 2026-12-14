@@ -1,19 +1,19 @@
 ---
-title: "How to Generate GSTR-1 from Shopify with GST Pro"
-description: "Part nine of our GST Pro series: generate GSTR-1 and GSTR-3B reports from Shopify orders, save GSTR-1 to the GST portal as a draft, and build reports for your CA."
+title: "GSTR-1 Report from Shopify: Generate It with GST Pro"
+description: "Generate a GSTR-1 report from Shopify orders with GST Pro: B2B, B2C and HSN tables, a GSTR-3B summary, a GSTR-1 draft on the GST portal, and reports for your CA."
 date: "2026-12-07"
 updated: "2026-12-10"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["GST Pro", "GSTR-1", "GST Returns", "Reports", "Tutorial"]
-keywords: ["GST Pro invoice GSTR-1", "Shopify GSTR-1 report", "GSTR-1 format", "Shopify GST report"]
+keywords: ["gstr 1 report shopify", "gst report for shopify store", "shopify gstr-1", "gstr-3b summary", "gstr-1 format"]
 readingTime: "7 min read"
 cover:
     url: "/blog/gst-pro-gstr1-reports.webp"
     alt: "Poster-style cover: GSTR-1 sections for B2B, B2C large, B2C small and HSN summary"
 ---
 
-Monthly GST filing is where a Shopify store’s data either drops straight into the return or turns into an afternoon of spreadsheet work. GST Pro, the app we build, turns Shopify orders and refunds into the reports your CA files from. Reports are on the Startup plan and above.
+A GSTR-1 report from Shopify is where monthly GST filing either drops straight into the return or turns into an afternoon of spreadsheet work. GST Pro, the app we build, turns Shopify orders and refunds into the reports your CA files from. Reports are on the Startup plan and above.
 
 We’re a Shopify agency running stores for Indian brands, and GST Pro is the GST invoice app we build and use across them. The steps below are the ones we follow on our clients’ stores.
 
@@ -29,7 +29,7 @@ A store’s CA builds GSTR-1 each month from Shopify order exports: sorting B2B 
 
 What we do in a case like this: generate the GSTR-1 Full Report and Summary for last month and send it to the CA alongside their usual working, so they can compare the two once before switching. If they want extra columns, such as order ID or payment gateway, we duplicate the GSTR-1 report with those fields added at the end.
 
-## The preset reports
+## The preset GST reports for a Shopify store
 
 Go to **Reports** in GST Pro (on the current version, **Reports & Filing**). Six presets are ready:
 
@@ -134,7 +134,7 @@ For larger B2B volumes, your CA may prefer the government’s Returns Offline To
 
 1. **First week of the month:** check for products missing HSN, and orders from businesses missing a GSTIN.
 2. **Before the GSTR-1 due date:** generate GSTR-1 Full Report and Summary for the previous month and send it to your CA, or save the return to the portal with Automatic Filing and let your CA review and file it.
-3. **Before GSTR-3B:** generate the GSTR-3B Supply Summary so the totals match GSTR-1.
+3. **Before GSTR-3B:** generate the GSTR-3B Supply Summary so the totals match GSTR-1. Our [GSTR-3B report guide](/blog/gstr-3b-report-shopify) walks through that match table by table.
 4. **Year-end:** review credit notes before the November 30 deadline under [section 34](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter7/section34_v1.00.html).
 
 ## Go deeper

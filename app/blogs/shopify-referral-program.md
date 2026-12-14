@@ -115,6 +115,8 @@ Match the copy to your actual rules. If the inviter is only paid after a first o
 
 Maya set the friend’s reward to $5 off a first order of $25 or more, and the inviter’s to 200 points **When friend places first order**. She turned on Facebook and WhatsApp sharing, added a milestone of 300 points for five referrals and rewrote the widget’s referral heading to match. Next, she had a different problem: refunds that she’d rather give back as store credit, which is part 6.
 
+For how referrals fit into a full Shopify rewards program, see our [complete guide to Shopify loyalty programs](/blog/shopify-loyalty-programs-guide).
+
 ## FAQ
 
 ### How do I add a refer-a-friend program to Shopify?

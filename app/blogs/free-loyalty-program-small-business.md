@@ -115,6 +115,8 @@ If you’re still deciding what kind of program to run, our [rewards program pla
 
 For ideas on what to reward, see our [loyalty program examples](/blog/loyalty-program-examples-ecommerce) from nine retail brands, and our [rewards program planning guide](/blog/rewards-program-small-business).
 
+Once you’ve picked a plan, our [Shopify loyalty program guide](/blog/shopify-loyalty-programs-guide) maps every setup step, from points and tiers to store credit and BFCM.
+
 ## FAQ
 
 ### Is there a free loyalty program for small business on Shopify?

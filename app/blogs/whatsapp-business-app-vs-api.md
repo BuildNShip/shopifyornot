@@ -79,6 +79,8 @@ Older guides call these companies BSPs, or Business Solution Providers. Meta say
 3. **You already use the app and like it:** look at coexistence before moving.
 4. **Several people answer chats:** the Platform with a shared inbox tool.
 
+For where this choice fits in the bigger picture, see [our guide to WhatsApp for Shopify stores](/blog/whatsapp-for-shopify-stores).
+
 ## FAQs
 
 ### Is the WhatsApp Business API free?

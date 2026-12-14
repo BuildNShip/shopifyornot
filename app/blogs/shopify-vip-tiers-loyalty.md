@@ -113,6 +113,8 @@ Unclaimed rewards from a lower tier stay available after an upgrade. Custom perk
 
 Maya renamed her tiers Wick, Flame and Hearth and set **Amount spent** with a **Fulfilled** plus 14-day delay, on a **Rolling year**. Flame gets free shipping, Hearth gets a free refill, and “early access to new scents” is a custom perk she sends by hand. She set downgrades to **To eligible tier** and tagged Jonah’s account `staff` to keep it out. Next, her regulars kept telling friends about her, so she set up referrals in part 5.
 
+For how tiers fit with points, referrals and Shopify’s predicted spend tier, see our [Shopify loyalty programs guide](/blog/shopify-loyalty-programs-guide).
+
 ## FAQ
 
 ### What plan do I need for VIP tiers in Flits?

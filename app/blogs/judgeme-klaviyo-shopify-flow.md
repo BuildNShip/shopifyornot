@@ -121,6 +121,8 @@ These come from the notes and warnings in Judge.me’s own articles:
 
 Dana upgraded to Awesome and connected Klaviyo. She built one flow with a wait, the request and a reminder split, and set a 4-star follow-up threshold so low ratings get a support email. In Shopify Flow, she rewards a customer’s first 5-star review with loyalty points. For other tools she’s weighing, see our [must-have Shopify apps](/blog/must-have-shopify-apps) list.
 
+Klaviyo also has its own reviews product; our [Klaviyo Reviews guide](/blog/klaviyo-reviews-shopify) compares it with Judge.me on the points both document.
+
 ## FAQ
 
 ### Is the Judge.me Klaviyo integration free?

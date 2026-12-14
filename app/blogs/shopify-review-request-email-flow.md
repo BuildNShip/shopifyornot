@@ -103,6 +103,8 @@ Leah turned on the **Review request 14 days after fulfillment** template, edited
 
 If you use Judge.me for reviews, it can send these requests itself, with reminders; see our [Judge.me review request email guide](/blog/judgeme-review-request-emails).
 
+Using Klaviyo instead? Our [Klaviyo post-purchase flow guide](/blog/klaviyo-post-purchase-flow) covers review requests and thank-you emails there.
+
 ## FAQ
 
 ### How do I send a Shopify review request email automatically?

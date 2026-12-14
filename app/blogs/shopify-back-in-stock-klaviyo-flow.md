@@ -130,6 +130,8 @@ The docs suggest actions that are safe to run twice, like adding a tag.
 
 Kira connected Klaviyo, showed the consent checkbox and built her Back in Stock flow, switching the sender only after a test event arrived. In Flow, she used **Back in stock order created** to tag those customers “waited for restock.” Next, she turned to the cafés, her market stall and Canada.
 
+New to Klaviyo? Start with our [Klaviyo Shopify integration guide](/blog/klaviyo-shopify-integration), then see [Klaviyo segments](/blog/klaviyo-segments) for targeting restock alerts.
+
 ## FAQ
 
 ### Does connecting Klaviyo change who sends my restock alerts?

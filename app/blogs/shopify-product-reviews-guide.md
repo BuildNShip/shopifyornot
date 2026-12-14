@@ -125,8 +125,10 @@ Dana chose Judge.me’s Free plan to start: request emails after fulfillment, th
 11. [Shopify Product Questions and Answers With Judge.me](/blog/judgeme-questions-answers-widget): the Q&A widget and FAQs.
 12. [Judge.me Klaviyo Integration and Shopify Flow Guide](/blog/judgeme-klaviyo-shopify-flow): review data in Klaviyo and Flow.
 13. [Judge.me Email Review](/blog/judgeme-email-review): the separate email marketing app.
+14. [Klaviyo Reviews for Shopify: Setup and Features](/blog/klaviyo-reviews-shopify): Klaviyo’s own reviews product, and how it compares with Judge.me.
 
 **Related:** [Shopify review request email with a delay](/blog/shopify-review-request-email-flow) (the FlowSend alternative) · [How to add an FAQ to a Shopify product page](/blog/add-faq-to-shopify-product-page) · [Shopify loyalty programs guide](/blog/shopify-loyalty-programs-guide) (points for reviews)
+
 
 ## FAQ
 

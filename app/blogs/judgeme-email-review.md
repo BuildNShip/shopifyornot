@@ -140,6 +140,8 @@ Judge.me Email fits Shopify stores that want standard flows and campaigns withou
 
 For Dana at Ridgeline Roasters, the appeal is simple. She sends a few campaigns a month to a list that’s growing, and wants welcome, checkout and winback emails running. Under 15,000 emails a month, the Free plan covers that. She’d move to Awesome when she wants emails from her own domain.
 
+If you’re weighing it against Klaviyo, our [Klaviyo review](/blog/klaviyo-review-shopify) covers Klaviyo’s free plan, pricing and limits from its own docs.
+
 ## FAQ
 
 ### Is Judge.me Email free?

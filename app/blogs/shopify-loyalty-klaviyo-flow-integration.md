@@ -120,6 +120,8 @@ Maya connected Klaviyo and built a segment for customers with a balance, with a 
 
 That’s the full setup: points, redemption, VIP tiers, referrals, store credit, POS, expiry, wishlist, accounts, migration and email. She hasn’t judged results yet. After the holidays, she’ll look at the program’s numbers and start planning [BFCM 2027](/blog/bfcm-loyalty-marketing-calendar) from there.
 
+For Klaviyo itself, including pricing by active profiles and the free plan, see our [Klaviyo review](/blog/klaviyo-review-shopify); [Klaviyo segments](/blog/klaviyo-segments) covers building VIP and lapsed-member audiences.
+
 ## FAQ
 
 ### Does Flits integrate with Klaviyo?

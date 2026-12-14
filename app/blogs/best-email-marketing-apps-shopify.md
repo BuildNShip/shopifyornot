@@ -49,7 +49,7 @@ Pair it with [Shopify Forms](https://apps.shopify.com/shopify-forms), which is f
 
 **Where it falls short:** pricing by active profiles means your bill follows your list size, even in a month when you send little. If your list grows faster than your sales, keep an eye on that.
 
-We’ve used Klaviyo in our guide to a [back-in-stock flow with Klaviyo](/blog/shopify-back-in-stock-klaviyo-flow), if you want to see a flow in practice.
+We’ve used Klaviyo in our guide to a [back-in-stock flow with Klaviyo](/blog/shopify-back-in-stock-klaviyo-flow), if you want to see a flow in practice. For the full picture, see our [Klaviyo review](/blog/klaviyo-review-shopify) and the guides it links to.
 
 ## Omnisend: best for ecommerce automations on a free plan
 

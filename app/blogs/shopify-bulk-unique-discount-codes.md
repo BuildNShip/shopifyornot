@@ -1,18 +1,18 @@
 ---
-title: "Generate Thousands of Unique Discount Codes on Shopify"
-description: "Generate unique Shopify discount codes in bulk with Cody: number, length, prefix, look-alike characters, the 10× possible-codes rule and Sidekick."
+title: "Bulk Discount Codes on Shopify: Generate Thousands"
+description: "Create bulk discount codes on Shopify with Cody: thousands of unique promo codes on one discount, with length, prefix, look-alikes and the 10× rule."
 date: "2026-12-11"
 author: "Team ShopifyOrNot"
 category: "Discount Guides"
 tags: ["Cody", "Discount Codes", "Shopify Sidekick", "Tutorial"]
-keywords: ["shopify unique discount codes", "generate bulk discount codes shopify", "shopify random discount code generator", "Cody generate codes"]
+keywords: ["bulk discount code", "bulk promo code", "create discount code", "how to create coupon code", "shopify unique discount codes"]
 readingTime: "7 min read"
 cover:
     url: "/blog/shopify-bulk-unique-discount-codes.webp"
     alt: "Poster-style cover: “2,000 codes, no two alike” beside Cody settings: 2,000 codes, length 8, prefix THANKS, look-alikes left out and codes shaped THANKS-XXXX-XXXX"
 ---
 
-Shopify unique discount codes give each customer their own code, so one shared code can’t spread around the internet. Shopify’s own **Generate code** button gives you one. This guide walks through generating hundreds or thousands at once with Cody: picking the discount, each setting, the rule that limits short codes, and how to let Sidekick fill in the form.
+A bulk discount code batch gives each customer their own code, so one shared code can’t spread around the internet. Shopify’s own **Generate code** button gives you one code at a time. This guide walks through creating hundreds or thousands of unique codes at once with Cody: picking the discount, each setting, the rule that limits short codes, and how to let Sidekick fill in the form. For every free way to generate codes, including without an app, see our [discount code generator guide](/blog/shopify-discount-code-generator).
 
 We’re a Shopify agency, and we don’t build Cody. This guide is an independent walkthrough based on [Cody’s public documentation](https://cody.rldocs.com/).
 
@@ -32,6 +32,7 @@ Her worry is the printing. A customer reading `8` as `B`, or `0` as `O`, gets an
 - **You already have a list of codes:** go to [import discount codes from a CSV](/blog/shopify-import-discount-codes-csv).
 - **You need just one code:** use Shopify’s own **Generate code** button (see below).
 - **You haven’t installed Cody yet:** start with our [Cody review](/blog/cody-bulk-discount-codes-review).
+- **Your offer is free shipping over an amount, not a code:** see our [free shipping bar guide](/blog/shopify-free-shipping-progress-bar).
 
 ## Before you start: the discount
 
@@ -116,7 +117,7 @@ Sidekick never creates codes, so nothing happens until you click. A few tips fro
 
 You can also ask it how a batch is going. For Sidekick and Shopify discounts more broadly, see [Shopify Sidekick discounts](/blog/shopify-sidekick-discounts).
 
-## Shopify’s Generate code, for one code
+## How to create a coupon code in Shopify, one at a time
 
 If you need a single code, you don’t need an app. When you create an amount off discount in Shopify, the [Help Center](https://help.shopify.com/en/manual/discounts/discount-types/percentage-fixed-amount) says you can type a code name or click **Generate code** on desktop (tap the refresh icon on mobile) for a random one. That gives you one code. Cody is for when you need many codes on the same discount.
 
@@ -126,13 +127,17 @@ Dana created a 15% off code discount in Shopify for thank-you cards. In Cody she
 
 ## FAQ
 
-### How do I create bulk discount codes in Shopify?
+### How do I create a bulk discount code batch in Shopify?
 
 Create a code discount in Shopify, then use an app like Cody to add many unique codes to it. Shopify’s own **Generate code** button makes a single random code.
 
 ### Why does Cody say I need a longer code length?
 
 Your settings don’t allow 10 times as many possible codes as you asked for. Raise **Code length** or choose a wider **Character set**.
+
+### Can I create a bulk promo code batch without an app?
+
+Shopify’s admin creates one code at a time with **Generate code**. Developers can add codes through Shopify’s API. Our [discount code generator guide](/blog/shopify-discount-code-generator) compares the options.
 
 ### Can I make codes that are only numbers?
 

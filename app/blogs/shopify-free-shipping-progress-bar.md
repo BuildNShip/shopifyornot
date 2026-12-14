@@ -1,18 +1,18 @@
 ---
 title: "Shopify Free Shipping Bar That Matches the Real Rule"
-description: "Part 7 of our Black Friday discounts series: build a Shopify free shipping progress bar from the same rule checkout uses, with countries, rate caps and text."
+description: "Build a Shopify free shipping bar from the same rule checkout uses: one free shipping discount, countries, rate caps and progress text. Part 7 of our BFCM series."
 date: "2026-12-07"
 author: "Team ShopifyOrNot"
 category: "BFCM Guides"
 tags: ["Hype Discounts", "Discounts", "Black Friday", "Free Shipping", "Tutorial"]
-keywords: ["shopify free shipping progress bar", "shopify free shipping over amount", "shopify free shipping threshold", "Hype Discounts free shipping bar"]
+keywords: ["free shipping bar", "free shipping cart", "free shipping discount", "shopify free shipping progress bar", "shopify free shipping threshold"]
 readingTime: "6 min read"
 cover:
     url: "/blog/shopify-free-shipping-progress-bar.webp"
     alt: "Poster-style cover: “So close to free shipping” in ochre beside a progress bar reading add $18.50 more for free shipping."
 ---
 
-A Shopify free shipping progress bar only helps if the number on the bar is the number checkout honors. When the bar is a theme setting and the discount is something else, the two can drift apart, and a shopper who “reached” free shipping gets charged anyway. In Hype Discounts, the bar and the rule come from the same campaign.
+A free shipping bar on Shopify only helps if the number on the bar is the number checkout honors. When the bar is a theme setting and the free shipping discount is something else, the two can drift apart, and a shopper who “reached” free shipping gets charged anyway. In Hype Discounts, the bar and the rule come from the same campaign.
 
 We’re a Shopify agency, and we don’t build Hype Discounts or have any tie to its developer. This series is an independent walkthrough based on [Hype’s public documentation](https://discount-docs.usehype.com/).
 
@@ -38,10 +38,11 @@ A bar that shows the gap, such as “Add $18.50 more for free shipping,” answe
 - **Free shipping plus money off or a gift at higher amounts:** a Cart Goals ladder in [part 8](/blog/shopify-tiered-discount-spend-more-save-more).
 - **Deciding what the threshold should be:** our [free shipping threshold guide](/blog/shopify-free-shipping-threshold).
 - **A percentage off shipping:** Hype can’t do this. Free shipping always covers the full rate.
+- **A code for chosen customers rather than a bar for everyone:** see [bulk discount codes](/blog/shopify-bulk-unique-discount-codes) and our [discount code generator guide](/blog/shopify-discount-code-generator).
 
 In Hype, only Cart Goals offers free shipping.
 
-## How to set up a free shipping progress bar on Shopify
+## How to set up a free shipping bar on Shopify
 
 Create a campaign and pick **Cart Goals** as the type. Title, code and **Active dates** are on **Common settings**. On the **Discount** step:
 
@@ -95,7 +96,7 @@ Then a **Final success message** such as “You’ve got free US shipping.” Le
 
 Each block has its own **Design** section. **Theme** offers Inline, Card, Dark, Editorial and Soft, and **Color** sets the accent used for the bar’s fill. [Part 12](/blog/shopify-black-friday-announcement-bar) covers design and placement in more depth, including an anchor for putting the Progress banner on any page.
 
-## Optional: show the goal in Hype Cart
+## Optional: a free shipping cart bar in Hype Cart
 
 If you also run Hype Cart, its drawer can show the same goal. Open the campaign, go to **Campaign blocks**, open the **Storewide** tab, click **Add campaign block** and choose **Hype progress bar (in Hype Cart)**. Keep **All carts** or choose **Specific carts**, then click **Save**. **Progress bar** has to be on in each cart that should show it.
 
@@ -115,9 +116,13 @@ Dana’s campaign has one tier at $50, free shipping for **Selected countries** 
 
 ## FAQ
 
-### How do I add a free shipping progress bar to Shopify?
+### How do I add a free shipping bar to Shopify?
 
 With Hype Discounts, create a Cart Goals campaign with one Free shipping tier at your threshold, then add a Progress banner on the Campaign blocks step.
+
+### Is a free shipping bar the same as a free shipping discount?
+
+No. The bar is a message that shows how close the cart is; the discount is what takes shipping off at checkout. In Hype Discounts one Cart Goals campaign creates both, so they use the same threshold.
 
 ### Can I offer free shipping over an amount only in the US?
 

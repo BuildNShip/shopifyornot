@@ -78,9 +78,9 @@ Set its rules before you turn it on. Anything it shouldn’t promise, such as de
 
 Shopify doesn’t list its own reviews app, so this is the one job where we point to a third party first. [Judge.me](https://apps.shopify.com/judgeme) has a “Forever Free” plan, according to its App Store listing, December 2026. That plan includes unlimited product and store reviews, photo and video reviews, a review widget and star badge, and Google reviews sync.
 
-Its one paid plan, Awesome, adds automatic review reminders, Q&A widgets, coupons and more integrations. The listing showed that price in our local currency, so check it for yours. Judge.me is an independent developer; we have no tie to it.
+Its one paid plan, Awesome, adds automatic review reminders, Q&A widgets, coupons and more integrations. Judge.me’s pricing page puts it at $15 a month; see our [Judge.me review](/blog/judgeme-review-shopify) for what each plan covers. Judge.me is an independent developer; we have no tie to it.
 
-To ask for reviews at the right moment, see our guide to a [review request email with a delay](/blog/shopify-review-request-email-flow).
+To ask for reviews at the right moment, see our guide to a [review request email with a delay](/blog/shopify-review-request-email-flow), or set up [Judge.me’s own review request emails](/blog/judgeme-review-request-emails).
 
 ## Bundles: Shopify Bundles
 

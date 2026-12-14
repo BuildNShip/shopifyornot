@@ -101,6 +101,8 @@ The same Flow template list includes more post-purchase emails:
 
 Leah turned on the **Review request 14 days after fulfillment** template, edited the email to mention leather care and link to her reviews page, and added the **Cancel a follow-up email if the order is refunded** template. She also liked the **24-hour order care tips** idea for later. Next, Theo needed pick lists and the tannery needed stock warnings, which is part 9.
 
+If you use Judge.me for reviews, it can send these requests itself, with reminders; see our [Judge.me review request email guide](/blog/judgeme-review-request-emails).
+
 ## FAQ
 
 ### How do I send a Shopify review request email automatically?

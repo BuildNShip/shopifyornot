@@ -1,7 +1,8 @@
 ---
 title: "Best Email Marketing for Shopify: Free Tiers Compared"
-description: "Looking for the best email marketing for Shopify? Compare Shopify Email, Klaviyo, Omnisend and Mailchimp on free tiers, pricing basis and built-in automations."
+description: "Looking for the best email marketing for Shopify? Compare Shopify Messaging, Klaviyo, Omnisend and Mailchimp on free tiers, pricing basis and built-in automations."
 date: "2026-12-14"
+updated: "2026-12-14"
 author: "Team ShopifyOrNot"
 category: "Apps & Builders"
 tags: ["Shopify Apps", "Email", "Email Marketing", "Roundup"]
@@ -22,24 +23,26 @@ We haven’t run every app below on a live store; this comparison is based on ea
 
 | App | Free tier | What the price is based on | Best if you need |
 |---|---|---|---|
-| Shopify Email | First 10,000 emails a month free | Emails sent: from $1 per 1,000 after the free allowance | Low cost at volume, everything inside Shopify |
+| Shopify Messaging | First 10,000 emails a month free | Emails sent: from $1 per 1,000 after the free allowance | Low cost at volume, everything inside Shopify |
 | Klaviyo | Up to 250 active profiles and 500 emails a month | Active profiles: Email plan starts at $20 a month for 500 | Deep segmentation, with SMS in the same tool |
 | Omnisend | Up to 250 contacts and 500 emails a month | Contacts | Ready-made ecommerce automations on the free plan |
 | Mailchimp | Up to 250 contacts and 500 emails a month | Contacts: Essentials starts at $13 a month | A team that already knows Mailchimp |
 
 Sources for every row are linked in the sections below.
 
-## Shopify Email: best if you want low cost at volume
+## Shopify Messaging: best if you want low cost at volume
 
-[Shopify Email](https://apps.shopify.com/shopify-email) is made by Shopify. According to its App Store listing, December 2026, your first 10,000 emails each month are free, and after that pricing starts at $1 per 1,000 emails.
+[Shopify Messaging](https://apps.shopify.com/shopify-messaging) (formerly Shopify Email) is made by Shopify. According to [Shopify’s email pricing page](https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging/email/pricing), stores on the Basic, Grow, Advanced and Plus plans get 10,000 free emails each month, and after that pricing starts at $1 per 1,000 emails. It now also sends SMS and WhatsApp, which are priced separately.
 
-That pricing basis is the big difference. The others charge by the size of your list. Shopify Email charges by how many emails you send. A list of 2,500 customers emailed four times a month is 10,000 emails, which fits inside the free allowance. On a contact-priced platform, a list that size is well past any free plan.
+That pricing basis is the big difference. The others charge by the size of your list. Shopify Messaging charges by how many emails you send. A list of 2,500 customers emailed four times a month is 10,000 emails, which fits inside the free allowance. On a contact-priced platform, a list that size is well past any free plan.
 
 **Automations:** the listing names abandoned cart, browse abandonment, welcome, win-back and drip campaigns, plus segmentation and templates. It also mentions SMS and WhatsApp, without listing prices for them.
 
 **Where it falls short:** it lives inside Shopify, so it suits stores whose customer data is all in Shopify. If you sell through other channels and want one email list across them, a standalone platform fits better.
 
-Pair it with [Shopify Forms](https://apps.shopify.com/shopify-forms), which is free according to its listing and works with Shopify Email, to collect sign-ups.
+Pair it with [Shopify Forms](https://apps.shopify.com/shopify-forms), which is free according to its listing and works with Shopify Messaging, to collect sign-ups.
+
+For setup and every channel’s pricing, see our [Shopify Messaging review](/blog/shopify-messaging-app).
 
 ## Klaviyo: best if you need deep segmentation and SMS together
 
@@ -88,9 +91,9 @@ Judge.me, best known for product reviews, also has an email marketing app. Its p
 Start with your list size and your sending frequency, not with features.
 
 1. **Fewer than 250 contacts?** Any of the four free tiers works. Pick the one whose automations you need. Mailchimp’s free plan has no automation flows.
-2. **A larger list you email a few times a month?** Do the sum. Shopify Email charges per email sent, the others by contacts, so a big list with light sending is usually cheaper on Shopify Email.
+2. **A larger list you email a few times a month?** Do the sum. Shopify Messaging charges per email sent, the others by contacts, so a big list with light sending is usually cheaper on Shopify Messaging.
 3. **Need SMS from the same tool?** Klaviyo and Omnisend both cover it, on paid plans or credits. Check the current SMS rates on their pricing pages for your country.
-4. **Need custom workflows?** On Omnisend and Mailchimp, that means a paid plan. Shopify Email’s automations and Shopify Flow may cover what you need first.
+4. **Need custom workflows?** On Omnisend and Mailchimp, that means a paid plan. Shopify Messaging’s automations and Shopify Flow may cover what you need first.
 
 Whatever you pick, set up three automations before your first campaign: welcome, abandoned cart and a post-purchase email. They run without you, which a one-off campaign doesn’t.
 
@@ -102,19 +105,19 @@ For a free way to collect sign-ups first, see our [Shopify Forms review](/blog/s
 
 ### What is the best email marketing for Shopify?
 
-It depends on your list. Shopify Email is cheapest for a large list with light sending, since it charges per email. Klaviyo suits stores that want detailed segmentation and SMS together. Omnisend includes ready-made ecommerce automations on its free plan.
+It depends on your list. Shopify Messaging is cheapest for a large list with light sending, since it charges per email. Klaviyo suits stores that want detailed segmentation and SMS together. Omnisend includes ready-made ecommerce automations on its free plan.
 
-### Is Shopify Email free?
+### Is Shopify Messaging free?
 
-Partly. According to its App Store listing, the first 10,000 emails each month are free, and after that pricing starts at $1 per 1,000 emails.
+Partly. According to [Shopify’s email pricing page](https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging/email/pricing), the first 10,000 emails each month are free, and after that pricing starts at $1 per 1,000 emails.
 
 ### What is the best email marketing tool for Shopify on a free plan?
 
-For a small list, Omnisend and Klaviyo both include abandoned cart and welcome automations on free plans of 250 contacts or profiles and 500 emails a month. Shopify Email gives 10,000 free emails a month regardless of list size.
+For a small list, Omnisend and Klaviyo both include abandoned cart and welcome automations on free plans of 250 contacts or profiles and 500 emails a month. Shopify Messaging gives 10,000 free emails a month regardless of list size.
 
-### Is Klaviyo better than Shopify Email?
+### Is Klaviyo better than Shopify Messaging?
 
-Neither is better for every store. Klaviyo adds deeper segmentation, more channels and more integrations, and charges by active profiles. Shopify Email is simpler and charges by emails sent.
+Neither is better for every store. Klaviyo adds deeper segmentation, more channels and more integrations, and charges by active profiles. Shopify Messaging is simpler and charges by emails sent.
 
 ### Does Mailchimp still work with Shopify?
 

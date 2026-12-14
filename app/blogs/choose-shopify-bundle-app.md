@@ -50,6 +50,8 @@ We treat unclear inventory behaviour and unclear refunds as launch blockers. A c
 
 A pass in the vendor’s demo store is a first filter. Before you commit, run the same basket with products and variants that look like yours, using the [bundle launch rehearsal](/blog/test-shopify-bundle-before-launch). Variants, shipping profiles, and discounts are where a clean demo and a real catalog part ways.
 
+If a fixed kit or multipack is enough, start with our [Shopify Bundles App Review](/blog/shopify-bundles-app).
+
 ## FAQs
 
 ### Should I compare vendors using their demo stores?

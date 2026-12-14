@@ -43,6 +43,8 @@ If one preset kit passes those checks, you have your answer, and you have not sp
 
 If the test fails, write down exactly which step failed. That note becomes your brief for a paid app. Our [bundle app evaluation guide](/blog/choose-shopify-bundle-app) shows how to give every vendor that same test.
 
+For the setup itself, see [How to Create a Bundle in Shopify Bundles](/blog/shopify-bundles-setup) and [Shopify Bundles Limitations: Eligibility and Theme Updates](/blog/shopify-bundles-limitations).
+
 ## FAQs
 
 ### Is the Shopify Bundles app free?

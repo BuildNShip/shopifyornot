@@ -96,6 +96,8 @@ Dana opened her Progress banner, picked French under **Content language**, and c
 
 She left her Volume discount table untranslated for now, knowing French shoppers will see the English text until she adds it. When she changed her English banner for January, she noted to update the French version at the same time.
 
+To translate products and pages in bulk, see [Shopify Manual and CSV Translations, Step by Step](/blog/shopify-csv-translations).
+
 ## FAQ
 
 ### Can I translate a Hype discount banner into another language?

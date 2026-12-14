@@ -125,6 +125,8 @@ Maya set up an overlay popup with a 10% first-order discount, an inline form on 
 8. [Shopify Forms Popup With a Discount: Step by Step](/blog/shopify-forms-popup-discount): building a discount popup, display rules and inline forms.
 9. [Shopify Forms With Flow: Tag, Notify and Translate](/blog/shopify-forms-flow-automation): Flow templates, tags, notifications, translations and submissions.
 
+To email the people your forms collect, see [Shopify Messaging Email Campaigns: Step by Step](/blog/shopify-messaging-email-campaign).
+
 ## FAQ
 
 ### Is Shopify Forms free?

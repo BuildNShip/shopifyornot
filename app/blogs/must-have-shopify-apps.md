@@ -2,6 +2,7 @@
 title: "Must Have Shopify Apps for a New Store, by Job"
 description: "The must have Shopify apps for a new store, grouped by job: email, forms, search, automation, reviews and invoices, with free Shopify apps first and plans checked."
 date: "2026-12-14"
+updated: "2026-12-14"
 author: "Team ShopifyOrNot"
 category: "Apps & Builders"
 tags: ["Shopify Apps", "Free Apps", "Store Setup", "Roundup"]
@@ -22,7 +23,7 @@ We haven’t run every app below on a live store; this comparison is based on ea
 
 | Job | App | Price, according to its App Store listing (December 2026) | Made by |
 |---|---|---|---|
-| Email marketing | Shopify Email | First 10,000 emails a month free, then from $1 per 1,000 | Shopify |
+| Email marketing | Shopify Messaging | First 10,000 emails a month free, then from $1 per 1,000 | Shopify |
 | Sign-up forms and pop-ups | Shopify Forms | Free | Shopify |
 | Site search and recommendations | Search & Discovery | Free | Shopify |
 | Automation | Shopify Flow | Free | Shopify |
@@ -44,17 +45,19 @@ Three jobs that people often install apps for are already in your admin.
 
 If one of these isn’t enough for you, that’s when an app earns its place. Until then, it’s one more thing that loads on your storefront.
 
-## Email marketing: Shopify Email
+## Email marketing: Shopify Messaging
 
-[Shopify Email](https://apps.shopify.com/shopify-email) is the one most new stores should start with. According to its App Store listing, December 2026, your first 10,000 emails each month are free, and after that pricing starts at $1 per 1,000 emails.
+[Shopify Messaging](https://apps.shopify.com/shopify-messaging) (formerly Shopify Email) is the one most new stores should start with. According to [Shopify’s email pricing page](https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging/email/pricing), stores on the Basic, Grow, Advanced and Plus plans get 10,000 free emails each month, and after that pricing starts at $1 per 1,000 emails. It now also sends SMS and WhatsApp, which are priced separately.
 
 The listing covers templates, segmentation, and automations such as abandoned cart, browse abandonment, welcome and win-back emails. It also mentions SMS and WhatsApp, without listing prices for them.
 
 If you outgrow it, our [comparison of email marketing apps for Shopify](/blog/best-email-marketing-apps-shopify) sets its free tier against Klaviyo, Omnisend and Mailchimp.
 
+Our [Shopify Messaging review](/blog/shopify-messaging-app) covers email, SMS and WhatsApp pricing in detail.
+
 ## Sign-up forms: Shopify Forms
 
-[Shopify Forms](https://apps.shopify.com/shopify-forms) is free, according to its App Store listing. It adds pop-ups and inline forms, tags new customers, can attach a discount, and works with Shopify Email. Pair the two and you have list building and sending without a third-party tool.
+[Shopify Forms](https://apps.shopify.com/shopify-forms) is free, according to its App Store listing. It adds pop-ups and inline forms, tags new customers, can attach a discount, and works with Shopify Messaging. Pair the two and you have list building and sending without a third-party tool.
 
 Our [Shopify Forms review](/blog/shopify-forms-app) covers the setup and its limits in detail.
 
@@ -92,9 +95,13 @@ To ask for reviews at the right moment, see our guide to a [review request email
 
 [Shopify Bundles](https://apps.shopify.com/shopify-bundles) is free, according to its App Store listing. It creates fixed bundles and multipacks, and the listing says it updates inventory in real time to help prevent overselling. It doesn’t do build-your-own kits; for those, our guide on [how to choose a Shopify bundle app](/blog/choose-shopify-bundle-app) explains what to test.
 
+Our [Shopify Bundles review](/blog/shopify-bundles-app) covers setup and its limits.
+
 ## Translation: Translate & Adapt
 
 If you sell in more than one language, [Translate & Adapt](https://apps.shopify.com/translate-and-adapt) is free, according to its App Store listing. The listing says you can “use translations by Shopify for up to 2 languages, or 8 in select countries”. You can add manual translations beyond that. Skip it if you sell in one language.
+
+Our [Translate & Adapt review](/blog/shopify-translate-and-adapt) covers auto and CSV translation.
 
 ## Affiliates and creators: Shopify Collabs
 
@@ -117,11 +124,11 @@ A new store doesn’t need a loyalty program, an upsell app, a countdown timer o
 
 ### What are the must have Shopify apps for a new store?
 
-Start with Shopify’s free apps for the jobs you actually have: Shopify Email, Shopify Forms, Search & Discovery and Shopify Flow. Add a reviews app, and an invoice app if your customers or tax rules need invoices.
+Start with Shopify’s free apps for the jobs you actually have: Shopify Messaging, Shopify Forms, Search & Discovery and Shopify Flow. Add a reviews app, and an invoice app if your customers or tax rules need invoices.
 
 ### What are the best free Shopify apps?
 
-Shopify makes several apps that are free, according to their App Store listings: Shopify Forms, Search & Discovery, Shopify Flow, Shopify Inbox, Shopify Bundles and Translate & Adapt. Shopify Email is free for your first 10,000 emails a month.
+Shopify makes several apps that are free, according to their App Store listings: Shopify Forms, Search & Discovery, Shopify Flow, Shopify Inbox, Shopify Bundles and Translate & Adapt. Shopify Messaging is free for your first 10,000 emails a month.
 
 ### What are the best Shopify integrations?
 

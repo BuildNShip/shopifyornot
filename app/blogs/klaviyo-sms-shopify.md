@@ -126,6 +126,8 @@ From [Migrating from another SMS provider](https://help.klaviyo.com/hc/en-us/art
 
 Dana kept Shopify’s checkout checkbox with a double opt-in list, added Smart Opt-in as step two of her popup, and chose Eastern time zone quiet hours for the widest margin.
 
+Comparing costs? Shopify’s own option is covered in [Shopify SMS Marketing With Shopify Messaging](/blog/shopify-sms-marketing).
+
 ## FAQ
 
 ### Does Klaviyo still use SMS credits?

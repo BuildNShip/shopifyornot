@@ -94,6 +94,8 @@ FlowSend’s pricing page lists template attachments as “files sent with every
 
 Leah added Spanish to her order confirmation and review request, translated each block and checked every version in **Preview** with sample orders. Customers whose language isn’t Spanish or English still get the English original. Next, she wanted to win back wholesale boutiques that hadn’t ordered in a while, which is part 11.
 
+To translate the store itself, see [Shopify Translate & Adapt Review: Free Store Translation](/blog/shopify-translate-and-adapt).
+
 ## FAQ
 
 ### Can Shopify send order emails in the customer’s language?

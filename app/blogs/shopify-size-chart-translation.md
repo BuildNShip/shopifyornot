@@ -114,6 +114,8 @@ One check of our own: a longer translated button label can wrap differently on m
 
 Nora translated her main charts and the sports bra measuring guide into French and Spanish, then read through the measuring steps and adjusted a few terms. She added French and Spanish button text under **Button settings**. Next, she looked for a faster way to make the small edits Ezra kept flagging in the product sheets, without opening chart after chart.
 
+For the rest of your store’s content, see [Shopify Auto Translation: Translate & Adapt Setup](/blog/shopify-auto-translation).
+
 ## FAQ
 
 ### Can I translate my size chart on Shopify?

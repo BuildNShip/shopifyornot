@@ -133,6 +133,8 @@ The rest of the series, grouped by the job in front of you. Some of these guides
 
 Prefer chat on the store itself? See our [Shopify Inbox review](/blog/shopify-inbox-app).
 
+Shopify’s own app now sends WhatsApp campaigns too: see [Shopify Messaging WhatsApp Campaigns: Setup Guide](/blog/shopify-whatsapp-marketing).
+
 ## FAQs
 
 ### Does Shopify support WhatsApp natively?

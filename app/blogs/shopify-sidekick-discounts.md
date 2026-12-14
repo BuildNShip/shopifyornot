@@ -121,6 +121,8 @@ The docs’ advice is short: if Sidekick doesn’t use Hype Discounts to answer,
 
 Dana asked Sidekick “Which Hype Discounts campaigns end soon?” and found the Cyber Monday copy was still Scheduled for a date she no longer wanted, so she paused it. Then she asked for a code HOLIDAY15 for 15% off; because she wanted to add dates and a banner herself, she clicked **Create draft and continue** and finished it in the editor.
 
+For how every Shopify discount type works, and our other discount guides in one place, see our [Shopify discounts guide](/blog/shopify-discounts-guide).
+
 ## FAQ
 
 ### Can Shopify Sidekick create discounts?

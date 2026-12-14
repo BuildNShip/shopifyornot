@@ -146,6 +146,9 @@ These come from the documentation, not from running the app.
 5. [Build a Shopify Bundle Builder Page](/blog/shopify-bundle-builder-page)
 6. [Style and A/B Test Shopify Bundle Blocks](/blog/shopify-bundle-design-ab-test)
 7. [Shopify Bundle Not Showing or Wrong Price? Fixes](/blog/shopify-bundle-not-showing)
+8. [Schedule Hype Bundles Volume Discounts With Sidekick](/blog/hype-bundles-sidekick-volume-discounts)
+9. [Set Shopify Bundle Prices by Market With Hype](/blog/shopify-bundle-pricing-by-market)
+10. [Shopify Bundle Discount Without a Bundle Block](/blog/shopify-bundle-discount-without-block)
 
 ## How Dana uses it now
 

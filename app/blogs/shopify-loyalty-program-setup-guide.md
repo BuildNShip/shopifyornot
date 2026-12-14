@@ -129,6 +129,9 @@ Strategy guides on keeping customers after a big sale:
 - [BFCM Weekend Loyalty Plan, Day by Day](/blog/bfcm-weekend-loyalty-plan)
 - [Loyalty Program Checks Before a Big Shopify Sale](/blog/loyalty-program-checklist-before-sale)
 - [How to Increase Repeat Purchase Rate on Shopify](/blog/increase-repeat-purchase-rate-shopify)
+- [Rewards Program for Small Business: A Planning Guide](/blog/rewards-program-small-business)
+- [Free Loyalty Program for Small Business: What You Get](/blog/free-loyalty-program-small-business)
+- [Loyalty Program Examples: 9 Brands Worth Copying](/blog/loyalty-program-examples-ecommerce)
 
 ## FAQ
 

@@ -96,9 +96,9 @@ Products only merge into a bundle line when the cart meets the bundle’s rules.
 
 1. Check that the cart has every product a fixed bundle needs, or each mix & match category’s minimum.
 2. Add the products again with the block’s button.
-3. Or turn on **Also bundle products added outside the bundle block** under **Advanced**.
+3. Or turn on **Also bundle products added outside the bundle block** under **Advanced** → **Bundling in the cart**.
 
-With that setting on, matching products added from anywhere in your store merge once the rules are met. A bundle needs at least two cart lines, so three units of one variant don’t merge.
+With that setting on, matching products added from anywhere in your store merge once the rules are met. A bundle needs at least two cart lines, so three units of one variant don’t merge. To run a bundle discount with no block at all, see [bundle discount without a bundle block](/blog/shopify-bundle-discount-without-block).
 
 ## Why doesn’t my Set price lower the price?
 
@@ -108,7 +108,7 @@ A Set price at or above the products’ combined price is skipped, so shoppers p
 
 With **Customize amounts for each market** on, each market can have its own Fixed discount or Bundle price. A market without one uses the default, converted at checkout; a percentage is the same everywhere. Click the amount under **Bundle pricing**, check that market’s row, click **Save changes**, then **Save**.
 
-One catch: when you reopen a bundle, the box is unticked but your amounts are kept. Tick it before you change the amount, or the per-market amounts are replaced.
+One catch: when you reopen a bundle, the box is unticked but your amounts are kept. Tick it before you change the amount, or the per-market amounts are replaced. For the full setup, see [set bundle prices by market](/blog/shopify-bundle-pricing-by-market).
 
 ## Why is the price lower than I set?
 
@@ -122,7 +122,7 @@ Don’t uninstall first: uninstalling deletes your setup, and reinstalling doesn
 
 - **Hype Bundles is its own app,** separate from Hype Discounts, so check its own app embed, settings and offers.
 - **Blocks only show on your online store,** so bundles aren’t sold on POS.
-- **There are no start or end dates** in the offer editor, and no discount codes. Shopify Sidekick can set dates on a volume discount ([docs](https://bundle-docs.usehype.com/docs/use-hype-with-shopify-sidekick-4018ac38-48ed-4c8b-ae9d-15ad49aa1bbc)).
+- **There are no start or end dates** in the offer editor, and no discount codes. Shopify Sidekick can set dates on a volume discount ([docs](https://bundle-docs.usehype.com/docs/use-hype-with-shopify-sidekick-4018ac38-48ed-4c8b-ae9d-15ad49aa1bbc)). See [schedule volume discounts with Sidekick](/blog/hype-bundles-sidekick-volume-discounts).
 
 ## How Dana uses it now
 

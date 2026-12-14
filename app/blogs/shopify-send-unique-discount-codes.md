@@ -71,7 +71,7 @@ To give each person a different code, you need an email or SMS tool that can hol
 - **What happens when the pool runs out.** Make more codes than you have recipients, and know what the tool does when it’s empty.
 - **A merge tag or block** that puts the recipient’s code in the message.
 
-Some email tools may create their own codes in Shopify instead of taking a file. If yours does, you may not need Cody for that campaign. Cody is useful when your tool needs a file, or when you want the codes in a set format.
+Some email tools may create their own codes in Shopify instead of taking a file. If yours does, you may not need Cody for that campaign. Cody is useful when your tool needs a file, or when you want the codes in a set format. Still choosing a tool? Compare free tiers in our [email marketing apps for Shopify](/blog/best-email-marketing-apps-shopify) guide.
 
 ## Does Shopify Email send a unique code to each person?
 
@@ -86,7 +86,7 @@ If you want to use Shopify Messaging anyway, a shared code with tight limits is 
 A unique code doesn’t have to go out by email.
 
 - **Printed cards.** Put a code on each thank-you card, insert or flyer. Cody’s look-alike option, on by default, leaves out characters like 0 and O that are easy to misread on paper. See [generate unique codes](/blog/shopify-bulk-unique-discount-codes).
-- **Partner and B2B lists.** Give a partner a file of codes to hand to their own customers. Make a separate discount per partner so you can see which partner’s codes get used.
+- **Partner and B2B lists.** Give a partner a file of codes to hand to their own customers. Make a separate discount per partner so you can see which partner’s codes get used. If partners earn a commission, an [affiliate app for Shopify](/blog/best-affiliate-apps-shopify) can track it.
 - **Member perks.** Give each member a code tied to a discount limited to a customer segment, so a shared code fails for non-members.
 - **Events and markets.** Hand out cards at a stall, as Dana did with her follow-up.
 

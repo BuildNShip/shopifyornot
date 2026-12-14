@@ -22,7 +22,7 @@ Once a code is public, anyone who searches “your store + coupon” before chec
 
 Codes leak through ordinary use, not theft. The usual sources:
 
-- **Influencer and affiliate codes.** They’re meant to be posted publicly, so they’re the easiest to copy.
+- **Influencer and affiliate codes.** They’re meant to be posted publicly, so they’re the easiest to copy. Our [affiliate app comparison](/blog/best-affiliate-apps-shopify) shows which apps track each partner’s code.
 - **Abandoned-cart and welcome codes.** One customer pastes the code into a forum or a browser extension, and it travels.
 - **Staff, friends-and-family and support codes.** Made for a few people, often with no limits and no end date, and forgotten.
 - **Old campaign codes.** A Black Friday code that’s still active in March is an open offer.

@@ -124,6 +124,8 @@ For the strictest limit, also turn on **Logged-in customers only** under **Custo
 
 Dana set up the public sale as an automatic campaign titled “Black Friday at Ridgeline” and a link campaign for her email list, with **Limit to one use per customer** ticked. She pasted the link into her November newsletter draft and printed the QR code for the counter. Next she needed both to start and stop at the right moment, which is part 3.
 
+For how every Shopify discount type works, and our other discount guides in one place, see our [Shopify discounts guide](/blog/shopify-discounts-guide).
+
 ## FAQ
 
 ### Can I make a Shopify discount without a code?

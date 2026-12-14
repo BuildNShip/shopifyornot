@@ -114,6 +114,8 @@ A cart shows one campaign’s goals, counted at prices before discounts, and cha
 
 Dana’s campaign has one tier at $50, free shipping for **Selected countries** with only the US ticked, and a Progress banner that reads “Add `{{pending_amount}}` more for free US shipping.” When she changes the threshold, the bar changes with it. For Cyber Monday she wanted more than one step on that bar, which is part 8.
 
+For how every Shopify discount type works, and our other discount guides in one place, see our [Shopify discounts guide](/blog/shopify-discounts-guide).
+
 ## FAQ
 
 ### How do I add a free shipping bar to Shopify?

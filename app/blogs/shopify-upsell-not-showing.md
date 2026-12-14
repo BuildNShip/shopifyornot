@@ -102,7 +102,7 @@ If **Save** doesn’t appear, the product is already up to date. Shoppers pay th
 
 ## Upsell set price ignored or wrong in another currency
 
-**Set product price** never raises a price: at or above the current price, the shopper pays the normal price. **Amount off** and **Set product price** aren’t converted between currencies, so use **Percentage off** if you sell in several. The card price on the thank-you page and in checkout isn’t converted either.
+**Set product price** never raises a price: at or above the current price, the shopper pays the normal price. **Amount off** and **Set product price** aren’t converted between currencies, so use **Percentage off** if you sell in several. The card price on the thank-you page and in checkout isn’t converted either. See [upsells in multiple currencies](/blog/shopify-upsell-multi-currency) for the full picture.
 
 ## Thank-you upsell left an unpaid item on the order
 
@@ -132,7 +132,7 @@ If nothing works, message Hype’s team with your store’s URL.
 
 - **Hype Upsell is its own app, separate from Hype Discounts, Hype Bundles and Hype Cart Drawer.** Its offers don’t show in the Hype Cart Drawer.
 - **A customer can accept up to three post-purchase offers per checkout.**
-- **Disabling or deleting an upsell doesn’t change orders already placed.** To refund an accepted upsell, use the order in your Shopify admin.
+- **Disabling or deleting an upsell doesn’t change orders already placed.** To refund an accepted upsell, use the order in your Shopify admin. Our guide to [refunding or cancelling an accepted upsell](/blog/shopify-refund-cancel-upsell) has the steps.
 
 ## How Dana uses it now
 

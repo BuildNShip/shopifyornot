@@ -78,6 +78,8 @@ If you send more invoices than that, or close to it during a sale, use a dedicat
 - **Set up SPF and DKIM** for your domain in your DNS. Google Workspace’s admin help explains both.
 - **Keep the email plain.** A short message with the invoice attached or linked. No promotions in an invoice email.
 
+To see which address customers get with each sending option, and how to copy yourself in, see [which email sends your GST Pro invoices](/blog/gst-pro-invoice-sender-email).
+
 ## Other providers
 
 You need four things from any provider: the SMTP server, the port, your email address, and a password or app password.

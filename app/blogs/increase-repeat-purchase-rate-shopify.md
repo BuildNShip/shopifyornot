@@ -88,7 +88,7 @@ A refund to store credit keeps the value in your store and gives the customer a 
 
 ### 7. Reward referrals
 
-A referral program can reward both the customer who invites and the friend who buys. The inviter’s reward is one more reason for them to come back.
+A referral program can reward both the customer who invites and the friend who buys. The inviter’s reward is one more reason for them to come back. To pick a tool, compare the [best referral apps for Shopify](/blog/best-referral-apps-shopify).
 
 ## Time your follow-up
 

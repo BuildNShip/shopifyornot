@@ -108,6 +108,8 @@ Times use your store’s time zone, in half-hour steps. Several carts can be act
 
 Two carts conflict when both are **All markets** or share a market, and both are **Always active** or have overlapping windows. Activating one then opens **Deactivate conflicting carts?**, and **Deactivate and continue** turns the others off. On **Home**, **Activate** and **Deactivate** are also in each cart’s **Cart actions** menu ([docs](https://cart-docs.usehype.com/docs/activate-and-schedule-a-cart-113f484c-8d01-43b5-8d50-4aa3ed93a73b)).
 
+For a holiday cart or one cart per market, see [run a different cart drawer per market](/blog/shopify-cart-drawer-schedule-markets).
+
 ## Manage your carts
 
 Your carts are listed on **Home**, with **Duplicate**, **Rename** and **Delete** in each row’s **Cart actions** menu (the three dots). A duplicate is a **Draft**, set to **All markets** and **Always active**. Deleting can’t be undone and takes the cart’s numbers with it, so deactivate a cart you might reuse.

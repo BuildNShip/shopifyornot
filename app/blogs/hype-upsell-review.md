@@ -166,6 +166,9 @@ These come from the documentation, not from running the app.
 3. [Shopify Checkout Upsells on Shopify Plus, Explained](/blog/shopify-checkout-upsell)
 4. [Target, Discount and Word Your Shopify Upsell Offers](/blog/shopify-upsell-targeting-discounts)
 5. [Shopify Upsell Not Showing? How to Fix It](/blog/shopify-upsell-not-showing)
+6. [Shopify Upsells in Multiple Currencies](/blog/shopify-upsell-multi-currency)
+7. [Track Shopify Upsell Revenue Without a Reports Page](/blog/shopify-track-upsell-revenue)
+8. [Refund or Cancel an Accepted Shopify Upsell](/blog/shopify-refund-cancel-upsell)
 
 ## How Dana uses it now
 

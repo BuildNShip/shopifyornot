@@ -38,6 +38,7 @@ People trust a recommendation from someone they know more than an ad. A referral
 - **You haven’t set up points yet:** start with [part 2](/blog/shopify-loyalty-points-earning-rules), since some referral rewards are points.
 - **You want referral offers on product pages or the loyalty page:** see [part 8](/blog/shopify-show-loyalty-points-product-page).
 - **You want to show the referral link in customer accounts:** see [part 13](/blog/shopify-customer-account-page-login).
+- **You’re still choosing a referral app:** compare free plans and fees in our [best referral apps for Shopify](/blog/best-referral-apps-shopify) roundup.
 
 **Plan note:** Flits’ pricing page lists the referral program from the Growth plan up, and the help center marks the inviter and receiver rules, milestones and receiver’s order rule as Growth and Established.
 

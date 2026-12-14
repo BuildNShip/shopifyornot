@@ -115,6 +115,8 @@ Both limits are under **Usage limits** and start off:
 
 Dana built one Multi Products Discount with two groups: 20% off her Coffee collection and 10% off her Brewing Gear collection, so gift cards fall outside both. A $60 bag-and-mug order now gets the right percentage on each line. Next she wanted something for customers who stock up, which is part 5.
 
+For how every Shopify discount type works, and our other discount guides in one place, see our [Shopify discounts guide](/blog/shopify-discounts-guide).
+
 ## FAQ
 
 ### How do I make a sitewide discount on Shopify?

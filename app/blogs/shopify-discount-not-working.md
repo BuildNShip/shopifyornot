@@ -36,7 +36,7 @@ Hype’s docs end almost every fix the same way: place a test order and look at 
 
 - **The discount doesn’t apply in the cart or at checkout:** start with the first table.
 - **The price, banner or gift doesn’t show on the store:** the second table.
-- **It fails only at POS, on draft orders or on renewals:** see [part 13](/blog/shopify-pos-and-international-discounts).
+- **It fails only at POS, on draft orders or on renewals:** see [part 13](/blog/shopify-pos-and-international-discounts) and our [draft orders and subscriptions guide](/blog/shopify-discounts-draft-orders-subscriptions).
 - **Two discounts don’t stack:** check combinations in [part 10](/blog/shopify-combine-multiple-discounts).
 
 ## Why is my Shopify discount not applying at checkout?
@@ -87,6 +87,8 @@ Changes in Hype can take up to 10 minutes to show. To see them sooner, click **C
 ## How Dana uses it now
 
 Dana’s Thursday test turned up two things: her Cyber Monday copy had no blocks, and a single-origin bag she had just added to her smart beans collection showed the full price on its product page. She added the blocks, ran **Sync Now**, and placed a second test order that came out right. After the weekend, she wanted to know how the sale had done, which is part 15.
+
+For how every Shopify discount type works, and our other discount guides in one place, see our [Shopify discounts guide](/blog/shopify-discounts-guide).
 
 ## FAQ
 

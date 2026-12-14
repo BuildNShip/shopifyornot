@@ -71,7 +71,7 @@ Open **Trust badges** in the module list, pick an **Icon** and type a **Label** 
 3. Click **Pick product** and select the product, then turn on **On by default** if you want it added automatically.
 4. Click **Save**.
 
-Until you pick a product, the toggle shows but adds nothing. A shopper who turns it off keeps it off for that visit.
+Until you pick a product, the toggle shows but adds nothing. A shopper who turns it off keeps it off for that visit. For the fee product and what you still handle yourself, see [add shipping protection to your cart drawer](/blog/shopify-shipping-protection-cart).
 
 ## Discount code
 

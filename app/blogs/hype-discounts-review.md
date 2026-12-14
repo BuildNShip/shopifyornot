@@ -171,12 +171,16 @@ These come from the documentation, not from running the app.
 6. [Show Live Discount Prices on a Custom Shopify Theme](/blog/shopify-live-prices-custom-theme)
 7. [Hype Discounts JavaScript API for Shopify Developers](/blog/shopify-discount-javascript-api)
 8. [Translate Shopify Discount Banners Into Other Languages](/blog/shopify-translate-discount-banners)
+9. [Bulk Redeem Codes in a Hype Discounts Campaign](/blog/shopify-bulk-redeem-codes-campaign)
+10. [App Discounts on Draft Orders and Subscriptions](/blog/shopify-discounts-draft-orders-subscriptions)
 
 Planning a big sale? Our 15-part [Black Friday series](/blog/shopify-black-friday-sale-guide) covers each offer type step by step.
 
 ## How Dana uses it now
 
 Dana is keeping Hype Discounts. If January stays at 100 paid orders or fewer, that cycle is free, so there’s no reason to cancel, and certainly not to uninstall. She checks **Plan** for her paid orders and next charge.
+
+For how every Shopify discount type works, and our other discount guides in one place, see our [Shopify discounts guide](/blog/shopify-discounts-guide).
 
 ## FAQ
 

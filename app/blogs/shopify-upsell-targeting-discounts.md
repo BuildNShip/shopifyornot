@@ -76,7 +76,7 @@ An upsell has one discount, and it applies to every product in the offer.
 | **Set product price** | **Set price to** | The price you enter | “Special price” |
 | **No discount** | None | The product’s normal price | None |
 
-Accepting adds one unit of the chosen variant. **Set product price** only lowers a price, and **Amount off** and **Set product price** aren’t converted between currencies, so use **Percentage off** if you sell in more than one.
+Accepting adds one unit of the chosen variant. **Set product price** only lowers a price, and **Amount off** and **Set product price** aren’t converted between currencies, so use **Percentage off** if you sell in more than one. Our guide to [Shopify upsells in multiple currencies](/blog/shopify-upsell-multi-currency) covers the rest.
 
 On the post-purchase and thank-you pages, the discount applies to the added product only. Checkout differs; see our [checkout upsell guide](/blog/shopify-checkout-upsell).
 
@@ -133,7 +133,7 @@ Hype Upsell has no reports page. Ask Shopify Sidekick in your own words, or find
 | Accept and decline clicks | Yes | Yes | Yes |
 | Accepted orders, accept rate and revenue | No | No | Yes |
 
-An accepted upsell is an extra line on the order, labeled with its discount (such as 15% off) unless you set a **Discount title**. Give each upsell its own title, then look for it on your Shopify orders. An upsell with **No discount** has no label.
+An accepted upsell is an extra line on the order, labeled with its discount (such as 15% off) unless you set a **Discount title**. Give each upsell its own title, then look for it on your Shopify orders. An upsell with **No discount** has no label. For prompts to copy and what each number means, see [track Shopify upsell revenue](/blog/shopify-track-upsell-revenue).
 
 ## Good to know
 

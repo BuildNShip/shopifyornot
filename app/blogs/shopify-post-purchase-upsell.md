@@ -125,6 +125,7 @@ You can’t undo this. Orders that already include the upsell don’t change. To
 - **Post-purchase upsells don’t use a Shopify discount.** Only checkout upsells do.
 - **Each surface shows one upsell per order.**
 - **The post-purchase page needs the Basic Shopify plan or higher.**
+- **There’s no reports page.** To see how the offer does, [track upsell results with Sidekick](/blog/shopify-track-upsell-revenue).
 
 ## How Dana uses it now
 

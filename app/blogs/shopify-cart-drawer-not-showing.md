@@ -75,6 +75,8 @@ The cart targets specific markets, and the one you’re browsing from isn’t in
 2. Set **Markets** to **All markets**, or tick the missing market.
 3. Click **Save**.
 
+Running several carts by market or date? See [which cart drawer wins in each market](/blog/shopify-cart-drawer-schedule-markets).
+
 ## Cart drawer changes not showing yet
 
 Saved changes can take a few minutes to show on your store, and occasionally longer. Reloading doesn’t speed it up.

@@ -74,7 +74,7 @@ Blocks use your theme’s font and text size. **Reset to default** clears everyt
 
 **Text & translations** sits at the bottom of the **Bundle** step (the **Offer** step for a volume discount). Edit a field such as **Title** or **CTA label** and click **Save**. Empty fields use defaults, and an empty Title uses the bundle or offer name. Keep placeholders such as `{price}`; each field’s hint lists the ones it accepts.
 
-Each published language other than your default gets its own tab next to **Default**; an empty translated field uses the Default text. **Bundle name** and **Discount name** aren’t in this section: they’re set on the **Bundle** step and in **Bundle pricing**.
+Each published language other than your default gets its own tab next to **Default**; an empty translated field uses the Default text. **Bundle name** and **Discount name** aren’t in this section: they’re set on the **Bundle** step and in **Bundle pricing**. For the quantity break block’s own fields, defaults and events, see [customize the quantity break block](/blog/hype-bundles-volume-block-customize).
 
 ## Styling bundle blocks with CSS
 

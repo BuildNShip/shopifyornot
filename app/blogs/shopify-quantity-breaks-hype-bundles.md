@@ -85,7 +85,7 @@ A few display rules from the docs:
 - **Options appear in quantity order.** The starting breaks preselect 2, and there is no default-option setting.
 - **Show savings badge** is on by default, so each option that saves money shows a badge such as SAVE 15% or SAVE $5.00.
 - **Each option shows its quantity’s total.** Crossed-out prices use the regular selling price times quantity, not Shopify’s compare-at price.
-- **Colors, corners, spacing and width** are in **Design**; block labels are in **Text & translations**.
+- **Colors, corners, spacing and width** are in **Design**; block labels are in **Text & translations**. To change defaults, placeholders or the block’s JavaScript events, see [customize the quantity break block](/blog/hype-bundles-volume-block-customize).
 
 If you or a developer style it with CSS, the parts differ by layout. For example, `grid` (the row of options) and `strip` (the selected summary) exist only in Tiles, while `radio` (the selection circle) exists only in Stacked. To hide one option’s savings badge, the docs use the numbered `save-badge-1`, `save-badge-2` parts. Our [design guide](/blog/shopify-bundle-design-ab-test) covers CSS in more detail.
 
@@ -107,10 +107,10 @@ A volume discount leaves cart lines as they are. Each product stays on its own l
 
 - **Hype Bundles is its own app,** separate from Hype Discounts. Use one app’s volume discount per product.
 - **Each active volume discount uses one of Shopify’s 25 automatic discounts.**
-- **Amount off and Set price can be customized by market;** a percentage is one number. An offer runs in every market unless you limit it with **Target markets**. Per-market amounts need **Customize amounts for each market** ticked, and unticking it on a volume discount removes them ([docs](https://bundle-docs.usehype.com/docs/sell-in-specific-markets-e244eec4-4e78-4cae-a546-ea6de6cd60f6)).
+- **Amount off and Set price can be customized by market;** a percentage is one number. An offer runs in every market unless you limit it with **Target markets**. Per-market amounts need **Customize amounts for each market** ticked, and unticking it on a volume discount removes them ([docs](https://bundle-docs.usehype.com/docs/sell-in-specific-markets-e244eec4-4e78-4cae-a546-ea6de6cd60f6)). Our guide to [bundle prices by market](/blog/shopify-bundle-pricing-by-market) walks through it.
 - **To combine with other discounts,** tick the types under **Combinations**. Both discounts must allow each other’s type.
 - **A volume discount doesn’t apply to bundles in the cart.**
-- **The editor has no start or end dates.** To schedule a volume discount, ask Shopify Sidekick. It can create one or change its quantity breaks, name or dates, and pause or resume it. You confirm in Hype Bundles with **Create and activate**, **Create draft and continue** or **Save changes** ([docs](https://bundle-docs.usehype.com/docs/use-hype-with-shopify-sidekick-4018ac38-48ed-4c8b-ae9d-15ad49aa1bbc)).
+- **The editor has no start or end dates.** To schedule a volume discount, ask Shopify Sidekick. It can create one or change its quantity breaks, name or dates, and pause or resume it. You confirm in Hype Bundles with **Create and activate**, **Create draft and continue** or **Save changes** ([docs](https://bundle-docs.usehype.com/docs/use-hype-with-shopify-sidekick-4018ac38-48ed-4c8b-ae9d-15ad49aa1bbc)). Our [Sidekick volume discount guide](/blog/hype-bundles-sidekick-volume-discounts) has prompts to copy.
 
 ## How Dana uses it now
 

@@ -128,9 +128,9 @@ The developer replied that there’s no free tier and pointed to the discounted 
 
 ## Alternatives
 
-- **Shopify Flow’s Send internal email.** Free and built in. Enough for fixed staff alerts such as “new high-value order”.
+- **Shopify Flow’s Send internal email.** Free and built in. Enough for fixed staff alerts such as “new high-value order”. Flow is also on our list of [must have Shopify apps](/blog/must-have-shopify-apps) for a new store.
 - **Shopify’s own notifications.** Order confirmation and shipping emails are already sent by Shopify, and you can edit their templates in your admin.
-- **A marketing email app.** For newsletters and promotions to subscribers.
+- **A marketing email app.** For newsletters and promotions to subscribers. Our [email marketing apps comparison](/blog/best-email-marketing-apps-shopify) sets the free tiers side by side.
 - **An invoice app with its own email sending.** If attachments are the only reason you’re looking, some invoice apps email documents directly. We build one, Pixi Order Printer, and covered its approach in our guide to [emailing invoices automatically](/blog/pixi-email-invoices-automatically). We mention it for completeness; weigh that against our interest.
 
 ## Our take

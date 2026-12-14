@@ -106,7 +106,7 @@ You can run upsells on different surfaces at the same time, and one order can ge
 - **Hype Upsell is its own app, separate from Hype Discounts, Hype Bundles and Hype Cart Drawer.** Its offers don’t show in the Hype Cart Drawer.
 - **The card price on the thank-you page isn’t converted between currencies,** so it can differ from what the shopper pays. **Amount off** and **Set product price** aren’t converted either, so the docs suggest **Percentage off** if you sell in several.
 - **The card can show an old name or price** after you change a product in Shopify. Open the upsell, click **Edit products (N)**, confirm the picker and click **Save**.
-- **Refunds:** an accepted upsell is a regular line on the order. Refund, cancel or restock it in your Shopify admin.
+- **Refunds:** an accepted upsell is a regular line on the order. Refund, cancel or restock it in your Shopify admin. See [refund or cancel an accepted upsell](/blog/shopify-refund-cancel-upsell).
 
 ## How Dana uses it now
 

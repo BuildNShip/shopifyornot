@@ -28,7 +28,7 @@ We’re a Shopify agency, and we don’t build Flits or have any tie to its deve
 | **Price** | Free plan, then $15 to $999 a month according to Flits’ pricing page (December 2026) |
 | **App Store rating** | 5.0 from 393 reviews, Built for Shopify, launched October 16, 2017 |
 
-Whether it’s the best Shopify loyalty app for your store depends mostly on which plan your must-have features land on.
+Whether it’s the best Shopify loyalty app for your store depends mostly on which plan your must-have features land on. Not sure yet what kind of program you want? Start with our [rewards program planning guide](/blog/rewards-program-small-business).
 
 ## What Flits is
 
@@ -70,6 +70,8 @@ According to Flits’ pricing page (December 2026), the loyalty and referral app
 | **Enterprise** | $999/month | Unlimited | Custom API, custom integrations, priority support |
 
 The pricing page says the order count resets on the 1st of each month, billing runs through Shopify, and refunds can be requested within 30 days. Flits Wishlist is billed separately, with a Free plan and an Unlimited plan at $19/month.
+
+To compare Flits’ Free plan with other apps’ free tiers, see our [free loyalty program guide](/blog/free-loyalty-program-small-business).
 
 ## What merchants say
 
@@ -132,6 +134,8 @@ Our 15-part series walks through Flits in order, with a fictional candle store a
 6. [Shopify POS](/blog/shopify-pos-loyalty-program) and [points expiry](/blog/shopify-loyalty-points-expiry)
 7. [Wishlist and back-in-stock alerts](/blog/shopify-wishlist-back-in-stock) and [customer accounts](/blog/shopify-customer-account-page-login)
 8. [Migrating from Smile.io](/blog/shopify-loyalty-migration-smile-io) and [Klaviyo and Flow](/blog/shopify-loyalty-klaviyo-flow-integration)
+
+For ideas to borrow before you set it up, see these [loyalty program examples from nine brands](/blog/loyalty-program-examples-ecommerce).
 
 ## FAQ
 

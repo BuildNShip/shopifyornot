@@ -108,6 +108,8 @@ These are suggestions, not Shopify rules:
 
 Once you have the codes, you still need to get them to customers. Our guide to [sending unique discount codes](/blog/shopify-send-unique-discount-codes) covers email, SMS and printed cards.
 
+For how every Shopify discount type works, and our other discount guides in one place, see our [Shopify discounts guide](/blog/shopify-discounts-guide).
+
 ## FAQ
 
 ### Is there a free discount code generator for Shopify?

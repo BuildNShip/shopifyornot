@@ -106,7 +106,7 @@ Hype discounts run wherever Shopify supports discount apps, which isn’t every 
 | Pre-orders and Try Before You Buy | No | |
 | Post-purchase page | No | Shopify’s automatic discounts and codes don’t apply there |
 
-The docs’ advice on subscriptions: don’t discount shipping in a campaign that applies to them.
+The docs’ advice on subscriptions: don’t discount shipping in a campaign that applies to them. For the draft order steps and the renewal trap in detail, see [app discounts on draft orders and subscriptions](/blog/shopify-discounts-draft-orders-subscriptions).
 
 ## Good to know
 

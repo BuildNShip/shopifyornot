@@ -147,6 +147,7 @@ Invoices can also go out on WhatsApp through Wavy, a third-party WhatsApp app th
 ## Go deeper
 
 - [Gmail SMTP setup](/blog/gmail-smtp-shopify-invoice-emails)
+- [Which email sends your invoices](/blog/gst-pro-invoice-sender-email)
 - [Automate invoices with Shopify Flow](/blog/shopify-flow-gst-invoice-automation)
 - [Bulk print GST invoices](/blog/bulk-print-gst-invoices-shopify)
 - [Invoice download button in customer accounts](/blog/shopify-invoice-download-button-customer-accounts)

@@ -32,6 +32,8 @@ Her newsletter welcome code, one code shared by everyone, turned up on a coupon 
 - **You want random codes like `VIP-A3K9-XM7Q`:** go to [generate thousands of unique discount codes](/blog/shopify-bulk-unique-discount-codes).
 - **You already have a list of codes:** go to [import discount codes from a CSV](/blog/shopify-import-discount-codes-csv).
 - **A batch shows Partial or Failed:** go to [discount codes not created](/blog/shopify-discount-codes-not-created).
+- **You’re comparing free ways to make codes:** see our [free discount code generator options](/blog/shopify-discount-code-generator).
+- **Your codes are for a Hype Discounts campaign:** see [bulk redeem codes in a Hype campaign](/blog/shopify-bulk-redeem-codes-campaign).
 
 ## What Cody does
 

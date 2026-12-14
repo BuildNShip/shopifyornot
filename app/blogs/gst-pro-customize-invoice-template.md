@@ -110,6 +110,7 @@ Your legal name, GST number, phone, emails, website, logo and signature are not 
 - [Add a UPI QR code to invoices](/blog/upi-qr-code-gst-invoice-shopify)
 - [Show Shopify metafields on invoices](/blog/show-metafields-shopify-gst-invoice)
 - [Translate or rename invoice fields](/blog/translate-gst-invoice-shopify)
+- [Liquid objects and filters for the Code Editor](/blog/gst-pro-liquid-cheat-sheet)
 
 ## FAQ
 

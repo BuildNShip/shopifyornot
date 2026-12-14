@@ -42,6 +42,8 @@ That’s why a charge can look like it’s for a month that already ended, or wh
 
 Shopify notes that most paid apps offer a free plan or a free trial so you can try the app first. While a trial is running, the app’s **Billing and usage charges** section in **Settings** > **Apps** shows how many days are left. Trial length and rules are set by each app, so check the app’s listing or docs. Shopify’s help pages don’t describe what happens if you uninstall during a trial, so ask the developer if it matters to you.
 
+Setting up a new store? Many of the [must have Shopify apps](/blog/must-have-shopify-apps) are free, so there’s no trial to track.
+
 ## Upgrades, downgrades and cancelling
 
 An app can have only one active recurring charge. Changing plans cancels the old charge and replaces it with the new one. Plan changes happen inside the app or on the developer’s website, not in **Settings** > **Apps**.

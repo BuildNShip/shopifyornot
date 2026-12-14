@@ -92,7 +92,7 @@ If you aren’t sure how to phrase a request, type a rough draft and click the *
 - **Undo.** Restores the template files to how they were before the last AI change.
 - **New chat.** Clears the conversation and starts fresh with the current template.
 
-You can switch between the **Customize**, **AI** and **Code Editor** tabs freely. The chat and pending changes stay until you pick a different template.
+You can switch between the **Customize**, **AI** and **Code Editor** tabs freely. The chat and pending changes stay until you pick a different template. To read or tweak the code yourself, keep our [GST Pro Liquid cheat sheet](/blog/gst-pro-liquid-cheat-sheet) open.
 
 ## Step 4: Save
 

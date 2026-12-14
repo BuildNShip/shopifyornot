@@ -87,7 +87,7 @@ Two Flow pieces help you keep an eye on it:
 
 ## Good to know
 
-- **FlowSend isn’t a marketing platform.** Its FAQ says transactional and operational emails, such as order updates, invoices and account notices, go to the customer on the order whatever their marketing status. For discounts and newsletters, it says to send only to subscribed customers.
+- **FlowSend isn’t a marketing platform.** Its FAQ says transactional and operational emails, such as order updates, invoices and account notices, go to the customer on the order whatever their marketing status. For discounts and newsletters, it says to send only to subscribed customers. For those, compare the [email marketing apps for Shopify](/blog/best-email-marketing-apps-shopify).
 - **Shopify’s Send marketing email action is different.** The docs say it only reaches customers subscribed to email marketing, because it’s for promotions.
 - **Tags aren’t consent.** A Newsletter tag is just a label you or an app added. Check your own email-marketing obligations before you send anything promotional.
 - **Every copy is logged.** Each email appears in **Email Delivery Logs** with its recipient, subject, status and time ([part 14](/blog/shopify-email-not-sending-troubleshooting)).

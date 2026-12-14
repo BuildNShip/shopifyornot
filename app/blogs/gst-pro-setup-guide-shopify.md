@@ -50,6 +50,8 @@ We’re a Shopify agency running stores for Indian brands, and GST Pro is the GS
 - [Show Shopify metafields on invoices](/blog/show-metafields-shopify-gst-invoice)
 - [Translate or rename invoice fields](/blog/translate-gst-invoice-shopify)
 - [Gmail SMTP setup](/blog/gmail-smtp-shopify-invoice-emails)
+- [Which email sends your invoices](/blog/gst-pro-invoice-sender-email)
+- [Liquid objects and filters for templates](/blog/gst-pro-liquid-cheat-sheet)
 - [Automate invoices with Shopify Flow](/blog/shopify-flow-gst-invoice-automation)
 - [Bulk print GST invoices](/blog/bulk-print-gst-invoices-shopify)
 - [Invoice download button in customer accounts](/blog/shopify-invoice-download-button-customer-accounts)

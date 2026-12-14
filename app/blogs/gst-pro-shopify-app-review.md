@@ -162,7 +162,7 @@ WebPlanex has the longest track record of the group. GST Pro’s case rests on t
 
 ## Who should use which plan
 
-- **A new store under 50 orders a month.** Free. You get compliant invoices without paying.
+- **A new store under 50 orders a month.** Free. You get compliant invoices without paying. For the other apps a new store needs, see our [must have Shopify apps](/blog/must-have-shopify-apps).
 - **A growing D2C brand selling to consumers.** Startup, for GST reports and automatic invoice emails.
 - **A brand with wholesale or corporate buyers.** Business, so buyers’ GSTINs land on the invoice.
 - **A business above ₹5 crore turnover.** Business, for e-invoicing.

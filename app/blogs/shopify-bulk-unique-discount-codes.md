@@ -32,6 +32,7 @@ Her worry is the printing. A customer reading `8` as `B`, or `0` as `O`, gets an
 - **You already have a list of codes:** go to [import discount codes from a CSV](/blog/shopify-import-discount-codes-csv).
 - **You need just one code:** use Shopify’s own **Generate code** button (see below).
 - **You haven’t installed Cody yet:** start with our [Cody review](/blog/cody-bulk-discount-codes-review).
+- **Your discount runs as a Hype Discounts campaign:** see [bulk redeem codes in a Hype campaign](/blog/shopify-bulk-redeem-codes-campaign).
 - **Your offer is free shipping over an amount, not a code:** see our [free shipping bar guide](/blog/shopify-free-shipping-progress-bar).
 
 ## Before you start: the discount
@@ -124,6 +125,8 @@ If you need a single code, you don’t need an app. When you create an amount of
 ## How Dana uses it now
 
 Dana created a 15% off code discount in Shopify for thank-you cards. In Cody she asked for 2,000 codes, length 8, prefix `THANKS`, with look-alikes excluded and dashes on. The preview showed codes in the `THANKS-XXXX-XXXX` shape, and the possible-codes count cleared the 10× rule easily. She sent the downloaded CSV to her print shop for the cards.
+
+For how every Shopify discount type works, and our other discount guides in one place, see our [Shopify discounts guide](/blog/shopify-discounts-guide).
 
 ## FAQ
 

@@ -156,6 +156,8 @@ These come from the documentation, not from running the app.
 5. [A/B Test Your Shopify Cart Drawer and Track Results](/blog/shopify-cart-ab-test-analytics)
 6. [Style a Shopify Cart Drawer With CSS and JavaScript](/blog/shopify-cart-drawer-css-javascript)
 7. [Shopify Cart Drawer Not Showing? How to Fix It](/blog/shopify-cart-drawer-not-showing)
+8. [Run a Different Shopify Cart Drawer per Market](/blog/shopify-cart-drawer-schedule-markets)
+9. [Add Shipping Protection to Your Shopify Cart Drawer](/blog/shopify-shipping-protection-cart)
 
 ## How Dana uses it now
 

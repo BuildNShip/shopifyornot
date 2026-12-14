@@ -126,6 +126,8 @@ A scheduled email lists up to 10 products with variants and stock levels, plus a
 
 Kira chose **Display below inventory threshold** with a threshold of 3 and excluded her plain white mugs. Her message reads “Only {{remaining_quantity}} left from this firing.” A weekly report arrives on Monday mornings, which helps her plan glazes for the next batch. Next, she wanted shoppers who aren’t ready to buy to save pieces for later.
 
+To act on stock levels behind the scenes, see [Shopify Flow Out of Stock: Hide and Restock Products](/blog/shopify-flow-out-of-stock).
+
 ## FAQ
 
 ### How do I show “only X left” on Shopify product pages?

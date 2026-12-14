@@ -114,6 +114,8 @@ Above ₹50,000, goods movements may also need an e-way bill under [Rule 138](ht
 - **Avoid doubles.** If GST Pro already emails every invoice automatically, a Flow invoice email will send a second one. Use Flow for documents and recipients the automatic email does not cover.
 - **Name workflows clearly**, such as “B2B invoice → buyer + accounts”, so the team knows what each does.
 
+For more workflows beyond invoices, see [Shopify Flow Templates and Workflow Examples to Start With](/blog/shopify-flow-templates).
+
 ## FAQ
 
 ### Can Shopify Flow send GST invoices?

@@ -111,6 +111,8 @@ Find the error in **Email Delivery Logs**, then contact support from the app wit
 
 Leah searched the logs for the customer’s email and found the confirmation there with its status, which told her where to look next. She now checks the success rate at the top of the logs when she starts work. Those same logs also show opens and clicks, which is part 15.
 
+If the whole workflow is failing, not just the email, see [Shopify Flow Not Working? Test, Monitor and Retry Runs](/blog/shopify-flow-troubleshooting).
+
 ## FAQ
 
 ### Why is my Shopify order confirmation email not sending from Flow?

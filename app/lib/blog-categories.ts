@@ -15,6 +15,7 @@ export const blogCategories = [
     { id: "bundle-guides", title: "Bundle Guides" },
     { id: "cart-drawer-guides", title: "Cart Drawer Guides" },
     { id: "upsell-guides", title: "Upsell Guides" },
+    { id: "shopify-flow-guides", title: "Shopify Flow Guides" },
     { id: "shopify-flow-email-guides", title: "Shopify Flow Email Guides" },
     { id: "email-marketing-guides", title: "Email Marketing Guides" },
     { id: "search-filter-guides", title: "Search & Filter Guides" },

@@ -114,6 +114,8 @@ Here `supplier` stands for the vendor name each email is meant for. The FlowSend
 
 Theo now gets a pick list from the **New order** template for every order, and the tannery gets an email when any wallet or belt drops below Leah’s restock level. Her Mexican customers were next: many prefer Spanish, which is part 10.
 
+To hide sold-out products and bring them back automatically, see [Shopify Flow Out of Stock: Hide and Restock Products](/blog/shopify-flow-out-of-stock).
+
 ## FAQ
 
 ### Can Shopify Flow send internal emails?

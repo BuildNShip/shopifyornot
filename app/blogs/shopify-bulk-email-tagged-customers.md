@@ -96,6 +96,8 @@ Two Flow pieces help you keep an eye on it:
 
 Leah turned on the wholesale win-back template and kept the email to a short, personal check-in from her with no discount, since the boutiques buy from her as business customers. She reads the delivery logs after each send to confirm every boutique got its copy. Next, she wanted a quicker way to ask questions about her store and her emails, which is part 12.
 
+To set the tags up automatically first, see [Shopify Flow Tags: Auto-Tag Customers and Orders](/blog/shopify-flow-tag-customers-orders).
+
 ## FAQ
 
 ### Can I email all Shopify customers with a specific tag?

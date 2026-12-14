@@ -133,6 +133,8 @@ Every store also gets 500 free lifetime emails on top of any plan’s quota. Ext
 
 Leah listed the emails she wanted, starting with an order confirmation and ending with invoices and alerts. Her first step was installing the app and getting one email through, which is part 2.
 
+New to Flow itself? Start with [Shopify Flow Triggers, Conditions and Actions Explained](/blog/shopify-flow-triggers-conditions-actions).
+
 ## FAQ
 
 ### Can Shopify Flow send emails to customers?

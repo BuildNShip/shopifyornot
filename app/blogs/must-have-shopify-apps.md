@@ -75,6 +75,8 @@ For a full walkthrough, see our [Search & Discovery review](/blog/shopify-search
 
 Flow is also how many other tools connect to your store. The listing names Slack, Google Sheets, Klaviyo, Asana and Trello among the services it works with. So before you pay for an integration app, check whether a Flow template already does the job. Our [Shopify Flow email series](/blog/shopify-flow-send-email-guide) shows what that looks like in practice.
 
+Our [Shopify Flow review](/blog/shopify-flow-app) covers how it works, its limits and the templates worth starting with.
+
 ## Customer chat: Shopify Inbox
 
 [Shopify Inbox](https://apps.shopify.com/inbox) is free, according to its App Store listing. The listing describes an agent that answers shoppers using your catalog, inventory and policies, with a tone and rules you set, plus analytics on the chats.

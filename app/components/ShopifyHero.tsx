@@ -4,8 +4,12 @@ import React from "react";
 import { motion } from "framer-motion";
 import { Zap, Shield, CheckCircle, Sparkles, Star } from "lucide-react";
 import { useGithubStars } from "../hooks/useGithubStars";
+import { usePathname } from "next/navigation";
+import { linkTracking, withUtm } from "../lib/utm";
 
 export default function ShopifyHero() {
+    // The hero shows on the homepage and on every checker result page (/<domain>).
+    const heroCampaign = usePathname() === "/" ? "home" : "checker";
     const heroVariants = {
         initial: { opacity: 0, y: 20 },
         animate: {
@@ -29,7 +33,8 @@ export default function ShopifyHero() {
             {/* GitHub Stars Badge */}
             {/* Always rendered, so the badge doesn't pop in and push the headline down. */}
             <motion.a
-                href="https://github.com/BuildNShip/shopifyornot"
+                href={withUtm("https://github.com/BuildNShip/shopifyornot", heroCampaign, "hero-github", "website")}
+                {...linkTracking(heroCampaign, "hero-github")}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 px-3 py-1.5 bg-[#F6F6F6] rounded-full mb-2"

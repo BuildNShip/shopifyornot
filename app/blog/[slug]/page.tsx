@@ -6,7 +6,7 @@ import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { notFound } from "next/navigation";
 import ReactMarkdown from "react-markdown";
-import { withUtm } from "../../lib/utm";
+import { isExternalLink, linkTracking, withUtm } from "../../lib/utm";
 import remarkGfm from "remark-gfm";
 import {
     blogImage, blogPath, blogPostPath, editorialTeam, formatBlogDate, siteUrl,
@@ -328,9 +328,9 @@ export default async function BlogPage({ params }: BlogPageProps) {
                                     // eslint-disable-next-line @next/next/no-img-element
                                     <img src={typeof src === "string" ? src : undefined} alt={alt ?? ""} loading="lazy" decoding="async" />
                                 ),
-                                a: ({ href, title, children }) => (
-                                    <a href={typeof href === "string" ? withUtm(href, slug, "inline-link") : href} title={title}>{children}</a>
-                                ),
+                                a: ({ href, title, children }) => typeof href === "string" && isExternalLink(href)
+                                    ? <a href={withUtm(href, slug, "inline-link")} title={title} {...linkTracking(slug, "inline-link")}>{children}</a>
+                                    : <a href={href} title={title}>{children}</a>,
                                 th: ({ children, style }) => <th scope="col" style={style}>{children}</th>,
                                 table: ({ children }) => (
                                     <div className={styles.tableBlock}>
@@ -348,7 +348,7 @@ export default async function BlogPage({ params }: BlogPageProps) {
                             <aside className={styles.appPromo} aria-label={`About ${appPromo.name}`}>
                                 <p className={styles.appPromoTitle}>{appPromo.title}</p>
                                 <p>{appPromo.text}</p>
-                                <a href={withUtm(appPromo.url, slug, "app-box")} target="_blank" rel="noopener">
+                                <a href={withUtm(appPromo.url, slug, "app-box")} target="_blank" rel="noopener" {...linkTracking(slug, "app-box")}>
                                     {appPromo.cta}<ArrowUpRight aria-hidden="true" size={16} />
                                 </a>
                             </aside>

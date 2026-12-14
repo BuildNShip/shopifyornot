@@ -4,10 +4,13 @@ import React from "react";
 import { motion } from "framer-motion";
 import { Github, Star } from "lucide-react";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import Image from "next/image";
 import { navbarVariants } from "../utils/animations";
+import { campaignForPath, linkTracking, withUtm } from "../lib/utm";
 
 export default function Navbar() {
+  const campaign = campaignForPath(usePathname());
   return (
     <motion.nav
       className="bg-transparent"
@@ -60,7 +63,8 @@ export default function Navbar() {
 
             {/* GitHub Star Button */}
             <motion.a
-              href="https://github.com/BuildNShip/shopifyornot"
+              href={withUtm("https://github.com/BuildNShip/shopifyornot", campaign, "navbar-github", "website")}
+              {...linkTracking(campaign, "navbar-github")}
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-1.5 text-[#666666] hover:text-[#1A1A1A] transition-colors"

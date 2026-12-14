@@ -205,7 +205,8 @@ export default async function BlogPage({ params }: BlogPageProps) {
         ...(mentionsEssentialCountdown ? [essentialCountdownApp] : []),
         ...(mentionsCookieYes ? [cookieYesApp] : []),
     ];
-    // Our own apps get a short pointer at the end of the guides written about them.
+    // Our own apps get a short pointer at the end of the guides written about them;
+    // WhatsApp Commerce posts point to Zoko, a third-party app we recommend.
     const appPromo = category === "GST for Shopify Sellers" || category === "GST Pro Guides"
         ? {
             name: "GST Pro",
@@ -222,7 +223,15 @@ export default async function BlogPage({ params }: BlogPageProps) {
                 cta: "See Pixi on the Shopify App Store",
                 url: "https://apps.shopify.com/pixi-order-printer",
             }
-            : null;
+            : category === "WhatsApp Commerce"
+                ? {
+                    name: "Zoko",
+                    title: "Run WhatsApp for your Shopify store",
+                    text: "Zoko WhatsApp Marketing & Chat handles broadcast campaigns, abandoned cart recovery, a shared inbox and catalog checkout on WhatsApp. It’s the app we point Shopify stores to; we don’t build it and have no tie to its developer.",
+                    cta: "See Zoko on the Shopify App Store",
+                    url: "https://apps.shopify.com/whatsapp-button-chat",
+                }
+                : null;
     const sections = getArticleSections(post.content);
     const sectionIds = new Map(sections.map(({ line, id }) => [line, id]));
     const sharedTags = new Set(tags);

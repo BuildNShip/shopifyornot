@@ -135,6 +135,8 @@ It suits stores on Shopify Payments (or another listed gateway) with a modern th
 
 If you outgrow the free app and want bots, build-a-box or a cancellation flow, our [Recurpay Review: Shopify Subscription App Pricing and Fit](/blog/recurpay-review) walks through one paid alternative and what it costs.
 
+Weighing the free app against paid ones? [Best Shopify Subscription Apps Compared: 7 Options](/blog/best-shopify-subscription-apps) puts seven options side by side, with what each would cost a 400-subscriber store.
+
 ## All our Shopify Subscriptions guides
 
 - [How to Set Up Subscriptions on Shopify, Step by Step](/blog/shopify-subscriptions-setup)

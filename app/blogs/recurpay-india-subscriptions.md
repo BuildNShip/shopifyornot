@@ -105,6 +105,8 @@ Rohan didn’t start with a full launch:
 
 Afterward he keeps an eye on the first real renewal cycle: renewal orders appearing in Shopify, failed payments, and customers who need a new payment link.
 
+Selling milk or other daily essentials? [Daily Milk Subscriptions on Shopify in India: What Works](/blog/milk-subscriptions-shopify-india) covers what changes when deliveries are daily.
+
 ## FAQ
 
 ### Can I use Shopify subscriptions in India without Shopify Payments?

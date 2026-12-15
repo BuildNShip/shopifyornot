@@ -121,6 +121,8 @@ After you confirm, Recurpay’s team switches the subscriptions on for you. The 
 - **Being unavailable during the window.** Recurpay may need you to confirm details within the 24–48 hours.
 - **Skipping the DNS step.** Renewal and payment reminder emails depend on it.
 
+Still deciding whether to switch? Start with [Recurpay vs Recharge: Pricing and Features for Shopify](/blog/recurpay-vs-recharge) or the wider [Best Shopify Subscription Apps Compared: 7 Options](/blog/best-shopify-subscription-apps).
+
 ## How Dana set it up
 
 1. Confirmed Shopify Payments, then sent the migration request form.

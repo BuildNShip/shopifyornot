@@ -119,6 +119,8 @@ The [AI shopping visibility article](https://judge.me/help/en/articles/15860924-
 - It needs the Review Widget installed as an app block; vintage theme installs don’t get it. The docs recommend the new Review Widget.
 - To check it, use **View page source** (not **Inspect**) and search for `jdgm-ssr-reviews`.
 
+Reviews can also go to the Shop app, TikTok Shop and Meta shops. See [Sync Judge.me Reviews to Shop App, TikTok Shop and Meta](/blog/judgeme-review-syndication).
+
 ## Mistakes to avoid
 
 - **Assuming hiding a review keeps it off Google.** Hidden, archived and pending reviews are still sent, and once a review reaches Google’s Merchant Center the docs say no one can delete it, not you and not Judge.me.

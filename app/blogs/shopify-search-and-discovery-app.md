@@ -84,6 +84,8 @@ Headless stores can use the app’s filters and boosts through the Storefront AP
 
 One more gap: the App Store listing names synonym groups and stop words among its features, but the Help Center pages we checked don’t document a synonym setting. The search behavior page says stopwords such as “the” are left out of matching automatically.
 
+Using Judge.me for reviews? See [Filter and Sort Shopify Products by Star Rating](/blog/judgeme-search-filter-ratings) for search apps that show or filter by star rating.
+
 ## Who it suits
 
 Search & Discovery suits stores like Maya’s that use Shopify’s own search and a current theme, and whose catalog has clear attributes (scent, size, color) worth filtering on. It also suits anyone who wants to hand-pick add-ons on product pages without a paid upsell app.

@@ -115,6 +115,8 @@ Want the verdict first? Read our [CookieYes for Shopify review](/blog/cookieyes-
 - **No app embed, no banner.** The dashboard shows an alert if the embed is off.
 - **Banner display off means no consent.** The **Settings** page can turn off the banner for testing, and the docs say no consent is collected while it’s off.
 
+Your reviews app handles personal data too. For Judge.me, see [Judge.me GDPR, CCPA and Accessibility: What It Covers](/blog/judgeme-gdpr-compliance).
+
 ## How Leah uses it now
 
 Leah has the map: a banner that changes by region, a cookie list to keep tidy, and consent signals for Theo’s Google, Meta and Clarity tags. Her first job is installing CookieYes and getting the banner live, which is part 2.

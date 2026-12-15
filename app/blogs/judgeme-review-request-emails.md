@@ -100,6 +100,8 @@ Templates live in **Settings > Email templates**. Judge.me recommends **Smart st
 
 Personalize the text with [variables](https://judge.me/help/en/articles/8385527-using-variables-in-your-review-request-emails) such as `{{ buyer_first_name }}` and `{{ product_title }}`. With no name on file, name variables show “Customer”.
 
+For template design, variables, languages and A/B tests, see [Judge.me Review Email Templates: Design, Variables, Tests](/blog/judgeme-review-email-templates).
+
 ## Step 7: Send from your own domain (optional, Free)
 
 Requests come from a Judge.me address by default. To use your business address, go to **Settings > Email templates > Edit sender settings**, set a **Sender name**, click **Manage sender email**, then confirm the signature email from Postmark and add the DKIM and Return-Path records Judge.me shows you at your DNS provider ([custom sender email](https://judge.me/help/en/articles/8282420-setting-up-your-custom-sender-email-dkim-return-path-dmarc)). Gmail, Outlook and .shop addresses aren’t supported. If the records aren’t verified, Judge.me falls back to its own sender. The 2nd and 3rd reminders always send from a judgeme.email address.

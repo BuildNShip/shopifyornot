@@ -106,6 +106,8 @@ Judge.me’s help center groups its other integrations by job. Here are two exam
 
 For the loyalty side, see our [Shopify loyalty programs guide](/blog/shopify-loyalty-programs-guide).
 
+For SMS, WhatsApp and other email tools, see [Judge.me Review Requests by SMS, WhatsApp and Push](/blog/judgeme-review-requests-sms-whatsapp). For Zapier, Make and Slack, see [Judge.me With Zapier, Make and Slack: Review Automations](/blog/judgeme-zapier-slack).
+
 ## Mistakes to avoid
 
 These come from the notes and warnings in Judge.me’s own articles:

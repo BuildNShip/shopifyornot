@@ -166,6 +166,23 @@ No. Judge.me has sunset the app on all non-Shopify platforms.
 10. [Judge.me Klaviyo Integration and Shopify Flow](/blog/judgeme-klaviyo-shopify-flow): sending requests and automations from other tools.
 11. [Judge.me Reviews Not Showing? Fixes](/blog/judgeme-widget-not-showing): troubleshooting widgets and stars.
 12. [Judge.me Email Review](/blog/judgeme-email-review): the separate email marketing app.
+13. [Switch to Judge.me From Yotpo, Loox, Stamped or Okendo](/blog/judgeme-migrate-reviews): moving from Yotpo, Loox, Stamped, Okendo and more.
+14. [Reward Shopify Reviews With Loyalty Points via Judge.me](/blog/judgeme-loyalty-rewards): loyalty points for reviews.
+15. [Judge.me Trust Badge and Verified Reviews Explained](/blog/judgeme-trust-badge-verified): verification and badges.
+16. [Judge.me With PageFly, GemPages and Other Page Builders](/blog/judgeme-page-builders): PageFly, GemPages, Vintage themes and mobile apps.
+17. [Shopify Reviews at Checkout and in Upsells With Judge.me](/blog/judgeme-reviews-checkout-upsells): stars at checkout and in upsells.
+18. [Judge.me Reviews in Gorgias, Tidio and AI Chat Agents](/blog/judgeme-helpdesk-ai-chat): reviews in support tickets and AI chat.
+19. [Judge.me Email Flows: Welcome, Cart and Winback Setup](/blog/judgeme-email-flows): Judge.me Email’s automated flows.
+20. [Judge.me Email Templates, Segments and Signup Popup](/blog/judgeme-email-campaigns): Judge.me Email campaigns and signup popup.
+21. [Sync Judge.me Reviews to Shop App, TikTok Shop and Meta](/blog/judgeme-review-syndication): Shop app, TikTok Shop, Meta and cross-store syncing.
+22. [Judge.me Review Email Templates: Design, Variables, Tests](/blog/judgeme-review-email-templates): review request email design, variables and A/B tests.
+23. [Judge.me Analytics: Benchmarks and Review Collection Rate](/blog/judgeme-analytics): collection rate, benchmarks and admin alerts.
+24. [Share Shopify Reviews on Instagram, Facebook and X](/blog/judgeme-social-sharing): reviews as Instagram, Facebook and X posts, banners and pop-ups.
+25. [Judge.me Review Requests by SMS, WhatsApp and Push](/blog/judgeme-review-requests-sms-whatsapp): review requests by SMS, WhatsApp, push and other email tools.
+26. [Judge.me With Zapier, Make and Slack: Review Automations](/blog/judgeme-zapier-slack): Zapier, Make, Slack and Google Business Profile automations.
+27. [Translate Judge.me Reviews for a Multilingual Shopify Store](/blog/judgeme-translate-reviews): translating reviews and widgets.
+28. [Judge.me GDPR, CCPA and Accessibility: What It Covers](/blog/judgeme-gdpr-compliance): GDPR, CCPA, SOC 2, accessibility and AI labels.
+29. [Filter and Sort Shopify Products by Star Rating](/blog/judgeme-search-filter-ratings): filtering and sorting products by star rating.
 
 **Related:** [How to Add Reviews to Shopify With Judge.me](/blog/judgeme-setup-shopify) · [Judge.me Review Request Email: Timing and Reminders](/blog/judgeme-review-request-emails) · [Shopify Reviews on Google Shopping and Search](/blog/judgeme-google-shopping-reviews)
 

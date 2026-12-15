@@ -105,6 +105,8 @@ Reviews collected through this widget are store reviews and can’t be moved to 
 ![Judge.me AI Reviews Summary Widget headed “Customers rate this store”, with a summary paragraph, sentiment keywords and a View customer reviews button](/blog/judgeme/judgeme-review-widgets-2.webp)
 *Image: Judge.me help center.*
 
+To share reviews on social media or show them in social proof pop-ups, see [Share Shopify Reviews on Instagram, Facebook and X](/blog/judgeme-social-sharing).
+
 ## Cart page and cart drawer widgets
 
 On a 2.0 theme, the Review Widget, the three newer carousels and the Reviews Grid can show reviews for the products in the cart, falling back to store reviews. On the cart page, set the carousels’ and grid’s review selection to **Cart** ([docs](https://judge.me/help/en/articles/15359911-adding-judge-me-widgets-on-your-cart-page)).

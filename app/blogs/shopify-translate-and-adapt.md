@@ -96,6 +96,8 @@ From the [Translate & Adapt requirements and considerations](https://help.shopif
 
 Two points in its favor: Translate & Adapt works alongside third-party translation apps that use the Translations API, and its translations aren’t deleted if you uninstall the app.
 
+Using Judge.me? See [Translate Judge.me Reviews for a Multilingual Shopify Store](/blog/judgeme-translate-reviews), including which Judge.me metafields to exclude.
+
 ## Who Translate & Adapt suits
 
 It fits stores selling in a handful of languages that want translations living inside Shopify, with no extra bill. It’s strongest when one or two languages cover most foreign customers, as with Maya’s French for Quebec, and when you want the same tool to tweak content per market.

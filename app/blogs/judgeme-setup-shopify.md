@@ -101,6 +101,8 @@ On other themes, a Star Ratings block added to a collection shows **No product f
 
 **With Liquid code:** the article gives a snippet to paste into your product card file, such as **snippets/card-product.liquid** in Dawn. If the file names the product something other than `product` (Dawn uses `card_product`), change both references.
 
+To let shoppers filter or sort by rating, see [Filter and Sort Shopify Products by Star Rating](/blog/judgeme-search-filter-ratings).
+
 ## Reinstall widgets after a theme change
 
 When you publish a new theme, your Judge.me widgets don’t move with it ([Reinstalling widgets when changing your theme](https://judge.me/help/en/articles/8200629-reinstalling-judge-me-widgets-when-changing-your-theme)). Widgets are blocks and app embeds, so each theme has its own. Settings you made in the Judge.me app stay; settings you changed on a block in the theme editor don’t. Judge.me emails your admin notification addresses if the new theme is missing the app embed or old widgets, at most once every 24 hours.

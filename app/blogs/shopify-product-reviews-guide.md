@@ -134,6 +134,15 @@ Dana chose Judge.me’s Free plan to start: request emails after fulfillment, th
 20. [Judge.me Reviews in Gorgias, Tidio and AI Chat Agents](/blog/judgeme-helpdesk-ai-chat): reviews in support tickets and AI chat agents.
 21. [Judge.me Email Flows: Welcome, Cart and Winback Setup](/blog/judgeme-email-flows): Judge.me Email’s automated flows.
 22. [Judge.me Email Templates, Segments and Signup Popup](/blog/judgeme-email-campaigns): Judge.me Email campaigns, segments and the signup popup.
+23. [Sync Judge.me Reviews to Shop App, TikTok Shop and Meta](/blog/judgeme-review-syndication): Shop app, TikTok Shop, Meta and cross-store syncing.
+24. [Judge.me Review Email Templates: Design, Variables, Tests](/blog/judgeme-review-email-templates): review request email design, variables and A/B tests.
+25. [Judge.me Analytics: Benchmarks and Review Collection Rate](/blog/judgeme-analytics): collection rate, benchmarks and admin alerts.
+26. [Share Shopify Reviews on Instagram, Facebook and X](/blog/judgeme-social-sharing): reviews as Instagram, Facebook and X posts, banners and pop-ups.
+27. [Judge.me Review Requests by SMS, WhatsApp and Push](/blog/judgeme-review-requests-sms-whatsapp): review requests by SMS, WhatsApp, push and other email tools.
+28. [Judge.me With Zapier, Make and Slack: Review Automations](/blog/judgeme-zapier-slack): Zapier, Make, Slack and Google Business Profile automations.
+29. [Translate Judge.me Reviews for a Multilingual Shopify Store](/blog/judgeme-translate-reviews): translating reviews and widgets.
+30. [Judge.me GDPR, CCPA and Accessibility: What It Covers](/blog/judgeme-gdpr-compliance): GDPR, CCPA, SOC 2, accessibility and AI labels.
+31. [Filter and Sort Shopify Products by Star Rating](/blog/judgeme-search-filter-ratings): filtering and sorting products by star rating.
 
 **Related:** [Shopify review request email with a delay](/blog/shopify-review-request-email-flow) (the FlowSend alternative) · [How to add an FAQ to a Shopify product page](/blog/add-faq-to-shopify-product-page) · [Shopify loyalty programs guide](/blog/shopify-loyalty-programs-guide) (points for reviews)
 

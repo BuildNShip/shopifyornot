@@ -117,6 +117,8 @@ Dana added a store-review template with one question: “How did your coffee arr
 - **Deleting a custom questions template** also deletes its answers, and that can’t be undone.
 - **Mark incentivized reviews.** If a “review and win” link campaign offers rewards, see our [Judge.me moderation guide](/blog/judgeme-manage-reviews) for transparency badges.
 
+To track how many orders turn into reviews, see [Judge.me Analytics: Benchmarks and Review Collection Rate](/blog/judgeme-analytics).
+
 ## FAQ
 
 ### Are Judge.me store reviews free?

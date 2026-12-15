@@ -48,6 +48,8 @@ A few details matter when you read the numbers:
 
 The table shows **Sent**, **Opened**, **Clicked**, **Reviewed** and **Reviewed %** for up to 100 active and draft templates. To change what those templates say, see [Judge.me Review Email Templates: Design, Variables, Tests](/blog/judgeme-review-email-templates).
 
+For the dashboards themselves, including the review requests dashboard, see [Judge.me Dashboards: Reviews, Requests and Products](/blog/judgeme-admin-dashboards).
+
 ## The review collection benchmark
 
 The [benchmark article](https://judge.me/help/en/articles/16119278-understanding-the-review-collection-benchmark) defines your review collection rate as the share of orders that got a request and produced at least one review. Its example: 200 orders asked, 14 reviewed, gives 7%. Organic, QR code and imported reviews don’t count. That 7% is an illustration, not a typical rate; the docs don’t publish a target figure.

@@ -50,6 +50,8 @@ The 14-day rule matters here. The help center says that to comply with Shopify�
 
 The Awesome plan also adds an [automatic spam filter](https://judge.me/help/en/articles/8370219-automatic-spam-filter). Turn it on with **Filter out spam reviews and questions** in the **Review restriction** section. It checks only new web reviews and questions, and sends flagged ones to a **Spam** tab, where **Not Spam** restores them.
 
+To censor swear words or personal details, or block known spam emails, see [Judge.me Profanity Filter, PII Censoring and Blocklists](/blog/judgeme-profanity-filter-blocklist).
+
 ## Hide, archive or delete: what’s allowed
 
 Hiding is on the Free plan, but you must pick a reason. The help center says this is to align with review transparency policies and consumer protection laws. The reasons are: Fake, Duplicated review, Spam, Unrelated to the product, Legal reasons, Inappropriate language, Foreign language, Contains private information, and False or misleading. “I don’t like it” isn’t on the list.
@@ -100,6 +102,8 @@ The [tags article](https://judge.me/help/en/articles/14841392-managing-reviews-w
 3. Click **Save**.
 
 Pinned reviews sit at the top of the Review Widget, up to 5 per product, whatever the sort order. Featured reviews feed carousels, the Reviews Grid and the Pop-up when those are set to featured or manual selection. Custom tags such as **Needs follow-up** help you filter the dashboard.
+
+To share reviews across similar products, move a review to the right product or change how dates show, see [Organize Judge.me Reviews: Product Groups, Moves, Dates](/blog/judgeme-organize-reviews).
 
 ## Verification and trust
 

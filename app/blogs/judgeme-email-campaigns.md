@@ -53,6 +53,8 @@ To bring old designs, follow the [template import article](https://judge.me/help
 
 The Free plan includes 100 template imports in total. Only templates move, not flows. Your old footer and its unsubscribe links are replaced by your Judge.me Email footer.
 
+For the Product, Columns and Tiles blocks, custom fonts and the image library, see [Judge.me Email Design: Product, Columns and Tiles Blocks](/blog/judgeme-email-design-blocks).
+
 ## Step 2: Bring in subscribers and set consent rules
 
 Your list syncs from Shopify. On the [Subscribers page](https://judge.me/help/en/articles/16005633-judge-me-email-managing-subscribers-and-consent), each customer is **Subscribed**, **Pending** or **Unsubscribed**. Hard-bounced addresses are unsubscribed automatically. To add, tag or remove one person, edit them in Shopify.
@@ -69,6 +71,8 @@ The confirmation asks you to confirm people gave permission, the list wasn’t b
 
 In **Settings > Sending rules** ([article](https://judge.me/help/en/articles/16005642-judge-me-email-sending-rules-for-smart-sending-and-double-opt-in)), you can turn on **Smart Sending**, which skips a campaign email if the customer got a marketing email within 1 to 72 hours. You can also turn on **Double opt-in**, so popup sign-ups confirm by email first. Shopify has its own double opt-in setting that Judge.me can’t read, so keep the two in sync.
 
+For source-by-source steps from Mailchimp, Omnisend, Brevo and others, see [Import Contacts to Judge.me Email From Mailchimp and More](/blog/judgeme-email-import-contacts).
+
 ## Step 3: Build Judge.me email segments
 
 The [segments article](https://judge.me/help/en/articles/16908209-judge-me-email-segments) describes two kinds: Judge.me segments and Shopify segments, which sync automatically. There are four presets: **Engaged (last 30 days)**, **Clickers (last 30 days)**, **Lapsed (no opens in 90 days)** and **Purchased from email (last 90 days)**.
@@ -78,6 +82,8 @@ The [segments article](https://judge.me/help/en/articles/16908209-judge-me-email
 3. Click **Save**.
 
 A segment can hold up to 25 conditions in 10 groups. Editing one changes every flow that uses it, right away.
+
+For every condition type and the performance reports, see [Judge.me Email Segment Conditions and Performance Reports](/blog/judgeme-email-segment-conditions).
 
 ## Step 4: Create and send a campaign
 
@@ -111,6 +117,8 @@ On the **Rules** tab ([triggers article](https://judge.me/help/en/articles/16005
 [Targeting](https://judge.me/help/en/articles/17719462-judge-me-email-targeting-your-sign-up-popup) limits the popup to page types or countries, with **Hide on mobile** and **Hide from subscribers** (on by default). It can’t show a different popup per page.
 
 Dana now shows the popup on product and collection pages with a first-order discount.
+
+For popup styles, one-per-customer discount codes and popup languages, see [Judge.me Signup Popup: Styles, Unique Codes, Languages](/blog/judgeme-signup-popup-codes).
 
 ## Mistakes to avoid
 

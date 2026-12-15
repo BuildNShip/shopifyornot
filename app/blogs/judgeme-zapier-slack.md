@@ -44,6 +44,8 @@ Each third-party tool has its own pricing, so check that app’s listing. The pl
 
 Zapier, Make, Appy Pie and several other tools ask for a token. The [Judge.me API article](https://judge.me/help/en/articles/8409180-using-judge-me-api) explains where to find it: **Settings > Integrations**, then **View API token** on the top right. The private token gives read and write access, so only paste it into the tool you’re connecting. You can’t regenerate it yourself. If it’s exposed, contact Judge.me support.
 
+If you're building your own app on Judge.me, with OAuth and webhooks, see [Judge.me API, Webhooks and OAuth for App Developers](/blog/judgeme-api-webhooks).
+
 ## Set up the Judge.me Zapier integration
 
 The [Zapier article](https://judge.me/help/en/articles/8355740-integrating-with-zapier-to-automate-workflows-from-submitted-reviews) (Awesome) works like this:
@@ -100,6 +102,8 @@ Each message shows the rating, reviewer name, product title, review title and bo
 ## Shopify Sidekick with Judge.me
 
 [Sidekick](https://judge.me/help/en/articles/14710004-using-shopify-sidekick-with-judge-me) needs no setup once Judge.me is installed. Ask things like “Show me my 1-star reviews” or “Did the review request for order #1042 go out?”. It can also publish, hide or reply to reviews, pin up to 5 reviews per product, send or skip requests, and change settings. Actions open Judge.me in a pop-up for you to confirm. Sidekick tells you if a request needs Awesome, and it can’t unpin reviews.
+
+Judge.me Email has its own Sidekick and Claude connections; see [Judge.me Email With Claude, Sidekick and API Tokens](/blog/judgeme-email-ai-integrations).
 
 ## Mistakes to avoid
 

@@ -143,6 +143,21 @@ Dana chose Judge.me’s Free plan to start: request emails after fulfillment, th
 29. [Translate Judge.me Reviews for a Multilingual Shopify Store](/blog/judgeme-translate-reviews): translating reviews and widgets.
 30. [Judge.me GDPR, CCPA and Accessibility: What It Covers](/blog/judgeme-gdpr-compliance): GDPR, CCPA, SOC 2, accessibility and AI labels.
 31. [Filter and Sort Shopify Products by Star Rating](/blog/judgeme-search-filter-ratings): filtering and sorting products by star rating.
+32. [Customize the Judge.me Review Widget: Layout and Placement](/blog/judgeme-review-widget-customize): customizing the Review Widget's layout and placement.
+33. [Customize Judge.me Carousels and the Happy Customers Page](/blog/judgeme-carousel-happy-customers): customizing carousels and the Happy Customers page.
+34. [Judge.me AI Review Insights and Summaries in Widgets](/blog/judgeme-ai-review-insights): AI review summaries and insights in widgets.
+35. [Judge.me Review Snippets, UGC Instagram and Counter Widgets](/blog/judgeme-snippets-ugc-widgets): review snippets, UGC Instagram and counter widgets.
+36. [Organize Judge.me Reviews: Product Groups, Moves, Dates](/blog/judgeme-organize-reviews): product groups, moving reviews and review dates.
+37. [Judge.me Profanity Filter, PII Censoring and Blocklists](/blog/judgeme-profanity-filter-blocklist): the profanity filter, PII censoring and blocklists.
+38. [Judge.me Dashboards: Reviews, Requests and Products](/blog/judgeme-admin-dashboards): the reviews, requests and product dashboards.
+39. [Judge.me API, Webhooks and OAuth for App Developers](/blog/judgeme-api-webhooks): the API, webhooks and OAuth for developers.
+40. [Judge.me Reviews Site: How It Works for Stores and Shoppers](/blog/judgeme-reviews-site): the Judge.me Reviews site for stores and shoppers.
+41. [Import Contacts to Judge.me Email From Mailchimp and More](/blog/judgeme-email-import-contacts): importing contacts into Judge.me Email.
+42. [Judge.me Email Segment Conditions and Performance Reports](/blog/judgeme-email-segment-conditions): Judge.me Email segment conditions and reports.
+43. [Judge.me Email Design: Product, Columns and Tiles Blocks](/blog/judgeme-email-design-blocks): Judge.me Email design blocks.
+44. [Judge.me Email With Claude, Sidekick and API Tokens](/blog/judgeme-email-ai-integrations): Judge.me Email with Claude, Sidekick and API tokens.
+45. [Apps That Use Judge.me Reviews: Size Charts, Copy, Ads](/blog/judgeme-review-powered-apps): apps that put your reviews to work.
+46. [Judge.me Signup Popup: Styles, Unique Codes, Languages](/blog/judgeme-signup-popup-codes): signup popup styles, unique codes and languages.
 
 **Related:** [Shopify review request email with a delay](/blog/shopify-review-request-email-flow) (the FlowSend alternative) · [How to add an FAQ to a Shopify product page](/blog/add-faq-to-shopify-product-page) · [Shopify loyalty programs guide](/blog/shopify-loyalty-programs-guide) (points for reviews)
 

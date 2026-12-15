@@ -113,6 +113,8 @@ Either way, the trigger can’t be changed after you first turn the flow on.
 
 The **Update property** step adds or removes Shopify customer tags, up to 10 per step ([tags article](https://judge.me/help/en/articles/18689194-judge-me-email-updating-customer-tags-from-a-flow)). It tags everyone who reaches it, subscribed or not, and Judge.me Email can’t undo a tag change.
 
+The post-purchase thank-you and product recommendation flows are covered in [Judge.me Email With Claude, Sidekick and API Tokens](/blog/judgeme-email-ai-integrations).
+
 ## Transactional status for checkout and restock emails
 
 Abandoned checkout and back in stock emails can reach non-subscribers only once Judge.me approves them as **Transactional** ([article](https://judge.me/help/en/articles/17665840-judge-me-email-requesting-transactional-status-for-flow-emails)). On the email’s card, click **⋯**, select **Request transactional status**, then **Send for review**. The checklist asks for a cart or restock subject line, only the cart or restocked products, one main button, and no discounts or newsletter content. While in review, sends to non-subscribers are held for up to 24 hours. A customer who unsubscribed never gets these emails.

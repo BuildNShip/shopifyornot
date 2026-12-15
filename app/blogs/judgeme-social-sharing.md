@@ -98,6 +98,8 @@ Two details from the docs: Fomo won’t pull in your older reviews automatically
 
 The [Judge.me Reviews site](https://judge.me/help/en/articles/8403560-judge-me-reviews-site) is a public page for your store on Judge.me’s own site, with your store and product reviews and links back to your products. The article says it’s free for now. You qualify with at least 10 verified reviews and a transparency score of 80% or higher, then turn it on under **Settings > Google, SEO and AI**, in **Sell more with Judge.me**, with **Enable store listing**. If your score drops below 80%, the listing is switched off at week 12 unless you recover. The listing can include your social media links for Instagram, Facebook, X, Pinterest, TikTok and YouTube. To see the orders it sends you, read [Judge.me Analytics: Benchmarks and Review Collection Rate](/blog/judgeme-analytics).
 
+For the full guide to listings, ranking and what reviewers see, read [Judge.me Reviews Site: How It Works for Stores and Shoppers](/blog/judgeme-reviews-site).
+
 ## Mistakes to avoid
 
 - **Letting the Facebook connection lapse.** It expires after 2 months, and posts stop until you reconnect.

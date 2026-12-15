@@ -36,6 +36,8 @@ Awesome-only widgets carry an Awesome badge, and on Free their **Install** butto
 
 **Every widget needs the Judge.me app embed.** In **Online Store > Themes > Edit theme**, click the **App embeds** icon, turn on **Judge.me** and click **Save**. The docs say the app embed doesn’t add any widget itself, but nothing shows without it.
 
+To change the main product-page widget's layout, or place it in a tab or on your home page, see [Customize the Judge.me Review Widget: Layout and Placement](/blog/judgeme-review-widget-customize).
+
 ## Shopify reviews widget comparison
 
 Plans below come from each widget’s help article and Judge.me’s [widget list](https://judge.me/help/en/articles/8415708-judge-me-widgets).
@@ -76,6 +78,8 @@ To add a newer carousel:
 
 None of the carousels has a **Write a review** button, and none shows reviews shared through cross-store syndication.
 
+For every carousel setting and the full Happy Customers page setup, see [Customize Judge.me Carousels and the Happy Customers Page](/blog/judgeme-carousel-happy-customers).
+
 ## The Judge.me Happy Customers page
 
 The Happy Customers Widget, formerly the All Reviews Widget, shows product and store reviews in two tabs. It’s on the Awesome plan. To build an all-reviews page on Shopify ([docs](https://judge.me/help/en/articles/8201189-happy-customers-widget)):
@@ -96,6 +100,8 @@ Reviews collected through this widget are store reviews and can’t be moved to 
 - **Trust Badge** shows your verified average and count with the Judge.me Reviews logo. Turn it on in **Settings > Widgets > Judge.me Trust Badge**, then add it to a page. It’s English only.
 - **Judge.me Medals** start showing at 10 verified reviews with 80% of them published. The docs note that publishing unverified reviews can lower the Authenticity medal, and hiding verified reviews can lower the Transparency medal.
 
+For review snippets, the UGC Instagram widget and the Verified Reviews Counter, see [Judge.me Review Snippets, UGC Instagram and Counter Widgets](/blog/judgeme-snippets-ugc-widgets).
+
 ## Reviews grid, pop-ups and AI summary
 
 - **Reviews Grid** shows every eligible review, not capped at 30. The docs say it isn’t SEO-focused and can’t show product names.
@@ -106,6 +112,8 @@ Reviews collected through this widget are store reviews and can’t be moved to 
 *Image: Judge.me help center.*
 
 To share reviews on social media or show them in social proof pop-ups, see [Share Shopify Reviews on Instagram, Facebook and X](/blog/judgeme-social-sharing).
+
+To turn on AI insights inside the Review Widget, Happy Customers Widget and carousel, see [Judge.me AI Review Insights and Summaries in Widgets](/blog/judgeme-ai-review-insights).
 
 ## Cart page and cart drawer widgets
 

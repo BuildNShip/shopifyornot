@@ -36,6 +36,8 @@ Shopify records discounts in a few ways:
 
 A prepaid discount given by a third-party checkout or payment app may not be any of these. Some of these apps offer their own discounts for paying online, and how each one records them on the Shopify order depends on the app. We can’t tell you how a specific provider does it. Their own docs or support can.
 
+Choosing or switching checkout apps? Our comparison of [GoKwik Alternatives: Shopflo, Shiprocket, Razorpay Magic](/blog/gokwik-checkout-alternatives) lists what to ask each vendor about how discounts reach the Shopify order.
+
 ## Check one order
 
 Open the order in your Shopify admin and look at three things.

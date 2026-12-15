@@ -32,6 +32,8 @@ She wanted customers to say yes or no before her team packed anything, without a
 - **COD customers get your normal order message but no buttons:** you need a separate **COD order created** template. See below.
 - **Not connected yet:** start with [connect your WhatsApp number to Wavy](/blog/wavy-connect-whatsapp-number).
 
+If you’re weighing a one-click checkout with built-in COD and RTO controls instead, see [GoKwik Alternatives: Shopflo, Shiprocket, Razorpay Magic](/blog/gokwik-checkout-alternatives).
+
 ## How COD orders are handled
 
 Wavy treats an order as cash on delivery when its payment method is named Cash on Delivery or COD. Those orders send **COD order created** templates instead of **Order created** ones.

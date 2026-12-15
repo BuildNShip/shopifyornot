@@ -91,6 +91,8 @@ For the Shopify side of running subscriptions, see [Shopify Subscriptions App Re
 - **Inter-state subscribers:** a subscriber in Pune gets IGST on each invoice. See [CGST, SGST and IGST explained](/blog/cgst-sgst-igst-explained).
 - **Skipped months:** if a month is skipped, no goods move and no invoice is due for it.
 
+If you're still choosing an app to run subscriptions from India, read [Shopify Subscriptions in India: Recurpay, Razorpay, UPI](/blog/recurpay-india-subscriptions) first: Shopify's own subscription rules limit which payment gateways work.
+
 ## FAQ
 
 ### Is GST charged on the full prepaid amount at signup?

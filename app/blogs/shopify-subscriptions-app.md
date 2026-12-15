@@ -133,6 +133,8 @@ The **Performance** section on the app’s home page shows **Subscriptions reven
 
 It suits stores on Shopify Payments (or another listed gateway) with a modern theme that want replenishment or subscribe-and-save on regular products. It suits stores that sell in person on POS Pro too. It’s a weaker fit if you rely on unsupported gateways or local payment methods, need partial bundle subscriptions, or want to rewrite the full checkout disclosure without Shopify Plus.
 
+If you outgrow the free app and want bots, build-a-box or a cancellation flow, our [Recurpay Review: Shopify Subscription App Pricing and Fit](/blog/recurpay-review) walks through one paid alternative and what it costs.
+
 ## All our Shopify Subscriptions guides
 
 - [How to Set Up Subscriptions on Shopify, Step by Step](/blog/shopify-subscriptions-setup)

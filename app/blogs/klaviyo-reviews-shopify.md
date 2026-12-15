@@ -113,6 +113,8 @@ Only points documented for both apps. Klaviyo facts come from the articles above
 
 In short, Klaviyo Reviews fits stores already running Klaviyo flows that want reviews inside the same tool, especially on the Marketing plan. Judge.me’s Free plan includes unlimited review requests. For how reviews work on Shopify whichever app you pick, see our [Shopify product reviews guide](/blog/shopify-product-reviews-guide). Moving over? Klaviyo’s [import guide](https://help.klaviyo.com/hc/en-us/articles/16318811222555) links export steps for Judge.me, Yotpo, Okendo, Stamped, Reviews.io and Loox.
 
+For a fuller comparison, including cost at different order volumes and running both, see [Judge.me vs Klaviyo Reviews: Which Should You Use?](/blog/judgeme-vs-klaviyo-reviews).
+
 ## Mistakes to avoid
 
 - **Missing the past-orders window.** It closes 60 days after you start and only runs once, so import old reviews first to avoid asking people twice.

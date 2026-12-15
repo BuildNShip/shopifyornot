@@ -47,6 +47,8 @@ All but two migration articles carry the “Available on the Free plan” badge 
 
 The menu paths in the middle column are the other apps’ screens as Judge.me describes them, so check that app’s own help if a label has changed. The Reviews.io article adds that exporting needs its **Start Up** plan or higher; check that app’s listing for plans.
 
+Still deciding whether to switch? Our comparisons cover pricing and features: [Judge.me vs Yotpo](/blog/judgeme-vs-yotpo), [vs Loox](/blog/judgeme-vs-loox), [vs Stamped](/blog/judgeme-vs-stamped) and [vs Okendo](/blog/judgeme-vs-okendo).
+
 ## Yotpo to Judge.me
 
 1. In Yotpo, go to **Reviews > Moderation**, click **Export to CSV** and choose **All reviews**.

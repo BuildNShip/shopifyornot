@@ -87,6 +87,8 @@ The Importer only imports; Judge.me Reviews and its Review Widget show the revie
 ![Judge.me Importer product list with the row menu open, showing Edit weekly auto-import and Disable weekly auto-import](/blog/judgeme/judgeme-import-reviews-2.webp)
 *Image: Judge.me help center.*
 
+Choosing an app mainly for AliExpress imports? See [Judge.me vs Ali Reviews vs Ryviu for AliExpress Imports](/blog/judgeme-vs-ali-reviews-ryviu).
+
 ## Amazon and Etsy
 
 **Amazon.** The [docs](https://judge.me/help/en/articles/9813299-importing-reviews-from-amazon-with-a-chrome-extension) point to a third-party Chrome extension, not affiliated with Judge.me, then a CSV upload in **Settings > Integrations > Amazon review importer**. The same article notes that Amazon’s Terms of Use prohibit republishing Amazon review text elsewhere, so check them first.

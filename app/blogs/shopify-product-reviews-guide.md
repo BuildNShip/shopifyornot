@@ -110,6 +110,8 @@ We don’t build Judge.me or any review app, and we aren’t paid for placement.
 
 Dana chose Judge.me’s Free plan to start: request emails after fulfillment, the review widget and star ratings on product and collection pages, and an import of her spreadsheet reviews. She’ll revisit Awesome when she has 50 reviews and wants Google Shopping ratings.
 
+For side-by-side pricing and features, see [Best Shopify Product Review Apps Compared](/blog/best-shopify-review-apps), or a head-to-head: [Judge.me vs Loox](/blog/judgeme-vs-loox), [Okendo](/blog/judgeme-vs-okendo), [Yotpo](/blog/judgeme-vs-yotpo), [Stamped](/blog/judgeme-vs-stamped), [REVIEWS.io](/blog/judgeme-vs-reviews-io) or [Klaviyo Reviews](/blog/judgeme-vs-klaviyo-reviews).
+
 ## All our product review guides
 
 1. [Judge.me Review: Free vs Awesome, Features and Limits](/blog/judgeme-review-shopify): what each plan includes and where the app stops.

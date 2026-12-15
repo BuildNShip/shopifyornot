@@ -122,6 +122,8 @@ If you also want a store email tool, Judge.me Email is a separate app with its o
 - **Downgrading resets Awesome setups** after 48 hours, so upgrading later means rebuilding them.
 - **Theme changes don’t carry widgets over.** Each theme has its own blocks and app embed ([reinstalling widgets](https://judge.me/help/en/articles/8200629-reinstalling-judge-me-widgets-when-changing-your-theme)).
 
+Weighing Judge.me against another app? See [Best Shopify Product Review Apps Compared](/blog/best-shopify-review-apps) and our head-to-heads with [Loox](/blog/judgeme-vs-loox), [Okendo](/blog/judgeme-vs-okendo), [Yotpo](/blog/judgeme-vs-yotpo), [Stamped](/blog/judgeme-vs-stamped), [REVIEWS.io](/blog/judgeme-vs-reviews-io) and [Klaviyo Reviews](/blog/judgeme-vs-klaviyo-reviews).
+
 ## Verdict
 
 On the documentation, Judge.me’s Free plan is unusually complete: unlimited reviews and requests, the core widgets, imports and Google Search stars. Awesome is where review volume tools live, mainly reminders, the Delivered trigger, coupons and Google Shopping, and its price doesn’t change as you grow. Start on Free, and try Awesome when you need one of those, keeping the downgrade reset in mind. For how it sits among other apps, see our [must-have Shopify apps](/blog/must-have-shopify-apps).
@@ -198,6 +200,7 @@ No. Judge.me has sunset the app on all non-Shopify platforms.
 42. [Judge.me Email With Claude, Sidekick and API Tokens](/blog/judgeme-email-ai-integrations): Judge.me Email with Claude, Sidekick and API tokens.
 43. [Apps That Use Judge.me Reviews: Size Charts, Copy, Ads](/blog/judgeme-review-powered-apps): apps that put your reviews to work.
 44. [Judge.me Signup Popup: Styles, Unique Codes, Languages](/blog/judgeme-signup-popup-codes): signup popup styles, unique codes and languages.
+45. [Best Shopify Product Review Apps Compared](/blog/best-shopify-review-apps): Judge.me and seven other review apps side by side.
 
 **Related:** [How to Add Reviews to Shopify With Judge.me](/blog/judgeme-setup-shopify) · [Judge.me Review Request Email: Timing and Reminders](/blog/judgeme-review-request-emails) · [Shopify Reviews on Google Shopping and Search](/blog/judgeme-google-shopping-reviews)
 

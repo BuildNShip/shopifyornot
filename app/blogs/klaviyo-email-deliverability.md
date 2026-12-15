@@ -116,6 +116,8 @@ From [How to migrate your branded sending domain from a previous ESP](https://he
 
 The domain’s existing reputation comes with it, and Klaviyo notes that deliverability issues won’t resolve just by switching ESPs.
 
+Moving from Mailchimp? See [Migrate From Mailchimp to Klaviyo: A Shopify Checklist](/blog/klaviyo-migrate-from-mailchimp) for everything else that needs to move.
+
 ## Mistakes to avoid
 
 - **Changing domains to escape a bad reputation.** The FAQs say a new branded domain won’t fix deliverability problems; repair your sending practices instead.

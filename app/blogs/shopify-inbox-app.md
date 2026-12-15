@@ -93,6 +93,8 @@ Shopify Inbox suits stores that want free on-site chat tied to Shopify itself: p
 
 It’s a weaker fit if you’re on legacy customer accounts and want the agent now, or if most of your customers message you outside your website.
 
+If you already use Klaviyo for email and want a full ticket inbox instead, see [Klaviyo Helpdesk Review: Support Tickets Inside Klaviyo](/blog/klaviyo-helpdesk).
+
 ## Shopify Inbox verdict
 
 For a free app, Shopify Inbox covers the basics of staff live chat well and adds an AI agent that works from your own store content. The catches are the requirements (new customer accounts for the agent, and the plans listed in the docs), the per-conversation caps, the AI notice you can’t hide, and the fact that everything happens in your store’s chat widget. Fill in your policies and product details first, then try the agent in **Only when your staff is unavailable** mode.

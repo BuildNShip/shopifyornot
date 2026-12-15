@@ -130,6 +130,14 @@ Dana started on Free with her welcome and checkout flows, suppressed old non-buy
 10. [Klaviyo Deliverability: Sending Domain and Warmup](/blog/klaviyo-email-deliverability): branded domains and warming.
 11. [Klaviyo Campaigns: A/B Tests and Smart Send Time](/blog/klaviyo-campaign-ab-testing): campaigns and testing.
 12. [Klaviyo Reviews for Shopify: Setup and Features](/blog/klaviyo-reviews-shopify): Klaviyo’s product reviews app.
+13. [Klaviyo Birthday, Price Drop and Replenishment Flows](/blog/klaviyo-lifecycle-flows): birthday, price drop, replenishment and cross-sell flows.
+14. [Klaviyo Flow A/B Testing: What to Test and How](/blog/klaviyo-flow-ab-testing): testing flow emails, SMS and branches.
+15. [Klaviyo RFM Analysis: Segments and Flows by Customer Value](/blog/klaviyo-rfm-analysis): the RFM report and flows by customer group.
+16. [Klaviyo Email Templates: Editor, Blocks and Dynamic Content](/blog/klaviyo-email-templates): the editor, blocks and dynamic content.
+17. [Migrate From Mailchimp to Klaviyo: A Shopify Checklist](/blog/klaviyo-migrate-from-mailchimp): moving lists, consent and templates across.
+18. [Klaviyo WhatsApp for Shopify: Setup, Consent and Sending](/blog/klaviyo-whatsapp): WhatsApp setup, consent and sending.
+19. [Klaviyo Customer Hub for Shopify: Setup and Features](/blog/klaviyo-customer-hub): the logged-in hub for orders, favorites and coupons.
+20. [Klaviyo Helpdesk Review: Support Tickets Inside Klaviyo](/blog/klaviyo-helpdesk): Klaviyo’s support ticket add-on.
 
 ## FAQ
 

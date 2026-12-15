@@ -77,6 +77,8 @@ Lift isn’t the same as the gap in rates. In Klaviyo’s example, a 5% click ra
 
 To end a running test early, go to **A/B test results**, open the menu next to a variation and click **Choose as winner**, then **Choose winner**. That only works when the test size is under 100%.
 
+Flows have their own A/B tests, for emails, SMS and whole branches. See [Klaviyo Flow A/B Testing: What to Test and How](/blog/klaviyo-flow-ab-testing).
+
 ## Smart Send Time
 
 ![Klaviyo’s Schedule or send window with Smart send time selected as the type, a Test name dropdown and a Focused send type](/blog/klaviyo/klaviyo-campaign-ab-testing-2.webp)

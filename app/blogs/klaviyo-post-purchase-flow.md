@@ -81,6 +81,8 @@ Klaviyo’s example: for a 30-day supply, send the first reminder about 25 days 
 
 For SMS, Klaviyo’s [replenishment SMS guide](https://help.klaviyo.com/hc/en-us/articles/16318679373595) says these texts need SMS marketing consent, and suggests at most 1–2 messages, around day 20 of a 30-day cycle to allow for shipping.
 
+For cross-sell, price drop and birthday flows, see [Klaviyo Birthday, Price Drop and Replenishment Flows](/blog/klaviyo-lifecycle-flows).
+
 ## Step 4: Send Shopify order updates by SMS
 
 Klaviyo can text order updates to people who haven’t joined your SMS marketing program ([How to send order updates via SMS for Shopify](https://help.klaviyo.com/hc/en-us/articles/18389135527323)). Key limits:

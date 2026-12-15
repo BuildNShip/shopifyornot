@@ -99,6 +99,8 @@ Klaviyo won’t switch off Shopify’s own messages. Turn off Shopify’s abando
 
 If you replace a Shopify order notification with a Klaviyo email, wait until its transactional status shows **Accepted** (this needs a paid account), since emails set live during review go out as marketing. And watch automatic fulfillment: it can fire a *Fulfilled Order* flow before the parcel ships.
 
+To give logged-in customers a hub for orders, favorites and coupons, see [Klaviyo Customer Hub for Shopify: Setup and Features](/blog/klaviyo-customer-hub). To edit the emails themselves, see [Klaviyo Email Templates: Editor, Blocks and Dynamic Content](/blog/klaviyo-email-templates).
+
 ## What syncs from Shopify
 
 Per the [Shopify data reference](https://help.klaviyo.com/hc/en-us/articles/115005080447), you get:

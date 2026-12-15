@@ -135,6 +135,8 @@ Prefer chat on the store itself? See our [Shopify Inbox review](/blog/shopify-in
 
 Shopify’s own app now sends WhatsApp campaigns too: see [Shopify Messaging WhatsApp Campaigns: Setup Guide](/blog/shopify-whatsapp-marketing).
 
+Already on Klaviyo? See [Klaviyo WhatsApp for Shopify: Setup, Consent and Sending](/blog/klaviyo-whatsapp).
+
 ## FAQs
 
 ### Does Shopify support WhatsApp natively?

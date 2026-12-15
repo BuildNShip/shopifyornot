@@ -120,6 +120,8 @@ Type a description in the condition selector, then choose your text under **Defi
 ![Klaviyo segment builder with a plain-language prompt typed in and the Define with AI option shown below it](/blog/klaviyo/klaviyo-segments-1.webp)
 *Image: Klaviyo help center.*
 
+To go further with RFM groups, including the report and flows for each group, see [Klaviyo RFM Analysis: Segments and Flows by Customer Value](/blog/klaviyo-rfm-analysis). For the birthday flow, see [Klaviyo Birthday, Price Drop and Replenishment Flows](/blog/klaviyo-lifecycle-flows).
+
 ## Klaviyo list and segment limits
 
 From [List and segment limits](https://help.klaviyo.com/hc/en-us/articles/48218796985883), most accounts get:

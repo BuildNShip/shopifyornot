@@ -109,6 +109,8 @@ Our [Translate & Adapt review](/blog/shopify-translate-and-adapt) covers auto an
 
 [Shopify Collabs](https://apps.shopify.com/collabs) is free to install, according to its App Store listing, which also notes that a 2.9% processing fee on automatic payments may apply. It lets you recruit affiliates through an application page or invitations, give them personal links and discount codes, send gifts, and pay commissions through your Shopify bill.
 
+For setup steps, see [Start an Affiliate Program With Shopify Collabs](/blog/shopify-collabs-setup).
+
 ## Invoices: GST Pro and Pixi (our apps)
 
 Shopify’s own Order Printer app page said “This app is not currently available on the Shopify App Store” when we checked. So for invoices, you’ll need a third-party app. Here are the two we build, and who each one is for.
@@ -121,6 +123,8 @@ If you’re outside India, you don’t need GST Pro. If you’re in India and re
 ## What can wait
 
 A new store doesn’t need a loyalty program, an upsell app, a countdown timer or a page builder on day one. Add them when you have a specific problem they solve, such as repeat customers you want to reward. Each app you add is one more script to load, one more bill and one more thing to check when a theme update breaks something.
+
+The same goes for selling on marketplaces. When you’re ready for Amazon or eBay, see [Shopify Marketplace Connect Review: Amazon, eBay, Walmart](/blog/shopify-marketplace-connect). And if you sell consumables people reorder, see [Shopify Subscriptions App Review: Free Subscriptions](/blog/shopify-subscriptions-app).
 
 ## FAQ
 

@@ -2,6 +2,7 @@
 title: "Best Affiliate Marketing App for Shopify"
 description: "Looking for the best affiliate marketing app for Shopify? We compare Shopify Collabs, UpPromote, Refersion and Social Snowball by free plan, fees and use case."
 date: "2026-12-14"
+updated: "2026-12-15"
 author: "Team ShopifyOrNot"
 category: "Apps & Builders"
 tags: ["Shopify Apps", "Affiliate Marketing", "Referrals", "Comparison"]
@@ -65,6 +66,8 @@ The listing covers:
 **Check your plan first.** The [Shopify Help Center’s Collabs setup page](https://help.shopify.com/en/manual/promoting-marketing/collabs/merchants/setup) says Collabs is available on all Shopify plans except the Starter and Retail plans.
 
 Collabs suits a store that wants its affiliate program inside the Shopify admin, with no separate monthly fee.
+
+One limit to know: the [Help Center](https://help.shopify.com/en/manual/promoting-marketing/collabs) says Collabs isn’t accepting new creator signups at this time. For walkthroughs, see [Start an Affiliate Program With Shopify Collabs](/blog/shopify-collabs-setup), [Find and Manage Creators With Shopify Collabs](/blog/shopify-collabs-recruit-creators) and [Pay Creators in Shopify Collabs: Commissions and Payouts](/blog/shopify-collabs-pay-creators).
 
 ## Best for a free start: UpPromote
 

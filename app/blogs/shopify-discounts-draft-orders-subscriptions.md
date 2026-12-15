@@ -70,6 +70,8 @@ The case they call out is shipping: a shipping discount on the first order becom
 
 The docs’ advice is direct: to avoid free shipping on every renewal, don’t discount shipping in a campaign that applies to subscriptions. If you want both, one option is a separate campaign set to **One-time purchase** for the shipping offer, while the subscription campaign discounts only the products. Place a test order with a subscription item to check what applies.
 
+To create subscription plans with Shopify’s own app, see [How to Set Up Subscriptions on Shopify, Step by Step](/blog/shopify-subscriptions-setup).
+
 ## Draft orders: what Shopify lets you apply
 
 Draft orders are built in your Shopify admin, so the steps come from Shopify’s [draft order discounts](https://help.shopify.com/en/manual/fulfillment/managing-orders/create-orders/discounts) page.

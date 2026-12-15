@@ -82,6 +82,8 @@ The [considerations page](https://help.shopify.com/en/manual/products/purchase-o
 
 If you sell subscriptions, agree the prepaid invoicing approach with your CA first, then test that your store’s orders produce exactly those invoices.
 
+For the Shopify side of running subscriptions, see [Shopify Subscriptions App Review: Free Subscriptions](/blog/shopify-subscriptions-app) and [Manage Shopify Subscriptions: Contracts, Orders, Imports](/blog/shopify-subscriptions-manage).
+
 ## Good to know
 
 - **Price-based slabs:** clothing rates depend on the sale value per piece. A subscription discount can move a kurta across the slab threshold, so check with your CA how discounts count. See [clothing and footwear GST by price](/blog/gst-pro-clothing-footwear-gst-slabs).

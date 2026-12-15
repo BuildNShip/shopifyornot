@@ -89,6 +89,8 @@ Two Free-plan tools help here:
 
 You can [edit a review](https://judge.me/help/en/articles/8370197-editing-reviews) yourself only lightly. Body edits are limited to 30 characters of difference. For reviews collected through Judge.me, you can’t change the name, rating or date. The reviewer is emailed and can revert your edit.
 
+If your team works in Gorgias or Tidio, see [Judge.me Reviews in Gorgias, Tidio and AI Chat Agents](/blog/judgeme-helpdesk-ai-chat).
+
 ## Organize with tags, featuring and pinning
 
 The [tags article](https://judge.me/help/en/articles/14841392-managing-reviews-with-tags) explains that featuring and pinning now run through tags (Free plan):
@@ -101,13 +103,15 @@ Pinned reviews sit at the top of the Review Widget, up to 5 per product, whateve
 
 ## Verification and trust
 
-The [verified reviews article](https://judge.me/help/en/articles/8376284-verified-reviews) says Judge.me marks reviews **Verified** automatically. Reviews from its review request emails are verified, and so are Klaviyo integration requests and Shopify customer accounts. Web, QR code and review link reviews are verified once the customer confirms an email that matches an order for that product. Imported reviews, including spreadsheet, AliExpress and Amazon imports, aren’t verified. Judge.me doesn’t mark reviews as verified by hand, and editing a review doesn’t change its status.
+The [verified reviews article](https://judge.me/help/en/articles/8376284-verified-reviews) says Judge.me marks reviews **Verified** automatically. Reviews from its review request emails are verified, and so are Klaviyo integration requests and Shopify customer accounts. Web, QR code and review link reviews are verified once the customer confirms their email and has bought from your store before. The newer [review confirmation emails article](https://judge.me/help/en/articles/14167848-review-confirmation-emails) says that purchase doesn’t have to be the product they reviewed. Imported reviews, including spreadsheet, AliExpress and Amazon imports, aren’t verified. Judge.me doesn’t mark reviews as verified by hand, and editing a review doesn’t change its status.
 
 ![Judge.me Review Widget from Judge.me’s demo store showing review cards with Verified badges and review source labels](/blog/judgeme/judgeme-manage-reviews-1.webp)
 
 *Image: Judge.me help center.*
 
 [Review transparency badges](https://judge.me/help/en/articles/11136451-review-transparency-badges) (Free) label each review’s source, such as **Review collected via store invitation** or **Review collected from another provider**. They can also add a **How reviews are collected?** link. The help center says this helps you follow FTC guidelines. If you give coupons for reviews, mark those reviews as incentivized. If you gave someone the product free, use **Mark as received for free**. More on collecting reviews this way is in our [photo and video reviews guide](/blog/judgeme-photo-video-reviews).
+
+For more on confirmation emails, transparency badges and the Trust Badge, see [Judge.me Trust Badge and Verified Reviews Explained](/blog/judgeme-trust-badge-verified).
 
 ## What Judge.me says about fake reviews
 

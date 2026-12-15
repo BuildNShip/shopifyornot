@@ -97,6 +97,8 @@ Birthday points can be awarded once every 365 days per customer.
 
 **Social media:** choose the platform, enter the points, then the username or URL. Social points are click-based. Flits awards them when the customer clicks Like, Follow or Share and the link opens, because the platforms don’t let apps confirm the action. Like and follow earn once per customer; shares can be limited by time on Growth and above.
 
+Judge.me also connects to other loyalty apps, such as Smile and LoyaltyLion. See [Reward Shopify Reviews With Loyalty Points via Judge.me](/blog/judgeme-loyalty-rewards).
+
 ## Loyalty settings that change how points are earned
 
 Under **Settings › Loyalty settings**:

@@ -81,6 +81,8 @@ Discount blocks in the welcome, cart, checkout and winback flows are off by defa
 
 Cart and browse tracking only covers customers you already know by email who accepted analytics and marketing cookies ([source](https://judge.me/help/en/articles/17455740-judge-me-email-abandoned-cart-flow)).
 
+For setup steps for each flow, see [Judge.me Email Flows: Welcome, Cart and Winback Setup](/blog/judgeme-email-flows).
+
 ## Templates, popup and segments
 
 **Template editor.** Emails are built from sections such as **Text**, **Image**, **Button**, **Columns**, **Tiles**, **Product**, **Discount** and **HTML** ([source](https://judge.me/help/en/articles/16005627-judge-me-email-using-the-email-template-editor)). A **Judge.me Reviews** block can show real reviews if you also use Judge.me Reviews. The getting-started article says this is available only to certain stores for now. Review data refreshes every 6 hours, and only published reviews with written text appear in the block ([source](https://judge.me/help/en/articles/17139404-judge-me-email-showing-reviews-in-your-campaigns-and-flows)).
@@ -88,6 +90,8 @@ Cart and browse tracking only covers customers you already know by email who acc
 **Sign-up popup.** You get one popup per store. It asks for an email and consent, and can also ask for a name, a birthday and one question. Answers become Shopify customer tags. It only shows once the **Sign-up popup** app embed is on ([source](https://judge.me/help/en/articles/16005622-judge-me-email-setting-up-your-sign-up-popup)).
 
 **Segments.** Build from scratch or duplicate one of four presets, such as **Engaged (last 30 days)**. A segment can have up to 25 conditions. Shopify segments sync in automatically, and a campaign can pick up to 15 segments ([source](https://judge.me/help/en/articles/16908209-judge-me-email-segments)).
+
+For a step-by-step walkthrough, see [Judge.me Email Templates, Segments and Signup Popup](/blog/judgeme-email-campaigns).
 
 ## Moving from Klaviyo or Mailchimp
 

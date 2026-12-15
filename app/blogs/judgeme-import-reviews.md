@@ -103,6 +103,8 @@ Judge.me has a migration guide per source, including Loox, Yotpo, Stamped, Okend
 
 A **Missing columns** error means the headers don’t match; use the import wizard instead. Reviews from WooCommerce, BigCommerce or [another Shopify store](https://judge.me/help/en/articles/13045740-migrating-reviews-between-two-shopify-stores) aren’t verified.
 
+For app-by-app steps for Yotpo, Loox, Stamped, Okendo and the other documented sources, see [Switch to Judge.me From Yotpo, Loox, Stamped or Okendo](/blog/judgeme-migrate-reviews).
+
 ## Importing Q&A
 
 Questions and answers have their own [CSV template](https://judge.me/help/en/articles/8223335-importing-q-a). Each row needs `question_content` and a `product_id` or `product_handle`; answers are optional. Upload it from **Reviews > Customer questions > Import**. Importing sends no emails to customers. The Q&A widget that shows them is on the Awesome plan, according to Judge.me’s [widget list](https://judge.me/help/en/articles/8415708-judge-me-widgets). See our [Q&A guide](/blog/judgeme-questions-answers-widget).

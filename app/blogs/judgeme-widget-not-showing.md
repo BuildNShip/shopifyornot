@@ -100,6 +100,8 @@ The Review Widget and Star Rating Badge articles cover these ([Review Widget](ht
 - **Page builders.** The help center has guides for PageFly, GemPages, Shogun, EComposer, Zipify and others. Each builder supports its own set of widgets. [PageFly](https://judge.me/help/en/articles/8210086-adding-judge-me-widgets-to-pages-built-with-pagefly) lists the Star Rating Badge, Review Widget and Reviews Carousel. [Shogun](https://judge.me/help/en/articles/8210389-adding-judge-me-widgets-to-pages-built-with-shogun) needs your public Judge.me API token. Several articles note that the builder’s team maintains the integration, so ask them first.
 - **Pages hosted off Shopify.** If your store is on Shopify but some pages live elsewhere, use platform-independent widgets. They’re marked **Available on the Awesome plan** and turned on in **Settings > Advanced** ([source](https://judge.me/help/en/articles/8394958-platform-independent-widgets)).
 
+For builder-by-builder setup, including mobile app builders, see [Judge.me With PageFly, GemPages and Other Page Builders](/blog/judgeme-page-builders).
+
 ## 7. Liquid code and metafields
 
 For advanced users, Judge.me publishes Liquid snippets for seven widgets, including the Review Widget and Star Rating Badge ([source](https://judge.me/help/en/articles/12058208-liquid-code-for-judge-me-widgets)). To show just a rating or count, the metafields `product.metafields.reviews.rating.value` and `product.metafields.reviews.rating_count` return raw numbers ([source](https://judge.me/help/en/articles/8394936-displaying-product-ratings-and-review-counts-with-judge-me-metafields)).

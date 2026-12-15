@@ -97,6 +97,8 @@ In Shopify **Discounts**, search “Judge.me Coupons” to see them.
 
 Judge.me uses dynamic codes first, then a static code, then its own generated codes, so remove old codes before switching back ([custom discount codes](https://judge.me/help/en/articles/8379782-using-custom-discount-codes-for-reviews)).
 
+To reward reviews with loyalty points instead of coupons, see [Reward Shopify Reviews With Loyalty Points via Judge.me](/blog/judgeme-loyalty-rewards).
+
 ## Step 4: Tell shoppers about the reward, and disclose it
 
 With Judge.me-generated coupons on, a coupon banner can appear in the new modal review form, the standalone review page, QR code and review link flows, and Shopify Customer Accounts. On the media upload step it can read, for example, “Add a photo or video and get a coupon for 10% off your next purchase.” For Smart styling request emails, check **Show coupon in smart review request emails (Recommended)** in **Settings > Coupons**.

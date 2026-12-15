@@ -126,6 +126,14 @@ Dana chose Judge.me’s Free plan to start: request emails after fulfillment, th
 12. [Judge.me Klaviyo Integration and Shopify Flow Guide](/blog/judgeme-klaviyo-shopify-flow): review data in Klaviyo and Flow.
 13. [Judge.me Email Review](/blog/judgeme-email-review): the separate email marketing app.
 14. [Klaviyo Reviews for Shopify: Setup and Features](/blog/klaviyo-reviews-shopify): Klaviyo’s own reviews product, and how it compares with Judge.me.
+15. [Switch to Judge.me From Yotpo, Loox, Stamped or Okendo](/blog/judgeme-migrate-reviews): step-by-step moves from Yotpo, Loox, Stamped, Okendo and more.
+16. [Reward Shopify Reviews With Loyalty Points via Judge.me](/blog/judgeme-loyalty-rewards): points for reviews through Smile, LoyaltyLion and other apps.
+17. [Judge.me Trust Badge and Verified Reviews Explained](/blog/judgeme-trust-badge-verified): how verification works and what the badges show.
+18. [Judge.me With PageFly, GemPages and Other Page Builders](/blog/judgeme-page-builders): widgets in PageFly, GemPages, Vintage themes and mobile apps.
+19. [Shopify Reviews at Checkout and in Upsells With Judge.me](/blog/judgeme-reviews-checkout-upsells): stars at checkout, in upsells and in bundles.
+20. [Judge.me Reviews in Gorgias, Tidio and AI Chat Agents](/blog/judgeme-helpdesk-ai-chat): reviews in support tickets and AI chat agents.
+21. [Judge.me Email Flows: Welcome, Cart and Winback Setup](/blog/judgeme-email-flows): Judge.me Email’s automated flows.
+22. [Judge.me Email Templates, Segments and Signup Popup](/blog/judgeme-email-campaigns): Judge.me Email campaigns, segments and the signup popup.
 
 **Related:** [Shopify review request email with a delay](/blog/shopify-review-request-email-flow) (the FlowSend alternative) · [How to add an FAQ to a Shopify product page](/blog/add-faq-to-shopify-product-page) · [Shopify loyalty programs guide](/blog/shopify-loyalty-programs-guide) (points for reviews)
 

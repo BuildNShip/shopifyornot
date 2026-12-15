@@ -118,6 +118,8 @@ For the drawer:
 
 The docs say the drawer must be your theme’s own (for example, Dawn or Horizon); custom or third-party drawers may not be detected.
 
+To show stars inside other apps (checkout, post-purchase offers, upsells and bundles), see [Shopify Reviews at Checkout and in Upsells With Judge.me](/blog/judgeme-reviews-checkout-upsells).
+
 ## Mistakes to avoid
 
 - **Skipping the app embed.** A Reviews Carousel showing only its header is, per the docs, usually a disabled app embed.

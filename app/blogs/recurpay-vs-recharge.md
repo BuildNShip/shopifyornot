@@ -33,7 +33,7 @@ She’s choosing between Recharge, the name she hears most often, and Recurpay, 
 | Top plan | Scale, $99/month | Custom, volume-based rates |
 | Transaction fee | 0% on every plan, labeled “BFCM Special” | Starter: “1.50% + 20¢ per transaction”. Scale: “1.25% + 20¢ per transaction” |
 | SMS | Not listed on the pricing page | Concierge SMS on Scale, “+$0.03 US & Canada / + $0.06 International per message segment” |
-| Free trial | 14 days, per the App Store listing | Starter shows “Try for free”; the page doesn’t give a length |
+| Free trial | 14 days, per the App Store listing | 60 days on Starter, per Recharge’s pricing FAQ |
 
 Recurpay’s 0% fee appears under a “BFCM Special” heading on every plan, so it may be a promotion. The help center’s older [pricing article](https://help.recurpay.com/en/articles/12681587-understanding-recurpay-pricing-plans) lists different plans and fees: Lite at $0 with 3.5%, Grow at $19 with 2%, and Scale at $349 with 1%. Check the pricing page and the in-app billing screen before you decide.
 

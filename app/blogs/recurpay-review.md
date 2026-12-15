@@ -157,6 +157,9 @@ It does more (bots, upsells, Smart Renewals, Build a box), but it isn’t free. 
 - [Coffee Subscriptions on Shopify: A Recurpay Setup Playbook](/blog/coffee-subscriptions-shopify)
 - [Pet Food Subscriptions on Shopify With Recurpay](/blog/pet-food-subscriptions-shopify)
 - [Daily Milk Subscriptions on Shopify in India: What Works](/blog/milk-subscriptions-shopify-india)
+- [Recurpay vs Bold Subscriptions: Features and Fit](/blog/recurpay-vs-bold)
+- [Wine Club Subscriptions on Shopify With Recurpay](/blog/wine-club-subscriptions-shopify)
+- [Period Care Subscriptions on Shopify With Recurpay](/blog/period-care-subscriptions-shopify)
 
 **Related:** [Set Up Recurpay: Plans, Frequencies and Go-Live Checklist](/blog/recurpay-setup) · [Recurpay Customer Portal: Skip, Swap, Reschedule, Cancel](/blog/recurpay-customer-portal) · [Shopify Subscriptions App Review: Free Subscriptions](/blog/shopify-subscriptions-app)
 

@@ -32,7 +32,7 @@ Prices are in USD as printed. Dana’s cost leaves out her gateway’s processin
 |---|---|---|---|---|---|
 | Shopify Subscriptions | None; the app is free | Free | None listed | Free | $0 |
 | Recurpay | Launch, $9/mo | Development stores only | 0%, labeled “BFCM Special” | Launch or Grow | $9 or $19 |
-| Recharge | Starter, $149/mo | Trial (“Try for free”) | 1.50% + 20¢ (Starter) | Starter | $421 |
+| Recharge | Starter, $149/mo | 60-day trial on Starter | 1.50% + 20¢ (Starter) | Starter | $421 |
 | Loop | Starter, $99/mo | Up to 50 active subscriptions | 1.0% (Starter), 0.75% (Pro) | Starter | $227 |
 | Skio | Scale, $499/mo annual or $599 monthly | Not listed | 1.25% + 20¢ on subscription orders | Scale | $739 annual, $839 monthly |
 | Appstle | Starter, $10/mo | Up to $500 subscription revenue | 0% | Business | $30 |
@@ -126,6 +126,16 @@ Dana ruled out Skio and Recharge on cost. She moved past Shopify Subscriptions b
 She chose Recurpay Grow for Bots and Build a box, checked the 0% fee under **Settings > Billing**, and noted two fallbacks: Seal Legend up to 500 subscriptions, and Appstle Business up to $15k a month.
 
 **What she checks afterward:** each month she notes her subscription count, revenue and Recurpay’s fee, and reruns this table if any of them changes.
+
+## More head-to-head comparisons
+
+- [Recharge vs Loop Subscriptions: Cost and Features](/blog/recharge-vs-loop)
+- [Recharge vs Skio: Which Subscription App at Scale?](/blog/recharge-vs-skio)
+- [Loop vs Skio: Shopify Subscription Apps Compared](/blog/loop-vs-skio)
+- [Appstle vs Seal Subscriptions: Cheap Shopify Apps](/blog/appstle-vs-seal)
+- [Recharge vs Appstle: Is the Price Gap Worth It?](/blog/recharge-vs-appstle)
+- [Shopify Subscriptions vs Recharge: Free or Paid?](/blog/shopify-subscriptions-vs-recharge)
+- [Recurpay vs Bold Subscriptions: Features and Fit](/blog/recurpay-vs-bold)
 
 ## FAQ
 

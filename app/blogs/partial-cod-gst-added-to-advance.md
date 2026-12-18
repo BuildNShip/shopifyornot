@@ -6,7 +6,7 @@ author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["GST Pro", "GST", "Cash on Delivery", "Checkout", "Troubleshooting"]
 keywords: ["partial cod gst added", "partial cod advance gst shopify", "tax inclusive partial cod", "razorpay magic checkout tax setting", "gst on cod advance"]
-readingTime: "7 min read"
+readingTime: "9 min read"
 cover:
     url: "/blog/partial-cod-gst-added-to-advance.webp"
     alt: "Poster-style cover: a ₹100 partial COD advance charged as ₹105, with checks for the checkout app’s tax setting, Shopify’s include-tax setting and COD fees"
@@ -104,7 +104,28 @@ GST Pro builds the invoice from the Shopify order, so it follows whatever the ch
 - **Shipping is treated the same way.** Per [GST on shipping charges](https://docs.gstproindia.com/docs/gst-on-shipping-charges-fd2199c9-ecd1-44b0-9612-2a89e7cc36b8), a ₹118 shipping charge at 18% shows ₹100 of shipping and ₹18 of tax. If your checkout app records a COD fee as a shipping line, it gets the same shipping treatment on the invoice.
 - **The order total is what counts.** If the checkout charged ₹5 too much, the Shopify order total is ₹5 higher, and the invoice can’t undo that. Fix the checkout first, and new invoices come out right on their own.
 
-For orders that already went through with the extra ₹5, the customer paid more than the price. If that ₹5 was collected as tax, read [Charged Too Much GST? Section 76 Explained](/blog/charged-too-much-gst-section-76). It explains why tax collected in excess has to reach the government, and how to refund buyers with a credit note instead.
+## Fix past orders with GST Pro
+
+Fixing the checkout only helps new orders. For orders that already went through with the extra ₹5, the customer paid more than the price. If that ₹5 was collected as tax, it can’t simply stay with you: [Charged Too Much GST? Section 76 Explained](/blog/charged-too-much-gst-section-76) explains why tax collected in excess has to reach the government, and why refunding the buyer with a credit note is the cleaner route. GST Pro handles the paperwork for that refund. These steps follow its [credit notes guide](https://docs.gstproindia.com/docs/credit-notes-for-refunds-and-cancelled-orders-75f1be37-8312-49b5-bd36-23a7b9371443).
+
+1. **Find the affected orders.** In Shopify admin, filter orders by the date range before your fix. On Razorpay Magic Checkout, partial COD orders carry the **razorpay_partial_cod** tag.
+2. **Refund the extra in Shopify.** Refund only the extra amount, ₹5 in Ananya’s case, on each order. GST Pro’s guide says a partial refund gets a credit note “for the refunded amount only”, and that you don’t create credit notes by hand.
+3. **Check the credit notes in GST Pro.** Go to **Orders** and open the **Credit Notes** tab. It lists refunded, partially refunded and voided orders. Click **Print** or **PDF** on an order to check its credit note.
+4. **Send them to customers.** To send one, choose **Preview & send** on the order and select the credit note. To send them all automatically, turn on **Credit Notes** for your sending method under **Automation**. GST Pro then emails the credit note whenever a refund is created. Emailing needs the **Startup** plan or above.
+5. **Keep the originals.** GST Pro keeps the sale invoice as it is. It doesn’t delete it, void it or mark it cancelled. The invoice records the sale and the credit note reverses part of it, so both show up in your records and reports.
+6. **Download a batch for your CA.** Use **Bulk download as ZIP** and choose **Credit notes** to get every refund in a date range in one file.
+
+### When the partial COD order is returned
+
+A partial COD parcel can still come back undelivered after the advance is paid. GST Pro’s guide says a COD order is invoiced like any other order, and its invoice is available as soon as the order is placed. The credit note then follows the payment status in Shopify:
+
+| How the order ends | Payment status in Shopify | Credit note in GST Pro |
+|---|---|---|
+| Delivered and paid | Paid | None. The invoice stands. |
+| Cancelled before any payment is collected | Voided | Created automatically for the whole order |
+| Paid, then refunded fully or partly | Refunded or Partially refunded | Created for the refunded items |
+
+With partial COD, the customer has already paid the advance, so a returned parcel usually isn’t “unpaid”. Refund or settle the advance in Shopify the way your policy says, and GST Pro creates the credit note from that refund. If you keep the advance as a cancellation fee, read [GST on Cancellation and Restocking Fees](/blog/gst-on-cancellation-restocking-fees) first.
 
 ## Mistakes to avoid
 
@@ -121,7 +142,7 @@ For orders that already went through with the extra ₹5, the customer paid more
 3. In the Razorpay Dashboard, under **Setup & Settings**, she found that the tax setting didn’t match her Shopify store and changed it to prices including tax.
 4. She ran the partial COD test again: ₹100 online and ₹950 on delivery, ₹1,050 in total.
 5. She opened the new order’s GST Pro invoice: ₹1,000 taxable value, ₹50 GST, ₹1,050 total.
-6. She refunded the extra ₹5 on the few orders that came through before the fix, each with a credit note.
+6. She refunded the extra ₹5 on the few orders that came through before the fix. GST Pro created a credit note for each refund, and she turned on **Credit Notes** under **Automation** so customers got them by email.
 
 ## FAQ
 
@@ -131,7 +152,7 @@ Because the two go through different settings. Prepaid orders follow Shopify’s
 
 ### Can GST Pro remove the extra GST from the advance?
 
-No. GST Pro builds invoices from finished Shopify orders and doesn’t set checkout amounts. Fix the tax setting in your checkout app or in Shopify, then new invoices follow.
+No. GST Pro builds invoices from finished Shopify orders and doesn’t set checkout amounts. Fix the tax setting in your checkout app or in Shopify, and new invoices follow. For past orders, refund the extra in Shopify, and GST Pro creates a credit note for each refund.
 
 ### Do I need to pay GST on the partial COD advance when I receive it?
 

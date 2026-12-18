@@ -124,6 +124,8 @@ All four are sold through demos, so Ananya used the same list on every call:
 4. **How orders land in Shopify:** payment method, discounts and COD fees on the order, so her GST invoices match what customers paid.
 5. **How she leaves:** what happens to her theme and checkout if she uninstalls.
 
+One more to ask: does the checkout treat your Shopify prices as including GST, for the partial COD advance too? If it doesn’t, a ₹100 advance can turn into ₹105. [Partial COD Adding GST to the Advance? Why and How to Fix](/blog/partial-cod-gst-added-to-advance) explains how to spot it.
+
 ## How Ananya decided
 
 She shortlisted two and parked two:

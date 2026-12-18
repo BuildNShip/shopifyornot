@@ -79,6 +79,8 @@ If Shopify charged a different rate on shipping, or none, the shipping line’s 
 
 Extra charges at checkout show up as their own lines, and they change the taxable value. GST Pro’s docs don’t describe a separate setting for COD fees, handling charges or tips. Place a test order with each one and check the invoice line. For how GST applies, see [GST on COD fees, gift wrap and other charges](/blog/gst-on-extra-charges-shopify) and [GST on tips and donations](/blog/gst-on-tips-donations-checkout).
 
+If the customer is charged more than the price at checkout, for example a ₹100 partial COD advance that becomes ₹105, the cause is in the checkout, not the invoice. See [Partial COD Adding GST to the Advance? Why and How to Fix](/blog/partial-cod-gst-added-to-advance).
+
 ## The total itself is different
 
 - **Refunded or cancelled orders.** The invoice keeps the original sale; the reversal is on a credit note. Cancelling without a refund creates no credit note until the payment is refunded or voided, per the docs on [credit notes and cancelled orders](https://docs.gstproindia.com/docs/credit-notes-and-cancelled-orders-in-gst-pro-75f1be37-8312-49b5-bd36-23a7b9371443). See [credit notes and refunds in GST Pro](/blog/gst-pro-credit-notes-refunds).

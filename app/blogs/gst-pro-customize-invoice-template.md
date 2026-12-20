@@ -112,6 +112,8 @@ Your legal name, GST number, phone, emails, website, logo and signature are not 
 - [Translate or rename invoice fields](/blog/translate-gst-invoice-shopify)
 - [Liquid objects and filters for the Code Editor](/blog/gst-pro-liquid-cheat-sheet)
 
+Made your changes but still seeing the old design? Check [which template is active](/blog/gst-invoice-still-old-template).
+
 ## FAQ
 
 ### How do I show tracking numbers on a GST Pro invoice?

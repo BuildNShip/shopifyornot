@@ -111,6 +111,8 @@ Both limits are under **Usage limits** and start off:
 - **A long list of individual products can stop a discount** with no error. Put them in a collection and use that instead ([part 14](/blog/shopify-discount-not-working)).
 - **A campaign can use up to 100 collections,** counting included and excluded ones across all its discounts. That’s a Shopify limit listed in Hype’s [discount limits](https://discount-docs.usehype.com/docs/shopify-discount-limits-a106bf9c-09f5-4b4e-a77e-c2358af9f05a).
 
+To give each product its own percentage under a single code, see [one discount code, different percentages](/blog/shopify-one-code-different-discounts).
+
 ## How Dana uses it now
 
 Dana built one Multi Products Discount with two groups: 20% off her Coffee collection and 10% off her Brewing Gear collection, so gift cards fall outside both. A $60 bag-and-mug order now gets the right percentage on each line. Next she wanted something for customers who stock up, which is part 5.

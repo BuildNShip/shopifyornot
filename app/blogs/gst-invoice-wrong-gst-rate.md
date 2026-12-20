@@ -104,6 +104,8 @@ Stores whose **Settings → Taxes** page has a **Tax Behaviour** option can swit
 
 After any fix, place a test order with one product from each rate you sell, plus a custom item and a shipping charge. Open the invoice and check each line’s rate, the shipping rate and the total. If a line still shows 18%, go back to step 1 for that product. New to the app? Start with our [GST Pro setup guide](/blog/gst-pro-setup-guide-shopify).
 
+Seeing 0% instead? See [why GST shows zero on an invoice](/blog/gst-showing-zero-on-invoice).
+
 ## FAQ
 
 ### Why is my invoice showing 18% when my product is 5%?

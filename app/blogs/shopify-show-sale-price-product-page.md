@@ -103,6 +103,8 @@ Google reads prices from your Shopify catalog, and live pricing only changes wha
 
 Dana ran **Auto set-up with AI**, enabled live pricing on her automatic sale, and previewed it with a test value of 20. Her bags now show the struck-through price on the collection page. Next, she wanted a message at the top of every page saying the sale was on, which is part 12.
 
+If the price is right on the product page but not in the grid, see [sale price not showing on collection pages](/blog/shopify-sale-price-collection-page).
+
 ## FAQ
 
 ### Why is my Shopify sale price not showing on the product page?

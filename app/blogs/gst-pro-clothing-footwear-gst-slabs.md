@@ -25,7 +25,7 @@ We’re a Shopify agency running stores for Indian brands, and GST Pro is the GS
 
 A kurta brand sells most pieces between ₹1,800 and ₹3,200, and runs a festive sale that takes several ₹2,800 pieces down to ₹2,400. Before September 22, 2025 its products were set to one rate each. After the change, two things go wrong at once: pieces above ₹2,500 are still invoiced at the old 12%, and sale items that dropped under ₹2,500 are invoiced at the full-price rate.
 
-What we do in a case like this: turn on the clothing and footwear setting, set 18% as GST and 5% as Min GST on every apparel product with a bulk edit, and set the threshold just above ₹2,500. Then we place two test orders, one at exactly ₹2,500 and one at ₹2,501, and check both invoices before the next sale goes live.
+What we do in a case like this: turn on the clothing and footwear setting, set 18% as GST and 5% as Min GST on every apparel product with a bulk edit, and set the threshold to match the app version: 2500 on the current one, just above ₹2,500 on the earlier one. Then we place two test orders, one at exactly ₹2,500 and one at ₹2,501, and check both invoices before the next sale goes live.
 
 ## The rule since September 22, 2025
 
@@ -38,7 +38,28 @@ The GST rate changes that took effect on September 22, 2025 set these slabs, per
 
 Before that date, the apparel threshold was ₹1,000 and the higher rate was 12%. If you are correcting old invoices, the old slabs apply to supplies made before the change.
 
-## How GST Pro handles it
+## Which version of GST Pro do you have?
+
+Look at the menu, because the two versions treat the threshold differently.
+
+| Your menu shows | Version | Threshold for “up to ₹2,500” |
+| --- | --- | --- |
+| **Products & HSN** | Current | **2500** |
+| **Products** | Earlier (V1) | **2501**, for whole-rupee prices |
+
+**On the current version**, the price-based rate sits on the HSN code:
+
+1. Go to **Products & HSN → All HSN’s** and edit the code you use for clothing or footwear.
+2. Enter 18 as the **GST Rate**.
+3. Turn on **GST rate varies with selling price**.
+4. Enter **2500** as the **Selling price threshold** and 5 as the **GST Rate upto threshold**.
+5. Click **Save Changes**.
+
+The lower rate applies [at or below the threshold](https://docs.gstproindia.com/docs/gst-rates-that-vary-with-selling-price-b418887f-f588-45af-b954-dba279734032), so a piece at exactly ₹2,500 stays at 5%. Skip to [things to watch](#things-to-watch).
+
+**On the earlier version**, follow the rest of this guide.
+
+## How the earlier version handles it
 
 Each product gets two rates: a **GST** field for the higher slab, and a **Min GST** field for the lower one. You set one price threshold for the store.
 
@@ -59,7 +80,7 @@ GST Pro compares the threshold with the selling price of one unit after discount
 
 ## Step 2: Set the threshold carefully
 
-This is the step to get exactly right. The law gives 5% to items **up to and including** ₹2,500. GST Pro switches to the higher rate when the price is **equal to or above** the threshold.
+This is the step to get exactly right. The law gives 5% to items **up to and including** ₹2,500. This version of GST Pro switches to the higher rate when the price is **equal to or above** the threshold.
 
 So the threshold must sit just above ₹2,500. If your prices are in whole rupees, a threshold of 2501 means a piece priced at ₹2,500 stays at 5% and one at ₹2,501 moves to 18%. A threshold of exactly 2500 would wrongly put a ₹2,500 piece at 18%.
 
@@ -97,7 +118,7 @@ Per piece for apparel and per pair for footwear, not per order.
 
 ### What threshold should I enter in GST Pro?
 
-Just above ₹2,500, such as 2501 for whole-rupee prices, because GST Pro applies the higher rate at prices equal to or above the threshold.
+On the current version (**Products & HSN** in the menu), enter 2500: the lower rate applies at or below the threshold. On the earlier version, enter just above ₹2,500, such as 2501 for whole-rupee prices, because it applies the higher rate at prices equal to or above the threshold.
 
 ### Can GST Pro handle the old ₹1,000 slab?
 

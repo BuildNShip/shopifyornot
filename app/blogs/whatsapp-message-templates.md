@@ -62,6 +62,8 @@ Common rejection reasons Meta lists:
 
 The first three are the ones we would expect most often from a store’s first templates, and all are easy to fix.
 
+If Meta blocks you from submitting at all, see [“WABA not allowed to manage templates”](/blog/waba-not-allowed-to-manage-templates).
+
 ## How many templates you can have
 
 250 per WhatsApp Business account if your business is unverified, and 6,000 once it is verified, per [Meta’s template management documentation](https://developers.facebook.com/docs/whatsapp/business-management-api/message-templates).

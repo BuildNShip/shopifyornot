@@ -84,6 +84,8 @@ The best route for a large catalogue with many different codes.
 
 ## Option 5: Sync HS codes already in Shopify
 
+This option is documented for the earlier version of GST Pro (V1), where the menu shows **Products**. The current version keeps its own HSN list, so use [collection rules and a default HSN](/blog/hsn-collection-rules-default-hsn) there.
+
 If you sell internationally, you may already have HS codes on your products in Shopify, in the **HS tariff code** field described in [Shopify’s HS code guide](https://help.shopify.com/en/manual/fulfillment/shopify-shipping/hs-codes).
 
 1. Go to **GST Pro → Products**.
@@ -126,7 +128,7 @@ Yes. Use Bulk Edit for All Products, bulk edit a filtered collection, or use Bul
 
 ### Does GST Pro read HS codes from Shopify?
 
-Yes. Use More Actions → Sync HSN Codes from Shopify on the GST Pro Products page. It replaces existing codes in GST Pro and cannot be undone.
+On the earlier version, yes. Use More Actions → Sync HSN Codes from Shopify on the GST Pro Products page. It replaces existing codes in GST Pro and cannot be undone.
 
 ### How do I find products without an HSN code?
 

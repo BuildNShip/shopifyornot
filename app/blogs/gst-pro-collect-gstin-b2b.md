@@ -136,6 +136,8 @@ When a buyer emails their GSTIN after ordering:
 
 Then print or send the invoice again. GST Pro builds it fresh each time, so the new copy carries the buyer’s GSTIN. A PDF you sent earlier does not update on its own.
 
+If you’ve already filed GSTR-1 for that month, read [what to do when a customer wants a GST invoice after ordering](/blog/customer-wants-gst-invoice-after-order) first.
+
 ## Validate before you rely on it
 
 A mistyped GSTIN means the buyer cannot claim credit, and you may have to amend the invoice. Registry verification on the cart page catches most of these. For GSTINs collected any other way, remember a GSTIN is 15 characters: a 2-digit state code, the 10-character PAN, then three more characters. Check B2B GSTINs on the [GST portal’s taxpayer search](https://services.gst.gov.in/services/searchtp) before filing, especially for large orders.

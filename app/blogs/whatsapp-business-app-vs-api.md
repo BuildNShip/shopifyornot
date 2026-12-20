@@ -81,6 +81,8 @@ Older guides call these companies BSPs, or Business Solution Providers. Meta say
 
 For where this choice fits in the bigger picture, see [our guide to WhatsApp for Shopify stores](/blog/whatsapp-for-shopify-stores).
 
+If an old provider left your number on the On-Premises API, see [how to move it to the Cloud API](/blog/whatsapp-on-premises-number-cloud-api).
+
 ## FAQs
 
 ### Is the WhatsApp Business API free?

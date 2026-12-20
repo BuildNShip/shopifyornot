@@ -42,6 +42,8 @@ A printed copy in the box still helps:
 
 **Need more than 50 orders in one batch?** Move up the Shopify order list to select more than 50 orders at a time.
 
+Need separate PDFs for your accountant instead of a print run? [Download the invoices as a ZIP](/blog/bulk-download-gst-invoices-zip).
+
 ## A daily packing routine
 
 1. **Filter** Orders to **Unfulfilled** and **Paid**.
@@ -61,6 +63,8 @@ GST Pro also produces packing slips: a list of items without prices, for the war
 - **A4 printers** print the standard template as designed.
 - **Thermal label printers** can print invoices, but the default font may be too small. GST Pro’s custom CSS fixes it; see [the invoice template guide](/blog/gst-pro-customize-invoice-template).
 - **Save as PDF first** for a big batch. If the printer jams, reprint from the file rather than selecting orders again.
+
+If one invoice keeps running onto a second sheet, see [how to fit a GST invoice on one page](/blog/gst-invoice-two-pages-one-page).
 
 ## FAQ
 

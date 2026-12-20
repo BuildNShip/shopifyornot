@@ -105,7 +105,7 @@ Shopify calculates tax at checkout, but it doesn’t issue GST-compliant invoice
 - **The endorsement:** the Rule 46 wording her CA approved, added to the invoice template. See [customizing the GST Pro invoice template](/blog/gst-pro-customize-invoice-template).
 - **HSN codes:** on every product. See [HSN codes and GST rates in GST Pro](/blog/gst-pro-hsn-codes-gst-rates).
 
-Each month, she sends her CA the **GSTR 1 Full Report and Summary** from **Reports & Filing** (**Reports** on older versions), and a **Custom Report** of orders for the month so the export invoices can be matched to Table 6A. See [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports). GST Pro’s [Automatic Filing](https://docs.gstproindia.com/docs/push-gstr-1-to-the-gst-portal-automatic-filing-1643baef-046b-4486-84d4-1839a7b5cebc), which saves GSTR-1 to the portal as a draft, doesn’t support export orders yet. They stop the draft from generating, and EXP isn’t generated, so exports stay a manual entry on the portal. GST Pro doesn’t file the LUT, the returns or the refund claim; her CA does.
+Each month, she sends her CA the **GSTR 1 Full Report and Summary** from **Reports & Filing** (**Reports** on older versions), and a **Custom Report** of orders for the month so the export invoices can be matched to Table 6A. See [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports). GST Pro’s [Automatic Filing](https://docs.gstproindia.com/docs/push-gstr-1-to-the-gst-portal-automatic-filing-1643baef-046b-4486-84d4-1839a7b5cebc), which saves GSTR-1 to the portal as a draft, puts export orders in Table 6A. It leaves the port code, shipping bill number and shipping bill date empty, so her CA adds those on the portal. GST Pro doesn’t file the LUT, the returns or the refund claim; her CA does.
 
 If your store is starting to ship abroad, get the LUT filed before the first export, then make sure checkout, invoice and GSTR-1 all show the same zero.
 
@@ -114,6 +114,8 @@ If your store is starting to ship abroad, get the LUT filed before the first exp
 - **Courier exports:** most Shopify exports go by courier. Courier shipments clear Customs under their own rules, the Courier Imports and Exports (Electronic Declaration and Processing) Regulations, 2010, amended several times since. Ask your courier and CA what limits and documents apply before shipping.
 - **The LUT doesn’t carry over:** a new financial year needs a new LUT. Diarize it for April.
 - **Wrong route by mistake:** if an export invoice went out with IGST when you meant to use the LUT, talk to your CA before amending it. See [revised tax invoices and credit notes](/blog/revised-tax-invoice-credit-note-shopify).
+
+For the layout itself, see [the export invoice format with IEC, LUT and AD code](/blog/export-invoice-format-iec-lut-ad-code).
 
 ## FAQ
 

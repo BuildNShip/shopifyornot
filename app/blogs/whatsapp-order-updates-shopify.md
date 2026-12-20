@@ -79,6 +79,8 @@ Customers forgive a plain message. They do not forgive one that uses an order up
 
 To see how order updates fit with consent, recovery and campaigns, read [WhatsApp for Shopify stores: where to start](/blog/whatsapp-for-shopify-stores).
 
+For the courier stage, see [WhatsApp “out for delivery” messages on Shopify](/blog/whatsapp-out-for-delivery-shopify).
+
 ## FAQs
 
 ### Does Shopify send order confirmations on WhatsApp?

@@ -89,6 +89,8 @@ This bites hardest with **Numbers only** and look-alikes excluded. The docs note
 
 The preview samples aren’t real codes. Your codes come from the download once the batch finishes.
 
+Planning a very large batch? Check [how many discount codes Shopify allows](/blog/shopify-discount-code-limits).
+
 ## Step 5: Generate and download
 
 1. Click **Generate codes**. Cody takes you back to **Code batches**, where the batch shows its progress.

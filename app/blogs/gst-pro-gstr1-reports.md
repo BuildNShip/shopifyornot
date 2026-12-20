@@ -89,7 +89,7 @@ In outline:
 3. On the **Automatic Filing** tab, click **Generate** on the **Push GSTR-1 to portal** row and pick the month, year and GSTIN.
 4. When it shows **Ready for review**, click **Review & upload**, check the tables, then **Upload to GST portal**.
 
-It covers B2B invoices (4A), B2C Large (5), B2C Small (7), credit notes (9B) and the HSN summary (12). Exports, amendments, advances, nil-rated and exempt supplies, and documents issued (Table 13) are not generated; add those on the portal before you file. Export orders are not supported yet and stop generation, so a store with exports in the month cannot use it for that month. It handles monthly filing only; quarterly filing (QRMP / IFF) is marked as coming soon.
+It covers B2B invoices (4A), B2C Large (5), B2C Small (7), exports (6A), credit notes (9B) and the HSN summary (12). Amendments, advances, nil-rated and exempt supplies, and documents issued (Table 13) are not generated; add those on the portal before you file. For exports, the port code, shipping bill number and shipping bill date are left empty for you to add. It handles monthly filing only; quarterly filing (QRMP / IFF) is marked as coming soon.
 
 Our full walkthrough is in [Push GSTR-1 to the GST portal](/blog/gst-pro-push-gstr1-gst-portal).
 
@@ -140,6 +140,8 @@ For larger B2B volumes, your CA may prefer the government’s Returns Offline To
 ## Go deeper
 
 - [File GSTR-1 B2B with the Offline Tool](/blog/gstr1-b2b-offline-tool-shopify)
+
+If your accountant wants other columns, you can [build a custom GST report](/blog/gst-pro-custom-reports).
 
 ## FAQ
 

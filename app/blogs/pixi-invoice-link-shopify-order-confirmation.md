@@ -86,6 +86,8 @@ Every order confirmation email now includes a link with your link text that open
 
 Retail customers get one email per order, and the invoice is a click away inside it. Nisha kept a separate email automation for wholesale buyers. A week later, a boutique asked her to resend an invoice from last month, which led to the next chapter.
 
+Offering the download in customer accounts too? Here’s [what to check when the download invoice button doesn’t work](/blog/pixi-download-invoice-button-not-working).
+
 ## FAQ
 
 ### How do I add an invoice link to Shopify’s order confirmation email?

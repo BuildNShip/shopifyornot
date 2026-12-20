@@ -101,7 +101,7 @@ If a sales figure is wrong, fix it at the source in GSTR-1A for the same period,
 
 **Shipping.** GST on shipping is part of the invoice. GST Pro either applies the highest GST rate among the order’s products or a fixed rate you set, per its [shipping GST documentation](https://docs.gstproindia.com/docs/how-to-add-shipping-gst-in-gst-pro-app-fd2199c9-ecd1-44b0-9612-2a89e7cc36b8). If you compare against a Shopify sales export, check that shipping sits in the taxable value on both sides. See [GST on shipping charges](/blog/gst-on-shipping-charges-shopify).
 
-**Exports.** Exports go in Table 3.1(b) as zero-rated supplies, not 3.1(a). GST Pro can set zero GST on orders shipped outside India, based on the shipping address country. GST Pro’s Automatic Filing for GSTR-1 doesn’t support export orders yet, and a month with exports stops generation, so check that your CA reports them in GSTR-1 before 3B is drafted. See [zero GST on export orders](/blog/zero-gst-export-orders-shopify).
+**Exports.** Exports go in Table 3.1(b) as zero-rated supplies, not 3.1(a). GST Pro can set zero GST on orders shipped outside India, based on the shipping address country. GST Pro’s Automatic Filing puts export orders in Table 6A of the GSTR-1 draft but leaves the shipping bill details empty, so check that your CA completes them in GSTR-1 before 3B is drafted. See [zero GST on export orders](/blog/zero-gst-export-orders-shopify).
 
 ## How Ananya handles it each month
 

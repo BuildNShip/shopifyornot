@@ -163,6 +163,8 @@ Each block also has a **Custom CSS** section with its own class, CSS variables s
 
 Dana’s Progress banner header now reads “Add {{pending_amount}} more for {{next_discount}}”, with goal names written as gifts. She moved the gift banner to the Soft theme with the Teal accent, and copied her Banner text into another Banner with **Copy form values**.
 
+If the bar pushes the page down as it loads, here’s [how to fix the layout shift](/blog/shopify-promo-bar-layout-shift).
+
 ## FAQ
 
 ### How do I show the discount code in a Shopify banner?

@@ -63,6 +63,8 @@ To stop typos reaching orders, GST Pro can [verify GSTINs on the cart page](http
 
 **Fix:** set the right GST number on each location, and turn on **Use supplier address from Shopify** (or turn off **Override supplier address from Shopify** on the Addresses layout). For credentials, open **Settings → Integrations**: if the GSTIN shows **Not connected**, use the **⋮** menu, choose **Edit**, enter the portal username and password again and click **Save and Validate**. Selling from more than one state? See [multiple GSTINs on one Shopify store](/blog/multiple-gstin-shopify-store).
 
+For “Invalid GSTIN for this user”, [create a separate API user for each GSTIN](/blog/e-invoice-api-user-gstin).
+
 ## Pincode errors
 
 *Recipient pincode is not provided* (2244), *Pincode does not exists* (3038, 3040) or *does not belong to the state* (3039, 3041). Correct the pincode or state in the **Bill to** details in step 1; for the shipping address, fix it on the Shopify order.
@@ -84,6 +86,8 @@ GST Pro’s docs don’t cover this error. Check the value details in step 1, th
 ## Date errors
 
 *The document date should not be future date* (2163, 2307), or *IRN cannot be generated with document date prior to … days from today* (2305). The second is the reporting time limit for larger businesses, covered in the [e-invoice setup guide](/blog/gst-pro-e-invoice-setup). Turn on **Automatically generate e-invoices** so new orders don’t wait until month-end.
+
+Credit notes have their own version of this problem: see [credit note e-invoice errors](/blog/credit-note-e-invoice-errors).
 
 ## Cancelling an e-invoice
 

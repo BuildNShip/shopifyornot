@@ -80,6 +80,8 @@ Meta bills WhatsApp messages to your own WhatsApp Business account, separately f
 
 This is also the first thing to check if a test send fails on an approved template. Add the payment method in Meta, click **Check again** in Wavy, then test again. For what Meta charges, see [WhatsApp Business pricing](/blog/whatsapp-business-pricing).
 
+Step by step: [set up a WhatsApp API payment method in Meta](/blog/whatsapp-business-api-payment-method).
+
 ## You’ve used this month’s messages
 
 Each plan has a monthly message allowance. When it runs out, Wavy stops sending until the 1st of next month.

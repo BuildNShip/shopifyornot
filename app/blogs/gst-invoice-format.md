@@ -173,6 +173,10 @@ If you sell to businesses the same way, check your invoice against the Rule 46 l
 - **After invoicing:** see [GST return due dates](/blog/gst-return-filing-dates), [reconciling Shopify sales with GSTR-1](/blog/reconcile-shopify-gstr1-excel) and [GST journal entries](/blog/gst-journal-entries-shopify).
 - **Beyond the invoice:** see our [complete guide to GST for Shopify sellers](/blog/gst-for-shopify-sellers-guide).
 
+Some sales need a different document. See [when to issue a bill of supply on Shopify](/blog/bill-of-supply-shopify).
+
+If your own name or GSTIN doesn’t print, here’s [how to fix missing seller details](/blog/company-name-gstin-missing-invoice).
+
 ## FAQ
 
 ### How long can a GST invoice number be?

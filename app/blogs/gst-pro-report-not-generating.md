@@ -62,7 +62,7 @@ On the current version, the **Automatic Filing** tab builds your GSTR-1 for a mo
 The docs list these causes for generation stopping:
 
 - **Products without an HSN code** in the period. Set the HSN, or a default HSN under **Settings**, and regenerate. See [HSN codes and GST rates in GST Pro](/blog/gst-pro-hsn-codes-gst-rates).
-- **Export orders** (shipping outside India). They aren’t supported yet and stop generation.
+- **Orders with a missing or unresolved Indian place of supply.** The message names up to five of them. Correct the customer’s address on each order in Shopify, then regenerate. Export orders don’t cause this.
 - **Duplicate invoice numbers** once characters the GST portal doesn’t allow are removed. Numbers must be unique and at most 16 characters, using letters, digits, `/` and `-`.
 - **Refund details not fetched from Shopify.** Retry the filing.
 
@@ -103,7 +103,7 @@ Check these before assuming the report is wrong:
 
 ### Why is my GST report not generating?
 
-Check you’re on the Startup plan or above and in Default Mode. If Automatic Filing stops, the docs list products without HSN codes, export orders and invoice numbers the portal won’t accept as causes.
+Check you’re on the Startup plan or above and in Default Mode. If Automatic Filing stops, the docs list products without HSN codes, orders with no clear place of supply and invoice numbers the portal won’t accept as causes.
 
 ### How do I download last month’s GSTR-1?
 

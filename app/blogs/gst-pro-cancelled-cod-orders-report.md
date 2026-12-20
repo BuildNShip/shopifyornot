@@ -85,7 +85,7 @@ Whether an RTO needs a credit note for GST, and by when, is a legal question we 
 
 GST Pro’s docs say a **refund** is reported in the month the refund was made, not the month of the sale. An order sold on 28 March and refunded on 4 April shows as a sale in March and a credit note in April.
 
-The docs don’t say which date a **void** is reported under. If a COD order placed in one month is cancelled and voided in the next, generate both months’ reports and check where it lands before you file. The same goes for an RTO you refund weeks after dispatch.
+A **void** works the same way. The docs say the sale stays in the month of the order, and the credit note falls in the month you cancelled it. So a COD order placed in March and cancelled in April is a sale in March and a credit note in April. Tell your CA about these, especially RTOs you cancel weeks after dispatch.
 
 ## A month-end routine for COD stores
 
@@ -96,6 +96,8 @@ The docs don’t say which date a **void** is reported under. If a COD order pla
 5. Send your CA the report with a short list of the month’s RTOs.
 
 To print or send credit notes, use **PDF** or **Print** on the order in the Credit Notes tab, or **Bulk download as ZIP** with **Credit notes** chosen. For the reports themselves, see [how to generate GSTR-1 with GST Pro](/blog/gst-pro-gstr1-reports).
+
+Cancelled an order because the payment was fake? See [what to do after a fake UPI payment screenshot](/blog/fake-upi-payment-screenshot-order).
 
 ## FAQ
 
@@ -117,4 +119,4 @@ Turn on **Show returned line items on invoice**, then check the order’s paymen
 
 ### Which month will the credit note go in?
 
-Refunds are reported in the month they’re made. The docs don’t say for voids, so check the report for both months before filing.
+The month you made the refund or cancelled the unpaid order. The sale stays in the month the order was placed.

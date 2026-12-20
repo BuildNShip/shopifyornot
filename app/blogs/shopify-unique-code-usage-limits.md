@@ -101,6 +101,8 @@ You have two options:
 
 Our guide to [Shopify discount code leaks](/blog/shopify-discount-code-leaks) covers the other settings that contain a shared code.
 
+To remove other codes or change what they’re worth, see [deleting or changing bulk discount codes](/blog/shopify-delete-change-bulk-discount-codes).
+
 ## How Dana uses it now
 
 Dana set **Limit number of times this discount can be used in total** to 1 and ticked **Limit to one use per customer**. She deleted the `THANKYOU15` code she’d typed when creating the discount, then generated 2,000 codes in Cody.

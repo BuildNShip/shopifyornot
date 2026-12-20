@@ -126,6 +126,8 @@ Before leaving for Seattle, Dana opened Valet and saw the time zone button said 
 
 At the trade show, her browser showed Pacific time, and the same schedule read 4:00 AM. She didn’t touch it: changing the zone only changes how the time is shown. The next morning the **Published** tab showed the schedule had gone live.
 
+Need a change after it’s booked? See [editing a theme you’ve already scheduled](/blog/shopify-edit-scheduled-theme).
+
 ## FAQ
 
 ### Can I schedule a Shopify theme to publish automatically?

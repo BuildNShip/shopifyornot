@@ -93,6 +93,8 @@ You can install Pixi from the [Shopify App Store](https://apps.shopify.com/pixi-
 
 Nisha installed Pixi and made a short list: an invoice for the boutique, a packing slip for Arjun, and emails so she stops answering “where’s my invoice?” by hand. The first job was the invoice the boutique had asked for, which is where part 2 starts.
 
+Not sure which document a customer is asking for? See [receipt vs invoice on Shopify](/blog/receipt-vs-invoice-shopify).
+
 ## FAQ
 
 ### What is Pixi Order Printer?

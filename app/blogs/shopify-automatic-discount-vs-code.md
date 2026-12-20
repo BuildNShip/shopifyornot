@@ -100,6 +100,8 @@ https://your-store.com?hypecampaign=summer-vip
 https://your-store.com/collections/sale?hypecampaign=summer-vip
 ```
 
+To keep an offer to invited customers, see [how to run a private sale with a secret link](/blog/shopify-private-sale-link).
+
 ## Limit a discount to one use per customer
 
 Automatic campaigns don’t have usage limits, so use a code or link campaign:

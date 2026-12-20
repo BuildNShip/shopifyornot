@@ -94,7 +94,7 @@ Shopify’s [tax override settings](https://help.shopify.com/en/manual/taxes/tax
 
 The **Products** page then shows a **GST** field and a **Min GST** field for each product. If the selling price is below the threshold, the invoice uses Min GST, and at or above it, GST. So she set GST to 18 and Min GST to 5 on her apparel and bed linen.
 
-Because GST Pro switches to the higher rate at prices **equal to or above** the threshold, and the law gives 5% to items **up to and including** ₹2,500, she used a threshold just above ₹2,500, such as 2501 for whole-rupee prices. Our [clothing and footwear slabs guide](/blog/gst-pro-clothing-footwear-gst-slabs) walks through this and the edge-case test orders.
+The law gives 5% to items **up to and including** ₹2,500, so the threshold has to match the app version. On the current GST Pro (menu: **Products & HSN**), the lower rate applies at or below the threshold, so she’d enter 2500. On the earlier version, the higher rate starts at prices **equal to or above** the threshold, so it has to be just above ₹2,500, such as 2501 for whole-rupee prices. Our [clothing and footwear slabs guide](/blog/gst-pro-clothing-footwear-gst-slabs) walks through this and the edge-case test orders.
 
 For products whose rate doesn’t depend on price, she updated both fields to the same rate, using bulk edit by collection or a CSV upload. See [HSN codes and GST rates in GST Pro](/blog/gst-pro-hsn-codes-gst-rates) and [bulk updating HSN codes by CSV](/blog/bulk-update-hsn-codes-csv-shopify).
 

@@ -71,6 +71,8 @@ Example: 40 customers bought the indigo kurta at a taxable value of ₹1,000 eac
 
 A size swap at the same price is an exchange rather than a replacement. One common approach is a credit note for the returned kurta and a new invoice for the new one. If the new kurta costs more, the customer pays the difference and tax applies to it. Section 34 doesn’t spell out exchanges, so pick a method with your CA and use it every time.
 
+For how each kind of swap shows on the invoice, see [GST on exchange orders](/blog/gst-exchange-orders-shopify).
+
 ## How Ananya handles it on Shopify
 
 Shopify gives her two ways to send the free kurta:

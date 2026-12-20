@@ -120,6 +120,8 @@ Until the checks above are done, we would hold off on:
 
 Fill it in before you change anything, then again a few weeks after your first fix.
 
+Shoppers also look for a way to reach you before they buy. See [fixing your store’s contact information](/blog/shopify-customers-cant-contact-store).
+
 ## FAQs
 
 ### Why is my Shopify store getting visitors but no sales?

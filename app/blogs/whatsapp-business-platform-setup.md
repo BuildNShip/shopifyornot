@@ -13,7 +13,7 @@ cover:
 
 To use WhatsApp from Shopify, whether through Shopify Messaging or an app, your store needs an account on Meta’s WhatsApp Business Platform. The setup takes a few pieces: a Meta business portfolio, a phone number, and a display name. Business verification is optional to start, but we would do it early, because it decides how many people you can message.
 
-**Documentation checked December 5, 2026.** This guide uses Meta’s documentation on [the Cloud API](https://developers.facebook.com/docs/whatsapp/cloud-api/overview), [phone numbers](https://developers.facebook.com/documentation/business-messaging/whatsapp/business-phone-numbers/phone-numbers), [messaging limits](https://developers.facebook.com/docs/whatsapp/messaging-limits), and [business verification](https://www.facebook.com/business/help/338047025165344).
+**Documentation checked December 5, 2026.** This guide uses Meta’s documentation on [the Cloud API](https://developers.facebook.com/docs/whatsapp/cloud-api/overview), [phone numbers](https://developers.facebook.com/documentation/business-messaging/whatsapp/business-phone-numbers/phone-numbers), [messaging limits](https://developers.facebook.com/docs/whatsapp/messaging-limits), and [business verification](https://www.facebook.com/business/help/2058515294227817).
 
 ## What you need
 
@@ -37,6 +37,8 @@ Meta’s rules for the number:
 Shopify Messaging’s [WhatsApp setup](https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging/whatsapp/setup) offers three routes: your own number, a number provided through Meta, or a number from a third party.
 
 Our advice: use a number you intend to keep for years. Customers save it, and its quality record builds over time. Changing number later means starting again.
+
+Want to use your shop’s fixed line? See [using a landline for WhatsApp Business](/blog/whatsapp-business-landline-number).
 
 ## Business verification: optional, but do it early
 

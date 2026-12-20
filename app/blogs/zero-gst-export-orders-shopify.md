@@ -70,7 +70,7 @@ The invoice setting does not change what Shopify charges at checkout. Make sure 
 
 ## Export orders and GSTR-1
 
-If you use GST Pro’s Automatic Filing to push GSTR-1 to the portal, note that it doesn’t handle export orders yet: an export order in the period stops generation. Exports (EXP) are not generated, so you or your CA add them directly on the GST portal before filing. See [pushing GSTR-1 to the GST portal](/blog/gst-pro-push-gstr1-gst-portal).
+If you use GST Pro’s Automatic Filing to push GSTR-1 to the portal, export orders go into the draft’s export table (6A). GST Pro leaves the port code, shipping bill number and shipping bill date empty, so you or your CA add those on the GST portal if your exports need them. See [pushing GSTR-1 to the GST portal](/blog/gst-pro-push-gstr1-gst-portal).
 
 ## Exports by courier
 

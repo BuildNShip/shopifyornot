@@ -64,6 +64,8 @@ Availability has expanded since launch. Meta added Indian numbers on May 5, 2025
 - Several staff need to answer chats at once in a shared tool. A full move to the API with an inbox tool may suit better.
 - Volume is high enough that 20 messages per second is a constraint.
 
+Running two API tools rather than the app and one tool? See [whether two apps can share one WhatsApp number](/blog/whatsapp-number-multiple-tools).
+
 ## How we would switch
 
 1. **Update the app** to the required version.

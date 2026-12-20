@@ -125,6 +125,8 @@ Notes and tags are often written for your team (“fraud check”, “VIP”), a
 
 *If you use Pixi instead, see [showing metafields on Pixi invoices](/blog/pixi-show-metafields-on-invoice).*
 
+If SKUs are the part that’s missing, see [why a SKU doesn’t show on an invoice](/blog/sku-not-showing-shopify-invoice).
+
 ## FAQ
 
 ### How do I show the order note on my GST invoice?

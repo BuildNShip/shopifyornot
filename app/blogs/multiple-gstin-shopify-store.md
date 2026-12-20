@@ -78,6 +78,8 @@ GST Pro’s docs don’t cover whether invoice numbering runs separately per GST
 
 **Month-end.** Her CA files GSTR-1 and GSTR-3B separately for each GSTIN (see [GST return filing dates](/blog/gst-return-filing-dates)).
 
+Each GSTIN also needs [its own e-invoice API user](/blog/e-invoice-api-user-gstin) if you e-invoice.
+
 ## FAQ
 
 ### Can I use two GSTINs on one Shopify store?

@@ -119,6 +119,8 @@ For Nisha, **Send to email** is `{{order.email}}`, **CC recipients** is the bout
 - **Sent via SMTP ticked but nothing arrives?** SMTP has to be enabled in Pixi settings first.
 - **Not sure what Flow can do?** Shopify’s own Flow guide and Flow reference cover triggers and conditions.
 
+To copy in everyone at a B2B company, see [emailing invoices to every company contact](/blog/pixi-email-invoice-b2b-company-contacts).
+
 ## How Nisha uses it now
 
 Every paid B2B order now emails the invoice to the buyer, with their accounts team copied in, without Nisha touching it. Retail stays on the order confirmation link. Next, she turned to the packing table, where weekend market orders were piling up faster than Arjun could print them.

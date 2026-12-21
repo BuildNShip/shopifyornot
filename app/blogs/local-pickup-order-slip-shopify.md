@@ -191,6 +191,8 @@ Nisha uses the free template. Twice a day she opens “Pickups to pack”, print
 
 At the counter, the boxed line decides what happens next: PAID gets a signature, COLLECT gets the card machine first. She keeps signed slips in a folder by month.
 
+To reward people who collect, see [local pickup discounts](/blog/shopify-local-pickup-discount).
+
 ## FAQ
 
 ### Can I print only pickup orders in Shopify?

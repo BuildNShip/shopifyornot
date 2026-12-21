@@ -117,6 +117,8 @@ Your store address is in the footer by default. Laws such as CAN-SPAM in the US 
 
 Maya built her winter collection email from a template with a **Product** section, sent it to all subscribers except a Quebec segment, then duplicated it in French for that segment. For a signup popup to grow her list, see [Shopify Forms Review: Free Popups and Signup Forms](/blog/shopify-forms-app).
 
+For text to copy, see [five sale announcement emails](/blog/shopify-sale-announcement-emails).
+
 ## FAQ
 
 ### How many free emails do I get with Shopify Messaging?

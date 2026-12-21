@@ -117,6 +117,8 @@ None of this says gifts or bundles always win. It says you should price the offe
 
 To choose the offer type, see [percent off or dollars off](/blog/shopify-percentage-vs-dollar-off) and [free shipping or 10% off](/blog/shopify-free-shipping-vs-discount).
 
+Costs going up instead? See [raising prices without losing regulars](/blog/shopify-raise-prices-without-losing-customers). To check real orders, see [finding orders sold at a loss](/blog/shopify-orders-sold-at-a-loss).
+
 ## FAQ
 
 ### What’s the formula for discount break-even?

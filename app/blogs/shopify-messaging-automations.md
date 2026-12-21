@@ -119,6 +119,8 @@ You can’t change the target segment or write your own subject line, though you
 
 Maya turned on a **Recover abandoned checkout** email, a **Recover abandoned cart** email and the **Welcome new subscribers with a discount series**, then added a spending alert before testing SMS.
 
+For a second reminder with a code, see [abandoned checkout discounts](/blog/shopify-abandoned-checkout-discount). For birthdays, see [the birthday email](/blog/shopify-birthday-discount).
+
 ## FAQ
 
 ### Are Shopify Messaging automations free?

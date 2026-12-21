@@ -137,6 +137,8 @@ These come from the documentation, not from running the app.
 
 Dana installed Hype Upsell as a separate app, with no plan to approve. She runs a post-purchase offer, plus a thank-you offer to reach shoppers whose payment skips the post-purchase page.
 
+Comparing the four apps? See [which Hype app you need](/blog/which-hype-app-do-you-need).
+
 ## FAQ
 
 ### How much does Hype Upsell cost?

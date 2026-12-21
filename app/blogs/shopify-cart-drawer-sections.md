@@ -123,6 +123,8 @@ Dana’s **Progress bar** shows the goals from her linked Hype Discounts Cart Go
 
 For whether to show the code field, see [discount code box: add it or not](/blog/shopify-discount-code-box-cart). For wording, see [20 cart drawer messages](/blog/shopify-cart-drawer-messages). For gifts, see [adding a gift message box](/blog/shopify-cart-gift-message).
 
+Looking for Shop Pay or PayPal? See [express buttons missing from the drawer](/blog/shopify-express-checkout-cart-drawer).
+
 ## FAQ
 
 ### How do I add a gift message box to my Shopify cart drawer?

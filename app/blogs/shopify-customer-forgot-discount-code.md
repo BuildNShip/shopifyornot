@@ -143,6 +143,8 @@ Dana no longer asks anyone to reorder. For a forgotten code, she discounts the i
 
 Her policy is on the FAQ page, with a 24-hour limit. Her launch emails now have a button that applies the code, so fewer people have to remember it.
 
+If they found it cheaper elsewhere, see [how to handle a price match](/blog/shopify-price-match-policy).
+
 ## FAQ
 
 ### Can I add a discount code to an existing Shopify order?

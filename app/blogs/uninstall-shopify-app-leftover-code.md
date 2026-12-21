@@ -127,6 +127,8 @@ Now she keeps a short note for each app: what it does, where it’s billed, and 
 
 Before you install the next one, [check what it asks for](/blog/shopify-app-permissions-explained).
 
+For a discount app, plan the offers first: see [what happens to your discounts](/blog/shopify-uninstall-discount-app).
+
 ## FAQ
 
 ### Does uninstalling a Shopify app remove its code?

@@ -69,6 +69,8 @@ If you sell bundles, test discounted bundles and mixed carts against the same th
 
 Not sure free shipping is the right offer? [Compare it with 10% off](/blog/shopify-free-shipping-vs-discount).
 
+To add rewards above it, see [choosing spend-and-save tiers](/blog/shopify-spend-tier-amounts).
+
 ## FAQs
 
 ### Should I use the same free-shipping threshold in every market?

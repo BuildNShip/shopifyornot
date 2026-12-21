@@ -114,6 +114,8 @@ For a set price such as 2 for $50, see [multi-buy prices on Shopify](/blog/shopi
 
 Need the deal to repeat for each full pack? See [a discount for every 3 items](/blog/shopify-discount-every-3-items).
 
+For shops that resell your products, see [wholesale discounts for a small store](/blog/shopify-wholesale-discount-small-store).
+
 ## FAQ
 
 ### How do I set up quantity discounts on Shopify?

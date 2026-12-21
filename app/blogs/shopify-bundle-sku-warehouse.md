@@ -129,6 +129,8 @@ Her test order came back with five filter packs, as it should. Now no bundle goe
 
 For partial returns, see [returning one item from a bundle](/blog/shopify-return-one-item-from-bundle).
 
+If one item runs out, see [sold-out bundle items](/blog/shopify-bundle-item-out-of-stock).
+
 ## FAQ
 
 ### Do Shopify bundles have their own SKU?

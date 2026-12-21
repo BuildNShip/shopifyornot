@@ -127,6 +127,8 @@ Dana set **B2B customers** to **Excluded** on the holiday campaign and tested it
 
 When she copies a campaign now, she checks that setting first. She also keeps public sales shallower than her wholesale discount.
 
+Still setting up wholesale? See [three ways to give a wholesale discount](/blog/shopify-wholesale-discount-small-store).
+
 ## FAQ
 
 ### Do Shopify discounts apply to B2B customers?

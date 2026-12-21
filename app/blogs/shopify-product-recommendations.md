@@ -118,6 +118,8 @@ Maya added the wick trimmer, snuffer and a matching candle lid as complementary 
 
 To decide which add-ons are worth the space, see [How to Raise Average Order Value on Shopify](/blog/shopify-average-order-value-playbook) and [Cart Add-Ons That Close the Free-Shipping Gap](/blog/shopify-cart-add-ons-free-shipping-gap). For where the rows sit on the page, see [Where to Put Upsells in Your Shopify Store](/blog/shopify-upsell-placement-strategy). To see whether the rows get clicks, read [Shopify Search Analytics in Search & Discovery](/blog/shopify-search-analytics).
 
+To decide what goes in each row, see [upsell vs cross-sell](/blog/shopify-upsell-vs-cross-sell).
+
 ## FAQ
 
 ### What’s the difference between related and complementary products on Shopify?

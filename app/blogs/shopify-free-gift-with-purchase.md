@@ -123,6 +123,8 @@ To stop three items earning three gifts, see [limiting a free gift to one per or
 
 To let shoppers pick, see [choosing a free gift before checkout](/blog/shopify-choose-free-gift-popup). For a surprise, see [running a mystery gift](/blog/shopify-mystery-gift-promotion).
 
+For what to give, see [free gift ideas by store type](/blog/shopify-free-gift-ideas). For a sample in every box, see [free samples](/blog/shopify-free-sample-with-every-order).
+
 ## FAQ
 
 ### How do I add a free gift to the cart automatically on Shopify?

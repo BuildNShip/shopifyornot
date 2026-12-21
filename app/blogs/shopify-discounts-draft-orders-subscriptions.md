@@ -120,6 +120,8 @@ If a discount fails and none of these explain it, work through [Shopify discount
 
 Dana changed **Purchase type** to **Both** on her product campaign, so subscribers get 15% off their first box. She moved the free shipping offer to its own campaign set to **One-time purchase**, so renewals don’t ship free forever. For office customers, her team now clicks **Apply all eligible automatic discounts** on each draft before sending the invoice.
 
+For a subscription code that stops after one payment, see [first-order subscription discounts](/blog/shopify-subscription-first-order-discount).
+
 ## FAQ
 
 ### Why isn’t my discount applying to subscription products on Shopify?

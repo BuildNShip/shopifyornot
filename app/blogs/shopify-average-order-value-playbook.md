@@ -121,6 +121,8 @@ Changing three things in one week makes the result unreadable. A simple routine:
 
 To set up the recommendations themselves, see [Shopify Product Recommendations: Related and Complementary](/blog/shopify-product-recommendations).
 
+For the price itself, see [how to raise prices on Shopify](/blog/shopify-raise-prices-without-losing-customers). For the wording of offers, see [upsell vs cross-sell](/blog/shopify-upsell-vs-cross-sell).
+
 ## FAQ
 
 ### Does Shopify’s AOV include shipping and taxes?

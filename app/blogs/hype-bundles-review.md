@@ -127,6 +127,8 @@ These come from the documentation, not from running the app.
 
 Dana installed Hype Bundles alongside Hype Discounts. There was no plan to approve, so she went straight to the app embed and her first offer. She keeps volume discounts in one app per product, and her gift sets sell online only.
 
+Comparing the four apps? See [which Hype app you need](/blog/which-hype-app-do-you-need).
+
 ## FAQ
 
 ### How much does Hype Bundles cost?

@@ -113,6 +113,8 @@ This flow triggers on each profile’s **Best cross-sell date**, from the produc
 
 Dana now runs a birthday flow with an SMS split, a price drop flow for her grinders, and a replenishment flow with an order value split for her larger bags.
 
+Not using Klaviyo? See [birthday discounts with Shopify’s own tools](/blog/shopify-birthday-discount).
+
 ## FAQ
 
 ### What triggers a Klaviyo birthday flow?

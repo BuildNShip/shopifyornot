@@ -143,6 +143,8 @@ She saves exchanges for grinders and kettles, which she wants back. Once a month
 
 If nothing is damaged and only the size is wrong, [do an exchange](/blog/shopify-exchange-wrong-size).
 
+To decide on goodwill as well, see [how much apology discount to offer](/blog/shopify-apology-discount-late-order).
+
 ## FAQ
 
 ### How do I create a free replacement order on Shopify?

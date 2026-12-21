@@ -124,6 +124,8 @@ Did it start at the wrong hour? See [which clock each part of a sale uses](/blog
 
 For a sale that repeats every week, see [happy hour and weekend sales](/blog/shopify-happy-hour-discount). When it’s over, use the [end-of-sale checklist](/blog/shopify-end-sale-checklist).
 
+Before it starts, [test the discount with 10 carts](/blog/shopify-test-discount-before-launch) and [write the sale emails](/blog/shopify-sale-announcement-emails).
+
 ## FAQ
 
 ### Can you schedule a sale on Shopify?

@@ -130,6 +130,8 @@ Maya’s order confirmation was customized before December 2024, so she backed u
 
 For a size picker inside a bundle, see [Shopify bundles with sizes](/blog/shopify-bundle-size-variants).
 
+If one part runs out, see [what to do when a bundle item is sold out](/blog/shopify-bundle-item-out-of-stock).
+
 ## FAQ
 
 ### What are the main Shopify Bundles limitations?

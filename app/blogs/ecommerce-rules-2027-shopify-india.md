@@ -137,6 +137,8 @@ She changed the January 10 banner to “Was ₹999, now ₹899” and set the co
 
 She spent an afternoon on the dark-pattern list and removed a countdown that reset at midnight. The certificate wording is with her lawyer, and the helpline forms are signed. Complaints get an automatic copy with a ticket number.
 
+For the rule in a real sale, see the [Republic Day sale plan](/blog/shopify-republic-day-sale-india).
+
 ## FAQ
 
 ### When do the new e-commerce rules start in India?

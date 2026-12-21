@@ -107,6 +107,8 @@ Shoppers who view products are better served by our [Klaviyo Browse Abandonment 
 
 Dana set up the Started Checkout flow from the library with Klaviyo’s 4-hour delay, added the Shopify Added to Cart template, and saved a first-time-buyer code for the last email.
 
+For the math on adding a code, see [discounts in abandoned checkout emails](/blog/shopify-abandoned-checkout-discount).
+
 ## FAQ
 
 ### What’s the difference between Klaviyo’s abandoned cart and abandoned checkout flows?

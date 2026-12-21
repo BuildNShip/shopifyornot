@@ -123,6 +123,8 @@ Hype’s apps are third-party; we don’t build them or have any tie to their de
 
 For beginners, see [building a starter kit](/blog/shopify-starter-kit-bundle). For stuck stock, see [clearing old stock in steps](/blog/shopify-clearance-sale-old-stock).
 
+For what to call it, see [bundle name ideas](/blog/shopify-bundle-names-descriptions).
+
 ## FAQ
 
 ### What are good products to bundle on Shopify?

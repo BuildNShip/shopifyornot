@@ -140,6 +140,8 @@ Every Tuesday she opens her saved view, resends the email to anyone past three d
 
 For the counter itself, [print a pickup slip](/blog/local-pickup-order-slip-shopify).
 
+To reward people who collect, see [local pickup discounts](/blog/shopify-local-pickup-discount).
+
 ## FAQ
 
 ### Does Shopify text customers when an order is ready for pickup?

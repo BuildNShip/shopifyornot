@@ -129,6 +129,8 @@ For a simple one-gift cap, see [limiting a free gift to one per order](/blog/sho
 
 Offering a choice? See [where shoppers can pick a free gift](/blog/shopify-choose-free-gift-popup).
 
+For what to give at each level, see [gift ideas that cost less than a discount](/blog/shopify-free-gift-ideas).
+
 ## FAQ
 
 ### How do I give different free gifts at different spend levels on Shopify?

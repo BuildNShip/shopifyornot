@@ -129,6 +129,8 @@ Dana turned off live prices on the VIP campaign, and the complaints stopped the 
 
 Then she did the sum and dropped the standing 10%. Her 40 VIPs get a 2 oz sample of a new roast each quarter and first pick of small lots a day early. Once a year, in the slowest week of summer, they get a code of their own.
 
+For a yearly treat, see [birthday discounts](/blog/shopify-birthday-discount).
+
 ## FAQ
 
 ### Can I give a discount to specific customers on Shopify?

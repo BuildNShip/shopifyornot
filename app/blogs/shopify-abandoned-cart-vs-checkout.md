@@ -108,6 +108,8 @@ Read recovered sales with care. Some of those shoppers would have come back with
 - **Changing the audience without checking consent rules.** Know where you sell.
 - **Counting every recovered order as new money.** Compare periods.
 
+Thinking of adding a code? See [should abandoned checkout emails include a discount?](/blog/shopify-abandoned-checkout-discount)
+
 ## FAQ
 
 ### What counts as an abandoned checkout on Shopify?

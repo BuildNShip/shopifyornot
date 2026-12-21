@@ -111,6 +111,8 @@ Dana read each campaign on its own summary page rather than adding up **All Camp
 
 Before you count results, [end the sale cleanly](/blog/shopify-end-sale-checklist).
 
+To check single orders, see [finding orders sold at a loss](/blog/shopify-orders-sold-at-a-loss).
+
 ## FAQ
 
 ### How do I see Shopify Black Friday discount results?

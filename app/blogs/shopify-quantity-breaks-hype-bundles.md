@@ -116,6 +116,8 @@ A volume discount leaves cart lines as they are. Each product stays on its own l
 
 Dana set **Applies to** on her whole-bean coffees with breaks of 1 at 0%, 3 at 10% and 6 at 15%, so on a $19 bag the 3-bag option shows $51.30. She picked Stacked list for her narrow product page and named the offer “Stock up and save” so the cart label reads clearly. Her coffee bags stay out of her Hype Discounts volume campaigns.
 
+If shoppers get two without meaning to, see [wrong cart quantities](/blog/shopify-cart-adds-wrong-quantity).
+
 ## FAQ
 
 ### How do I add quantity breaks on Shopify with Hype Bundles?

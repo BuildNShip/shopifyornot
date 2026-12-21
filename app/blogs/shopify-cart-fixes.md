@@ -87,6 +87,8 @@ The recovery email is now an automation in the Shopify Messaging app, named “A
 
 Record each change and its date so you can compare the add-to-cart and reached-checkout numbers afterwards.
 
+If one click adds two items, see [fixing the wrong cart quantity](/blog/shopify-cart-adds-wrong-quantity).
+
 ## FAQs
 
 ### How do I change the cart type in Shopify?

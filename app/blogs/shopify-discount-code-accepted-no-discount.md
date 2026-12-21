@@ -132,6 +132,8 @@ Before she starts any automatic discount, she now opens a private window and tri
 
 Deciding where shoppers type the code? See [a discount code box in your cart](/blog/shopify-discount-code-box-cart).
 
+Next time, [test the code with 10 carts](/blog/shopify-test-discount-before-launch) first.
+
 ## FAQ
 
 ### Why does my Shopify discount code say it’s valid but not change the price?

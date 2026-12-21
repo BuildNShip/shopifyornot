@@ -155,6 +155,8 @@ Dana sells the fixed kit at $35 through Shopify Bundles, with a “New here?” 
 
 Each month she checks how many kits sold and how many card codes came back. If codes stop coming back, she changes the card or the samples before the price.
 
+For the name and description, see [30 bundle names to adapt](/blog/shopify-bundle-names-descriptions).
+
 ## FAQ
 
 ### How many items should a starter kit have?

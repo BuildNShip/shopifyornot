@@ -105,6 +105,8 @@ Each stage offers something different. Change one stage at a time so you can tel
 
 For product ideas, see [post-purchase upsells by product type](/blog/shopify-post-purchase-upsell-ideas).
 
+For the terms and the profit math, see [upsell vs cross-sell](/blog/shopify-upsell-vs-cross-sell).
+
 ## FAQ
 
 ### Is a post-purchase upsell better than a cart upsell?

@@ -181,6 +181,8 @@ Dana is keeping Hype Discounts. If January stays at 100 paid orders or fewer, th
 
 For how every Shopify discount type works, and our other discount guides in one place, see our [Shopify discounts guide](/blog/shopify-discounts-guide).
 
+Comparing the four apps? See [which Hype app you need](/blog/which-hype-app-do-you-need). Leaving? See [uninstalling a discount app](/blog/shopify-uninstall-discount-app).
+
 ## FAQ
 
 ### How much does Hype Discounts cost?

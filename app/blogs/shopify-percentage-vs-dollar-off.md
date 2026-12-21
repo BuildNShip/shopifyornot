@@ -147,6 +147,8 @@ The filter pack no longer qualifies. A new customer who fills a $50 cart gets 20
 
 Before any new offer, she now does the sum for her cheapest and dearest products.
 
+Launching something new? See [launch prices on Shopify](/blog/shopify-introductory-price-new-product).
+
 ## FAQ
 
 ### Is a percentage or a dollar discount better for low-priced products?

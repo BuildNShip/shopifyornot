@@ -141,6 +141,8 @@ She also has an end-of-sale list: restore the price, clear the compare-at price,
 
 For tidy endings, see [keeping .99 prices after a discount](/blog/shopify-prices-ending-99-after-discount).
 
+For a brand-new product, see [setting a launch price](/blog/shopify-introductory-price-new-product).
+
 ## FAQ
 
 ### Does the compare-at price change what customers pay?

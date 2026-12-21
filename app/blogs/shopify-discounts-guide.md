@@ -148,6 +148,8 @@ Shopify’s FAQ lists a few common causes. A code can show as already used while
 
 For planning, see the [2027 sale calendar](/blog/shopify-sale-calendar-2027) and [percent off or dollars off](/blog/shopify-percentage-vs-dollar-off).
 
+Before any launch, [test the discount with 10 carts](/blog/shopify-test-discount-before-launch). Choosing an app? See [which Hype app you need](/blog/which-hype-app-do-you-need).
+
 ## FAQ
 
 ### How do I create a discount code on Shopify?

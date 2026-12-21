@@ -170,6 +170,8 @@ Nisha’s slip prints the customer’s first name, the first-burn tip and one co
 
 She still writes a card by hand, but only for wholesale buyers and people who’ve ordered many times. The review request goes out by email two weeks later, after people have lit the candle.
 
+To add a sample reminder for your packer, see [a free sample with every order](/blog/shopify-free-sample-with-every-order).
+
 ## FAQ
 
 ### Can Shopify packing slips print a QR code?

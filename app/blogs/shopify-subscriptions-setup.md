@@ -116,6 +116,8 @@ Plan discounts live inside the app. For codes, the **Purchase type** section in 
 
 Maya set up one plan, “Subscribe and save 10%,” with two options (every month and every 2 months) and added the account page and thank-you link.
 
+For a sign-up offer, see [discounting only the first order](/blog/shopify-subscription-first-order-discount). Before a price change, see [raising prices](/blog/shopify-raise-prices-without-losing-customers).
+
 ## FAQ
 
 ### How do I add subscribe and save to a Shopify product?

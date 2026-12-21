@@ -150,6 +150,8 @@ An automatic discount counts toward Shopify’s limit of [25 active or scheduled
 
 Dana’s plan is one page on the wall by the roaster. When a slow week comes, she looks at it before she writes a code. Usually the next event is three or four weeks off, so she sends a brewing tip instead.
 
+For the first dates, see the [Republic Day sale plan](/blog/shopify-republic-day-sale-india) and the [Valentine’s gift set plan](/blog/shopify-valentines-gift-set). For what to send, see [five sale emails](/blog/shopify-sale-announcement-emails).
+
 ## FAQ
 
 ### When is Black Friday in 2027?

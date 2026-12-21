@@ -129,6 +129,8 @@ The code works only for customers with zero orders, once each, and doesn’t com
 
 For lapsed buyers, see [win-back discounts](/blog/shopify-win-back-discount). For your best ones, see [VIP discounts](/blog/shopify-vip-customer-discount).
 
+For subscriptions, see [discounting only the first box](/blog/shopify-subscription-first-order-discount).
+
 ## FAQ
 
 ### How do I give a discount only to first-time customers on Shopify?

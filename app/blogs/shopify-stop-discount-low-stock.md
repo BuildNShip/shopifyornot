@@ -138,6 +138,8 @@ Dana’s micro-lots come in one size, so she uses the smart collection with a li
 
 Before any sale she sets the café bags aside as unavailable. The rule protects her margin, and the reserved stock protects her promise.
 
+For a first-50-orders launch offer, see [introductory prices](/blog/shopify-introductory-price-new-product).
+
 ## FAQ
 
 ### Can a Shopify discount stop automatically at a stock level?

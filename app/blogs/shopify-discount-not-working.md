@@ -94,6 +94,8 @@ For in-person sales, see [discount code not working in POS](/blog/shopify-pos-di
 
 If the code goes in but the total stays the same, see [code accepted, no discount](/blog/shopify-discount-code-accepted-no-discount). If the sale started hours early or late, see [fixing the clock](/blog/shopify-sale-wrong-start-time).
 
+To catch this before launch, [test the discount with 10 carts](/blog/shopify-test-discount-before-launch).
+
 ## FAQ
 
 ### Why is my Shopify discount code not working?

@@ -125,6 +125,8 @@ These come from the documentation, not from running the app.
 
 Dana installed Hype Cart Drawer next to her other two Hype apps. There was no plan to approve, so she turned on the app embed and built her first cart. Her gift sets show as one line in the drawer.
 
+Comparing the four apps? See [which Hype app you need](/blog/which-hype-app-do-you-need).
+
 ## FAQ
 
 ### How much does Hype Cart Drawer cost?

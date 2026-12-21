@@ -140,6 +140,8 @@ Dana turned off the four seasonal leftovers first, and her drip bag offer went l
 
 She has two rules now. Every automatic discount gets an end date when it’s created, even if she expects to extend it. And she keeps five slots empty, so a sale never waits on a cleanup. Our [end-of-sale checklist](/blog/shopify-end-sale-checklist) covers the rest of the tidy-up.
 
+Replacing an app? See [switching without a gap](/blog/shopify-uninstall-discount-app).
+
 ## FAQ
 
 ### Can I increase the 25 automatic discount limit on Shopify?

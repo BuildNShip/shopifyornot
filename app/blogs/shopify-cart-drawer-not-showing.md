@@ -133,6 +133,8 @@ If the app says your session expired, asks you to reinstall or shows a blank pag
 
 Dana’s problem was the first check: the **Hype: Cart Drawer** embed was off on her live theme. She turned it on, clicked **Save** in the theme editor, waited a few minutes and checked in a private window, and her drawer opened.
 
+For other faults, see [missing Shop Pay and PayPal buttons](/blog/shopify-express-checkout-cart-drawer) and [the cart adding two items](/blog/shopify-cart-adds-wrong-quantity).
+
 ## FAQ
 
 ### Why is my Shopify cart drawer not showing?

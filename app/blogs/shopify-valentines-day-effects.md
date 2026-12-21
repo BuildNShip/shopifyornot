@@ -125,6 +125,8 @@ Dana runs Love Blast with **Number** at 8 and **Love Sizes** on **Small**, with 
 
 She added Love Lights for desktop shoppers, knowing it won’t show on phones. She kept Kitty Walk on the home page only, at a smaller **kitty Size**, so it covers less of her chat button as it passes. On February 15 she turns all three embeds off.
 
+For something to sell that week, see [planning a Valentine’s gift set](/blog/shopify-valentines-gift-set).
+
 ## FAQ
 
 ### How do I add floating hearts to my Shopify store?

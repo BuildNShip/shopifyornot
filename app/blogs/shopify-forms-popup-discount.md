@@ -130,6 +130,8 @@ Maya ended up with an overlay popup on product and collection pages only, trigge
 
 To keep regulars out of the offer, see [first-order discounts for new customers only](/blog/shopify-first-order-discount).
 
+To collect birthdays with the same app, see [birthday discounts on Shopify](/blog/shopify-birthday-discount).
+
 ## FAQ
 
 ### How do I add a discount to a Shopify Forms popup?

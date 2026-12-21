@@ -130,6 +130,8 @@ For damaged coffee, she clears **Restock items** every time, so her stock count 
 
 For a missed code, see [customer forgot the discount code](/blog/shopify-customer-forgot-discount-code). For a sale order, see [refunds on discounted orders](/blog/shopify-return-discounted-order).
 
+For late or lost orders, see [how much discount to offer](/blog/shopify-apology-discount-late-order).
+
 ## FAQ
 
 ### Can I undo a refund on Shopify?

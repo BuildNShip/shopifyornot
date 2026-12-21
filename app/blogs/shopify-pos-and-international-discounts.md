@@ -123,6 +123,8 @@ For emailed links, see [discount links across markets and domains](/blog/shopify
 
 To decide between the two types, see [percent off or dollars off](/blog/shopify-percentage-vs-dollar-off).
 
+For online orders collected in store, see [local pickup discounts](/blog/shopify-local-pickup-discount).
+
 ## FAQ
 
 ### Why is my Shopify automatic discount not working on POS?

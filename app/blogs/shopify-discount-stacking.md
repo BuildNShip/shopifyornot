@@ -114,6 +114,8 @@ Shopify’s documentation gives one example here: an automatic free-shipping dis
 
 For one product with two offers, see [two discounts on the same item](/blog/shopify-two-discounts-same-item).
 
+To see if stacked codes cost you money, see [finding orders sold at a loss](/blog/shopify-orders-sold-at-a-loss).
+
 ## FAQs
 
 ### Do Shopify discounts stack automatically?

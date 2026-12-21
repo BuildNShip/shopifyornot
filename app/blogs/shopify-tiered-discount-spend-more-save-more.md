@@ -114,6 +114,8 @@ Dana’s Cyber Monday ladder runs free US shipping at $50, 10% off at $100 and a
 
 To stop a percentage growing too large, see [how to cap a discount](/blog/shopify-maximum-discount-amount-cap).
 
+For choosing the numbers, see [spend-and-save tiers that pay off](/blog/shopify-spend-tier-amounts).
+
 ## FAQ
 
 ### How do I set up spend more, save more on Shopify?

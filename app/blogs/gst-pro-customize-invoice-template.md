@@ -87,21 +87,14 @@ Test the QR code with a small amount before sending it to customers.
 
 ## Print on a label printer
 
-GST Pro templates work on thermal label printers, but the default font can print too small. Fix it with custom CSS:
+GST Pro’s documents are [designed for A4](https://docs.gstproindia.com/docs/print-on-a-label-or-thermal-printer-1c8be79d-f161-48dd-9080-2b5fea25a05b), so text shrinks on a small label. To make it readable:
 
-1. Go to **Templates → Customize → Branding and style → Custom CSS**.
-2. Paste:
+1. Go to **Templates**, open the document and click **Customize**.
+2. Under **Branding and Style**, raise **Body Font Size** and **Heading Font Size**. Start around 14 to 16 px.
+3. Hide what the label doesn’t need, such as the product image and spare columns.
+4. Click **Save**, choose your label size in the print dialog and print one test.
 
-```css
-.template-invoice,
-.template-invoice *,
-.template-invoice table.styled-table td,
-.template-invoice table.sublime td {
-  font-size: 13px !important;
-}
-```
-
-3. Save and print a test. Adjust the size until it suits your labels.
+For the full steps, see [printing a GST invoice on a 4x6 label](/blog/gst-invoice-4x6-thermal-label). For half-sheet paper, see [A5 GST invoices](/blog/gst-invoice-a5-paper).
 
 ## Logo, business details, and templates
 
@@ -115,6 +108,8 @@ Your legal name, GST number, phone, emails, website, logo and signature are not 
 - [Liquid objects and filters for the Code Editor](/blog/gst-pro-liquid-cheat-sheet)
 
 Made your changes but still seeing the old design? Check [which template is active](/blog/gst-invoice-still-old-template).
+
+Logo missing or blurry? See [how to fix it](/blog/gst-invoice-logo-not-showing).
 
 ## FAQ
 

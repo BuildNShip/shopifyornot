@@ -112,6 +112,8 @@ Want the verdict before the walkthrough? Read our [Jotly size chart app review](
 
 Nora has the map: three free charts to start, a button near Add to cart, and room to grow when Ezra’s spreadsheet outgrows the Free plan. Her first job is installing Jotly and building a chart for her best-selling women’s leggings, which is part 2.
 
+When one still doesn’t fit, see [how to exchange a size on Shopify](/blog/shopify-exchange-wrong-size).
+
 ## FAQ
 
 ### Does Shopify have a built-in size chart?

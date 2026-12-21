@@ -35,7 +35,7 @@ She already runs sales in Hype Discounts, which has its own volume discount. Sin
 
 ## Hype Bundles vs Hype Discounts volume discounts
 
-Hype Bundles is its own app, separate from Hype Discounts, with its own install, setup and plan. Before you approve a plan, the docs suggest comparing it with **Hype Suite**, one subscription for all four Hype apps ([docs](https://bundle-docs.usehype.com/docs/the-hype-apps-f591e016-385f-4a98-ae77-e01a5d7c6a93)). The Hype docs say both apps can run volume discounts and advise using one app per product, so two discounts don’t target the same items.
+Hype Bundles is its own app, separate from Hype Discounts, with its own install and setup. There’s no plan to approve. The [Hype docs](https://bundle-docs.usehype.com/docs/the-hype-apps-f591e016-385f-4a98-ae77-e01a5d7c6a93) say both apps can run volume discounts and advise using one app per product, so two discounts don’t target the same items.
 
 ## How to set up quantity breaks in Hype Bundles
 

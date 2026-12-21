@@ -121,6 +121,8 @@ The credit note has to reference an invoice the IRP already knows. Doing it the 
 
 For buyers abroad without a GSTIN, see [e-invoices for export orders](/blog/e-invoice-export-orders-shopify).
 
+Before your first push, check your [product names against the portal’s limits](/blog/e-invoice-product-name-too-long).
+
 ## FAQ
 
 ### Do Shopify B2C orders need e-invoices?

@@ -30,7 +30,7 @@ Rather than uninstalling, she decided to work through the docs’ checks one at 
 
 - **Nothing from Hype Bundles shows on your store,** or one offer is missing.
 - **The cart shows separate lines at full price,** or a price you didn’t set.
-- **The app won’t open,** or keeps sending you to Plan.
+- **The app won’t open.**
 - **Before launch:** run our [bundle testing checklist](/blog/test-shopify-bundle-before-launch).
 
 ## First: did you just make the change?
@@ -116,7 +116,7 @@ Another discount applied as well, because **Hype Bundle Discount (Do not delete)
 
 ## Hype Bundles won’t open
 
-Don’t uninstall first: uninstalling deletes your setup, and reinstalling doesn’t bring it back. Click **Apps** in your Shopify admin, then **Hype Bundles**, and wait for it to load. If it stays blank, try a private window and turn off ad blockers or privacy extensions. If every page opens **Plan**, approve a plan.
+Don’t uninstall first: uninstalling deletes your setup, and reinstalling doesn’t bring it back. Click **Apps** in your Shopify admin, then **Hype Bundles**, and wait for it to load. If it stays blank, try a private window and turn off ad blockers or privacy extensions.
 
 ## Good to know
 

@@ -43,11 +43,13 @@ Plan details are on GST Pro’s [plans page](https://docs.gstproindia.com/docs/g
 
 ## Route 1: check the Customize panel
 
-Use **Search settings** at the top of the panel and type “note”, “tag” or “metafield”. Settings vary by template, and GST Pro’s docs don’t list a ready-made toggle for the order note or tags, so you may not find one.
+Use **Search settings** at the top of the panel and type “note”, “tag” or “metafield”. Settings vary by template.
 
-The PO number is the exception. GST Pro’s [Purchases guide](https://docs.gstproindia.com/docs/purchases-record-vendor-bills-and-track-input-tax-credit-89c2a56f-d244-4225-b9ab-8e5e68c36826) says the template editor has a **Show PO Number** toggle under **Order Information**. It prints the PO number captured on the Shopify order. Try it before writing any code.
+**The order note has its own setting.** GST Pro’s [template guide](https://docs.gstproindia.com/docs/customize-a-template-without-code-299e5335-11b6-4d9e-911e-47fae415c4fa) lists **Order Notes** in the **Notes** section, which prints the note the customer left at checkout. Turn it on, check the preview with an order that has a note, then click **Save**. It applies to every order, so check that staff don’t write private remarks there. The docs don’t list a setting for tags.
 
-Don’t confuse two similar-sounding settings. The **custom note** and **footer note** in the Customize panel are fixed text you type once, such as a licence number or terms. They print the same on every invoice. They don’t pull in the customer’s order note.
+The PO number has one too. GST Pro’s [Purchases guide](https://docs.gstproindia.com/docs/purchases-record-vendor-bills-and-track-input-tax-credit-89c2a56f-d244-4225-b9ab-8e5e68c36826) says the template editor has a **Show PO Number** toggle under **Order Information**. It prints the PO number captured on the Shopify order. Try it before writing any code.
+
+Don’t confuse two similar-sounding settings. The **custom note** and **footer note** in the Customize panel are fixed text you type once, such as a licence number or terms. They print the same on every invoice. They don’t pull in the customer’s order note. **Order Notes** does that.
 
 Product and variant metafields are different: some templates have boxes for them under **Line items**. That’s covered step by step in [showing Shopify metafields on GST invoices](/blog/show-metafields-shopify-gst-invoice).
 
@@ -131,7 +133,7 @@ If SKUs are the part that’s missing, see [why a SKU doesn’t show on an invoi
 
 ### How do I show the order note on my GST invoice?
 
-Ask GST Pro AI to show the order note on the invoice, or add `{{ order.note }}` in the Code Editor inside an `{% if order.note %}` check. Preview it on an order that has a note.
+In the template’s **Notes** section, turn on **Order Notes**. If your template doesn’t have it, ask GST Pro AI to show the order note, or add `{{ order.note }}` in the Code Editor inside an `{% if order.note %}` check. Preview it on an order that has a note.
 
 ### Can I print only one tag, like the PO number?
 

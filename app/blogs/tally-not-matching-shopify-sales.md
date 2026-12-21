@@ -125,6 +125,8 @@ The changed credit notes figure had a different cause. Someone had switched to *
 
 Her month-end list is now short: missing HSN codes, sales import, credit note import, this month’s refunds on older orders loaded one by one, then a day-by-day check. For how these post to ledgers, her bookkeeper uses our [GST journal entries guide](/blog/gst-journal-entries-shopify).
 
+Totals agree but IGST and CGST don’t? See [the wrong State in Tally](/blog/tally-wrong-state-shopify-order).
+
 ## FAQ
 
 ### Why is a refund missing from Tally?

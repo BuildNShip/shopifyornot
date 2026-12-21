@@ -142,6 +142,8 @@ Dana’s window is 1 hour. Her 7 a.m. batch covers orders placed before midnight
 
 She didn’t build the Flow workflow, because batching did the job. Late requests get a kind reply and the return link.
 
+If they ordered twice by accident, see [handling duplicate orders](/blog/shopify-duplicate-orders).
+
 ## FAQ
 
 ### Can customers cancel their own Shopify order?

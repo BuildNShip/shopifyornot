@@ -179,6 +179,8 @@ If your own name or GSTIN doesn’t print, here’s [how to fix missing seller d
 
 For the signature line, see [whether a GST invoice needs a signature](/blog/signature-on-gst-invoice).
 
+Bank details and terms aren’t on the required list. If you want them, see [how to add them](/blog/bank-details-terms-gst-invoice).
+
 ## FAQ
 
 ### How long can a GST invoice number be?

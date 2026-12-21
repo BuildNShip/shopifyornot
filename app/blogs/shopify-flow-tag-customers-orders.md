@@ -114,6 +114,8 @@ Maya now has three workflows: high-value order tags with a VIP customer tag, a `
 
 One use for this: [limiting an automatic discount to one per customer](/blog/shopify-automatic-discount-once-per-customer).
 
+A useful one to build next: [tagging possible duplicate orders](/blog/shopify-duplicate-orders).
+
 ## FAQ
 
 ### How do I automatically tag customers in Shopify?

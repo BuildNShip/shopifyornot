@@ -96,6 +96,8 @@ Ananya moved the invoice from **Order created** to **Order fulfilled**, resubmit
 
 Her **Refund issued** template carries the credit note, so returns get their paperwork too.
 
+Comparing it with SMS? See [what DLT rules ask for](/blog/send-invoice-sms-india).
+
 ## FAQ
 
 ### Do I need GST Pro to use Wavy?

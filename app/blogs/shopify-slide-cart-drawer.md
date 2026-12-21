@@ -32,16 +32,14 @@ She decided to replace the cart page with a slide-out drawer using Hype Cart Dra
 - **You haven’t picked an app yet:** read our [Hype Cart Drawer review](/blog/hype-cart-drawer-review) first.
 - **The drawer is live but not showing:** go to [Shopify cart drawer not showing](/blog/shopify-cart-drawer-not-showing).
 
-## Step 1: Install Hype Cart Drawer and approve a plan
+## Step 1: Install Hype Cart Drawer
 
 The docs say no theme code is needed.
 
 1. Open the Hype Cart Drawer listing on the Shopify App Store and click **Install**.
 2. Choose your store if Shopify asks, review the permissions and click **Install**.
-3. Click **Choose Hype Cart Drawer** or **Choose Hype Suite**.
-4. Click **Approve** on Shopify’s screen.
 
-Until you approve a plan, every page except **Plan** and **Support** takes you to **Plan**. Approving doesn’t charge you the maximum Shopify’s screen shows.
+There’s no plan to approve. The home page shows a setup guide with two tasks: **Enable in theme** and **Create cart**.
 
 ![Hype Cart Drawer listing art: a list of cart sections beside a live preview of the drawer](/blog/hype-cart/listing-cart-editor.webp)
 
@@ -127,7 +125,7 @@ To find one, right-click the element, choose **Inspect** and look for an id or a
 
 ## Good to know
 
-- **Hype Cart Drawer is its own app, separate from Hype Discounts and Hype Bundles,** with its own install and plan.
+- **Hype Cart Drawer is its own app, separate from Hype Discounts and Hype Bundles,** with its own install and setup.
 - **You need both the app embed and an active cart.** Without both, shoppers see your theme’s cart.
 - **To go back to your theme’s cart for everyone,** deactivate the cart.
 - **You can’t activate a cart whose schedule has already ended.** Update its dates first.

@@ -96,6 +96,8 @@ If you add a service to a goods store, decide first whether each offer is goods 
 - **Refunds on alterations:** if a customer cancels after paying, the usual credit note rules apply. See [revised tax invoices and credit notes](/blog/revised-tax-invoice-credit-note-shopify).
 - **Rate changes:** for what moved in September 2025, see [GST rate changes in 2025](/blog/gst-rate-changes-2025-shopify).
 
+E-invoicing a stitching line? See [service items on an e-invoice](/blog/e-invoice-product-name-too-long).
+
 ## FAQ
 
 ### What is the GST rate on tailoring services?

@@ -1,6 +1,6 @@
 ---
 title: "Hype Discounts Review: Features, Pricing and Limits"
-description: "A docs-based Hype Discounts review: five discount types, pricing by paid orders, the free trial, Hype Suite, refunds, data access and the limits to know first."
+description: "A docs-based Hype Discounts review: five discount types, pricing by paid orders, the free trial, canceling, refunds, data access and the limits to know first."
 date: "2026-12-08"
 updated: "2026-12-10"
 author: "Team ShopifyOrNot"
@@ -66,7 +66,7 @@ It’s a weaker fit if you need:
 
 ## Hype Discounts pricing
 
-According to Hype’s pricing page (December 2026), Hype Discounts is billed every 30 days on the paid orders your store takes in that cycle. Every tier includes every feature.
+According to Hype’s [pricing page](https://discount-docs.usehype.com/docs/how-pricing-works-90dd54cb-4e94-4248-b399-3fe3bdd478df) (checked December 21, 2026), Hype Discounts is billed every 30 days on the paid orders your store takes in that cycle. Every tier includes every feature.
 
 | Tier | Paid orders per cycle | Price per cycle |
 | --- | --- | --- |
@@ -96,23 +96,22 @@ A plan code from Hype’s team can lengthen the trial or lower your bill. It app
 3. Type the code in **Discount code** and click **Apply**.
 4. Choose the plan the banner names and approve it in Shopify.
 
-A store can use one code in each Hype app.
+A store can use one code.
 
-## Hype Suite and the four Hype apps
+## The four Hype apps
 
-Hype is four separate Shopify apps, each with its own setup and plan. **Hype Suite** is one subscription for all four, on the same paid-order tiers. Every app is $0 up to 100 paid orders.
+Hype is four separate Shopify apps, each with its own setup and permissions. Hype Discounts is the only one with a plan ([docs](https://discount-docs.usehype.com/docs/the-hype-apps-418f28c1-3ccd-44e2-bdee-9ef41d6a6b54), checked December 21, 2026).
 
-| Plan | Use it to | Starter | Growth | Scale |
-| --- | --- | --- | --- | --- |
-| **Hype Suite** | All four apps | $49 | $99 | $149 |
-| **Hype Discounts** | Run discount campaigns | $39 | $79 | $99 |
-| **Hype Bundles** | Sell products together | $19 | $39 | $79 |
-| **[Hype Upsell](/blog/hype-upsell-review)** | Offer one more product after or at checkout | $19 | $39 | $79 |
-| **[Hype Cart Drawer](/blog/hype-cart-drawer-review)** | Replace your cart with a slide-out drawer | $9 | $19 | $39 |
+| App | Use it to | Price |
+| --- | --- | --- |
+| **Hype Discounts** | Run discount campaigns | Free up to 100 paid orders in a 30-day cycle, then $39, $79 or $99 |
+| **[Hype Bundles](/blog/hype-bundles-review)** | Sell products together | Free |
+| **[Hype Upsell](/blog/hype-upsell-review)** | Offer one more product after or at checkout | Free |
+| **[Hype Cart Drawer](/blog/hype-cart-drawer-review)** | Replace your cart with a slide-out drawer | Free |
 
-If you already pay for one app, upgrade to Suite from that app, or you’ll pay for both. Upgrading has no free trial. Hype Discounts and Hype Bundles can both run volume discounts, so use one app per product.
+Hype Discounts and Hype Bundles can both run volume discounts, so use one app per product.
 
-If you cancel Hype Suite or uninstall the app that holds it, Suite access ends at once in that app. The other Hype apps keep it for 72 hours, and their **Plan** page shows **Cancellation grace**. The docs advise leaving the holding app installed ([docs](https://discount-docs.usehype.com/docs/the-hype-suite-subscription-ae3fb4f0-2dec-4273-99e8-f481fe61133e)).
+**If you already have Hype Suite,** you keep it, but it’s no longer sold. It’s billed at the Hype Discounts prices above ([docs](https://discount-docs.usehype.com/docs/how-pricing-works-90dd54cb-4e94-4248-b399-3fe3bdd478df)). If you bought it in Hype Discounts, cancel it on the **Plan** page. If you bought it in another Hype app, message Hype’s team. Uninstalling the app you bought it in also cancels it.
 
 ## Cancel, uninstall and refunds
 
@@ -186,11 +185,11 @@ For how every Shopify discount type works, and our other discount guides in one 
 
 ### How much does Hype Discounts cost?
 
-According to Hype’s pricing page (December 2026), it’s $0 up to 100 paid orders per 30-day cycle, then $39, $79 or $99 depending on the tier reached.
+According to Hype’s pricing page (checked December 21, 2026), it’s $0 up to 100 paid orders per 30-day cycle, then $39, $79 or $99 depending on the tier reached.
 
 ### Does Hype Discounts have a free trial?
 
-Yes. Above Free, the first 7 days are free, starting when you approve your plan. Upgrading to Hype Suite from a paid plan has no trial.
+Yes. Above Free, the first 7 days are free, starting when you approve your plan.
 
 ### Do I lose my campaigns if I cancel Hype Discounts?
 

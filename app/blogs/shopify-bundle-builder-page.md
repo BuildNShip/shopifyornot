@@ -111,7 +111,7 @@ You can copy a draft bundle’s link once its page exists, but shoppers need an 
 
 ## Good to know
 
-- **Hype Bundles is its own app,** separate from Hype Discounts, with its own setup and plan.
+- **Hype Bundles is its own app,** separate from Hype Discounts, with its own setup and permissions.
 - **A minimum of 0 makes a category optional.**
 - **Only an Active builder is available to shoppers.**
 - **Wording and look:** use **Design** and **Text & translations**. Our [design guide](/blog/shopify-bundle-design-ab-test) covers both.

@@ -133,6 +133,8 @@ Nisha told the customer they’d pay ₹1,200 now and get ₹1,280 back. She edi
 
 She now checks for repeat names before she prints the day’s invoices. If the orders have already shipped, she sends both invoices and a three-line summary.
 
+If the second order was a mistake, see [duplicate orders on Shopify](/blog/shopify-duplicate-orders).
+
 ## FAQ
 
 ### Can I merge two Shopify orders?

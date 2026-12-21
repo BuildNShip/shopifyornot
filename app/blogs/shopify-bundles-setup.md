@@ -125,6 +125,8 @@ Maya set up the trio as a fixed bundle and the votives as a 3-pack, both priced 
 
 For packs of one product, see [selling singles, 2-packs and 4-packs from one stock count](/blog/shopify-multipacks-share-inventory).
 
+Selling clothing? See [bundles with sizes](/blog/shopify-bundle-size-variants). Using a warehouse? See [which SKUs ship](/blog/shopify-bundle-sku-warehouse).
+
 ## FAQ
 
 ### How do I create a multipack in Shopify Bundles?

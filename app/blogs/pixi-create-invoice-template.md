@@ -85,6 +85,8 @@ Nisha picked an invoice design under **Final Order**, added her logo, switched t
 
 If you print in more than one script, see [why Japanese, Korean or Arabic text goes missing in a PDF](/blog/invoice-pdf-missing-japanese-korean-arabic).
 
+For a sharp logo and matching colors, see [adding your logo and brand colors](/blog/shopify-invoice-logo-brand-colors).
+
 ## FAQ
 
 ### How do I create an invoice template on Shopify with Pixi?

@@ -94,6 +94,8 @@ POS orders are Shopify orders, so after the sale you can also open the order in 
 
 For counter sales with no buyer details, see [customer name missing on a GST invoice](/blog/customer-name-missing-gst-invoice).
 
+No POS, only the odd phone order? See [offline orders with a GST invoice](/blog/offline-b2b-orders-shopify-gst-invoice).
+
 ## FAQ
 
 ### Can Shopify POS print GST invoices?

@@ -166,6 +166,8 @@ Nisha isn’t on Shopify Plus, so she uses the two order metafields. The planner
 
 When the balance arrives, she checks her bank, updates both fields, clicks **Mark as paid** and sends the final copy. Production starts only after the deposit is in the account.
 
+If the balance comes by transfer, [print your bank details](/blog/bank-transfer-details-shopify-invoice) on the invoice.
+
 ## FAQ
 
 ### Can I take a deposit on Shopify without Plus?

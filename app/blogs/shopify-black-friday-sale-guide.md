@@ -60,7 +60,7 @@ Hype Discounts runs discount campaigns. A campaign is one or more discounts plus
 
 *Image: Hype Discounts App Store listing.*
 
-Hype is four separate Shopify apps, each with its own setup and plan: **Hype Discounts** (this series), **Hype Bundles** (see our [Hype Bundles guides](/blog/hype-bundles-review)), **[Hype Upsell](/blog/hype-upsell-review)** and **[Hype Cart Drawer](/blog/hype-cart-drawer-review)**. Hype Discounts and Hype Bundles can both run volume discounts, so the docs say to use one app per product.
+Hype is four separate Shopify apps, each with its own setup and permissions: **Hype Discounts** (this series), **Hype Bundles** (see our [Hype Bundles guides](/blog/hype-bundles-review)), **[Hype Upsell](/blog/hype-upsell-review)** and **[Hype Cart Drawer](/blog/hype-cart-drawer-review)**. Hype Discounts and Hype Bundles can both run volume discounts, so the docs say to use one app per product. Only Hype Discounts has a plan to approve.
 
 ## Your Shopify BFCM checklist
 
@@ -95,7 +95,7 @@ Some offers Hype can’t do. The docs list a fixed price for a quantity (“2 fo
 
 ## A note on pricing
 
-According to Hype’s pricing page in its docs (December 2026), Hype Discounts bills every 30 days on the paid orders your store takes in that cycle:
+According to Hype’s [pricing page](https://discount-docs.usehype.com/docs/how-pricing-works-90dd54cb-4e94-4248-b399-3fe3bdd478df) in its docs (checked December 21, 2026), Hype Discounts bills every 30 days on the paid orders your store takes in that cycle:
 
 | Tier | Paid orders per 30-day cycle | Price per cycle |
 | --- | --- | --- |

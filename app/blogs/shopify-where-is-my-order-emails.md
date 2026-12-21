@@ -135,6 +135,8 @@ Dana set a custom fulfillment time of 6 business days, enough for an order that 
 
 She still counts the emails on the first of each month, per 100 orders, and reads what the leftover ones say. If the number goes up, that shows her which step slipped.
 
+Some customers never get these emails because they gave only a phone number: see [orders without an email](/blog/shopify-orders-without-email).
+
 ## FAQ
 
 ### How do customers track an order on Shopify?

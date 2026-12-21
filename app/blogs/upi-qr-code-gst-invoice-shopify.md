@@ -27,7 +27,7 @@ We’re a Shopify agency running stores for Indian brands, and GST Pro is the GS
 
 A wholesale supplier sells to retailers on 15-day credit. Payments arrive by bank transfer with vague references, and matching them to invoices takes hours each week.
 
-What we do in a case like this: create a separate B2B template with a dynamic UPI QR code that carries the amount and the invoice number in the note. We test it by scanning it and paying a small amount, and keep it off the consumer template, where orders are already paid at checkout.
+What we do in a case like this: add a dynamic UPI QR code that carries the amount and the invoice number in the note, inside a condition that prints it only when money is still due. We test it by scanning it and paying a small amount, and check that orders already paid at checkout show no code.
 
 ## Static and dynamic UPI QR codes
 
@@ -112,11 +112,13 @@ A wrong UPI ID sends money to someone else, so this step is not optional.
 
 ## Things to keep in mind
 
-- **Use it for B2B or pay-later orders.** Orders already paid at checkout do not need a payment QR, and it can confuse customers into paying twice. Consider a separate template for B2B.
+- **Use it for B2B or pay-later orders.** Orders already paid at checkout do not need a payment QR, and it can confuse customers into paying twice. GST Pro uses [one active template per document type](https://docs.gstproindia.com/docs/choose-a-template-3dead0a9-6a71-4837-9f1a-661d7af7027e), so show the code with a condition, such as only when a balance is due.
 - **Amounts in the code should match the invoice total.** GST Pro builds the invoice fresh each time you print, download, or send it, so an edited order shows the new amount next time. A PDF you already downloaded or sent keeps the old amount, so send the invoice again.
 - **Large businesses have a separate QR rule.** Businesses with aggregate turnover above ₹500 crore must show a dynamic QR code on B2C invoices. That rule does not apply to most Shopify stores, but if it applies to you, talk to your CA about the format.
 
 For the ₹500 crore rule in full, see [dynamic QR codes on B2C invoices](/blog/dynamic-qr-code-b2c-invoice-gst).
+
+For buyers who pay by bank transfer, see [bank details and terms on a GST invoice](/blog/bank-details-terms-gst-invoice).
 
 ## FAQ
 

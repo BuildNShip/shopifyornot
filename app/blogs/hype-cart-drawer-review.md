@@ -1,15 +1,15 @@
 ---
 title: "Hype Cart Drawer Review: Features, Pricing and Limits"
-description: "A docs-based Hype Cart Drawer review: what the slide-out cart does, pricing by paid orders, the free trial, Hype Suite, refunds, data access and its limits."
+description: "A docs-based Hype Cart Drawer review: what the slide-out cart does, what it costs, how to turn it off or uninstall it, data access and its limits."
 date: "2026-12-10"
 author: "Team ShopifyOrNot"
 category: "Cart Drawer Guides"
 tags: ["Hype Cart Drawer", "Cart Drawer", "Pricing", "Review"]
 keywords: ["hype cart drawer review", "hype cart drawer pricing", "shopify cart drawer app", "Hype Cart Drawer app"]
-readingTime: "7 min read"
+readingTime: "6 min read"
 cover:
     url: "/blog/hype-cart-drawer-review.webp"
-    alt: "Poster-style cover: “Hype Cart Drawer, read closely” in blue beside a checklist: slide-out cart, in-cart upsells, shipping protection, A/B tests and free to 100 orders"
+    alt: "Poster-style cover: “Hype Cart Drawer, read closely” in blue beside a checklist: slide-out cart, in-cart upsells, A/B tests, and no paid plan"
 ---
 
 This Hype Cart Drawer review is for Shopify merchants whose theme cart is a plain page and who are weighing a slide-out cart drawer app. It’s built from the Hype Cart Drawer help center rather than hands-on testing, and covers what the app does, what it costs and where it stops.
@@ -24,7 +24,7 @@ We’re a Shopify agency, and we don’t build Hype Cart Drawer or have any tie 
 
 Dana Whitfield runs Ridgeline Roasters, a small-batch coffee roastery in Asheville, North Carolina, selling whole-bean coffee, brewing gear and gift sets to the US, Canada and the UK.
 
-She runs sales with [Hype Discounts](/blog/hype-discounts-review) and gift sets with [Hype Bundles](/blog/hype-bundles-review). Her theme’s cart is still a plain page, so a shopper who adds a $24 bag of coffee leaves the product page to see it. She decided to read Hype Cart Drawer’s plan, billing and limits pages before installing it.
+She runs sales with [Hype Discounts](/blog/hype-discounts-review) and gift sets with [Hype Bundles](/blog/hype-bundles-review). Her theme’s cart is still a plain page, so a shopper who adds a $24 bag of coffee leaves the product page to see it. She decided to read Hype Cart Drawer’s pricing and limits pages before installing it.
 
 ## When to use it
 
@@ -51,7 +51,7 @@ Nothing shows on your store until the **Hype: Cart Drawer** app embed is on and 
 
 ## Hype Cart Drawer is separate from Hype Discounts and Hype Bundles
 
-Hype Cart Drawer is its own app, separate from Hype Discounts and Hype Bundles. Hype is four Shopify apps, each with its own install, setup, permissions and plan.
+Hype Cart Drawer is its own app, separate from Hype Discounts and Hype Bundles. Hype is four Shopify apps, each with its own install, setup and permissions.
 
 | App | Use it to |
 | --- | --- |
@@ -64,63 +64,26 @@ How they work together, per the docs: a Hype Discounts Cart Goals campaign with 
 
 ## Who it suits, and who it doesn’t
 
-It suits stores that want a slide-out cart built without code, and small stores: the Free tier covers up to 100 paid orders a cycle and doesn’t expire. It recognizes common themes, including Dawn and Horizon.
+It suits stores that want a slide-out cart built without code. It recognizes common themes, including Dawn and Horizon.
 
 It’s a weaker fit if you need:
 
 - **Analytics by date range.** Each cart’s numbers are all-time totals.
-- **A bill tied to drawer use.** Every paid order counts, whether or not the customer used the drawer.
 - **Very long custom content.** A live cart can publish up to 100KB, including its A/B variants.
 
 ## Hype Cart Drawer pricing
 
-According to Hype Cart Drawer’s pricing page (December 2026), the app is billed every 30 days on the paid orders your store takes in that cycle. Every tier includes every feature.
+Hype Cart Drawer is free. The docs’ [pricing page](https://cart-docs.usehype.com/docs/is-hype-cart-drawer-free-5891f88f-813b-4109-a869-627c608ef00e) (checked December 21, 2026) says there’s no plan to choose, no subscription to approve and no free trial. Every feature is included, and there’s no limit on orders.
 
-| Tier | Paid orders per cycle | Price per cycle |
-| --- | --- | --- |
-| Free | 0 to 100 | $0 |
-| Starter | 101 to 500 | $9 |
-| Growth | 501 to 2,500 | $19 |
-| Scale | 2,501 and up | $39 |
+If you approved a subscription earlier, the docs say a Hype Cart Drawer plan no longer charges you, and Hype Suite is now billed at Hype Discounts prices.
 
-Prices are in USD. Scale has no overage charges, so $39 is the most a cycle can cost. Each cycle is billed at the highest tier its paid orders reach, and the next starts again from Free.
+[Hype Discounts](/blog/hype-discounts-review) is the one Hype app with a plan, so running both can still mean a bill from that app.
 
-| Counted | Not counted |
-| --- | --- |
-| Paid and partially refunded orders | Pending, authorized, voided and fully refunded orders |
-| Orders from your online store and other sales channels | Point-of-sale orders |
-| Orders that didn’t use the cart drawer | Canceled orders and test orders |
+## Turning it off and uninstalling
 
-## Free trial and plan codes
+To stop using the app, click **Deactivate** on each active cart you want to stop. Your setup stays saved. Uninstalling deletes your carts and settings, and reinstalling starts you with an empty app ([docs](https://cart-docs.usehype.com/docs/uninstall-hype-cart-drawer-1ea8a060-35e7-40e9-a629-37e501593471)).
 
-Above Free, your first 7 days are free, starting when you approve your plan in Shopify. Nothing is charged during the trial, whatever tier you reach.
-
-A plan code from Hype’s team can lengthen the trial or lower your Hype bill. Redeem it before approving: open **Plan**, click **Have a discount code?**, type it in **Discount code**, click **Apply**, then approve the plan the banner names.
-
-## Hype Suite
-
-**Hype Suite** is one subscription that covers all four Hype apps, on the same paid-order tiers. You don’t have to install all four.
-
-| Tier | Hype Suite | Cart Drawer alone |
-| --- | --- | --- |
-| Free: 0 to 100 | $0 | $0 |
-| Starter: 101 to 500 | $49 | $9 |
-| Growth: 501 to 2,500 | $99 | $19 |
-| Scale: 2,501 and up | $149 | $39 |
-
-If you already pay for one Hype app, upgrade from that app, or you’ll pay for both. Upgrading has no free trial. If another Hype app holds the Suite, **Plan** shows **Included in Hype Suite**.
-
-If you cancel Hype Suite or uninstall the app that holds it, Suite access ends at once in that app. The other Hype apps keep it for 72 hours, and their **Plan** page shows **Cancellation grace**. The docs advise leaving the holding app installed ([docs](https://cart-docs.usehype.com/docs/the-hype-suite-subscription-b9dc020b-7235-4b34-b9fb-3dd11eb52f4d)).
-
-## Cancel, uninstall and refunds
-
-Canceling stops charges and keeps your carts; uninstalling deletes your carts and settings. To cancel, click **Deactivate** on each active cart, then open **Plan**, click **Cancel subscription** and **Cancel billing**. Access ends immediately.
-
-A cycle’s charge isn’t lowered or refunded within that cycle, even if you cancel or uninstall. A quiet month with 100 paid orders or fewer is free anyway.
-
-## Invoices, data and support
-
-Shopify issues the invoices, under **Settings > Billing** > **Past bills**. **Billing history** on **Plan** shows your 10 most recent charges.
+## Data and support
 
 The docs say the app only reads data: **Products**, **Markets**, **Languages**, **Themes** and **Orders**. It can’t change your products, discounts, orders or theme, read your customers, or see card details.
 
@@ -133,13 +96,12 @@ These come from the documentation, not from running the app.
 **Pros**
 
 - No theme code needed, and built-in detection for common themes.
-- Free up to 100 paid orders a cycle; $39 is the cap.
-- Read-only permissions, and canceling keeps your carts.
+- Free, with every feature included and no order limit.
+- Read-only permissions, and deactivating a cart keeps its setup saved.
 
 **Cons**
 
-- The bill counts every paid order, not only orders that used the drawer.
-- No refunds within a cycle, and uninstalling deletes everything.
+- Uninstalling deletes your carts and settings, and reinstalling doesn’t bring them back.
 - **Free gifts** needs a Hype Discounts Cart Goals campaign; the drawer doesn’t create gifts on its own.
 
 ## Good to know
@@ -161,17 +123,17 @@ These come from the documentation, not from running the app.
 
 ## How Dana uses it now
 
-Dana installed Hype Cart Drawer next to her other two Hype apps and approved its plan on its own, after comparing Hype Suite. Her gift sets show as one line in the drawer.
+Dana installed Hype Cart Drawer next to her other two Hype apps. There was no plan to approve, so she turned on the app embed and built her first cart. Her gift sets show as one line in the drawer.
 
 ## FAQ
 
 ### How much does Hype Cart Drawer cost?
 
-According to Hype Cart Drawer’s pricing page (December 2026), it’s $0 up to 100 paid orders per 30-day cycle, then $9, $19 or $39 depending on the tier reached.
+It’s free. The docs (checked December 21, 2026) list no plan, no subscription and no limit on orders.
 
 ### Is Hype Cart Drawer part of Hype Discounts?
 
-No. They share a developer, but Hype Cart Drawer has its own install, permissions, plan and help center.
+No. They share a developer, but Hype Cart Drawer has its own install, permissions and help center.
 
 ### Why does my theme’s cart still open with Hype Cart Drawer?
 
@@ -181,8 +143,8 @@ A **Behavior** switch is off, or Hype doesn’t recognize your theme. Add your c
 
 A live cart can publish up to 100KB, including A/B variants. Shorten or remove modules, starting with long **Custom HTML** blocks, then click **Save**.
 
-### Do I lose my carts if I cancel Hype Cart Drawer?
+### Do I lose my carts if I uninstall Hype Cart Drawer?
 
-No. Canceling keeps your carts. Uninstalling deletes your carts and settings.
+Yes. Uninstalling deletes your carts and settings. To go back to your theme’s cart but keep your setup, click **Deactivate** on each active cart instead.
 
 **Next:** [How to Add a Slide-Out Cart Drawer to Shopify](/blog/shopify-slide-cart-drawer).

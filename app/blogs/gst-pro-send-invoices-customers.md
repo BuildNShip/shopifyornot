@@ -156,6 +156,8 @@ Away from your desk? See [how to print or share a Shopify invoice from your phon
 
 To set the attachment’s name, see [naming GST invoice PDFs](/blog/gst-invoice-pdf-file-name).
 
+Thinking about texts? Read [sending invoices by SMS in India](/blog/send-invoice-sms-india) first.
+
 ## FAQ
 
 ### How do I email GST invoices automatically from my own address?

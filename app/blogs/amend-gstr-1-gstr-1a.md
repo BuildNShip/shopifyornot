@@ -109,6 +109,8 @@ Whatever your setup, check GSTR-1 against your store’s reports before filing G
 
 A refund isn’t a mistake to amend: see [when a later credit note counts](/blog/credit-note-month-cancelled-orders-gst).
 
+If the sale was never invoiced at all, start with [the backdating question](/blog/backdate-gst-invoice-shopify).
+
 ## FAQ
 
 ### Can I revise GSTR-1 after filing?

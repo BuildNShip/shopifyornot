@@ -141,6 +141,8 @@ Dana asks for three photos and offers a refund or a replacement in the same repl
 
 She saves exchanges for grinders and kettles, which she wants back. Once a month she filters by the tag and counts breakages by product.
 
+If nothing is damaged and only the size is wrong, [do an exchange](/blog/shopify-exchange-wrong-size).
+
 ## FAQ
 
 ### How do I create a free replacement order on Shopify?

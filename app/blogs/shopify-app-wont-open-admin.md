@@ -137,6 +137,8 @@ The app opened in a private window on the assistant’s laptop. He turned his ex
 
 Dana now has three rules on a note by the packing desk: try a private window, try a second person, and don’t uninstall without asking. She also keeps a list of each app’s contact page.
 
+For what each permission allows, see [app permissions explained](/blog/shopify-app-permissions-explained).
+
 ## FAQ
 
 ### Why is my Shopify app showing a blank page?

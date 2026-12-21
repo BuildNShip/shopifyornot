@@ -44,7 +44,7 @@ On a busy weekend, a code that’s hard to find gets missed. But an offer for ev
 1. Open the Hype Discounts listing on the Shopify App Store and click **Install**.
 2. Choose your store, if Shopify asks.
 3. Review the permissions and click **Install**.
-4. Compare Hype Discounts on its own with Hype Suite, then click **Choose Hype Discounts** or **Choose Hype Suite**.
+4. Click **Choose Hype Discounts**.
 5. Click **Approve** on Shopify’s screen.
 
 Shopify’s screen shows the most you can be charged in a 30-day cycle; approving doesn’t charge you that amount. The pricing tiers are in [part 1](/blog/shopify-black-friday-sale-guide).

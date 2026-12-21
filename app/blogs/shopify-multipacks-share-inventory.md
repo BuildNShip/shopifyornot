@@ -131,6 +131,8 @@ Dana apologized to the customers she couldn’t supply and refunded them. Then s
 
 She test-ordered one 4-pack and watched the single drop by four before publishing. When she counts stock now, she counts cans and changes one number.
 
+If a warehouse ships for you, check [which bundle SKUs it sees](/blog/shopify-bundle-sku-warehouse).
+
 ## FAQ
 
 ### Can Shopify variants share the same inventory?

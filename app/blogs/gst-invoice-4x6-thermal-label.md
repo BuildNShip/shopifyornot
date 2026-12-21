@@ -127,6 +127,8 @@ Print too light or too small? See [fixing faint, blurry or tiny invoices](/blog/
 
 For a label with only From and To, see [packing slips in GST Pro](/blog/gst-pro-packing-slips).
 
+For something between a label and A4, see [printing GST invoices on A5](/blog/gst-invoice-a5-paper).
+
 ## FAQ
 
 ### Is a GST invoice on a 4x6 label valid?

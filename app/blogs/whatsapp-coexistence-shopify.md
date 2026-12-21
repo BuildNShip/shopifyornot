@@ -77,6 +77,8 @@ Running two API tools rather than the app and one tool? See [whether two apps ca
 
 Coexistence does not change the consent rules. Customers who chat with you have not automatically agreed to marketing. See [WhatsApp opt-in rules](/blog/whatsapp-opt-in-policy-shopify).
 
+Can’t add the number at all? See [where it may still be in use](/blog/whatsapp-number-already-registered).
+
 ## FAQs
 
 ### Can I use the WhatsApp Business app and API on the same number?

@@ -1,15 +1,15 @@
 ---
 title: "Hype Bundles Review: Features, Pricing and Limits"
-description: "A docs-based Hype Bundles review: five offer types, pricing by paid orders, the free trial, Hype Suite, refunds, data access and the limits to check first."
+description: "A docs-based Hype Bundles review: five offer types, what the app costs, how to turn it off or uninstall it, data access and the limits to check first."
 date: "2026-12-10"
 author: "Team ShopifyOrNot"
 category: "Bundle Guides"
 tags: ["Hype Bundles", "Bundles", "Pricing", "Review"]
 keywords: ["hype bundles review", "hype bundles pricing", "shopify bundle app", "Hype Bundles app"]
-readingTime: "8 min read"
+readingTime: "7 min read"
 cover:
     url: "/blog/hype-bundles-review.webp"
-    alt: "Poster-style cover: “Hype Bundles, read closely” in purple beside a checklist: fixed bundles, mix & match, bought together, volume discounts and free to 100 orders"
+    alt: "Poster-style cover: “Hype Bundles, read closely” in purple beside a checklist: fixed bundles, mix & match, bought together, and no paid plan"
 ---
 
 This Hype Bundles review is for Shopify merchants deciding whether a bundle app is worth adding before the holidays. It’s a docs-based review: it’s built from the Hype Bundles help center rather than hands-on testing, and it covers what the app does, what it costs and where it stops.
@@ -24,7 +24,7 @@ We’re a Shopify agency, and we don’t build Hype Bundles or have any tie to i
 
 Dana Whitfield runs Ridgeline Roasters, a small-batch roastery in Asheville, North Carolina. She sells whole-bean coffee, brewing gear like drippers and mugs, and gift sets, runs a Shopify POS tasting counter, and ships to the US, Canada and the UK.
 
-She already runs her sales with [Hype Discounts](/blog/hype-discounts-review). For December she wants real gift sets, like a bag, a dripper and a mug sold as one item. That’s a job for Hype Bundles, a separate app, so she decided to read its plan, billing and limits pages before installing.
+She already runs her sales with [Hype Discounts](/blog/hype-discounts-review). For December she wants real gift sets, like a bag, a dripper and a mug sold as one item. That’s a job for Hype Bundles, a separate app, so she decided to read its pricing and limits pages before installing.
 
 ## When to use it
 
@@ -51,61 +51,35 @@ Blocks need the **Hype: Bundles** app embed, and nothing shows on your store unt
 
 ## Hype Bundles is separate from Hype Discounts
 
-Hype is four separate Shopify apps: **Hype Discounts** runs discount campaigns, **Hype Bundles** sells products together, **[Hype Upsell](/blog/hype-upsell-review)** offers one more product after or at checkout, and **[Hype Cart Drawer](/blog/hype-cart-drawer-review)** replaces your theme’s cart with a slide-out drawer. Each one installs on its own and has its own setup, permissions and plan.
+Hype is four separate Shopify apps: **Hype Discounts** runs discount campaigns, **Hype Bundles** sells products together, **[Hype Upsell](/blog/hype-upsell-review)** offers one more product after or at checkout, and **[Hype Cart Drawer](/blog/hype-cart-drawer-review)** replaces your theme’s cart with a slide-out drawer. Each one installs on its own and has its own setup and permissions.
 
 Hype Discounts and Hype Bundles can both run volume discounts. The docs say to use one app per product so two discounts don’t target the same items. Bundles show in the Hype Cart Drawer as one line, with nothing to set up.
 
 ## Who it suits, and who it doesn’t
 
-It suits stores that want several kinds of bundle in one app and small stores: the Free tier covers up to 100 paid orders a cycle and doesn’t expire.
+It suits stores that want several kinds of bundle in one app, sold on their online store.
 
 It’s a weaker fit if you need:
 
 - **Bundles at the POS counter.** Blocks only show on your online store, so bundles aren’t sold on POS.
 - **Discount codes or scheduled offers.** There are no discount codes, and the offer editor has no start or end dates. Only a volume discount can get dates, by asking Shopify Sidekick.
 - **A different discount per product in a set.** One discount covers the whole bundle.
-- **A bill tied to bundle orders.** Every paid order counts, whether or not it included an offer.
 
 ## Hype Bundles pricing
 
-According to Hype Bundles’ pricing page (December 2026), the app is billed every 30 days on the paid orders your store takes in that cycle. Every tier includes every feature.
+Hype Bundles is free. The docs’ [pricing page](https://bundle-docs.usehype.com/docs/is-hype-bundles-free-c8109adf-bd16-4f09-aa74-15b5cbc3a9b4) (checked December 21, 2026) says there’s no plan to choose, no subscription to approve and no free trial. Every feature is included, and there’s no limit on orders.
 
-| Tier | Paid orders per cycle | Price per cycle |
-| --- | --- | --- |
-| Free | 0 to 100 | $0 |
-| Starter | 101 to 500 | $19 |
-| Growth | 501 to 2,500 | $39 |
-| Scale | 2,501 and up | $79 |
+If you approved a subscription earlier, the docs say a Hype Bundles plan no longer charges you, and Hype Suite is now billed at Hype Discounts prices.
 
-Prices are in USD. Scale has no order limit and no overage charges, so $79 is the most a cycle can cost. Each cycle is billed at the highest tier its paid orders reach, and the next cycle starts again from Free.
+[Hype Discounts](/blog/hype-discounts-review) is the one Hype app with a plan, so running both can still mean a bill from that app.
 
-| Counted | Not counted |
-| --- | --- |
-| Paid and partially refunded orders | Pending, authorized, voided and fully refunded orders |
-| Orders from your online store and other sales channels | Point-of-sale orders |
-| Orders that didn’t include an offer | Canceled orders and test orders |
+## Turning it off and uninstalling
 
-## Free trial and plan codes
+To stop using the app, click **Disable** on each offer you want to stop. Your setup stays saved. Uninstalling deletes your offers and settings, and reinstalling starts you with an empty app ([docs](https://bundle-docs.usehype.com/docs/uninstall-hype-bundles-e112721a-84dd-49ef-912e-8b56892c01ad)).
 
-Above Free, your first 7 days are free. The trial starts when you approve your plan in Shopify, and nothing is charged during it, whatever tier you reach.
+## Support
 
-A plan code from Hype’s team can lengthen the trial or lower your bill. Redeem it before you approve a plan: open **Plan**, click **Have a discount code?**, type it in **Discount code**, click **Apply**, then approve the plan the banner names.
-
-## Hype Suite
-
-**Hype Suite** is one subscription that covers all four Hype apps, on the same paid-order tiers: $0, $49, $99 or $149 per cycle, against $0, $19, $39 or $79 for Hype Bundles alone. You don’t have to install all four.
-
-If you already pay for one Hype app, upgrade to Suite from that app, or you’ll pay for both. Upgrading has no free trial. If another Hype app on your store holds Hype Suite, **Plan** shows **Included in Hype Suite** and there’s nothing to approve.
-
-If you cancel Hype Suite or uninstall the app that holds it, Suite access ends at once in that app. The other Hype apps keep it for 72 hours, and their **Plan** page shows **Cancellation grace**. The docs advise leaving the holding app installed ([docs](https://bundle-docs.usehype.com/docs/the-hype-suite-subscription-e6cbfa55-ac5e-44b2-8650-43802330be93)).
-
-## Cancel, uninstall and refunds
-
-Canceling stops charges and keeps your offers; uninstalling deletes them. To cancel, click **Disable** on each offer, then open **Plan**, click **Cancel subscription** and **Cancel billing**. Access ends immediately. A cycle’s charge isn’t lowered or refunded within that cycle, even if you cancel, uninstall, or cancel or refund orders. You don’t need to cancel for a quiet month: a cycle with 100 paid orders or fewer is free.
-
-## Invoices and support
-
-Shopify collects Hype’s charges and issues the invoices, under **Settings > Billing** > **Past bills**. **Billing history** on **Plan** shows your 10 most recent charges. For help, there’s the in-app chat, **Support** in the sidebar and **Book a call** on the home page for a free onboarding session.
+For help, there’s the in-app chat, **Support** in the sidebar and **Book a call** on the home page for a free onboarding session.
 
 ## What data Hype Bundles can access
 
@@ -122,18 +96,17 @@ These come from the documentation, not from running the app.
 **Pros**
 
 - Five offer types in one app, from fixed sets to full-page builders.
-- Free up to 100 paid orders a cycle; $79 is the cap.
-- Canceling keeps your offers.
+- Free, with every feature included and no order limit.
+- Disabling an offer keeps its setup saved.
 
 **Cons**
 
-- The bill counts every paid order, not only bundle orders.
-- No refunds within a cycle, and uninstalling deletes everything.
+- Uninstalling deletes your offers and settings, and reinstalling doesn’t bring them back.
 - Shopify’s limit of 25 active automatic discounts applies: all bundles share one, and each volume offer uses one.
 
 ## Good to know
 
-- **Hype Bundles is its own app, separate from Hype Discounts,** with its own install, plan and help center.
+- **Hype Bundles is its own app, separate from Hype Discounts,** with its own install and help center.
 - **Don’t delete what Hype creates** in Shopify: the **Hype Bundle Discount (Do not delete)** discount and each bundle’s hidden product. If they go, the offers that need them pause.
 - **Sold-out products block a fixed bundle.** If none of the variants a bundle allows for a product is in stock, shoppers can’t add that fixed bundle.
 
@@ -152,25 +125,25 @@ These come from the documentation, not from running the app.
 
 ## How Dana uses it now
 
-Dana installed Hype Bundles alongside Hype Discounts and approved the Hype Bundles plan on its own. She keeps volume discounts in one app per product, and her gift sets sell online only.
+Dana installed Hype Bundles alongside Hype Discounts. There was no plan to approve, so she went straight to the app embed and her first offer. She keeps volume discounts in one app per product, and her gift sets sell online only.
 
 ## FAQ
 
 ### How much does Hype Bundles cost?
 
-According to Hype Bundles’ pricing page (December 2026), it’s $0 up to 100 paid orders per 30-day cycle, then $19, $39 or $79 depending on the tier reached.
+It’s free. The docs (checked December 21, 2026) list no plan, no subscription and no limit on orders.
 
 ### Is Hype Bundles the same app as Hype Discounts?
 
-No. They share a developer, but each has its own install, permissions, plan and help center.
+No. They share a developer, but each has its own install, permissions and help center.
 
 ### Does Hype Bundles have a free trial?
 
-Yes. Above Free, the first 7 days are free, starting when you approve your plan in Shopify.
+No, because there’s nothing to pay for after one. The app is free, with every feature included.
 
-### Do I lose my bundles if I cancel Hype Bundles?
+### Do I lose my bundles if I uninstall Hype Bundles?
 
-No. Canceling keeps your offers. Uninstalling deletes your offers and settings.
+Yes. Uninstalling deletes your offers and settings. To stop selling a bundle but keep its setup, click **Disable** on the offer instead.
 
 ### Can I sell Hype Bundles bundles on Shopify POS?
 

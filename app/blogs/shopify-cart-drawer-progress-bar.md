@@ -43,15 +43,13 @@ On your store’s pages, the **Progress banner** block shows your goals. The blo
 
 ## What you need first
 
-Hype is four separate Shopify apps, each with its own install, permissions and plan. The one with the drawer is listed as **Hype Cart Drawer** (see our [Hype Cart Drawer guides](/blog/hype-cart-drawer-review)): it replaces your theme’s cart with a slide-out drawer that has a progress bar, product recommendations and trust badges. The Cart Goals help pages call it Hype Cart for short.
+Hype is four separate Shopify apps, each with its own install, setup and permissions. The one with the drawer is listed as **Hype Cart Drawer** (see our [Hype Cart Drawer guides](/blog/hype-cart-drawer-review)): it replaces your theme’s cart with a slide-out drawer that has a progress bar, product recommendations and trust badges. The Cart Goals help pages call it Hype Cart for short.
 
 Before the block can show anything, you need:
 
 1. **Hype Cart on the same store** as Hype Discounts.
 2. **Progress bar turned on** in each cart that should show your goals. You can save the block before this; it just won’t show until the bar is on.
 3. **A campaign with a Cart Goals discount.** This block only works with Cart Goals.
-
-Before you approve a second Hype plan, the docs suggest comparing it with **Hype Suite**, which covers all four apps for one price.
 
 ## How to add the Hype progress bar to your cart drawer
 
@@ -108,7 +106,7 @@ To go back to the cart’s own goals, remove the block, or take the cart off its
 - **Changes reach the drawer within about two minutes,** so wait before deciding something’s broken.
 - **The block is Cart Goals only.** Order, gift and volume discounts can’t feed the drawer’s bar.
 - **Hype Upsell offers don’t show in the drawer.** The drawer has its own **Product recommendations** module.
-- **Uninstalling one Hype app doesn’t affect the others,** unless it holds your Hype Suite subscription.
+- **Uninstalling one Hype app doesn’t uninstall the others.**
 
 ## How Dana uses it now
 

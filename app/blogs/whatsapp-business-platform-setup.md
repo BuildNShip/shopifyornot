@@ -81,6 +81,8 @@ Neither is needed to start. Both help customers trust that the message is really
 
 For the full setup order and every guide in this series, start with [WhatsApp for Shopify stores: where to start](/blog/whatsapp-for-shopify-stores).
 
+Stuck on one step? See [display name rejected](/blog/whatsapp-display-name-rejected), [number already in use](/blog/whatsapp-number-already-registered) or [business verification in India](/blog/meta-business-verification-india).
+
 ## FAQs
 
 ### Do I need business verification to use the WhatsApp Business API?

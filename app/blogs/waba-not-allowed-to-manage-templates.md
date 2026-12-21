@@ -108,6 +108,8 @@ Ananya finds a utility restriction in her admin email. An older order template h
 
 She also adds a second person with full control to the portfolio, and keeps order emails switched on so customers still get updates. She never touches the number.
 
+If verification is the hold-up, see [documents for Meta verification in India](/blog/meta-business-verification-india).
+
 ## FAQ
 
 ### What does “WABA” mean?

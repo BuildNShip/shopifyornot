@@ -138,6 +138,8 @@ Dana’s checkout asks for an email from everyone. Her pickup instructions start
 
 Every Tuesday she opens her saved view, resends the email to anyone past three days and phones anyone past seven. The slip stapled to each bag has the surname on it, so whoever is at the counter can find it.
 
+For the counter itself, [print a pickup slip](/blog/local-pickup-order-slip-shopify).
+
 ## FAQ
 
 ### Does Shopify text customers when an order is ready for pickup?

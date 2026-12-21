@@ -121,6 +121,8 @@ If Wavy shows **Action needed**, or WhatsApp Manager shows your number with a st
 
 Ananya updated the WhatsApp Business app, added a payment method in Meta, then connected from Wavy in one pass. She accepted Meta’s prompt on her phone and left the app open while her chats synced. **Connection** showed **Connected**. She relinked WhatsApp Web and still answers sizing questions from her phone.
 
+If Meta says the number is taken, see [WhatsApp number already registered](/blog/whatsapp-number-already-registered).
+
 ## FAQ
 
 ### Can I use my existing WhatsApp number with Wavy?

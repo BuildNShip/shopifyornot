@@ -117,6 +117,8 @@ Her test order showed one gap. Orders she edited after a customer’s call reach
 
 To set up the slip itself, see [packing slips in GST Pro](/blog/gst-pro-packing-slips), or [a pick list for many orders](/blog/shopify-pick-list).
 
+To cut wrong picks, see [product images on packing slips](/blog/product-images-shopify-packing-slip).
+
 ## FAQ
 
 ### Can Shopify email a packing slip automatically?

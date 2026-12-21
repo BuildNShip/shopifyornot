@@ -108,6 +108,8 @@ If you sell through chats too, the rule is simple: no parcel leaves until the sa
 - **Facebook and Instagram orders:** Shopify’s [channel page](https://help.shopify.com/en/manual/online-sales-channels/facebook-instagram-by-meta) says you’re responsible for the tax on orders from Facebook and Instagram, so check your Shopify tax settings cover them.
 - **Larger B2C invoices:** inter-State B2C invoices above a threshold go in a different GSTR-1 table. See [B2CL vs B2CS](/blog/b2cl-b2cs-gstr1-shopify).
 
+For phone and counter sales, see [offline orders in Shopify with a GST invoice](/blog/offline-b2b-orders-shopify-gst-invoice).
+
 ## FAQ
 
 ### Do I have to charge GST on orders taken through Instagram DMs?

@@ -78,6 +78,8 @@ For most Shopify stores, throughput only matters for large campaigns.
 
 On the WhatsApp Business app rather than the API, there are no quality ratings, but numbers can still be banned. Read one seller’s [WhatsApp account ban story](/blog/whatsapp-account-banned-shopify-india) for what that looks like and how to protect your store.
 
+For the paperwork, see [Meta business verification in India](/blog/meta-business-verification-india).
+
 ## FAQs
 
 ### How many WhatsApp messages can a new business send per day?

@@ -123,6 +123,8 @@ She asked the hotel what it really needed. Their policy was a signed copy for an
 
 Then she turned on **Show Signature** with a signature image made for invoices. It has cut down the queries, and she knows it isn’t a digital signature. Her CA wrote down one rule for the team: emailed invoices go out as they are, and paper invoices for business buyers are signed by hand.
 
+Uploaded one and it doesn’t print? See [logo or signature not showing](/blog/gst-invoice-logo-not-showing).
+
 ## FAQ
 
 ### Is a GST invoice valid without a signature?

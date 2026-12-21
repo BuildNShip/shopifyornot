@@ -112,6 +112,8 @@ Now, whenever she edits the template, she checks it against her longest bed line
 
 For print that’s too light or too small, see [fixing faint, blurry or tiny invoices](/blog/invoice-print-faint-blurry-tiny).
 
+Printing on half sheets? See [GST invoices on A5 paper](/blog/gst-invoice-a5-paper).
+
 ## FAQ
 
 ### Why is my invoice printing a blank second page?

@@ -92,7 +92,7 @@ A provider with access can also set a new PIN through the API.
 | The number is in their portfolio | Give your admin access, or release the number |
 | They’ve closed or don’t reply | Ask your new provider to raise it with Meta |
 
-If sign-up says the number is in use on another account, Meta’s fix is to [disconnect it there, wait 3 minutes and retry](https://developers.facebook.com/documentation/business-messaging/whatsapp/embedded-signup/errors/). If it says the number is still being disconnected, that can take from minutes to more than a day.
+If sign-up says the number is in use on another account, Meta’s fix is to [disconnect it there, wait 3 minutes and retry](https://developers.facebook.com/documentation/business-messaging/whatsapp/embedded-signup/errors/). If it says the number is still being disconnected, that can take from minutes to more than a day. Ask the new provider before anyone *deletes* the number, because WhatsApp’s Help Center says a number deleted from one Platform account [can’t be used on another](https://faq.whatsapp.com/209248051996804). See [WhatsApp number already in use](/blog/whatsapp-number-already-registered).
 
 You may read about “migrating a number between providers”. Meta no longer supports that for accounts on its new model. You share your WhatsApp account with the new provider instead, and the number stays where it is.
 

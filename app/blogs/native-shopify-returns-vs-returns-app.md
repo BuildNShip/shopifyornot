@@ -58,6 +58,8 @@ If you charge for returns, see [how to refund minus a return fee on Shopify](/bl
 
 For orders that haven’t shipped, see [letting customers cancel an order](/blog/shopify-customer-cancel-order). For broken items, see [sending a replacement](/blog/shopify-replacement-order-damaged-item).
 
+For the steps by hand, see [exchanging a wrong size](/blog/shopify-exchange-wrong-size).
+
 ## FAQs
 
 ### Does Shopify’s built-in self-serve flow handle exchanges?

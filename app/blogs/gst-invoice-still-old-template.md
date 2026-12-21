@@ -110,6 +110,8 @@ She left last week’s emailed invoices alone. The details on them were correct,
 
 For the next change she follows a short routine: select, customize, save, then download one invoice and one credit note. She no longer trusts the preview alone, since a preview shows a template whether or not it’s the active one.
 
+If only the logo is missing, see [logo not showing on your GST invoice](/blog/gst-invoice-logo-not-showing).
+
 ## FAQ
 
 ### Why does my invoice look right in the preview but not when printed?

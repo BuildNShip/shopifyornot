@@ -85,6 +85,8 @@ Once the buyer pays and the draft becomes an order, it’s an ordinary order: th
 - **Stock:** for big quotes she reserves inventory until the date the quote expires.
 - **Tax invoice:** once paid, the draft becomes an order, and the GST invoice from that order goes with the goods.
 
+For the full routine from phone call to invoice, see [offline and phone orders in Shopify](/blog/offline-b2b-orders-shopify-gst-invoice).
+
 ## FAQ
 
 ### Is a proforma invoice a GST invoice?

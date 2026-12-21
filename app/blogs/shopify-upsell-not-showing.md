@@ -122,7 +122,6 @@ If the app says your session expired, asks you to reinstall or shows a blank pag
 | --- | --- |
 | **Connection lost** | Your internet dropped. It reloads when you’re back online, or click **Try again** |
 | Blank page or endless loading | Reload, try a private window or another browser, then turn off ad blockers or privacy extensions if it opens there |
-| Every page opens **Plan** | Approve a plan. Until then, every page except **Plan** and **Support** goes to **Plan** |
 | A Shopify permissions screen | Review and approve it. Shopify asks again whenever an app’s permissions change |
 | Not in your **Apps** list | It was uninstalled. Reinstall from the listing; you start with an empty setup |
 

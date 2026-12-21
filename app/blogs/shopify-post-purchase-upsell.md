@@ -33,18 +33,14 @@ She’s on the Shopify Basic plan, so the post-purchase page is open to her. She
 - **Lots of wallet or installment payments?** Add a [thank-you page upsell](/blog/shopify-thank-you-page-upsell) too.
 - **Still choosing an app?** Read our [Hype Upsell review](/blog/hype-upsell-review) first.
 
-## Step 1: Install Hype Upsell and approve a plan
+## Step 1: Install Hype Upsell
 
 Hype Upsell has no app embed and doesn’t change your theme.
 
 1. Open the Hype Upsell listing on the Shopify App Store and click **Install**.
 2. Choose your store if Shopify asks, review the permissions and click **Install**.
-3. Click **Choose Hype Upsell** or **Choose Hype Suite**.
-4. Click **Approve** on Shopify’s screen.
 
-Until you approve a plan, every page except **Plan** and **Support** takes you to **Plan**. Shopify’s screen shows the most you can be charged in a 30-day cycle; approving doesn’t charge you that amount.
-
-The home page then shows a setup guide with two tasks: **Create upsell** and **Open settings**.
+There’s no plan to approve. The home page shows a setup guide with two tasks: **Create upsell** and **Open settings**.
 
 ## Step 2: Create your first upsell
 

@@ -120,6 +120,8 @@ You can ask Shopify Sidekick to pause a campaign, turn it back on or change its 
 
 Dana set the Black Friday campaign to start at 12:00 AM on November 27 and end on November 29, checking the time zone label each time. She duplicated it for Cyber Monday, renamed the title, re-added the blocks and gave it its own dates. With the schedule set, she turned to what the sale would actually discount, which is part 4.
 
+Did it start at the wrong hour? See [which clock each part of a sale uses](/blog/shopify-sale-wrong-start-time).
+
 ## FAQ
 
 ### Can you schedule a sale on Shopify?

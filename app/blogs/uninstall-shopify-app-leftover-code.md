@@ -125,6 +125,8 @@ Dana’s search found three things: a snippet, the line that loaded it in her pr
 
 Now she keeps a short note for each app: what it does, where it’s billed, and whether it touched the theme. When she tries a new one, she duplicates the theme first. If the trial doesn’t work out, she has a clean version to compare with.
 
+Before you install the next one, [check what it asks for](/blog/shopify-app-permissions-explained).
+
 ## FAQ
 
 ### Does uninstalling a Shopify app remove its code?

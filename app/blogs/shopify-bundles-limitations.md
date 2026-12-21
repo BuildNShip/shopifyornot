@@ -128,6 +128,8 @@ A preview without a bundle doesn’t check the update, so have your developer te
 
 Maya’s order confirmation was customized before December 2024, so she backed up her code, reverted it and reapplied her branding. Her cart drawer already showed bundle items, so she left it alone.
 
+For a size picker inside a bundle, see [Shopify bundles with sizes](/blog/shopify-bundle-size-variants).
+
 ## FAQ
 
 ### What are the main Shopify Bundles limitations?

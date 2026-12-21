@@ -51,7 +51,7 @@ Neither surface uses a Shopify discount.
 
 ## Step 1: Create a thank-you page upsell
 
-If you haven’t installed Hype Upsell and approved a plan yet, start with [How to Add a Post-Purchase Upsell on Shopify](/blog/shopify-post-purchase-upsell).
+If you haven’t installed Hype Upsell yet, start with [How to Add a Post-Purchase Upsell on Shopify](/blog/shopify-post-purchase-upsell).
 
 1. Click **Create upsell** on Home.
 2. Enter an **Upsell name** under **Details**.

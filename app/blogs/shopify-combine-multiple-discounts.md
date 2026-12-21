@@ -117,6 +117,8 @@ On Shopify Plus, tags let a campaign and another product discount apply to the s
 
 Dana’s Black Friday campaign now holds three discounts: the Multi Products Discount for beans and gear, the mug gift, and free US shipping. She listed the Multi Products Discount first, knowing the $75 mug minimum would then count sale prices, while the free shipping minimum still uses original prices. On her email list campaign and the Black Friday campaign she ticked all three **Combinations** boxes, and her next test order showed both. Next she wanted the sale prices visible on product pages, which is part 11.
 
+Code accepted but nothing comes off? See [how to find the cause](/blog/shopify-discount-code-accepted-no-discount).
+
 ## FAQ
 
 ### Why are my Shopify discounts not combining?

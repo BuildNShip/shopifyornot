@@ -116,6 +116,8 @@ GST Pro’s docs don’t cover this. Flow triggers like **Order created** fire w
 
 Orders from earlier months can always be reprinted, and that doesn’t count against your limit.
 
+If the order has no email address at all, see [how to add one](/blog/shopify-orders-without-email).
+
 ## FAQ
 
 ### Why is the GST invoice not going to the customer automatically?

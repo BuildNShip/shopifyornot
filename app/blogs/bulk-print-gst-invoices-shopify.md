@@ -62,7 +62,7 @@ GST Pro also produces packing slips: a list of items without prices, for the war
 ## Printer tips
 
 - **A4 printers** print the standard template as designed.
-- **Thermal label printers** can print invoices, but the default font may be too small. GST Pro’s custom CSS fixes it; see [the invoice template guide](/blog/gst-pro-customize-invoice-template).
+- **Thermal label printers** can print invoices, but the text shrinks. Raise the font sizes in the template first; see [printing on a 4x6 label](/blog/gst-invoice-4x6-thermal-label).
 - **Save as PDF first** for a big batch. If the printer jams, reprint from the file rather than selecting orders again.
 
 If one invoice keeps running onto a second sheet, see [how to fit a GST invoice on one page](/blog/gst-invoice-two-pages-one-page).

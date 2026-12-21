@@ -34,7 +34,7 @@ She decided to show her $32 dripper and $18 mug in the cart drawer, and to offer
 
 ## Who does what: the drawer vs Hype Discounts
 
-Hype Cart Drawer is its own app, separate from Hype Discounts and Hype Bundles. Each installs on its own and has its own setup, permissions and plan.
+Hype Cart Drawer is its own app, separate from Hype Discounts and Hype Bundles. Each installs on its own and has its own setup and permissions.
 
 | Feature | Which app does it |
 | --- | --- |

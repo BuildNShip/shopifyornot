@@ -92,7 +92,7 @@ A few things to keep in mind when you put the two sources together:
 ## Good to know
 
 - **Hype Upsell is its own app, separate from Hype Cart Drawer.** Its offers don’t show in the drawer.
-- **Your Hype Upsell bill isn’t tied to these numbers.** It’s based on paid orders, whether or not an upsell was accepted.
+- **These numbers don’t change what the app costs.** Hype Upsell is [free, with no order limit](https://upsell-docs.usehype.com/docs/is-hype-upsell-free-c6ebe53e-55aa-47ba-aad9-0ce425504681), however many upsells are accepted.
 - **Home shows status, not sales.** Use it to check which upsells are live and which surfaces are set up.
 
 ## How Dana uses it now

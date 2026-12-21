@@ -123,6 +123,8 @@ Dana’s sale wasn’t broken: she’d opened the page without the link. In a pr
 
 She limited the code to a segment of repeat customers, capped total uses and set the sale to end on Sunday night. Now she tests every private sale in two windows, one with the link and one without, before the email goes out.
 
+Selling on more than one domain? [Make one discount link per market](/blog/shopify-discount-link-market-domains).
+
 ## FAQ
 
 ### How do I make a secret sale on Shopify?

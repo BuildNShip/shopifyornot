@@ -130,6 +130,8 @@ The remark on Dana’s schedule said **Theme deleted**. The spring copy was one 
 
 She duplicated her working theme again, rebuilt the spring changes and scheduled the new copy for the next morning. Now she names every copy with its purpose and launch date, like “Spring 2027, goes live Mar 1,” so she knows which ones not to delete.
 
+For discounts on a different clock from your theme, see [sale started at the wrong time](/blog/shopify-sale-wrong-start-time).
+
 ## FAQ
 
 ### Why didn’t my scheduled theme publish?

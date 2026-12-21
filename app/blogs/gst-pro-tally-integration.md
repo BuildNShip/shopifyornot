@@ -185,6 +185,8 @@ The docs describe an import that you start from inside Tally. They don’t descr
 
 Check imported vouchers with your accountant before you rely on them for filing. GST Pro prepares the data. Your books and returns are still yours and your CA’s to sign off.
 
+If a voucher shows the wrong State, see [Tally wrong state fixes](/blog/tally-wrong-state-shopify-order).
+
 ## FAQ
 
 ### Which Tally version does GST Pro work with?

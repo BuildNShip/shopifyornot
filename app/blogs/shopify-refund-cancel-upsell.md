@@ -1,6 +1,6 @@
 ---
 title: "Refund or Cancel an Accepted Shopify Upsell"
-description: "How to refund, cancel or restock an accepted Hype Upsell offer on a Shopify order, handle unpaid thank-you items, and what it means for your Hype Upsell bill."
+description: "How to refund, cancel or restock an accepted Hype Upsell offer on a Shopify order, handle unpaid thank-you items, and what a refund means for your Hype bill."
 date: "2026-12-11"
 author: "Team ShopifyOrNot"
 category: "Upsell Guides"
@@ -88,16 +88,18 @@ Post-purchase and checkout upsells are paid in one step, so they don’t have th
 
 Disabling or deleting an upsell stops new offers. It doesn’t change orders already placed, so any refund still happens on the order.
 
-## What refunds mean for your Hype Upsell bill
+## What refunds mean for your Hype bill
 
-Hype Upsell bills every 30 days on the paid orders your store takes in that cycle ([docs](https://upsell-docs.usehype.com/docs/how-pricing-works-c6ebe53e-55aa-47ba-aad9-0ce425504681)):
+For Hype Upsell, nothing. The app is [free, with no limit on orders](https://upsell-docs.usehype.com/docs/is-hype-upsell-free-c6ebe53e-55aa-47ba-aad9-0ce425504681), so refunding or cancelling an order doesn’t change what you pay for it.
+
+Hype Discounts is different, if you use it too. It bills every 30 days on [the paid orders your store takes in that cycle](https://discount-docs.usehype.com/docs/how-pricing-works-90dd54cb-4e94-4248-b399-3fe3bdd478df):
 
 | Counted | Not counted |
 | --- | --- |
 | Paid and partially refunded orders | Pending, authorized, voided and fully refunded orders |
-| Orders with no accepted upsell | Canceled orders and test orders |
+| Orders that didn’t use a campaign | Canceled orders and test orders |
 
-So refunding just the upsell leaves the order counted, as a partially refunded order. And a cycle’s tier only goes up: cancelling orders doesn’t lower it, and its charge isn’t refunded. Our [Hype Upsell review](/blog/hype-upsell-review) covers the tiers.
+So refunding just the upsell leaves the order counted there, as a partially refunded order. And a cycle’s tier only goes up: cancelling orders doesn’t lower it, and its charge isn’t refunded. Our [Hype Discounts review](/blog/hype-discounts-review) covers the tiers.
 
 ## How Dana uses it now
 
@@ -123,8 +125,8 @@ It came from a thank-you offer. The item is added before payment, and the custom
 
 No. Disabling or deleting an upsell doesn’t change orders already placed.
 
-### Does a refunded order still count toward my Hype Upsell plan?
+### Does refunding an upsell change what I pay for Hype Upsell?
 
-A partially refunded order still counts. Fully refunded and canceled orders don’t, but a cycle’s tier never goes down once reached.
+No. Hype Upsell is free, with no limit on orders. Hype Discounts, a separate app, does bill by paid orders, and a partially refunded order still counts there.
 
 **Next:** [Shopify Upsell Not Showing? How to Fix It](/blog/shopify-upsell-not-showing).

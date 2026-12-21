@@ -106,6 +106,8 @@ If the request came by email, first check [whether the Shopify email is real](/b
 
 For an accountant, see [giving your CA access to Shopify safely](/blog/shopify-accountant-access).
 
+For software and not people, see [Shopify app permissions explained](/blog/shopify-app-permissions-explained).
+
 ## FAQ
 
 ### Who is asking for collaborator access to my Shopify store, and is it safe?

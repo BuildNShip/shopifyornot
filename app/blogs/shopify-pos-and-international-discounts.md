@@ -119,6 +119,8 @@ Dana’s counter location doesn’t have POS Pro, so she made a separate code ca
 
 Code failing at the till? See [discount code not working in Shopify POS](/blog/shopify-pos-discount-not-working).
 
+For emailed links, see [discount links across markets and domains](/blog/shopify-discount-link-market-domains).
+
 ## FAQ
 
 ### Why is my Shopify automatic discount not working on POS?

@@ -161,6 +161,8 @@ She turned on two reminders: one on the due date and one seven days later. Each 
 
 For part paid now, see [showing paid and balance due](/blog/shopify-deposit-balance-due-invoice).
 
+To tell buyers where to pay, [add bank transfer details](/blog/bank-transfer-details-shopify-invoice).
+
 ## FAQ
 
 ### Can Shopify do net 30 without Plus?

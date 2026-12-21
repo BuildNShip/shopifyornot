@@ -118,6 +118,8 @@ The Pune order was placed on April 1 in India, so it went in the new year. Anany
 
 She changed the store’s time zone to India the same week, after exporting the month’s orders. A reminder on March 15 now covers the time zone, the new number format and the LUT.
 
+If a buyer asks for a March date in April, read [why you can’t backdate a GST invoice](/blog/backdate-gst-invoice-shopify).
+
 ## FAQ
 
 ### An order was placed on March 31 but shipped on April 2. Which year is it?

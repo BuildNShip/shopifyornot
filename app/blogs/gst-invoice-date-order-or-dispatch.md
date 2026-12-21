@@ -97,6 +97,8 @@ For orders around the year end, see [March 31 orders and the GST year](/blog/mar
 
 For orders that haven’t been paid, see [GST invoices for unpaid orders](/blog/gst-invoice-unpaid-pending-orders).
 
+Missed one last month? See [whether you can backdate a GST invoice](/blog/backdate-gst-invoice-shopify).
+
 ## FAQ
 
 ### Should the GST invoice date be the order date or the dispatch date?

@@ -121,7 +121,7 @@ The preview shows unsaved changes. **Cart** shows the drawer **With items**, **W
 
 ## Good to know
 
-- **Hype Cart Drawer is its own app, separate from Hype Discounts and Hype Bundles,** with its own setup, permissions and plan.
+- **Hype Cart Drawer is its own app, separate from Hype Discounts and Hype Bundles,** with its own setup and permissions.
 - **Switching template resets Drawer width** to that template’s width.
 - **If you clear Title,** it goes back to Your cart.
 - **On right-to-left storefronts,** the drawer opens from the left and the launcher moves to the opposite side.

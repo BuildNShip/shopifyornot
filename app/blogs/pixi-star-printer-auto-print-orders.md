@@ -121,6 +121,8 @@ The “Packing station” printer prints a slip for every new order. If it was o
 
 If the text comes out light or tiny, see [fixing faint or tiny invoice prints](/blog/invoice-print-faint-blurry-tiny).
 
+For collection orders, see [a slip that prints PICKUP or SHIP](/blog/local-pickup-order-slip-shopify).
+
 ## FAQ
 
 ### How do I auto-print Shopify orders?

@@ -143,6 +143,8 @@ Dana’s template picks by product and sorts by bin. She prints one list per rou
 
 If something is left over at the end, or an order comes up short, she stops and checks before sealing any more boxes. That count at the table is what catches mistakes now.
 
+Colors easy to mix up? [Add product images to the packing slip](/blog/product-images-shopify-packing-slip) too. If bundles are involved, check [which SKUs your warehouse sees](/blog/shopify-bundle-sku-warehouse).
+
 ## FAQ
 
 ### Does Shopify have a pick list?

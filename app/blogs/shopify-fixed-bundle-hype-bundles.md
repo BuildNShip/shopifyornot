@@ -120,7 +120,7 @@ Activation stops if your store already has Shopify’s limit of 25 active automa
 
 ## Good to know
 
-- **Hype Bundles is its own app, separate from Hype Discounts.** It has its own install, plan and app embed. Before you approve a plan, the docs suggest comparing it with **Hype Suite**, one subscription for all four Hype apps ([docs](https://bundle-docs.usehype.com/docs/the-hype-apps-f591e016-385f-4a98-ae77-e01a5d7c6a93)).
+- **Hype Bundles is its own app, separate from Hype Discounts.** It has its own install and app embed, and there’s no plan to approve ([docs](https://bundle-docs.usehype.com/docs/the-hype-apps-f591e016-385f-4a98-ae77-e01a5d7c6a93)).
 - **Don’t delete the hidden product.** Activating a bundle creates a hidden product with the bundle’s name in **Products**, plus the shared **Hype Bundle Discount (Do not delete)** discount. Deleting, archiving or drafting the hidden product, or deleting or deactivating the discount, pauses the bundle. It gets a **Paused** badge on **Offers** and a **This bundle was paused** banner; click **Enable** in its **Actions** menu to bring it back ([docs](https://bundle-docs.usehype.com/docs/activate-turn-off-or-delete-an-offer-e2582288-6e8f-42ef-b294-dc2751673d23)).
 - **Sold-out products block the set.** If none of the variants a bundle allows for a product is in stock, the block tags it **Sold out** and disables the button.
 - **No dates, no POS.** The editor has no start or end dates, and bundles aren’t sold on POS.

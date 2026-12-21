@@ -84,7 +84,7 @@ Each suggestion has a **Score** out of 100. Higher means a better fit for your s
 
 ## What a BFCM spike means for your Hype bill
 
-According to Hype’s pricing page in its docs (December 2026), Hype Discounts is billed every 30 days on the paid orders your store takes in that cycle:
+According to Hype’s [pricing page](https://discount-docs.usehype.com/docs/how-pricing-works-90dd54cb-4e94-4248-b399-3fe3bdd478df) in its docs (checked December 21, 2026), Hype Discounts is billed every 30 days on the paid orders your store takes in that cycle:
 
 | Tier | Paid orders per cycle | Price per cycle |
 | --- | --- | --- |

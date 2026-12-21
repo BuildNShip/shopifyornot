@@ -117,7 +117,6 @@ If the app says your session expired, asks you to reinstall or shows a blank pag
 
 - **Connection lost:** your internet connection dropped. The page loads again on its own when you’re back online, or click **Try again**.
 - **Blank or endless loading:** reload, then try a private window or another browser. If it opens there, turn off your ad blocker or privacy extensions.
-- **Every page opens Plan:** approve a plan to get back in.
 
 ## How to check the drawer on your store
 

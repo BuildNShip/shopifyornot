@@ -129,6 +129,8 @@ She stopped sending invoices to the label printer. Instead, she made a 4 × 6 pa
 
 Now, whenever she changes a design, she prints one real order and reads it at arm’s length.
 
+If only the logo is soft, [check its size in pixels](/blog/shopify-invoice-logo-brand-colors).
+
 ## FAQ
 
 ### Why does my invoice look fine on screen but faint on paper?

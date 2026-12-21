@@ -100,6 +100,8 @@ Portal errors you may hit when cancelling:
 - *The allowed cancellation time limit is crossed* (2270). Past the window: use a credit note. See [credit notes and refunds in GST Pro](/blog/gst-pro-credit-notes-refunds).
 - *This IRN cannot be cancelled because e-way bill has been generated* (2230). Cancel the e-way bill first, then the IRN. GST Pro’s [e-way bill page](https://docs.gstproindia.com/docs/generate-e-way-bills-from-orders-dfbdcf2c-d1e0-4cba-a142-33ea57c577f1) says cancelling a bill is done on the e-way bill portal for now. More in [e-way bills with GST Pro](/blog/gst-pro-e-way-bill-shopify).
 
+Rejected over a long name, a quote mark or a service line? See [e-invoice product description errors](/blog/e-invoice-product-name-too-long).
+
 ## FAQ
 
 ### HSN code rejected in e-invoice but it’s correct, what to do?

@@ -123,6 +123,8 @@ More limits, plus cart and email template updates, are in [Shopify Bundles Limit
 
 Maya set up the trio as a fixed bundle and the votives as a 3-pack, both priced below buying separately. She added a calendar note to recheck bundle prices whenever candle prices change.
 
+For packs of one product, see [selling singles, 2-packs and 4-packs from one stock count](/blog/shopify-multipacks-share-inventory).
+
 ## FAQ
 
 ### How do I create a multipack in Shopify Bundles?

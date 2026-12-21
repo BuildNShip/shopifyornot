@@ -126,6 +126,8 @@ Before reprinting, she asked her CA whether the warehouse was listed on her GST 
 
 Now, whenever she changes an address setting, she prints one order from each location and reads the seller block from top to bottom: name, address, state, GSTIN.
 
+If it’s the buyer’s details that are blank, see [customer name or address missing](/blog/customer-name-missing-gst-invoice). For the signature, see [whether a GST invoice needs one](/blog/signature-on-gst-invoice).
+
 ## FAQ
 
 ### Why is my GSTIN not showing on the invoice?

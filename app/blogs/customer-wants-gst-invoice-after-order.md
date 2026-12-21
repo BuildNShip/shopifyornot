@@ -106,6 +106,8 @@ She verified the studio’s GSTIN, then asked her CA before resending anything. 
 
 She also added the GSTIN fields to her cart, with a line saying late requests are accepted until the 5th of the next month. Her bookkeeper clears those requests before the CA files.
 
+For repeat buyers, see [customer GSTIN showing on the wrong orders](/blog/customer-gstin-wrong-orders-b2b-b2c).
+
 ## FAQ
 
 ### Can I add a GSTIN to a Shopify order after it’s placed?

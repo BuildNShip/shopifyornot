@@ -128,6 +128,8 @@ Imported Amazon orders show in your Shopify **Orders** page with Amazon in the *
 
 Maya listed her 20 candles with a 15% price rule and a buffer of 2, fulfilled by merchant, and used **Bulk edit** to add the Amazon.ca region once the US side was stable.
 
+Selling in India? See [how to avoid counting Amazon orders twice for GST](/blog/amazon-orders-shopify-gst-invoice).
+
 ## FAQ
 
 ### Does the Shopify Amazon integration cost anything?

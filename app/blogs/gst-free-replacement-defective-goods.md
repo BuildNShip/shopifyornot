@@ -93,6 +93,8 @@ If you sell your own products with a defect-replacement promise, write it into y
 - **Extended warranty:** Circular 216 treats an extended warranty sold after the original sale as a separate supply of services.
 - **Fixing an underpaid past period:** if you find a GST error from earlier months, see [paying a shortfall through DRC-03](/blog/drc-03-voluntary-gst-payment).
 
+For the Shopify steps, see [sending a replacement for a damaged item](/blog/shopify-replacement-order-damaged-item).
+
 ## FAQ
 
 ### Is GST payable on a free warranty replacement?

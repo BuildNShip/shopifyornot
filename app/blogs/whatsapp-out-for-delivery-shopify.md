@@ -135,6 +135,8 @@ Ananya checked three old orders. None had moved past fulfilled, so a new WhatsAp
 
 She rewrote Wavy’s fulfilled message with the order status link and a line asking customers to have someone at home. Now she adds tracking as she fulfills, and once a month she orders a pillowcase to her own flat to see what customers receive.
 
+If the courier says it tried and nobody came, see [handling a failed delivery (NDR)](/blog/courier-failed-delivery-ndr-shopify).
+
 ## FAQ
 
 ### Does Wavy send out for delivery messages?

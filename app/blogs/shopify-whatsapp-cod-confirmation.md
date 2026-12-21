@@ -98,6 +98,8 @@ On Free that’s 100 messages a month, and every COD order uses one. Plans and l
 
 Ananya submitted the **COD order created** template from **Library**, renamed the buttons “Confirm order” and “Cancel order”, and switched it on once Meta approved it. Each morning her team filters orders by `confirmed [wavy]` and packs those first. Orders tagged `cancelled [wavy]` she cancels in Shopify with **Restock inventory** left on. Orders still on `pending [wavy]` wait a day before anyone calls.
 
+Charging extra for COD? See [adding a COD fee on Shopify](/blog/add-cod-fee-shopify).
+
 ## FAQ
 
 ### How do I confirm COD orders on WhatsApp in Shopify?

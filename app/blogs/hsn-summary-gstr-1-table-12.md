@@ -135,6 +135,8 @@ Ananya moved her consumer sales to the B2C tab and left only the boutique orders
 
 She keeps a one-page sheet of each product type’s HSN, unit and rate. On the first of each month, she clears missing HSN codes, generates both HSN reports and compares their totals with the B2B and B2C reports before the CA sees them.
 
+For the shipping row, see [which SAC code to use for shipping](/blog/shipping-sac-code-gst-invoice).
+
 ## FAQ
 
 ### Is the HSN summary mandatory for B2C sales?

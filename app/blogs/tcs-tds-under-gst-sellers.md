@@ -103,6 +103,8 @@ Keeping them apart makes it easy to see which sales should appear in Table 14 an
 - **Marketplace warehouses in other States:** from November 1, 2026, a new Rule 14B lets a seller register in another State by declaring an operator’s warehouse as the principal place of business. It applies where the seller has no physical presence there, and only with the operator’s consent and other conditions ([CGST (Amendment) Rules, 2026](https://taxinformation.cbic.gov.in/view-pdf/1010782/ENG/Notifications)). Ask your CA before using it.
 - **TCS isn’t an extra tax:** you still pay GST on your sales as usual. TCS is a credit against it, held in your cash ledger.
 
+If those orders also sync into Shopify, see [Amazon orders in Shopify and GST](/blog/amazon-orders-shopify-gst-invoice).
+
 ## FAQ
 
 ### What is the TCS rate under GST now?

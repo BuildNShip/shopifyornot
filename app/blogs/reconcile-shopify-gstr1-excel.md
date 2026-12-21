@@ -136,6 +136,8 @@ If you sell the same way, build the workbook once and reconcile every month befo
 
 For the bank side, see [matching payment gateway payouts to orders](/blog/match-payment-gateway-settlements-shopify).
 
+If marketplace orders are in your Shopify export, see [avoiding double-counted Amazon orders](/blog/amazon-orders-shopify-gst-invoice).
+
 ## FAQ
 
 ### What is GST reconciliation for a Shopify store?

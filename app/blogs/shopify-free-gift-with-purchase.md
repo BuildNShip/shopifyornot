@@ -119,6 +119,8 @@ Set up but nothing lands in the cart? See [why a free gift isn’t added on Shop
 
 Dana’s rule is a $75 **Minimum purchase amount**, **Auto-add to cart**, one mug at **Free**, with **Auto-remove gift when no longer eligible** ticked. Marcus no longer adds mugs by hand. Next she wanted shoppers to see how close they were to free shipping, which is part 7.
 
+To stop three items earning three gifts, see [limiting a free gift to one per order](/blog/shopify-limit-free-gift-one-per-order).
+
 ## FAQ
 
 ### How do I add a free gift to the cart automatically on Shopify?

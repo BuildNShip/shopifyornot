@@ -177,6 +177,8 @@ Some sales need a different document. See [when to issue a bill of supply on Sho
 
 If your own name or GSTIN doesn’t print, here’s [how to fix missing seller details](/blog/company-name-gstin-missing-invoice).
 
+For the signature line, see [whether a GST invoice needs a signature](/blog/signature-on-gst-invoice).
+
 ## FAQ
 
 ### How long can a GST invoice number be?

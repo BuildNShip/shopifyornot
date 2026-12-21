@@ -51,6 +51,8 @@ The third check is the one teams skip. A customer who cannot find the button wri
 
 If an exchange or a warehouse step still needs separate tooling after this, our [native returns versus app comparison](/blog/native-shopify-returns-vs-returns-app) covers how to decide.
 
+For orders that haven’t shipped yet, see [letting customers cancel an order](/blog/shopify-customer-cancel-order).
+
 ## FAQs
 
 ### Do I need to restore my existing return settings?

@@ -95,6 +95,8 @@ If an order leaves in more than one box, see [one GST invoice or two for a parti
 
 For orders around the year end, see [March 31 orders and the GST year](/blog/march-31-april-1-orders-gst-year).
 
+For orders that haven’t been paid, see [GST invoices for unpaid orders](/blog/gst-invoice-unpaid-pending-orders).
+
 ## FAQ
 
 ### Should the GST invoice date be the order date or the dispatch date?

@@ -104,6 +104,8 @@ If you use combinable discounts, Shopify notes the same order can appear once fo
 
 Running a student offer? See [student discounts on Shopify](/blog/shopify-student-discount).
 
+Codes also leak from paperwork: see [hiding the discount code on invoices and slips](/blog/hide-discount-code-shopify-invoice).
+
 ## FAQ
 
 ### Can I stop coupon sites from listing my codes?

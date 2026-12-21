@@ -160,6 +160,8 @@ Nisha changed the template with Pixi AI and previewed the swapped order. The bra
 
 She now keeps that order as a test and previews it whenever the template changes. And she edits before the invoice goes out when she can: a swap caught in the first hour is much less work than two versions of an invoice.
 
+If only the shipping line is off, see [shipping doubled or wrong on an invoice](/blog/shipping-wrong-on-shopify-invoice).
+
 ## FAQ
 
 ### Why is a removed item still on my Shopify invoice?

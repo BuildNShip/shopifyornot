@@ -119,6 +119,8 @@ Still stuck? Pixi’s support team can help with setup.
 
 The “Packing station” printer prints a slip for every new order. If it was offline for more than a day, Arjun checks the banner and clicks Print all. With packing sorted, the boutiques raised the next question: could they get a quote before placing an order?
 
+If the text comes out light or tiny, see [fixing faint or tiny invoice prints](/blog/invoice-print-faint-blurry-tiny).
+
 ## FAQ
 
 ### How do I auto-print Shopify orders?

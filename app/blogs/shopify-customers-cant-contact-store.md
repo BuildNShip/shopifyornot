@@ -131,6 +131,8 @@ Dana’s store email and sender email are both a support address on her own doma
 
 She also made a list of every app that emails customers, with its reply address next to it. Once a quarter, she places a test order, replies to each email and sends herself a form message.
 
+To get fewer of those messages, see [cutting “Where is my order?” emails](/blog/shopify-where-is-my-order-emails).
+
 ## FAQ
 
 ### How do I change the contact email on my Shopify store?

@@ -112,6 +112,8 @@ Dana’s Cyber Monday campaign gives 10% off 3 bags and 20% off 5, on **Buy any 
 
 For a set price such as 2 for $50, see [multi-buy prices on Shopify](/blog/shopify-2-for-50-discount).
 
+Need the deal to repeat for each full pack? See [a discount for every 3 items](/blog/shopify-discount-every-3-items).
+
 ## FAQ
 
 ### How do I set up quantity discounts on Shopify?

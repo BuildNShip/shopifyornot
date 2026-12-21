@@ -94,7 +94,7 @@ From Shopify’s [troubleshooting page](https://help.shopify.com/en/manual/shopi
 - **GraphQL throttled**: API limits hit, sometimes by a loop such as **Customer tags added** with **Add customer tags**. Fix it fast, as it affects other workflows.
 - **Google Sheets permission**: reconnect an account with edit access to the sheet.
 - **Permissions**: without **View, create, and delete automations**, Flow isn’t listed in your admin; missing store or app permissions open a **Missing permissions** dialog.
-- **Limits**: 1,000 workflows per store, 50 active workflows per trigger (warning at 10 others), 40 wait steps totaling no more than 90 days, and 50kB per config field.
+- **Limits**: 1,000 workflows per store, 50 active workflows per trigger (warning at 10 others), 40 wait steps totaling no more than 91 days, and 50kB per config field.
 
 Two more from the [create page](https://help.shopify.com/en/manual/shopify-flow/create/create-workflow): tag conditions might not work above 250 tags, and some order fields, such as risk levels, fill in after the workflow runs. Use a trigger like **Order risk analyzed** instead of **Order created** for those.
 

@@ -103,6 +103,8 @@ You can also ask Shopify Sidekick “Is shipping protection turned on?”. It ca
 
 Dana created a “Shipping protection” product at a small flat price and picked it in the module. She left **On by default** off, so shoppers opt in. She rewrote the **Description** to say it covers breakage and loss, and added a line to her shipping policy about emailing a photo of any damage.
 
+When something arrives broken, see [sending a replacement on Shopify](/blog/shopify-replacement-order-damaged-item).
+
 ## FAQ
 
 ### How do I add shipping protection to my Shopify cart?

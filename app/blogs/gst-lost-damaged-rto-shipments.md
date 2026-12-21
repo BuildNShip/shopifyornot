@@ -107,6 +107,8 @@ If your store has a steady flow of RTOs, issue credit notes as parcels come back
 
 Wondering if RTO parcels can be left out of GSTR-1? See [GST on delivered orders only](/blog/gst-on-delivered-orders-only-rto).
 
+To stop a parcel becoming an RTO, see [what to do after a failed delivery attempt](/blog/courier-failed-delivery-ndr-shopify).
+
 ## FAQ
 
 ### Is GST payable on an RTO order?

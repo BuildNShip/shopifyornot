@@ -103,6 +103,8 @@ Nisha moved to Plus and asked Pixi AI to show the price after all discounts on e
 
 If the order was edited after checkout, see [invoice totals wrong after an order edit](/blog/invoice-wrong-after-editing-shopify-order).
 
+Related fixes: [show the original price and savings](/blog/show-original-price-shopify-invoice) and [hide the discount code](/blog/hide-discount-code-shopify-invoice).
+
 ## FAQ
 
 ### Why does my invoice show the original price instead of the discounted price?

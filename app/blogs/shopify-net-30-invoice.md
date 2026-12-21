@@ -151,7 +151,7 @@ Shopify sends dates in UTC. Without a time zone, an order due late at night can 
 
 ### Reprint after a payment
 
-A PDF shows the balance on the day it was made. After a deposit or part payment, send a fresh copy.
+A PDF shows the balance on the day it was made. After a deposit or part payment, send a fresh copy. Recording part payments in Shopify [also needs Plus](https://help.shopify.com/en/manual/payments/partial-payments), so on other plans track them in a [statement of account](/blog/shopify-customer-statement-of-account).
 
 ## How Nisha handles it now
 

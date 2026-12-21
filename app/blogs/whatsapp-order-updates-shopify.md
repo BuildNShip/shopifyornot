@@ -81,6 +81,8 @@ To see how order updates fit with consent, recovery and campaigns, read [WhatsAp
 
 For the courier stage, see [WhatsApp “out for delivery” messages on Shopify](/blog/whatsapp-out-for-delivery-shopify).
 
+For store collection, see [the ready for pickup message](/blog/shopify-ready-for-pickup-notification).
+
 ## FAQs
 
 ### Does Shopify send order confirmations on WhatsApp?

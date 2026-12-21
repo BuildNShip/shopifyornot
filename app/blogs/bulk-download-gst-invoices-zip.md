@@ -117,6 +117,8 @@ Now she exports each month on the 1st for the month before. One small ZIP is eas
 
 To change what each file is called, see [naming invoice PDFs by invoice number](/blog/gst-invoice-pdf-file-name).
 
+For what else to keep and for how long, see [backing up Shopify invoices](/blog/back-up-shopify-invoices).
+
 ## FAQ
 
 ### How many invoices can I download at once?

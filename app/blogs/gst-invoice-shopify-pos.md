@@ -92,6 +92,8 @@ You can do the same from the order in Shopify admin on the web.
 
 POS orders are Shopify orders, so after the sale you can also open the order in Shopify admin on the web and print its GST Pro invoice from there, the same way you would for an online order.
 
+For counter sales with no buyer details, see [customer name missing on a GST invoice](/blog/customer-name-missing-gst-invoice).
+
 ## FAQ
 
 ### Can Shopify POS print GST invoices?

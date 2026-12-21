@@ -57,6 +57,8 @@ Before you choose a depth, run each offer through the [break-even table](/blog/s
 
 On compare-at prices, be careful with “was” prices on items that rarely sold at that price. Rules on reference pricing vary by country. This isn’t legal advice; check the rules where you sell.
 
+**Selling in India?** From January 1, 2027, [amended e-commerce rules](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2308759) say that when you announce a price reduction, you must show both the reduced price and the prior price. “Prior price” means the lowest price you offered in the 30 days before the announcement. So if a kurta was ₹900 in December’s sale, ₹1,200 isn’t its prior price in early January.
+
 ## Step 3: Schedule the start and the end
 
 Every amount off discount has an **Active dates** section. Per [Shopify’s documentation](https://help.shopify.com/en/manual/discounts/discount-types/percentage-fixed-amount), you set a start date, and you click **Set end date** to choose when it ends. If you don’t set an end date, the discount doesn’t expire.

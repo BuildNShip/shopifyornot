@@ -103,6 +103,8 @@ So refunding just the upsell leaves the order counted, as a partially refunded o
 
 Dana opened the order in Shopify, clicked **Refund**, entered `1` for the mug and `0` for the coffee, kept **Restock items** on and refunded to the original card. She now gives each upsell its own **Discount title**, so the line is easy to find next time.
 
+To take cancellation requests from customers, see [letting customers cancel an order](/blog/shopify-customer-cancel-order).
+
 ## FAQ
 
 ### How do I refund a post-purchase upsell on Shopify?

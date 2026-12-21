@@ -84,6 +84,8 @@ If you want the invoice to follow Shopify’s tax exactly, stores whose **Settin
 
 When shipping is free, there is no shipping charge to tax. If you build delivery costs into product prices instead, the GST is already in the product’s rate. Our guide to the [Shopify free shipping threshold](/blog/shopify-free-shipping-threshold) covers how to set it.
 
+For the code to print beside it, see [the SAC code for shipping](/blog/shipping-sac-code-gst-invoice).
+
 ## FAQ
 
 ### Is GST charged on shipping charges in India?

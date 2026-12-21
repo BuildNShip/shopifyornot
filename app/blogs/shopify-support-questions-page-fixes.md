@@ -105,6 +105,8 @@ Do this review on a schedule. New products bring new questions.
 
 If you answer these questions in chat, [Shopify Inbox AI Agent: Persona and Training](/blog/shopify-inbox-ai-agent) shows how to train the agent on the same content.
 
+If delivery questions top your list, see [cutting “Where is my order?” emails](/blog/shopify-where-is-my-order-emails).
+
 ## FAQs
 
 ### Does Shopify Inbox show my most common customer questions?

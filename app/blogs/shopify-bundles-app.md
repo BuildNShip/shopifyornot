@@ -112,6 +112,8 @@ Maya built a three-candle gift set and a votive 3-pack in one sitting. She now c
 7. [How to Create a Bundle in Shopify Bundles](/blog/shopify-bundles-setup): fixed bundles, multipacks, combined options, pricing, inventory and how bundles appear on orders.
 8. [Shopify Bundles Limitations: Eligibility and Theme Updates](/blog/shopify-bundles-limitations): eligibility, incompatible features, cart theme code and email template updates, with a checklist.
 
+Selling packs of a single product? See [multipacks from one stock count](/blog/shopify-multipacks-share-inventory).
+
 ## FAQ
 
 ### Is the Shopify Bundles app free?

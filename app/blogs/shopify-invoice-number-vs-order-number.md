@@ -101,6 +101,8 @@ Nisha’s accountant was happy with order numbers as invoice numbers, as long as
 
 The two missing numbers were test orders she had deleted. She wrote that down. Since then she cancels orders instead of deleting them, and adds a line to a small “number log” whenever one goes missing.
 
+For refunds, see [credit notes for UK and EU stores](/blog/shopify-credit-note-refund-vat).
+
 ## FAQ
 
 ### Can I change my Shopify order number to start from 1?

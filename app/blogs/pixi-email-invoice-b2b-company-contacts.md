@@ -126,6 +126,8 @@ Now, when someone joins or leaves the hotel’s accounts team, she updates the c
 
 Does the buyer’s accounts team need a purchase order reference? See [adding a PO number to a Shopify B2B invoice](/blog/po-number-on-shopify-invoice).
 
+To list everything a company still owes, see [statement of account for Shopify](/blog/shopify-customer-statement-of-account).
+
 ## FAQ
 
 ### Can Shopify send a B2B invoice to more than one email?

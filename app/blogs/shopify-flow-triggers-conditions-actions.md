@@ -82,7 +82,7 @@ To email customers rather than staff, see [How to Send Emails From Shopify Flow 
 
 ## Wait and For each
 
-**Wait** pauses everything after it, for up to 90 days ([Wait](https://help.shopify.com/en/manual/shopify-flow/reference/actions/wait)). When the wait ends, Flow refreshes the store data, so a condition after it sees the current values. Data from a **Get data**, **Sum** or **Count** step before the wait isn’t available after it.
+**Wait** pauses everything after it, for up to 91 days in total ([Wait](https://help.shopify.com/en/manual/shopify-flow/reference/actions/wait)). When the wait ends, Flow refreshes the store data, so a condition after it sees the current values. Data from a **Get data**, **Sum** or **Count** step before the wait isn’t available after it.
 
 **For each loop (iterate)** runs steps on every item in a list, such as an order’s line items or the results of a **Get data** action ([For each](https://help.shopify.com/en/manual/shopify-flow/reference/actions/for-each)). Steps under **Repeat for each item** run first, then the **After last item** branch. Lists can’t exceed 1,000 items, and **Wait**, **Get data** and **Run code** can’t follow **Repeat for each item**.
 

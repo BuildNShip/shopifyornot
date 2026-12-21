@@ -131,6 +131,8 @@ Ananya added a format for 2026-27 and left 2025-26 alone. Before saving, she use
 
 She has two habits now. She tests every change on a real order, never on the sample number. And a reminder on March 15 tells her to add the next year’s format, so April’s first order doesn’t print with a bare Shopify number.
 
+Planning a monthly series? See [restarting GST invoice numbers every month](/blog/restart-gst-invoice-number-every-month).
+
 ## FAQ
 
 ### Why does my GST invoice show the Shopify order number?

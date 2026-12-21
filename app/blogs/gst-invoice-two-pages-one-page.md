@@ -110,6 +110,8 @@ For single-item orders she prints on A5 at 70% with minimum margins. She didn’
 
 Now, whenever she edits the template, she checks it against her longest bed linen order and not a one-kurta order. If the longest common order fits, the rest do too.
 
+For print that’s too light or too small, see [fixing faint, blurry or tiny invoices](/blog/invoice-print-faint-blurry-tiny).
+
 ## FAQ
 
 ### Why is my invoice printing a blank second page?

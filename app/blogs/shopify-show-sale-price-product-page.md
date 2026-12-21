@@ -74,6 +74,7 @@ If your store has a password, enter it in the new tab, then go back to Hype and 
 - **One discount only.** Live pricing shows the price from one Hype discount, so the final cart price can be lower than the one on the product page.
 - **A theme change needs a new set-up.** If Hype shows **Pricing schema differs from your current theme settings**, the theme under **Theme** changed. Run the set-up again.
 - **Duplicates don’t copy it.** A duplicated campaign doesn’t keep live pricing, so turn it on again on your Cyber Monday copy ([part 3](/blog/shopify-schedule-black-friday-sale)).
+- **India has a “prior price” rule from January 1, 2027.** [Amended e-commerce rules](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2308759) define it as the lowest price you offered in the 30 days before announcing the reduction. Check that the struck-through price fits.
 
 ## Why the original price flashes first
 

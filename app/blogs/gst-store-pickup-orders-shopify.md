@@ -117,6 +117,8 @@ Her CA read the shopper’s order on the plain wording: a Kochi address was reco
 
 Ananya now filters **Pickup in store** orders each morning. Karnataka addresses go straight through. For any other State, she opens the order, checks the address and previews the invoice before the buyer arrives.
 
+To tell buyers their order is ready, see [the Shopify ready for pickup message](/blog/shopify-ready-for-pickup-notification).
+
 ## FAQ
 
 ### Is store pickup always CGST and SGST because the goods never left my shop?

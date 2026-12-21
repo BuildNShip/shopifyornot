@@ -106,6 +106,8 @@ Any extra charge you add at checkout belongs on the invoice too, at a rate youâ€
 - **Invoice fields:** each charge should show its taxable value, rate and tax. See [GST invoice format](/blog/gst-invoice-format).
 - **Exports:** export orders are zero-rated. See [zero GST on export orders](/blog/zero-gst-export-orders-shopify).
 
+To set the fee up at checkout, see [adding a COD fee on Shopify](/blog/add-cod-fee-shopify). For the code on the invoice, see [the SAC code for shipping](/blog/shipping-sac-code-gst-invoice).
+
 ## FAQ
 
 ### Is GST charged on COD charges?

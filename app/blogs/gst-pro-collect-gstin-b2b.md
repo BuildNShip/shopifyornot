@@ -147,6 +147,8 @@ A mistyped GSTIN means the buyer cannot claim credit, and you may have to amend 
 - [Collect GSTIN in a cart drawer](/blog/collect-gstin-shopify-cart-drawer)
 - [GST invoices on Shopify POS](/blog/gst-invoice-shopify-pos)
 
+GSTIN turning up on orders where it shouldn’t? See [customer GSTIN on the wrong orders](/blog/customer-gstin-wrong-orders-b2b-b2c).
+
 ## FAQ
 
 ### Does Shopify checkout have a GSTIN field?

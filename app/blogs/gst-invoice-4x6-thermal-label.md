@@ -123,6 +123,8 @@ She left the invoice as A4 and stopped printing it for consumer orders. Customer
 
 Both labels now come off one printer. Boutique orders are the exception, and still go out with an A4 invoice in the parcel. On a new computer, the team prints one test slip and checks its size before starting the day’s batch.
 
+Print too light or too small? See [fixing faint, blurry or tiny invoices](/blog/invoice-print-faint-blurry-tiny).
+
 ## FAQ
 
 ### Is a GST invoice on a 4x6 label valid?

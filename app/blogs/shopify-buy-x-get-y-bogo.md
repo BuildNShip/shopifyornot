@@ -117,6 +117,8 @@ Dana set a **Minimum quantity of items** of 2, kept **Track by variant** so two 
 
 To turn this into a set price, see [2 for $50 on Shopify](/blog/shopify-2-for-50-discount).
 
+To cap how often it repeats, see [one free gift per order](/blog/shopify-limit-free-gift-one-per-order).
+
 ## FAQ
 
 ### How do I set up a BOGO discount on Shopify?

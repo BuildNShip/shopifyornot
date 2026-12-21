@@ -118,6 +118,8 @@ She filled in the tag price for all 140 kurta variants with Shopify’s bulk edi
 
 Her bed linen has no MRP tag, so she left the unit price column’s label alone. Now a new product isn’t published until its compare-at price matches the tag, and she never raises that figure for a sale. The number on the invoice is the one on the kurta.
 
+Selling outside India? See [showing the original price on a Shopify invoice](/blog/show-original-price-shopify-invoice).
+
 ## FAQ
 
 ### Is GST calculated on MRP or the discounted price?

@@ -95,6 +95,8 @@ The errors you may hit along the way are in [GST Pro e-invoice errors](/blog/gst
 
 If the invoice doesn’t match the order for some other reason, start with [GST invoice not matching the Shopify order](/blog/gst-invoice-not-matching-shopify-order).
 
+For the address steps, see [changing the shipping address on a Shopify order](/blog/change-shipping-address-shopify-order).
+
 ## FAQ
 
 ### I edited the order, will the GST invoice update automatically?

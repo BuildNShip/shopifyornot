@@ -140,6 +140,8 @@ Nisha found both of her old templates in Shopify’s **Documents** section. The 
 
 She didn’t repair it. She picked a Pixi design, typed in her details and matched it against five old PDFs. The discount order showed that her old invoice had never listed the discount by name, and the new one does. Now she saves a sample PDF whenever she changes a template.
 
+Before you switch, [back up your existing invoices](/blog/back-up-shopify-invoices).
+
 ## FAQ
 
 ### Is Shopify Order Printer discontinued?

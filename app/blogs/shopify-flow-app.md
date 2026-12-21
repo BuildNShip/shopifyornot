@@ -88,7 +88,7 @@ The [advanced concepts](https://help.shopify.com/en/manual/shopify-flow/getting-
 
 - **Variables and Liquid.** Fields with **Add a variable** accept Liquid, such as `{{ order.name }}`, along with `if` statements, loops and filters ([variables](https://help.shopify.com/en/manual/shopify-flow/getting-started/concepts/variables)).
 - **Schedules, Get data and loops.** **Scheduled time** starts a workflow on a timetable, **Get data** actions fetch lists such as orders, and **For each loop (iterate)** acts on each item.
-- **Wait.** Pauses a workflow for up to 90 days ([Wait](https://help.shopify.com/en/manual/shopify-flow/reference/actions/wait)).
+- **Wait.** Pauses a workflow for up to 91 days in total ([Wait](https://help.shopify.com/en/manual/shopify-flow/reference/actions/wait)).
 - **Run code.** Runs JavaScript on workflow data. It can’t import modules or call `fetch`, and it’s limited to 5 seconds and 10MB of memory ([Run code](https://help.shopify.com/en/manual/shopify-flow/reference/actions/run-code)).
 - **Send HTTP request.** Sends a request to an external URL, with secrets for tokens, on Grow, Advanced and Plus plans ([Send HTTP request](https://help.shopify.com/en/manual/shopify-flow/reference/actions/send-http-request)).
 

@@ -125,6 +125,8 @@ Dana moved the $100 rule above the $50 rule, and the same $110 cart got the 12 o
 
 Her test takes three carts: one just under $50, one just over it, and one built up from there past $100. After that she removes items to see the gift leave. She runs it each time she changes a tier.
 
+For a simple one-gift cap, see [limiting a free gift to one per order](/blog/shopify-limit-free-gift-one-per-order).
+
 ## FAQ
 
 ### How do I give different free gifts at different spend levels on Shopify?

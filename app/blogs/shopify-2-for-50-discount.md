@@ -118,6 +118,8 @@ Dana replaced the $10 discount with Buy X get Y and no use limit. One, two, thre
 
 Her new $36 long-sleeve stays out of the collection. She labels the offer “Any 2 classic tees for $50” and tests four quantities, not just two, before the sign goes up.
 
+For three-packs that repeat, see [a discount for every 3 items](/blog/shopify-discount-every-3-items).
+
 ## FAQ
 
 ### Can I do 2 for $50 on Shopify without an app?

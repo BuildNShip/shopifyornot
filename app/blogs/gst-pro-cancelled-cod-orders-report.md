@@ -101,6 +101,8 @@ Cancelled an order because the payment was fake? See [what to do after a fake UP
 
 For why shipped orders are reported before delivery, see [GST on delivered orders only](/blog/gst-on-delivered-orders-only-rto).
 
+For pending and expired payments, see [GST invoices for unpaid orders](/blog/gst-invoice-unpaid-pending-orders).
+
 ## FAQ
 
 ### I cancelled a COD order. Why is it still in my GST report?

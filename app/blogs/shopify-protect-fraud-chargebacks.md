@@ -63,6 +63,8 @@ In your review queue, record the fraud recommendation, the separate protection s
 
 If buyers report scam calls, see [what to check after spam calls](/blog/customers-spam-calls-after-shopify-order).
 
+Be careful with address swaps after payment: see [changing the shipping address on an order](/blog/change-shipping-address-shopify-order).
+
 ## FAQs
 
 ### Does Shopify Protect reimburse every Shopify Payments chargeback?

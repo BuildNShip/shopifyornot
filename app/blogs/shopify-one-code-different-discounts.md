@@ -121,6 +121,8 @@ Dana built one code campaign with three groups. Her first test order showed why 
 
 The radio script now says “up to 20% off with MORNING”. Before each new offer, she lists her collections and their percentages on paper, looks for products that appear twice, and only then opens the app.
 
+For one size or color only, see [discounting a single variant](/blog/shopify-discount-one-variant-only).
+
 ## FAQ
 
 ### Can one Shopify discount code have different percentages?

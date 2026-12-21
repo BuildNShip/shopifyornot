@@ -99,6 +99,8 @@ To print or send credit notes, use **PDF** or **Print** on the order in the Cred
 
 Cancelled an order because the payment was fake? See [what to do after a fake UPI payment screenshot](/blog/fake-upi-payment-screenshot-order).
 
+For why shipped orders are reported before delivery, see [GST on delivered orders only](/blog/gst-on-delivered-orders-only-rto).
+
 ## FAQ
 
 ### I cancelled a COD order. Why is it still in my GST report?

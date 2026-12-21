@@ -105,6 +105,8 @@ If your store has a steady flow of RTOs, issue credit notes as parcels come back
 - **Returns after delivery.** A delivered order the customer sends back fits Section 34’s “returned by the recipient” ground directly. For the books, see [GST journal entries for Shopify sales and refunds](/blog/gst-journal-entries-shopify).
 - **The original invoice matters.** A credit note refers back to it; see [what a GST invoice must show](/blog/gst-invoice-format).
 
+Wondering if RTO parcels can be left out of GSTR-1? See [GST on delivered orders only](/blog/gst-on-delivered-orders-only-rto).
+
 ## FAQ
 
 ### Is GST payable on an RTO order?

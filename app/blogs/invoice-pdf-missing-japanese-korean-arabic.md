@@ -142,6 +142,8 @@ Nisha copied her invoice template, added Noto Sans and Noto Sans JP, and downloa
 
 She now keeps three past orders as tests: one Japanese, one Korean and one plain English. Any time she edits a template, she downloads all three PDFs before she uses it for customer emails.
 
+Fonts can also make files heavy: see [when an invoice PDF is too big](/blog/shopify-invoice-pdf-too-large).
+
 ## FAQ
 
 ### Why does my invoice PDF show squares instead of letters?

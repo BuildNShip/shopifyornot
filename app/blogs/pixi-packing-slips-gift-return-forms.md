@@ -84,6 +84,8 @@ If a template has no metafield settings, the other route is editing its GraphQL 
 
 Arjun now packs from a packing slip with the product details he needs, gift orders get a gift form, and every box has a return form. The paperwork was sorted; the next problem was her inbox, full of customers asking for invoices, which is part 4.
 
+To let buyers mark an order as a gift, see [sending a slip without prices](/blog/shopify-gift-invoice-without-prices).
+
 ## FAQ
 
 ### How do I make a packing slip for Shopify orders in Pixi?

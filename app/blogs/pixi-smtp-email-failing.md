@@ -116,6 +116,8 @@ Nisha’s partner, who manages their Microsoft 365 account, checked the settings
 
 When invoices stop now, she first checks whether the attached template has code changes.
 
+If a large attachment is the problem, see [making an invoice PDF smaller](/blog/shopify-invoice-pdf-too-large).
+
 ## FAQ
 
 ### Why does Pixi say SMTP failed to authenticate?

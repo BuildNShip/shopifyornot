@@ -107,6 +107,8 @@ Ananya added 6302 to her HSN list with the rate her CA gave her, then made two r
 
 Now a launch has one extra step. New products go into a collection that has a rule, and she then looks for **Default HSN** in the **Source** column. Anything new there needs a rule of its own.
 
+For one product with two codes, see [different HSN codes for variants](/blog/different-hsn-for-variants-shopify).
+
 ## FAQ
 
 ### Can I use one HSN code for my whole Shopify store?

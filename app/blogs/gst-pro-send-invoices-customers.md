@@ -154,6 +154,8 @@ Invoices can also go out on WhatsApp through Wavy, a third-party WhatsApp app th
 
 Away from your desk? See [how to print or share a Shopify invoice from your phone](/blog/print-shopify-invoice-from-phone).
 
+To set the attachment’s name, see [naming GST invoice PDFs](/blog/gst-invoice-pdf-file-name).
+
 ## FAQ
 
 ### How do I email GST invoices automatically from my own address?

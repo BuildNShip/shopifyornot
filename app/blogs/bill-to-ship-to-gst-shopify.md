@@ -100,6 +100,8 @@ If you take orders like these, test one invoice where the billing and shipping S
 
 When the buyer is billed abroad but the parcel stays in India, see [which GST applies](/blog/foreign-billing-address-indian-delivery-gst).
 
+Buyer collecting from your shop instead? See [GST on store pickup orders](/blog/gst-store-pickup-orders-shopify).
+
 ## FAQ
 
 ### What is the place of supply in a bill-to-ship-to sale?

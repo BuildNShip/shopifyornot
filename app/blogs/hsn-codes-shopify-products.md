@@ -2,7 +2,7 @@
 title: "HSN Codes for Common Shopify Product Types"
 description: "HSN code list for common Shopify products: official 4-digit headings for clothing, footwear, cosmetics, jewelry and electronics, and how to look up yours."
 date: "2026-12-08"
-updated: "2026-12-08"
+updated: "2026-12-21"
 author: "Team ShopifyOrNot"
 category: "GST for Shopify Sellers"
 tags: ["GST", "Shopify India", "HSN Codes", "GST Pro"]
@@ -144,7 +144,7 @@ Ananya uses [GST Pro](https://apps.shopify.com/gst-invoice-pro), where the HSN c
 - **One product at a time**, for a few items or a correction.
 - **Bulk edit**, for a whole collection that shares a code, such as all her bed linen.
 - **CSV import**, for large catalogs like hers. See [bulk-updating HSN codes by CSV](/blog/bulk-update-hsn-codes-csv-shopify).
-- **HS code sync**, which pulls the codes already saved in Shopify.
+- **HS code sync**, which pulls the codes already saved in Shopify. This is in the earlier version of GST Pro only; [the current one doesn’t sync them](https://docs.gstproindia.com/docs/hsn-and-gst-rates-faq-c5edb6c3-f8cf-4877-b9e7-2fc7ebf2fdae).
 
 On stores whose GST Pro menu shows **Products & HSN**, it works the other way round. The GST rate belongs to the HSN code, added under the **All HSN's** tab, and each product takes the rate of the HSN assigned to it: by **Edit HSN Manually**, **Bulk edit as CSV**, **Collection Rules**, or **Apply Default HSN** as a fallback. A product with no HSN prints at 18% ([GST Pro’s docs](https://docs.gstproindia.com/docs/why-gst-pro-shows-18-gst-instead-of-the-shopify-tax-rate-c63f2a30-0971-46de-9228-c6e6061e16a9)).
 
@@ -157,6 +157,8 @@ If you sell the same way, map codes to product types, not SKUs, and have your CA
 - **The code depends on the exact product.** Material, how it’s made and how it’s used can all move a product to a different heading. Treat the table above as a starting point.
 - **Shipping and other charges** on an invoice follow their own GST logic. See [GST on shipping charges](/blog/gst-on-shipping-charges-shopify).
 - **The full picture:** see our [Shopify GST guide](/blog/gst-for-shopify-sellers-guide) for registration, invoices, returns and credit.
+
+Selling tax-free goods? See [nil-rated products on Shopify](/blog/nil-rated-exempt-products-shopify). If one product’s variants need separate codes, see [different HSN codes for variants](/blog/different-hsn-for-variants-shopify).
 
 ## FAQ
 

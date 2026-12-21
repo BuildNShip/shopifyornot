@@ -120,6 +120,8 @@ If you buy from suppliers who e-invoice, make the scan part of filing each bill.
 - **No partial cancellation:** an IRN can only be cancelled in full, and its invoice number can’t be reused, per the portal FAQs. For changes after that, see [revised tax invoices and credit notes](/blog/revised-tax-invoice-credit-note-shopify).
 - **Check the buyer’s GSTIN** before you report: see [how to verify a GSTIN](/blog/verify-gstin-online) and [collecting GSTIN on Shopify](/blog/gst-pro-collect-gstin-b2b).
 
+The e-invoice QR isn’t the same as the [dynamic QR code on B2C invoices](/blog/dynamic-qr-code-b2c-invoice-gst).
+
 ## FAQ
 
 ### Is an IRN the same as an invoice number?

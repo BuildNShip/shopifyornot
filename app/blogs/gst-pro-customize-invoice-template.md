@@ -2,7 +2,7 @@
 title: "How to Customize Your GST Invoice Template in GST Pro"
 description: "Part five of our GST Pro series: add tracking details, metafields, translations, a UPI QR code, and label-printer styles to your Shopify GST invoice."
 date: "2026-12-06"
-updated: "2026-12-10"
+updated: "2026-12-21"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["GST Pro", "Invoice Template", "Metafields", "UPI", "Tutorial"]
@@ -75,11 +75,13 @@ Keep tax terms recognizable; a renamed “Taxable value” must still be the tax
 
 For B2B orders paid by bank transfer, a UPI QR code on the invoice lets the buyer scan and pay the exact amount.
 
-1. Go to **Templates → Customize → Overview** and turn on **Show QR code**.
-2. Give it a **QR title**, such as “Scan to pay”.
-3. In **QR content**, enter a UPI payment link. The field accepts Liquid variables, so the amount and invoice number fill in per order.
+On the current version, the **QR Code** setting under **Overview** can’t hold a payment link, so the code goes into the template itself:
 
-A dynamic UPI link includes your UPI ID (`pa`), payee name (`pn`), and amount, along with GST details and the invoice number. Our documentation has a full example using variables such as `{{order.current_total_price}}`, `{{order.invoice_number}}`, and `{{order.store_gst_number}}`, based on NPCI’s specification. This is an advanced feature; contact GST Pro support and we will help you set up the link for your bank.
+1. Go to **Templates → Invoice → Customize** and turn on **Code Editor**. Leave it on, or the code won’t print.
+2. Open the **AI** tab and ask GST Pro AI to add a UPI payment QR code, giving your UPI ID and payee name. Or paste the code from [GST Pro’s guide](https://docs.gstproindia.com/docs/add-a-upi-payment-qr-code-to-invoices-91456a51-abc5-4cd1-bdac-31bcd9d081eb) into the **Liquid** tab.
+3. Check the preview and click **Save**.
+
+Our [UPI QR code guide](/blog/upi-qr-code-gst-invoice-shopify) has the full steps, including a version that asks only for the balance due.
 
 Test the QR code with a small amount before sending it to customers.
 
@@ -130,6 +132,6 @@ Yes. Settings → Translations lets you replace every label with your own text o
 
 ### Can I add a UPI QR code to an invoice?
 
-Yes. Turn on Show QR code in the template and enter a UPI payment link in QR content. Contact support for help building the link.
+Yes. Ask GST Pro AI to add one, or paste the code into the template’s Code Editor. See [adding a UPI QR code](/blog/upi-qr-code-gst-invoice-shopify).
 
 **Next:** [Send GST invoices to customers](/blog/gst-pro-send-invoices-customers).

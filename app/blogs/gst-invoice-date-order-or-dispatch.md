@@ -93,6 +93,8 @@ If you’d rather invoice at dispatch, that works too, as long as every invoice 
 
 If an order leaves in more than one box, see [one GST invoice or two for a partial shipment](/blog/partial-shipment-gst-invoice).
 
+For orders around the year end, see [March 31 orders and the GST year](/blog/march-31-april-1-orders-gst-year).
+
 ## FAQ
 
 ### Should the GST invoice date be the order date or the dispatch date?

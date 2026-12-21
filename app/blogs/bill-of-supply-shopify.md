@@ -123,6 +123,8 @@ She then customized a second template titled “Bill of Supply”, with no tax c
 
 Next season, she’ll ask about the GST rate before listing a new product line.
 
+For the product set-up, see [selling nil-rated products on Shopify](/blog/nil-rated-exempt-products-shopify).
+
 ## FAQ
 
 ### Can I charge GST on a bill of supply?

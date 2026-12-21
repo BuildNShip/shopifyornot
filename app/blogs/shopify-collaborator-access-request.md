@@ -102,6 +102,8 @@ Removal is permanent. If you need the same partner again, they simply send a new
 
 If you’re setting the app up for the first time, our [GST Pro setup guide](/blog/gst-pro-setup-guide-shopify) covers the settings support most often checks.
 
+If the request came by email, first check [whether the Shopify email is real](/blog/shopify-phishing-emails-fake-apps).
+
 ## FAQ
 
 ### Who is asking for collaborator access to my Shopify store, and is it safe?

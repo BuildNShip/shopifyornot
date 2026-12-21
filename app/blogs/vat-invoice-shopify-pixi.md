@@ -103,6 +103,8 @@ Shopify Tax can also make VAT invoices for orders shipped to the EU or UK: turn 
 
 Nisha asked Pixi AI to split VAT per line and per rate, and to add her VAT number and EORI under her address in the header. She turned on the Company VAT number field at checkout, and set up her stockist as a B2B company with its VAT number. A test order showed the stockist’s number in the bill to section, and the bookkeeper got a corrected invoice that day.
 
+For structured e-invoices to EU businesses, see [Peppol e-invoicing for Shopify](/blog/peppol-e-invoicing-shopify).
+
 ## FAQ
 
 ### How do I add the customer’s VAT number to a Shopify invoice?

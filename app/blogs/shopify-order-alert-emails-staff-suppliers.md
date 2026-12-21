@@ -116,6 +116,8 @@ Theo now gets a pick list from the **New order** template for every order, and t
 
 To hide sold-out products and bring them back automatically, see [Shopify Flow Out of Stock: Hide and Restock Products](/blog/shopify-flow-out-of-stock).
 
+If each supplier should ship only its own items, see [splitting an order by vendor](/blog/split-shopify-order-by-vendor).
+
 ## FAQ
 
 ### Can Shopify Flow send internal emails?

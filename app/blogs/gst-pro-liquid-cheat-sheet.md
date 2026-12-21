@@ -2,6 +2,7 @@
 title: "GST Pro Liquid Cheat Sheet: Objects and Filters"
 description: "Every object and filter you can use in GST Pro invoice templates, from money and amount_in_words to qr and metafield_value, plus what the code editor won’t accept."
 date: "2026-12-11"
+updated: "2026-12-21"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["GST Pro", "Liquid", "Invoice Template", "Code Editor"]
@@ -97,12 +98,18 @@ The reference names the options for `money_format`, `qr` and `barcode` but doesn
 
 ## A worked example from the docs
 
-The best real example of GST Pro Liquid in the docs is the dynamic UPI payment link from the [UPI QR code guide](https://docs.gstproindia.com/docs/upi-qr-codes-in-gst-invoices-3a68e93e-b3dc-4cd0-9c2b-5db4ac7bd3ed). It goes in the **QR content** field, which accepts Liquid, rather than in the code editor, but it shows how order fields and standard filters fit together:
+The best real example of GST Pro Liquid in the docs is the UPI payment code from the [UPI QR code guide](https://docs.gstproindia.com/docs/add-a-upi-payment-qr-code-to-invoices-91456a51-abc5-4cd1-bdac-31bcd9d081eb). It goes in the **Liquid** tab and shows how objects and filters fit together:
 
-- `{{order.current_total_price}}` fills in the amount.
-- `{% if order.same_province %}` switches between CGST + SGST (`order.o_total_half_tax`) and IGST (`order.o_total_tax`).
-- `{{order.invoice_number}}` and `{{order.store_gst_number}}` add the invoice number and your GSTIN.
-- `{{order.created_at | date:"%s" | plus: 345600 | date: "%Y-%m-%dT%H:%M:%S%z"}}` sets an expiry four days after the order, using only standard filters.
+```liquid
+{% assign upi_note = invoiceNumber | url_encode %}
+{% assign upi_link = 'upi://pay?pa=yourname@bank&pn=Your%20Business%20Name&cu=INR&am=' | append: tax.totals.totalPrice | append: '&tn=' | append: upi_note %}
+<img src="{{ upi_link | qr }}" width="120" height="120" alt="UPI payment QR code">
+```
+
+- `tax.totals.totalPrice` is the order’s current total. Use `tax.totals.totalOutstanding` for the balance due.
+- `url_encode` makes the slashes in an invoice number safe inside a link.
+- `append` joins the pieces.
+- `qr` turns the finished link into an image, so it goes inside `src`.
 
 Setting it up end to end is covered in [adding a UPI QR code to GST invoices](/blog/upi-qr-code-gst-invoice-shopify).
 

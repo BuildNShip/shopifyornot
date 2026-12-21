@@ -102,6 +102,8 @@ If your projections show ₹5 crore, map each rule to its own start date now, so
 - **Projections aren’t final:** if FY 2026-27 ends at ₹4.9 crore, none of the April 2027 changes apply. Her CA confirms the final figure after March.
 - **The bigger picture:** see the [GST compliance checklist for online sellers](/blog/gst-compliance-checklist-online-sellers) and [what a GST invoice must show](/blog/gst-invoice-format).
 
+If you export, see [whether export orders need an e-invoice](/blog/e-invoice-export-orders-shopify).
+
 ## FAQ
 
 ### What is the e-invoice limit in 2026?

@@ -110,6 +110,8 @@ Colours must be valid hex colour codes.
 
 Arjun’s packing slip now has a barcode beside each item, built from the variant barcodes Nisha already keeps in Shopify, and a QR code at the bottom that opens her care page. Her next chapter came from further away: her first orders from customers overseas.
 
+For a barcode label on each item, see [printing product labels from orders](/blog/print-product-labels-shopify-orders).
+
 ## FAQ
 
 ### How do I add a barcode to a Shopify packing slip?

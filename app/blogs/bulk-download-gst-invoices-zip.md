@@ -115,6 +115,8 @@ Both finished while she was packing. She downloaded the files from the **Orders*
 
 Now she exports each month on the 1st for the month before. One small ZIP is easier to check than six months at once, and her CA never has to ask.
 
+To change what each file is called, see [naming invoice PDFs by invoice number](/blog/gst-invoice-pdf-file-name).
+
 ## FAQ
 
 ### How many invoices can I download at once?

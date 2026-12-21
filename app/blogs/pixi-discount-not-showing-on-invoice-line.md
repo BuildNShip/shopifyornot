@@ -101,6 +101,8 @@ Test with a real order before you rely on it. Totals with order-level discounts,
 
 Nisha moved to Plus and asked Pixi AI to show the price after all discounts on each line, with the original price struck through. She tested it with the wholesale buyer’s order and with a draft that had a line discount. Both invoices now show what the customer actually paid per item, and the totals still match.
 
+If the order was edited after checkout, see [invoice totals wrong after an order edit](/blog/invoice-wrong-after-editing-shopify-order).
+
 ## FAQ
 
 ### Why does my invoice show the original price instead of the discounted price?

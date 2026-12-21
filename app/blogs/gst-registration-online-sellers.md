@@ -128,6 +128,8 @@ If you sell the same way, gather your documents before Part A, check the Section
 - **Next steps:** see [CGST, SGST and IGST explained](/blog/cgst-sgst-igst-explained) and [GST return due dates](/blog/gst-return-filing-dates).
 - **Everything after registration:** our [Shopify GST guide for online sellers](/blog/gst-for-shopify-sellers-guide) maps invoices, returns and input tax credit.
 
+Not registered yet? See [what to put on an invoice without a GST number](/blog/invoice-without-gst-udyam-number).
+
 ## FAQ
 
 ### Is there a government fee for GST registration?

@@ -117,6 +117,8 @@ If your store is starting to ship abroad, get the LUT filed before the first exp
 
 For the layout itself, see [the export invoice format with IEC, LUT and AD code](/blog/export-invoice-format-iec-lut-ad-code).
 
+Above ₹5 crore turnover? Check [whether your export orders need an e-invoice](/blog/e-invoice-export-orders-shopify).
+
 ## FAQ
 
 ### Do I need an LUT to sell to customers abroad?

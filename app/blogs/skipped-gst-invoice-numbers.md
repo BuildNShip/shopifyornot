@@ -110,6 +110,8 @@ Number 0812 was a test order that a staff member had deleted. Numbers 0833 and 0
 
 Now nobody deletes an order without asking Ananya. In the first week of the month, her team sorts the list, runs the gap formula and sends the log along with the report.
 
+If the gaps come from testing, see [test orders and GST invoice numbers](/blog/shopify-test-orders-gst-invoice-numbers).
+
 ## FAQ
 
 ### Is it illegal to skip an invoice number under GST?

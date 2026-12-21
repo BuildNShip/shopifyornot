@@ -111,6 +111,8 @@ Her store was set to **Tax only “Taxable” Products**, and the six towels had
 
 Everything she sells carries GST, so she also switched to **Tax all Products**. She still checks the tax box when she adds a product, because Shopify’s checkout depends on it. Then she places one test order before a launch and reads the GST column first.
 
+If the product really is tax-free, see [nil-rated products: GST and HSN setup](/blog/nil-rated-exempt-products-shopify).
+
 ## FAQ
 
 ### Why is my invoice showing 0% GST on one product only?

@@ -2,7 +2,7 @@
 title: "GSTR-1 Report from Shopify: Generate It with GST Pro"
 description: "Generate a GSTR-1 report from Shopify orders with GST Pro: B2B, B2C and HSN tables, a GSTR-3B summary, a GSTR-1 draft on the GST portal, and reports for your CA."
 date: "2026-12-07"
-updated: "2026-12-10"
+updated: "2026-12-21"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["GST Pro", "GSTR-1", "GST Returns", "Reports", "Tutorial"]
@@ -31,7 +31,7 @@ What we do in a case like this: generate the GSTR-1 Full Report and Summary for 
 
 ## The preset GST reports for a Shopify store
 
-Go to **Reports** in GST Pro (on the current version, **Reports & Filing**). Six presets are ready:
+Go to **Reports** in GST Pro (on the current version, **Reports & Filing**). These are the presets most stores use:
 
 | Report | What it is for |
 | --- | --- |
@@ -41,6 +41,9 @@ Go to **Reports** in GST Pro (on the current version, **Reports & Filing**). Six
 | GSTR-3B Supply Summary | Totals for the monthly summary return |
 | GSTR-1 B2B Offline (CSV) | B2B invoices for the government’s Returns Offline Tool |
 | HSN-wise summary of outward supplies (B2B) | B2B totals by HSN code |
+| HSN-wise summary of outward supplies (B2C) | B2C totals by HSN code, on the current version |
+
+The current version also has an offline CSV for [each GSTR-1 section](https://docs.gstproindia.com/docs/gstr-1-offline-csv-files-6055ebed-2bcf-4b63-a27c-465290c90a2c): B2B, B2CL, small B2C, credit notes and exports. For the two HSN files, see [filling Table 12](/blog/hsn-summary-gstr-1-table-12).
 
 ## GSTR-1 format: what the return asks for
 

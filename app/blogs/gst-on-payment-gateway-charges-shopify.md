@@ -105,6 +105,8 @@ If your settlements also come in short, read them as two supplies: your sale to 
 - **Match settlements to orders.** Our guide to [reconciling Shopify sales with GSTR-1](/blog/reconcile-shopify-gstr1-excel) covers payouts.
 - **Monthly routine.** For when each return is due, see [GST return due dates](/blog/gst-return-filing-dates).
 
+To see where those charges sit in each payout, see [matching gateway payouts to Shopify orders](/blog/match-payment-gateway-settlements-shopify).
+
 ## FAQ
 
 ### Is GST charged on online payments?

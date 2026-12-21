@@ -146,6 +146,8 @@ With partial COD, the customer has already paid the advance, so a returned parce
 
 If the parcel is refused and you keep the money, see [GST on the advance when a partial COD order is cancelled](/blog/partial-cod-cancelled-gst-on-advance).
 
+To print the balance on the invoice, see [showing paid, part-paid or COD](/blog/payment-status-on-gst-invoice).
+
 ## FAQ
 
 ### Why is GST added only to the partial COD advance and not to my prepaid orders?

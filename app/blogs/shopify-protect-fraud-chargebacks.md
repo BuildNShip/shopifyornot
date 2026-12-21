@@ -61,6 +61,8 @@ If you already use a third-party processor, see our [guide to using Shopify Paym
 
 In your review queue, record the fraud recommendation, the separate protection status, the action taken, and the person who cleared the order. For merchandise disputes, make sure the product details shown at purchase are easy to retrieve. Our [mobile product page audit](/blog/shopify-product-page-audit) covers variant selection and the delivery and returns information a buyer can see.
 
+If buyers report scam calls, see [what to check after spam calls](/blog/customers-spam-calls-after-shopify-order).
+
 ## FAQs
 
 ### Does Shopify Protect reimburse every Shopify Payments chargeback?

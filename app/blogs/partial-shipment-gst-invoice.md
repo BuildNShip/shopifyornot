@@ -111,6 +111,8 @@ She issued one full invoice on December 29, before the pillow covers left. A cer
 
 Now she asks one question before confirming a bulk order: “Is everything ready to ship?” If a delay is likely to run past two weeks, she sends two draft orders, and each dispatch gets its own invoice.
 
+For how to split the parcels in Shopify, see [splitting an order by vendor](/blog/split-shopify-order-by-vendor).
+
 ## FAQ
 
 ### Can I ship one order in two parts with a single GST invoice?

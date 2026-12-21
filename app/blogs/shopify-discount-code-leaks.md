@@ -102,6 +102,8 @@ If you use combinable discounts, Shopify notes the same order can appear once fo
 - **Duplicating a leaked code.** Earlier users can use the duplicate once.
 - **Forgetting old codes.** Filter your Discounts list and deactivate what no longer needs to run. Our [discount stacking guide](/blog/shopify-discount-stacking) covers a pre-sale cleanup.
 
+Running a student offer? See [student discounts on Shopify](/blog/shopify-student-discount).
+
 ## FAQ
 
 ### Can I stop coupon sites from listing my codes?

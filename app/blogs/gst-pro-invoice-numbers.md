@@ -77,6 +77,8 @@ Print the invoice for that order to confirm before going live.
 
 Format saved but the order number still prints? See [why your custom invoice number isn’t showing](/blog/custom-invoice-number-not-showing).
 
+Before a new financial year starts, read [orders around March 31](/blog/march-31-april-1-orders-gst-year). Opening a new store? See [test orders and invoice numbers](/blog/shopify-test-orders-gst-invoice-numbers).
+
 ## FAQ
 
 ### Can I add a prefix to GST invoice numbers in GST Pro?

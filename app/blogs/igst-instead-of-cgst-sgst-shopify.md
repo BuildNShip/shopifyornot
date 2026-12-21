@@ -82,6 +82,8 @@ When the billing and shipping States differ, **Tax Split Method** in GST Pro’s
 
 If your same-State orders show IGST, run the same two-order test after each fix, before month-end.
 
+If the order was collected from your store, see [which GST applies to store pickup](/blog/gst-store-pickup-orders-shopify).
+
 ## FAQ
 
 ### Buyer and seller are in the same State, but IGST was charged. Why?

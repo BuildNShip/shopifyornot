@@ -119,6 +119,8 @@ The credit note has to reference an invoice the IRP already knows. Doing it the 
 - **Wrong supplier details.** Check the location’s GSTIN and that Use supplier address from Shopify is on.
 - **Too late.** For turnover of ₹10 crore or more, invoices older than 30 days are rejected. Speak to your CA about the correct treatment.
 
+For buyers abroad without a GSTIN, see [e-invoices for export orders](/blog/e-invoice-export-orders-shopify).
+
 ## FAQ
 
 ### Do Shopify B2C orders need e-invoices?

@@ -134,6 +134,8 @@ If you sell the same way, build the workbook once and reconcile every month befo
 - Reconcile monthly, before the [GSTR-1 due date](/blog/gst-return-filing-dates). A year of gaps is far harder to explain at GSTR-9 time.
 - Missing HSN codes won’t break a totals match, but they will hold up GSTR-1; see [HSN codes and GST rates in GST Pro](/blog/gst-pro-hsn-codes-gst-rates).
 
+For the bank side, see [matching payment gateway payouts to orders](/blog/match-payment-gateway-settlements-shopify).
+
 ## FAQ
 
 ### What is GST reconciliation for a Shopify store?

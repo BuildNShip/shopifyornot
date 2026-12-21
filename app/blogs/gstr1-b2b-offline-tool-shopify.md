@@ -2,7 +2,7 @@
 title: "File GSTR-1 B2B from Shopify with the Offline Tool"
 description: "Upload Shopify B2B invoices to GSTR-1 with the GST Returns Offline Tool: generate the CSV in GST Pro, import it, create the JSON, and upload it to the portal."
 date: "2026-12-05"
-updated: "2026-12-10"
+updated: "2026-12-21"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["GSTR-1", "GST Returns", "Offline Tool", "GST Pro", "B2B"]
@@ -36,9 +36,9 @@ The offline route in this guide is still the one to use when:
 
 - **You file quarterly** under QRMP or use IFF. Automatic Filing is monthly only for now.
 - **Your store is on the earlier version of GST Pro**, which has no Automatic Filing tab.
-- **You need a table Automatic Filing doesn’t build.** It covers B2B (4A), B2C Large, B2C Small, credit notes, and the HSN summary. Exports, amendments, advances, nil-rated and exempt supplies, and documents issued are not generated, so you add those on the portal.
+- **You need a table Automatic Filing doesn’t build.** It covers B2B (4A), B2C Large, B2C Small, exports (6A), credit notes, and the HSN summary. Amendments, advances, nil-rated and exempt supplies, and documents issued are not generated, so you add those on the portal. For exports, add the port code and shipping bill details yourself.
 
-The offline CSV covers the B2B section of GSTR-1, Table 4: invoices to registered buyers, SEZ supplies, and deemed exports. B2C sales and the HSN summary come from GST Pro’s other [GSTR-1 reports](/blog/gst-pro-gstr1-reports).
+The offline CSV covers the B2B section of GSTR-1, Table 4: invoices to registered buyers, SEZ supplies, and deemed exports. The current version of GST Pro also has [offline CSVs](https://docs.gstproindia.com/docs/gstr-1-offline-csv-files-6055ebed-2bcf-4b63-a27c-465290c90a2c) for B2CL, small B2C, credit notes and exports, imported the same way. The HSN summary comes from its [GSTR-1 reports](/blog/gst-pro-gstr1-reports).
 
 ## Before you start
 

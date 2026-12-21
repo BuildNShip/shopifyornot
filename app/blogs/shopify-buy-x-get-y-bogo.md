@@ -115,6 +115,8 @@ BXGY rules have no gift list, so the **Gift banner** stays hidden. To tell shopp
 
 Dana set a **Minimum quantity of items** of 2, kept **Track by variant** so two 12 oz bags of the same coffee earn a third 12 oz bag, and set the free unit to **Free**. She added an Announcement Bar that says “Buy 2 bags, get 1 free.” Next she wanted a free mug for bigger orders, which is part 6.
 
+To turn this into a set price, see [2 for $50 on Shopify](/blog/shopify-2-for-50-discount).
+
 ## FAQ
 
 ### How do I set up a BOGO discount on Shopify?

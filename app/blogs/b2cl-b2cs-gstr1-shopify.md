@@ -2,7 +2,7 @@
 title: "B2CL vs B2CS in GSTR-1 for Shopify Orders"
 description: "B2CL vs B2CS in GSTR-1: which consumer orders go invoice by invoice in Table 5, which are summarized in Table 7, and where credit notes and fixes go."
 date: "2026-12-08"
-updated: "2026-12-10"
+updated: "2026-12-21"
 author: "Team ShopifyOrNot"
 category: "GST for Shopify Sellers"
 tags: ["GST", "Shopify India", "GSTR-1", "GST Pro"]
@@ -100,7 +100,7 @@ Ananya uses [GST Pro](https://apps.shopify.com/gst-invoice-pro) to create a GST 
 - **GSTR 1 B2C** for her consumer sales;
 - **GSTR 1 B2B** for her boutique buyers.
 
-The downloadable reports don’t include a separate B2CL report. GST Pro’s [Automatic Filing](https://docs.gstproindia.com/docs/push-gstr-1-to-the-gst-portal-automatic-filing-1643baef-046b-4486-84d4-1839a7b5cebc) does split them: its review page shows **B2C Large (Table 5)** and **B2C Small (Table 7)** as separate tables before it saves the draft. Without it, her CA works from the B2C report, picking out inter-State invoices over ₹1 lakh for Table 5 and summarizing the rest by State and rate for Table 7. If her CA wants extra columns, she builds a **Custom Report** (an order report or a refund report) with the fields they choose, for the month’s date range. Refunds come through as credit notes, which her CA matches against Table 9B or nets into Table 7.
+On the current version, there’s also a separate file for each: **GSTR-1 B2CL Offline (CSV)** for Table 5 and **GSTR-1 B2C Offline Small (CSV)** for Table 7, both made for the government’s Returns Offline Tool ([GST Pro’s guide](https://docs.gstproindia.com/docs/gstr-1-offline-csv-files-6055ebed-2bcf-4b63-a27c-465290c90a2c)). GST Pro’s [Automatic Filing](https://docs.gstproindia.com/docs/push-gstr-1-to-the-gst-portal-automatic-filing-1643baef-046b-4486-84d4-1839a7b5cebc) does split them: its review page shows **B2C Large (Table 5)** and **B2C Small (Table 7)** as separate tables before it saves the draft, for monthly filers. On the earlier version, her CA works from the B2C report, picking out inter-State invoices over ₹1 lakh for Table 5 and summarizing the rest by State and rate for Table 7. If her CA wants extra columns, she builds a **Custom Report** (an order report or a refund report) with the fields they choose, for the month’s date range. Refunds come through as credit notes, which her CA matches against Table 9B or nets into Table 7.
 
 Two settings help. Collecting the buyer’s GSTIN at checkout moves business buyers into B2B; see [collecting GSTIN with GST Pro](/blog/gst-pro-collect-gstin-b2b). Invoice numbers run per financial year, so each B2CL invoice has a unique number; see [invoice numbering](/blog/gst-pro-invoice-numbers). The report steps are in [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports).
 
@@ -112,6 +112,8 @@ Whatever tool you use, check every month for consumer orders over ₹1 lakh that
 - **HSN summary:** since the May 2025 period, Table 12 has separate B2B and B2C tabs. B2CL and B2CS sales both go in the B2C tab, per the [GSTN advisory](https://tutorial.gst.gov.in/downloads/news/updated_advisory_hsn_table12_25042025.pdf).
 - **Matching your books:** Tables 5, 7 and 9B should tie back to Shopify sales less refunds. See [reconciling Shopify with GSTR-1](/blog/reconcile-shopify-gstr1-excel).
 - **Filing:** see [how to file GSTR-1 and GSTR-3B online](/blog/how-to-file-gst-return-online).
+
+For the HSN table, see [filling Table 12 for B2B and B2C](/blog/hsn-summary-gstr-1-table-12).
 
 ## FAQ
 

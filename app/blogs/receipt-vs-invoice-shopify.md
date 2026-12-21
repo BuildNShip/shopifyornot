@@ -105,6 +105,8 @@ She also changed her first question. When a buyer asks for “the receipt”, sh
 
 Need the invoice to carry its own number? See [Shopify invoice number vs order number](/blog/shopify-invoice-number-vs-order-number).
 
+Selling in India without a GSTIN? See [invoices without a GST number](/blog/invoice-without-gst-udyam-number).
+
 ## FAQ
 
 ### Is a Shopify order confirmation a receipt?

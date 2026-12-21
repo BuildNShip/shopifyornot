@@ -103,7 +103,7 @@ Shopify calculates tax at checkout, but its [India GST guide](https://help.shopi
 Ananya moved her store invoices to [GST Pro](https://apps.shopify.com/gst-invoice-pro), which creates a GST invoice for every Shopify order and splits tax into CGST+SGST or IGST by place of supply. How it covers her old mistakes:
 
 - **Numbering:** a series she can customize per financial year. See [invoice numbering](/blog/gst-pro-invoice-numbers).
-- **HSN and rates:** set once per product, individually, by bulk edit or by CSV, or synced from Shopify’s HS codes. See [HSN codes and GST rates in GST Pro](/blog/gst-pro-hsn-codes-gst-rates).
+- **HSN and rates:** set once per product, by collection rule or by CSV. See [HSN codes and GST rates in GST Pro](/blog/gst-pro-hsn-codes-gst-rates).
 - **Buyer GSTIN:** collected from B2B buyers like the Kochi and Pune boutiques at the cart drawer, checkout or POS. See [collecting GSTIN for B2B](/blog/gst-pro-collect-gstin-b2b).
 - **Refunds:** a credit note prepared automatically for each refunded or voided order, plus refund reports.
 - **Delivery:** invoices emailed through her own SMTP, a download button in customer accounts, and bulk printing.

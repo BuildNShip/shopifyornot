@@ -131,6 +131,8 @@ Nisha changed the number from 50 to 120, previewed the order and counted 64 line
 
 Then she checked her packing slip, because each template has its own query. It had the same number. Now she keeps that 64-line order as her test: whenever a template changes, she previews it and counts the lines before saving.
 
+If totals are wrong because the order was edited, see [fixing invoices after an order edit](/blog/invoice-wrong-after-editing-shopify-order).
+
 ## FAQ
 
 ### Why is the invoice total right if items are missing?

@@ -96,6 +96,8 @@ If those customers are wholesale buyers, see [keeping retail discounts off B2B c
 
 Dana opened the 15% discount, the one covering **All products and collections**, and excluded the gift box collection and the single-origin beans there too. Each product was now in one discount. She cleared Hype’s cache, placed a second test order in a private window, and the gift box came through at full price. Her rule now: anything in two discounts gets excluded from the broader one.
 
+If the wrong size is discounted, see [discounting only one variant](/blog/shopify-discount-one-variant-only).
+
 ## FAQ
 
 ### Why is my discount still applying to excluded products?

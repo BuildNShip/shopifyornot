@@ -134,6 +134,8 @@ Dana replied that the cart came to $96.40 after the gear sale, and that a $3.60 
 
 Now, when two offers will run together, she builds a cart just above the minimum with a discounted item in it. If the result would surprise a shopper, she changes the number or the wording before launch.
 
+Need an item count as well? See [requiring both 3 items and a $100 spend](/blog/shopify-discount-minimum-quantity-and-spend).
+
 ## FAQ
 
 ### Is a Shopify minimum purchase amount before or after discounts?

@@ -113,6 +113,8 @@ She keeps three report types. One is a duplicate of the GSTR-1 Full Report with 
 
 In the first week of each month, she checks for missing HSN codes, generates all three for the same dates and sends them to her CA’s address using **Other Email**. She no longer edits the files by hand. If he asks for another column, she uses **⋯ > Edit Report Type** and runs it again.
 
+Two uses for these reports: [matching gateway payouts](/blog/match-payment-gateway-settlements-shopify) and [importing sales into BUSY](/blog/shopify-busy-accounting-software).
+
 ## FAQ
 
 ### Can I add the company name to a GST report?

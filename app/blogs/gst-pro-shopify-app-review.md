@@ -72,7 +72,7 @@ It splits tax into CGST+SGST or IGST according to the delivery address, which is
 
 ### HSN codes
 
-You set an HSN code and GST rate per product, edit them in bulk, or sync them from the HS codes already in Shopify. The HSN summary feeds into the GSTR-1 report.
+You assign an HSN code to each product by hand, by CSV or with a collection rule, and the GST rate comes from the code. The HS code saved in Shopify is separate, and the current GST Pro doesn’t copy it. The HSN summary feeds into the GSTR-1 report.
 
 ### GSTR reports
 

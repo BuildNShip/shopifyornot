@@ -126,6 +126,8 @@ Whatever you choose, test it with one real month of your own reports before you 
 
 Using Zoho Books? See [two ways to get Shopify’s GST data into Zoho Books](/blog/shopify-zoho-books-gst).
 
+If your accountant uses BUSY, see [importing Shopify sales into BUSY](/blog/shopify-busy-accounting-software).
+
 ## FAQ
 
 ### Do I need accounting software if my CA files my GST returns?

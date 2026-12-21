@@ -110,6 +110,8 @@ With **Amount** as the discount, **Applies to each item** appears. Ticked, a $5 
 
 Dana’s Cyber Monday campaign gives 10% off 3 bags and 20% off 5, on **Buy any mix of selected products**, with a selector on each coffee page and a “Most popular” badge on the 3-bag tier. Now she had several offers running the same weekend, and needed to know how they’d add up, which is part 10.
 
+For a set price such as 2 for $50, see [multi-buy prices on Shopify](/blog/shopify-2-for-50-discount).
+
 ## FAQ
 
 ### How do I set up quantity discounts on Shopify?

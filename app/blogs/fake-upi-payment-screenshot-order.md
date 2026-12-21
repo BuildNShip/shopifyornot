@@ -118,6 +118,8 @@ She cancelled the order on December 2 while it was still unpaid, and Shopify mar
 
 She also changed two things. Only her bookkeeper marks UPI orders as paid now, after matching the reference to the bank statement. And nothing gets packed while an order is **Pending**. Next, she plans to move UPI to a payment gateway, so a payment updates the order without a screenshot.
 
+If scammers are calling your buyers, see [customers getting spam calls after ordering](/blog/customers-spam-calls-after-shopify-order).
+
 ## FAQ
 
 ### How do I know if a UPI payment screenshot is fake?

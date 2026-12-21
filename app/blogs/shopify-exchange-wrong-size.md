@@ -142,6 +142,8 @@ Dana answers size emails with the reply above. She creates the return the same d
 
 She checked her return reasons after a month. Nearly all of them were the T-shirt, and nearly all said **Too small**. She measured each size, added “runs small” above the buttons, and now checks again every quarter.
 
+If they’d rather have the money back, see [how to refund an order](/blog/how-to-refund-shopify-order).
+
 ## FAQ
 
 ### How do I exchange an item for a different size on Shopify?

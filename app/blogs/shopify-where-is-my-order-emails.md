@@ -137,6 +137,8 @@ She still counts the emails on the first of each month, per 100 orders, and read
 
 Some customers never get these emails because they gave only a phone number: see [orders without an email](/blog/shopify-orders-without-email).
 
+To answer it before they buy, [show an estimated delivery date](/blog/shopify-estimated-delivery-date).
+
 ## FAQ
 
 ### How do customers track an order on Shopify?

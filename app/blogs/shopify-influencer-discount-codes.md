@@ -144,6 +144,8 @@ Dana turned off `BREW20` and gave each creator a code of their own, with an end 
 
 On the 5th of each month, she exports the orders from two months back, since her return window is 30 days. She fills in one row per creator: sales after discount, returns, sales that count, commission. Each creator gets their own row by email.
 
+Selling from India and sending free products? Check [the GST side](/blog/free-samples-influencer-orders-gst).
+
 ## FAQ
 
 ### How do I track influencer sales in Shopify?

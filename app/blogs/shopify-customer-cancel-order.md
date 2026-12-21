@@ -144,6 +144,8 @@ She didn’t build the Flow workflow, because batching did the job. Late request
 
 If they ordered twice by accident, see [handling duplicate orders](/blog/shopify-duplicate-orders).
 
+If it has already shipped, see [how to refund a Shopify order](/blog/how-to-refund-shopify-order).
+
 ## FAQ
 
 ### Can customers cancel their own Shopify order?

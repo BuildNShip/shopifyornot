@@ -83,6 +83,8 @@ For the courier stage, see [WhatsApp “out for delivery” messages on Shopify]
 
 For store collection, see [the ready for pickup message](/blog/shopify-ready-for-pickup-notification).
 
+When customers write back, see [replying inside the 24-hour window](/blog/whatsapp-24-hour-window-replies). Sending on several channels? [Tidy up duplicate messages](/blog/too-many-order-notifications-shopify).
+
 ## FAQs
 
 ### Does Shopify send order confirmations on WhatsApp?

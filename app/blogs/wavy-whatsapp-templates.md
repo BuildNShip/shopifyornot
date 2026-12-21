@@ -76,7 +76,7 @@ A card shows **Submitted** when you already have a template for that event. The 
 | **Body** | 1,024 characters |
 | **Footer** | Optional, 60 characters |
 | **Buttons** | Up to 4: **Visit website** (up to 2), **Call Phone Number** (1), **Copy offer code** (1) |
-| **Button text** | 25 characters |
+| **Button text** | 25 characters in Wavy (Meta allows 40) |
 
 The body can use bold, italic, strikethrough, lists and emoji. **Template Name**, **Language** and **Category** can’t be changed after you submit, so check them first.
 
@@ -157,6 +157,8 @@ Only **Approved** templates can be tested, and the number can’t be the one con
 Ananya created a new **Utility** template for **Order fulfilled** with only the shipping details and `{{order_status_url}}`, and Meta approved it. She kept the discount for a separate **Marketing** template on **Abandoned checkout**, where offers belong.
 
 Before switching anything on, she sends a test to her own phone and reads it the way a customer would.
+
+For the format rules behind most errors, see [why a template won’t save](/blog/whatsapp-template-wont-save).
 
 ## FAQ
 

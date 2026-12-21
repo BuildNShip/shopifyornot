@@ -98,6 +98,8 @@ Leah turned on the wholesale win-back template and kept the email to a short, pe
 
 To set the tags up automatically first, see [Shopify Flow Tags: Auto-Tag Customers and Orders](/blog/shopify-flow-tag-customers-orders).
 
+List still in a spreadsheet? See [importing customers with a CSV](/blog/shopify-import-customers-csv).
+
 ## FAQ
 
 ### Can I email all Shopify customers with a specific tag?

@@ -116,7 +116,7 @@ If Google’s or Microsoft’s access expires, Settings shows a **Reconnect** ba
 ## Good to know
 
 - **Your normal Gmail password won’t work over SMTP.** Google requires the 16‑character app password; one-click sign-in needs none.
-- **Turn off the Shopify notification you replace** so customers don’t get it twice.
+- **Don’t repeat a Shopify notification.** Shopify’s order confirmation [can’t be turned off on most plans](https://help.shopify.com/en/manual/fulfillment/setup/notifications/customer-notifications), so make your Flow email say something different.
 - **Backup servers need Advanced or Enterprise.** Professional includes one sending connection.
 
 ## How Leah uses it now

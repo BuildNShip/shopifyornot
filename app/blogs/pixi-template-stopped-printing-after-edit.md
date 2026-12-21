@@ -114,6 +114,8 @@ If you do move to Plus, the [Pixi AI guide](/blog/pixi-ai-template-editor) and t
 
 If the invoice prints but some products aren’t on it, see [items missing from a large order’s invoice](/blog/shopify-invoice-missing-items-large-orders).
 
+Seeing curly brackets on the page? See [Liquid code showing on your invoice](/blog/liquid-code-showing-on-shopify-invoice).
+
 ## FAQ
 
 ### Why is the print button disabled on my Pixi template?

@@ -110,6 +110,8 @@ If the price is right on the product page but not in the grid, see [sale price n
 
 Selling in India? Read the [e-commerce rules from January 2027](/blog/ecommerce-rules-2027-shopify-india) before your next sale.
 
+For the price field itself, see [the compare-at price guide](/blog/shopify-compare-at-price-guide).
+
 ## FAQ
 
 ### Why is my Shopify sale price not showing on the product page?

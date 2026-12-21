@@ -121,6 +121,8 @@ To cap how often it repeats, see [one free gift per order](/blog/shopify-limit-f
 
 For a saving on a pair, see [discounts when two products are bought together](/blog/shopify-discount-two-products-together).
 
+For a surprise item as the reward, see [mystery gift promotions](/blog/shopify-mystery-gift-promotion).
+
 ## FAQ
 
 ### How do I set up a BOGO discount on Shopify?

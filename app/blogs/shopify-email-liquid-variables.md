@@ -22,7 +22,7 @@ We’re a Shopify agency, and we don’t build FlowSend or have any tie to its d
 
 *Leah is a fictional composite, not a real client: we made her up to show how a typical US store would set up Shopify Flow emails.*
 
-In [part 5](/blog/shopify-custom-order-confirmation-email), Leah built a branded order confirmation in FlowSend and turned off Shopify’s own so customers wouldn’t get two.
+In [part 5](/blog/shopify-custom-order-confirmation-email), Leah built a branded order email in FlowSend and gave it a different job from Shopify’s own confirmation, which most stores can’t turn off.
 
 Some of her orders come in without a first name, and she didn’t want an email that opens with “Hi ,”. She also wanted bigger orders, like a wallet, a belt and two bags, to warn the customer that packing takes a little longer.
 

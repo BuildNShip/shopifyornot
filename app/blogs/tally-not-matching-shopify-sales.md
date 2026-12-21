@@ -127,6 +127,8 @@ Her month-end list is now short: missing HSN codes, sales import, credit note im
 
 Totals agree but IGST and CGST don’t? See [the wrong State in Tally](/blog/tally-wrong-state-shopify-order).
 
+If the stock is off and not the money, see [stock items and godowns in Tally](/blog/tally-stock-items-godown-shopify).
+
 ## FAQ
 
 ### Why is a refund missing from Tally?

@@ -148,6 +148,8 @@ If your accountant wants other columns, you can [build a custom GST report](/blo
 
 To share these with your CA, see [giving an accountant access safely](/blog/shopify-accountant-access).
 
+Order count too low? See [orders missing from your GST report](/blog/shopify-orders-missing-gst-report).
+
 ## FAQ
 
 ### Can GST Pro generate GSTR-1 from Shopify orders?

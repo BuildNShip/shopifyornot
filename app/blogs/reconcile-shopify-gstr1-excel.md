@@ -140,6 +140,8 @@ If marketplace orders are in your Shopify export, see [avoiding double-counted A
 
 Refunds that cross a month end are covered in [refunded next month](/blog/credit-note-month-cancelled-orders-gst). Running two stores? See [two stores, one GSTIN](/blog/two-shopify-stores-one-gstin).
 
+If some orders aren’t in the report at all, see [why orders go missing](/blog/shopify-orders-missing-gst-report).
+
 ## FAQ
 
 ### What is GST reconciliation for a Shopify store?

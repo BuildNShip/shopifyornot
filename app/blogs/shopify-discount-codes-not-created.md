@@ -140,6 +140,8 @@ Dana’s 400 rejected codes all had the “must be unique” reason. She’d add
 
 She now downloads every batch before deleting anything, and starts large imports a few days before she needs them.
 
+To check your files before a retry, see [finding duplicate codes across CSVs](/blog/find-duplicate-discount-codes-csv).
+
 ## FAQ
 
 ### Why does my Cody batch say Partial?

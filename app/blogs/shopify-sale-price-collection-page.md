@@ -118,6 +118,8 @@ For the mugs, she turned on live pricing for the automatic campaign and tested t
 
 Now she checks every sale the same way: the collection page, one product page and the cart, in a private window.
 
+For the strikethrough price Shopify gives you, see [compare-at price explained](/blog/shopify-compare-at-price-guide).
+
 ## FAQ
 
 ### Why does my sale price show on the product page but not the collection page?

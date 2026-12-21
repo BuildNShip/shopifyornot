@@ -101,7 +101,7 @@ Because opens count, Klaviyo-attributed revenue isn’t the same as revenue Klav
 - **Revenue won’t match Shopify.** Shopify subtracts canceled and refunded orders; Klaviyo doesn’t ([Shopify data reference](https://help.klaviyo.com/hc/en-us/articles/115005080447)).
 - **Browse and cart events need identified shoppers.** Shopify’s *Added to Cart* only reaches a profile once the shopper is identified, and visitors in the EU, EEA, UK and Switzerland may not be tracked without consent ([How to enable onsite tracking for Shopify](https://help.klaviyo.com/hc/en-us/articles/4425956184731)).
 - **Coupons skip subscriptions.** Klaviyo coupon codes don’t work on subscription orders such as Recharge ([unique coupon codes for Shopify](https://help.klaviyo.com/hc/en-us/articles/115006155388)).
-- **Shopify’s own emails stay on** until you turn them off ([How to disable notification emails sent by Shopify](https://help.klaviyo.com/hc/en-us/articles/4403589811611)).
+- **Shopify’s own emails stay on.** Some can be turned off, but on most plans the [order confirmation can’t](https://help.shopify.com/en/manual/fulfillment/setup/notifications/customer-notifications), so don’t build a second one in Klaviyo that repeats it ([How to disable notification emails sent by Shopify](https://help.klaviyo.com/hc/en-us/articles/4403589811611)).
 - **Non-subscribers still count.** Checkout emails that never opted in are active profiles and add to your bill.
 
 ## Who Klaviyo suits

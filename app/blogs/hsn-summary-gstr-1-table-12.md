@@ -137,6 +137,8 @@ She keeps a one-page sheet of each product type’s HSN, unit and rate. On the f
 
 For the shipping row, see [which SAC code to use for shipping](/blog/shipping-sac-code-gst-invoice).
 
+Not sure which unit to report? See [UQC codes for common products](/blog/gst-uqc-unit-codes-shopify).
+
 ## FAQ
 
 ### Is the HSN summary mandatory for B2C sales?

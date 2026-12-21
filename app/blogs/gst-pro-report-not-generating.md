@@ -41,7 +41,7 @@ The app then processes the request and builds the file. The docs don’t say how
 
 You don’t need to have downloaded it at the time. Every report is built for the date range you choose, so pick the month you need and generate it again. The [Duplicate GSTR-1 page](https://docs.gstproindia.com/docs/duplicate-gstr-1-report-63a54f09-be83-4eb9-8a98-3cc4c6c3030b) says you can select any date range or period before generating.
 
-GST Pro’s docs don’t describe a list of earlier downloaded report files, so save each file you send your CA. If you change product settings later, check a regenerated month against the copy you filed before relying on it.
+Reports you’ve already generated are listed on the [**History** tab of **Reports & Filing**](https://docs.gstproindia.com/docs/generate-gst-reports-fcc6a981-8341-4afc-b0c7-98e41b6c4ff0), with their status and period. Click **Download** on a completed one. Still save each file you send your CA. If you change product settings later, check a regenerated month against the copy you filed before relying on it.
 
 Two things to expect in a past month:
 
@@ -101,6 +101,8 @@ Check these before assuming the report is wrong:
 
 If the app itself won’t load, see [Shopify app won’t open or shows a blank page](/blog/shopify-app-wont-open-admin).
 
+To track down each missing order, see [orders missing from your GST report](/blog/shopify-orders-missing-gst-report).
+
 ## FAQ
 
 ### Why is my GST report not generating?
@@ -109,7 +111,7 @@ Check you’re on the Startup plan or above and in Default Mode. If Automatic Fi
 
 ### How do I download last month’s GSTR-1?
 
-Open **Reports**, click **Generate Report** on the GSTR-1 report, choose last month’s dates and click **Create Report**. You can do this for any past period.
+Open **Reports**, click **Generate Report** on the GSTR-1 report, choose last month’s dates and click **Create Report**. You can do this for any past period. If you’ve generated it before, look on the **History** tab first.
 
 ### Can I add order ID or other columns to the GSTR-1 report?
 

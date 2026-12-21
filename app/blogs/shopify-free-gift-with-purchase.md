@@ -121,6 +121,8 @@ Dana’s rule is a $75 **Minimum purchase amount**, **Auto-add to cart**, one mu
 
 To stop three items earning three gifts, see [limiting a free gift to one per order](/blog/shopify-limit-free-gift-one-per-order).
 
+To let shoppers pick, see [choosing a free gift before checkout](/blog/shopify-choose-free-gift-popup). For a surprise, see [running a mystery gift](/blog/shopify-mystery-gift-promotion).
+
 ## FAQ
 
 ### How do I add a free gift to the cart automatically on Shopify?

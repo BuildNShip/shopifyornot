@@ -187,6 +187,8 @@ Check imported vouchers with your accountant before you rely on them for filing.
 
 If a voucher shows the wrong State, see [Tally wrong state fixes](/blog/tally-wrong-state-shopify-order).
 
+For item names, HSN and stock locations, see [Shopify orders and Tally stock items](/blog/tally-stock-items-godown-shopify).
+
 ## FAQ
 
 ### Which Tally version does GST Pro work with?

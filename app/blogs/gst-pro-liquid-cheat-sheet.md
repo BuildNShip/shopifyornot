@@ -126,6 +126,8 @@ To start over, turn on the **Code Editor** switch and click **Reset**. That retu
 
 Whatever you change, keep the fields [Rule 46](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter6/rule46_v1.00.html) requires on a tax invoice, including your GSTIN, HSN codes, taxable value, tax rates and amounts, and place of supply for interstate sales.
 
+For totals in words and Indian commas, see [amount in words on a GST invoice](/blog/amount-in-words-gst-invoice).
+
 ## FAQ
 
 ### What template language does GST Pro use?

@@ -128,6 +128,8 @@ At the trade show, her browser showed Pacific time, and the same schedule read 4
 
 Need a change after it’s booked? See [editing a theme you’ve already scheduled](/blog/shopify-edit-scheduled-theme).
 
+Check your apps in the new theme first: see [app blocks missing after a theme change](/blog/shopify-app-blocks-missing-new-theme).
+
 ## FAQ
 
 ### Can I schedule a Shopify theme to publish automatically?

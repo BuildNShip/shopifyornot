@@ -89,6 +89,8 @@ Run this before choosing which messages to send on WhatsApp at all. A shipping u
 
 For the rest of the setup, from consent to campaigns, see [our guide to WhatsApp for Shopify stores](/blog/whatsapp-for-shopify-stores).
 
+For how replies work day to day, see [the 24-hour window](/blog/whatsapp-24-hour-window-replies).
+
 ## FAQs
 
 ### How much does a WhatsApp business message cost?

@@ -122,6 +122,8 @@ She kept the paise on her invoices. The ₹999.01 was both halves of the tax bei
 
 For the Kochi boutique, her bookkeeper set up the rounding ledger in Tally, posted the 25 paise there with the CA’s approval, and closed the bill. She now quotes wholesale orders at whole-rupee, tax-inclusive prices, and runs sales as rupees off. When the month’s totals differ by a rupee or two, he notes it as rounding. Anything bigger, he checks order by order.
 
+If you print the total in words, [check that it still matches](/blog/amount-in-words-gst-invoice).
+
 ## FAQ
 
 ### Is rounding off compulsory on a GST invoice?

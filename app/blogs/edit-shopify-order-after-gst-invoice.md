@@ -63,7 +63,7 @@ What about a “revised invoice”? Under [section 31(3)(a)](https://taxinformat
 2. Issue the refund Shopify shows as owed.
 3. Open the credit note GST Pro prepared on the **Credit Notes** tab and send it with **Preview & send** (Startup plan or above), or download and share it.
 
-The original invoice and the credit note together show the sale and the reduction. See [credit notes and refunds in GST Pro](/blog/gst-pro-credit-notes-refunds).
+The original invoice and the credit note together show the sale and the reduction. Use the copy you saved before the edit: a reprint already shows the lower total, so sending it with a credit note could take the item off twice. See [credit notes and refunds in GST Pro](/blog/gst-pro-credit-notes-refunds).
 
 ### The total went up (item added, quantity raised)
 
@@ -96,6 +96,8 @@ The errors you may hit along the way are in [GST Pro e-invoice errors](/blog/gst
 If the invoice doesn’t match the order for some other reason, start with [GST invoice not matching the Shopify order](/blog/gst-invoice-not-matching-shopify-order).
 
 For the address steps, see [changing the shipping address on a Shopify order](/blog/change-shipping-address-shopify-order).
+
+For a refund rather than an edit, see [why the refunded item stays on the invoice](/blog/refunded-item-still-on-gst-invoice).
 
 ## FAQ
 

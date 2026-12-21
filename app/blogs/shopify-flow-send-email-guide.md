@@ -126,7 +126,7 @@ Every store also gets 500 free lifetime emails on top of any plan’s quota. Ext
 
 ## Good to know
 
-- **FlowSend doesn’t replace Shopify’s notifications.** They keep working and are still sent by Shopify. If a Flow email replaces one, the docs say to turn off the Shopify notification so customers don’t get it twice.
+- **FlowSend doesn’t replace Shopify’s notifications.** They keep working and are still sent by Shopify. If a Flow email replaces one, the docs say to turn off the Shopify notification. That isn’t always possible: Shopify’s order confirmation [can’t be turned off on most plans](https://help.shopify.com/en/manual/fulfillment/setup/notifications/customer-notifications), so give your Flow email a different job.
 - **Setup has three parts after install:** connect your SMTP, create a template, add the action to a workflow. The docs say most stores send their first email in about 10 minutes.
 
 ## How Leah uses it now
@@ -151,6 +151,6 @@ No. FlowSend’s docs say Flow is available on all current plans and FlowSend wo
 
 ### Does FlowSend replace Shopify’s order notifications?
 
-No. Shopify’s notifications keep working. You turn off any Shopify notification you replace with a Flow email.
+No. Shopify’s notifications keep working. Some can be turned off, such as **Out for delivery** and **Delivered**, but most plans can’t turn off the order confirmation.
 
 **Next:** [Install FlowSend and Send Your First Flow Email](/blog/flowsend-install-send-first-email).

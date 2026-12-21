@@ -87,6 +87,8 @@ If you print in more than one script, see [why Japanese, Korean or Arabic text g
 
 For a sharp logo and matching colors, see [adding your logo and brand colors](/blog/shopify-invoice-logo-brand-colors).
 
+For address and note problems, see [address missing or cut off](/blog/shopify-invoice-address-missing-cut-off) and [order notes not showing](/blog/order-notes-not-showing-shopify-invoice).
+
 ## FAQ
 
 ### How do I create an invoice template on Shopify with Pixi?

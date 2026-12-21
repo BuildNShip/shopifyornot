@@ -132,6 +132,8 @@ If you sell wholesale like a distributor, make the e-way bill a step in your bil
 
 If the courier panel makes its own invoice, see [which invoice number to use](/blog/shiprocket-invoice-vs-gst-invoice).
 
+For the paper that travels with the goods, see [GST invoice copies explained](/blog/gst-invoice-copies-original-duplicate-triplicate).
+
 ## FAQ
 
 ### What is the e-way bill limit?

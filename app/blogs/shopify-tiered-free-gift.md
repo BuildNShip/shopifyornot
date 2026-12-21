@@ -127,6 +127,8 @@ Her test takes three carts: one just under $50, one just over it, and one built 
 
 For a simple one-gift cap, see [limiting a free gift to one per order](/blog/shopify-limit-free-gift-one-per-order).
 
+Offering a choice? See [where shoppers can pick a free gift](/blog/shopify-choose-free-gift-popup).
+
 ## FAQ
 
 ### How do I give different free gifts at different spend levels on Shopify?

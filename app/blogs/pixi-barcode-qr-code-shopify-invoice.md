@@ -112,6 +112,8 @@ Arjun’s packing slip now has a barcode beside each item, built from the varian
 
 For a barcode label on each item, see [printing product labels from orders](/blog/print-product-labels-shopify-orders).
 
+For a QR that thanks the customer, see [thank-you notes on packing slips](/blog/shopify-packing-slip-thank-you-message-qr).
+
 ## FAQ
 
 ### How do I add a barcode to a Shopify packing slip?

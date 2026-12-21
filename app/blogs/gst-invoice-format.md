@@ -181,6 +181,8 @@ For the signature line, see [whether a GST invoice needs a signature](/blog/sign
 
 Bank details and terms aren’t on the required list. If you want them, see [how to add them](/blog/bank-details-terms-gst-invoice).
 
+For how many copies you need, see [original, duplicate and triplicate](/blog/gst-invoice-copies-original-duplicate-triplicate).
+
 ## FAQ
 
 ### How long can a GST invoice number be?

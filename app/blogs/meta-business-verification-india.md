@@ -130,6 +130,8 @@ Ananya updated her address on the GST portal and downloaded the amended certific
 
 While she waited, she kept order emails on for everyone and saved WhatsApp for shipping updates. Next time she moves, the GST record changes first, then the website, then Meta.
 
+Hoping for the tick? See [the WhatsApp blue tick in India](/blog/whatsapp-blue-tick-business-india).
+
 ## FAQ
 
 ### Is a GST certificate enough for Meta business verification?

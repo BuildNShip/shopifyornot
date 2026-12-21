@@ -64,7 +64,7 @@ On the Business plan and above, GST Pro can check the GSTIN a customer types aga
 2. In the **Cart page** card, make sure **Shopify cart (Online Store)** is selected and the app embed is enabled.
 3. Switch on **Verify GSTINs against the GST registry**, then click **Save**.
 
-A **Verify** button appears next to the GST Number field. The customer sees the registered legal name and clicks **Save GSTIN**. Cancelled or suspended numbers cannot be saved, but the customer can still check out as a regular B2C order; verification never blocks checkout. It works only with this cart page embed. The cart drawer code, the checkout field and POS collect the GSTIN without a Verify button.
+A **Verify** button appears next to the GST Number field. The customer sees the registered legal name and clicks **Save GSTIN**. Cancelled or suspended numbers cannot be saved, but the customer can still check out as a regular B2C order; verification never blocks checkout. This switch is for the cart page embed. On Shopify Plus, the [GSTIN checkout block](https://docs.gstproindia.com/docs/collect-gstins-at-checkout-bedd6166-c95a-4df6-8af1-d280d5ecbc4b) has its own **Verify** button, which is always on. The cart drawer code, the standard checkout’s company name field and POS collect the GSTIN without one.
 
 ## Method 2: Custom code in a cart drawer
 
@@ -140,7 +140,7 @@ If you’ve already filed GSTR-1 for that month, read [what to do when a custome
 
 ## Validate before you rely on it
 
-A mistyped GSTIN means the buyer cannot claim credit, and you may have to amend the invoice. Registry verification on the cart page catches most of these. For GSTINs collected any other way, remember a GSTIN is 15 characters: a 2-digit state code, the 10-character PAN, then three more characters. Check B2B GSTINs on the [GST portal’s taxpayer search](https://services.gst.gov.in/services/searchtp) before filing, especially for large orders.
+A mistyped GSTIN means the buyer cannot claim credit, and you may have to amend the invoice. Registry verification, on the cart page or in the Shopify Plus checkout block, catches most of these. For GSTINs collected any other way, remember a GSTIN is 15 characters: a 2-digit state code, the 10-character PAN, then three more characters. Check B2B GSTINs on the [GST portal’s taxpayer search](https://services.gst.gov.in/services/searchtp) before filing, especially for large orders.
 
 ## Go deeper
 
@@ -148,6 +148,8 @@ A mistyped GSTIN means the buyer cannot claim credit, and you may have to amend 
 - [GST invoices on Shopify POS](/blog/gst-invoice-shopify-pos)
 
 GSTIN turning up on orders where it shouldn’t? See [customer GSTIN on the wrong orders](/blog/customer-gstin-wrong-orders-b2b-b2c).
+
+Box not showing, or you don’t want it? See [GSTIN box missing from your cart](/blog/gstin-box-shopify-cart-missing-or-remove).
 
 ## FAQ
 
@@ -169,6 +171,6 @@ Business and above. Registry verification on the cart page is also on the Busine
 
 ### Can GST Pro check that a GSTIN is valid?
 
-Yes, on the cart page embed. Turn on Verify GSTINs against the GST registry under Customers → Collect GST Number, and customers see the registered legal name before saving.
+Yes, on the cart page embed and in the Shopify Plus checkout block, which always verifies. For the cart page, turn on Verify GSTINs against the GST registry under Customers → Collect GST Number, and customers see the registered legal name before saving.
 
 **Next:** [Set up e-invoicing](/blog/gst-pro-e-invoice-setup).

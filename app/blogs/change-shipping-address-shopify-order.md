@@ -126,6 +126,8 @@ For the first order, Dana voided the label, edited the address and bought a new 
 
 Now her order confirmation asks people to check their address and reply the same day if it’s wrong. She filters for address issues before buying labels, and she never takes a new address from a contact that isn’t on the order.
 
+If the order is right but the print isn’t, see [address missing or cut off on invoices](/blog/shopify-invoice-address-missing-cut-off).
+
 ## FAQ
 
 ### How do I change the shipping address on a Shopify order?

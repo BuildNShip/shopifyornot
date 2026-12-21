@@ -106,6 +106,8 @@ Dana created a “Club free bag” code discount in Shopify. She cut her export 
 
 The batch ended **Partial**: a handful of codes were already on a test discount she’d made months ago. She deleted those codes from the test discount in Shopify, then uploaded them again as a new batch.
 
+Working with many files? [Find duplicate codes across CSVs](/blog/find-duplicate-discount-codes-csv) first.
+
 ## FAQ
 
 ### Can I bulk import discount codes into Shopify?

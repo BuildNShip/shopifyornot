@@ -30,7 +30,7 @@ She decided to read FlowSend’s comparison before changing anything, and to kee
 
 ## Why it matters
 
-FlowSend sends your Flow emails through the provider you choose, so its docs say they come from your own domain and your provider’s reputation, not Shopify’s. A mailbox like Gmail is quickest to set up but caps daily sending. A sending service takes DNS work but is built for volume. Whichever you pick, the docs say to authenticate your domain and turn off the Shopify notification you replace.
+FlowSend sends your Flow emails through the provider you choose, so its docs say they come from your own domain and your provider’s reputation, not Shopify’s. A mailbox like Gmail is quickest to set up but caps daily sending. A sending service takes DNS work but is built for volume. Whichever you pick, the docs say to authenticate your domain and avoid sending the same message as a Shopify notification.
 
 ## When to use it
 
@@ -134,7 +134,7 @@ FlowSend’s deliverability checklist:
 
 ## Good to know
 
-- **Shopify’s notifications can’t use any of these providers.** Send the email from Flow and turn off the Shopify notification you replace.
+- **Shopify’s notifications can’t use any of these providers.** Send your own email from Flow. Shopify’s order confirmation [can’t be turned off on most plans](https://help.shopify.com/en/manual/fulfillment/setup/notifications/customer-notifications), so don’t repeat it.
 - **EU data:** the docs list Brevo, Mailgun’s EU region and SES in Frankfurt for stores that want data kept in the EU, and say this is general information, not legal advice.
 
 ## How Leah uses it now

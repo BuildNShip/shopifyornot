@@ -142,6 +142,8 @@ She didn’t repair it. She picked a Pixi design, typed in her details and match
 
 Before you switch, [back up your existing invoices](/blog/back-up-shopify-invoices).
 
+If old code prints as text, see [Liquid code showing on your invoice](/blog/liquid-code-showing-on-shopify-invoice).
+
 ## FAQ
 
 ### Is Shopify Order Printer discontinued?

@@ -106,6 +106,8 @@ We would leave the discount out of the first version and see what it recovers wi
 
 For the other pieces a store needs around its templates, see [our WhatsApp for Shopify starter guide](/blog/whatsapp-for-shopify-stores).
 
+If the form rejects it before review, see [template won’t save or submit](/blog/whatsapp-template-wont-save).
+
 ## FAQs
 
 ### How long does WhatsApp template approval take?

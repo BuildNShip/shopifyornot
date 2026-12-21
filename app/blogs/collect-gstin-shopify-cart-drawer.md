@@ -86,9 +86,9 @@ Note that `pattern` checks lowercase input as invalid. If customers type lowerca
 
 ## What about GSTIN verification?
 
-GST Pro can check a GSTIN against the official GST registry: the customer clicks **Verify**, sees the registered legal name, and cancelled or suspended numbers can’t be saved. Verification is on the Business plan and above, and it works only on the Shopify cart page through the **Collect Customer GST** app embed. You turn it on in GST Pro under **Customers → Collect GST Number** with **Verify GSTINs against the GST registry**.
+GST Pro can check a GSTIN against the official GST registry: the customer clicks **Verify**, sees the registered legal name, and cancelled or suspended numbers can’t be saved. Verification is on the Business plan and above, and it works on the Shopify cart page through the **Collect Customer GST** app embed, or in the [checkout block for Shopify Plus stores](https://docs.gstproindia.com/docs/collect-gstins-at-checkout-bedd6166-c95a-4df6-8af1-d280d5ecbc4b). For the cart page, you turn it on in GST Pro under **Customers → Collect GST Number** with **Verify GSTINs against the GST registry**.
 
-The hand-coded snippet in this guide collects the GSTIN without a **Verify** button. If you need verification, use the app embed on the cart page.
+The hand-coded snippet in this guide collects the GSTIN without a **Verify** button. If you need verification, use the app embed on the cart page, or the checkout block if you’re on Plus.
 
 Verified orders also carry two extra note attributes: `gstin_verified` and `gstin_legal_name`. GST Pro keeps them on the order for reference only. They are set by the customer’s browser, so treat them as a hint rather than proof.
 
@@ -116,6 +116,8 @@ If editing theme code is not an option, GST Pro can collect the GSTIN through Sh
 
 ![A Shopify checkout with the Company and GST Number (Optional) field in the delivery address.](/blog/gst-pro/how-to-collect-customer-b2b-gst-number-from-checkout-page-5.webp)
 
+For the cart page itself, see [GSTIN box missing or not wanted](/blog/gstin-box-shopify-cart-missing-or-remove).
+
 ## FAQ
 
 ### Why don’t GST fields show in my cart drawer?
@@ -128,7 +130,7 @@ The app embed is built for the cart page. In our experience, drawers often need 
 
 ### Can a cart drawer verify the GSTIN?
 
-Not with the hand-coded snippet. GST Pro’s **Verify** button works only on the Shopify cart page through the app embed, on the Business plan and above.
+Not with the hand-coded snippet. GST Pro’s **Verify** button works on the Shopify cart page through the app embed and in the Shopify Plus checkout block, on the Business plan and above.
 
 ### How do I validate a GSTIN in the cart?
 

@@ -116,6 +116,8 @@ Ananya added a line to her footer saying who owns and runs Saanjh Cotton Co., an
 
 Once it was approved, she asked her WhatsApp provider to re-register the number that same day. She keeps offers in her messages now, never in the name. If she rebrands, she’ll update the website before she touches WhatsApp.
 
+For the badge beside the name, see [the WhatsApp blue tick in India](/blog/whatsapp-blue-tick-business-india).
+
 ## FAQ
 
 ### How many times can I change my WhatsApp display name?

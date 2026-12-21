@@ -127,6 +127,8 @@ Accountant asking why the credit note carries the invoice’s number? See [what 
 
 For a sale and refund in different months, see [when the credit note counts](/blog/credit-note-month-cancelled-orders-gst).
 
+Customer asking why the item is still on the invoice? See [refunded item still listed](/blog/refunded-item-still-on-gst-invoice).
+
 ## FAQ
 
 ### Does GST Pro create a credit note when I cancel a Shopify order?

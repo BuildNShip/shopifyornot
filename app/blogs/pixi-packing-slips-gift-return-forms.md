@@ -88,6 +88,8 @@ To let buyers mark an order as a gift, see [sending a slip without prices](/blog
 
 To get a signature on delivery, see [making a delivery note](/blog/shopify-delivery-note).
 
+To finish the slip nicely, [add a thank-you note and QR code](/blog/shopify-packing-slip-thank-you-message-qr).
+
 ## FAQ
 
 ### How do I make a packing slip for Shopify orders in Pixi?

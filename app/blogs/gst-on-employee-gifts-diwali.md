@@ -88,6 +88,8 @@ Whatever you give at Diwali, keep a register of who got what, and reverse the cr
 - **Income tax is separate.** Gifts to staff and to business contacts can have income tax and TDS consequences; that’s your CA’s call.
 - **Credit basics:** our [input tax credit guide](/blog/input-tax-credit-shopify-sellers) covers what else is blocked under Section 17(5).
 
+For PR boxes and creators, see [free samples and ₹0 invoices](/blog/free-samples-influencer-orders-gst).
+
 ## FAQ
 
 ### Is GST payable on Diwali gifts to employees?

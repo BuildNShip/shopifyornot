@@ -104,7 +104,7 @@ The developer replied that there’s no free tier and pointed to the discounted 
 ## Limits and things to watch
 
 - **No free plan.** You pay from the first month, with only the 500 lifetime emails and the money-back guarantee as a cushion.
-- **It doesn’t switch off Shopify’s notifications.** Shopify still sends its own order confirmation and shipping emails. FlowSend’s FAQ frames its emails as additions, while its provider guides say to turn off any Shopify notification you replace. Decide which you’re doing, or customers get two emails.
+- **It doesn’t switch off Shopify’s notifications.** Shopify still sends its own order confirmation and shipping emails. FlowSend’s FAQ frames its emails as additions, while its provider guides say to turn off any Shopify notification you replace. Shopify’s order confirmation [can’t be turned off on most plans](https://help.shopify.com/en/manual/fulfillment/setup/notifications/customer-notifications), so give your Flow email a different job, or customers get the same news twice.
 - **Some features are plan-gated.** The Rich editor, backup servers, and Claude or Gemini access start at Advanced.
 - **Deliverability is on you.** FlowSend sends through your provider, so SPF, DKIM and DMARC on your domain matter. Gmail and Workspace have daily sending caps that the docs put at about 500 and 2,000.
 - **You need to be comfortable in Flow.** Triggers, conditions and variables are where the logic lives. The ready-made templates help, but someone has to own the workflows.
@@ -151,7 +151,7 @@ Not with its built-in Send internal email action, which uses fixed recipients an
 
 ### Does FlowSend replace Shopify’s order confirmation emails?
 
-Not by itself. Shopify keeps sending its notifications. If you send your own confirmation from Flow, turn off the Shopify notification you replace so customers don’t get two.
+Not by itself. Shopify keeps sending its notifications. On most plans, its order confirmation can’t be turned off, so make your Flow email add something new instead of repeating it.
 
 ### Do I need Shopify Plus for FlowSend?
 

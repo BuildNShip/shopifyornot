@@ -117,6 +117,8 @@ Orders from POS, the Shop app or draft orders don’t carry pre-order options. T
 
 Kira’s dinner set offer is **Scheduled** for two days after the next kiln opening, with **Reserve on sale**, and her mixed cart alert is on. Sam now sees two fulfillment cards and ships the planter right away. Her store uses **Dec 15, 2026** dates, and the delay email is written and waiting. Next, she wanted the pre-order button and badge to look like the rest of her shop.
 
+For regular stock, see [estimated delivery dates on Shopify](/blog/shopify-estimated-delivery-date).
+
 ## FAQ
 
 ### How do I split pre-order and in-stock items on Shopify?

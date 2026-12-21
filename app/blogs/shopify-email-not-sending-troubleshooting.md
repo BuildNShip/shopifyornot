@@ -61,7 +61,7 @@ If the email isn’t in the logs at all, FlowSend never got it. Check the workfl
 | --- | --- | --- |
 | Nothing was sent | The workflow is off, or a condition stopped it | Check the workflow is on and open its recent runs in Shopify Flow, then look for the email in the delivery logs |
 | A Liquid variable prints blank | The value is empty, or the variable isn’t available for your trigger | Check the **Variables** tab in the template editor and add a fallback |
-| The customer gets two order confirmations | Shopify still sends its own notification | Turn off the Shopify notification you replaced, or make the Flow email add something Shopify’s doesn’t |
+| The customer gets two order confirmations | Shopify still sends its own notification | Make the Flow email add something Shopify’s doesn’t. Shopify’s order confirmation [can’t be turned off on most plans](https://help.shopify.com/en/manual/fulfillment/setup/notifications/customer-notifications) |
 | Flow shows an error in the recipient field | A variable was put in Shopify’s **Send internal email**, which doesn’t allow one | Use the FlowSend action for a variable recipient |
 | Some orders fail with no address | Phone-only or POS orders have no email | Add a Flow condition that checks the email isn’t empty |
 

@@ -128,6 +128,8 @@ Dana downloaded the two old holiday themes she might reuse, then deleted the for
 
 When she saved, the **Delete Theme(s)?** window listed one old spring copy. She checked it, clicked **Delete**, and now duplicates freely before each launch.
 
+Before you publish a different theme, see [app blocks missing after a theme change](/blog/shopify-app-blocks-missing-new-theme).
+
 ## FAQ
 
 ### How many themes can a Shopify store have?

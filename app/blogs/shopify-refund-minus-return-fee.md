@@ -126,6 +126,8 @@ Dana’s return rule has an $8 flat fee and no restocking percentage. The automa
 
 She sets the fee to zero for anything damaged, like the chipped mug, and for anyone who takes store credit. For the grinder customer, she let the $8 go.
 
+For ordinary full and partial refunds, see [how to refund a Shopify order](/blog/how-to-refund-shopify-order).
+
 ## FAQ
 
 ### Can I refund less than the full amount on Shopify?

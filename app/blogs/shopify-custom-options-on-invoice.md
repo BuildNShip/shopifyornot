@@ -127,6 +127,8 @@ Nisha added the code to her packing slip and invoice, then printed three orders:
 
 She also made the name field required on the product page. Now, when she adds a new option, she places a test order and prints the slip before the product goes live.
 
+For notes rather than options, see [order notes not showing on your invoice](/blog/order-notes-not-showing-shopify-invoice).
+
 ## FAQ
 
 ### Why does the engraving show on the order but not on the invoice?

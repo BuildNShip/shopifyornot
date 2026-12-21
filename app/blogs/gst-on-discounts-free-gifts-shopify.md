@@ -109,6 +109,8 @@ Before a big sale, place one test order with each discount type and check the in
 
 If you want buyers to see the saving against MRP, here’s [how to show MRP and discount on a GST invoice](/blog/mrp-discount-on-gst-invoice).
 
+Sending products to creators? See [GST on free samples and influencer orders](/blog/free-samples-influencer-orders-gst).
+
 ## FAQ
 
 ### Is GST charged on the price before or after discount?

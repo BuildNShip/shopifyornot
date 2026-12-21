@@ -116,6 +116,8 @@ The four older years sit in a spreadsheet and a folder of invoices. When a custo
 
 Going the other way? See [exporting Shopify orders to Excel](/blog/export-shopify-orders-excel).
 
+For the people rather than the orders, see [importing customers to Shopify](/blog/shopify-import-customers-csv).
+
 ## FAQ
 
 ### Can I import orders to Shopify with a CSV?

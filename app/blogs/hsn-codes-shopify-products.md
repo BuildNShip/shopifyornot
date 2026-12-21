@@ -160,6 +160,8 @@ If you sell the same way, map codes to product types, not SKUs, and have your CA
 
 Selling tax-free goods? See [nil-rated products on Shopify](/blog/nil-rated-exempt-products-shopify). If one product’s variants need separate codes, see [different HSN codes for variants](/blog/different-hsn-for-variants-shopify).
 
+Next to the HSN sits a unit code: see [which UQC fits your products](/blog/gst-uqc-unit-codes-shopify).
+
 ## FAQ
 
 ### Where can I find the official HSN code list?

@@ -128,6 +128,8 @@ Errors from the portal itself appear in plain language with the NIC error code, 
 - **Some fields aren’t collected:** vehicle type (regular or ODC), transporter name and transport document number.
 - **E-invoice is separate.** If you need both, register the [e-invoice](/blog/gst-pro-e-invoice-setup) first, then generate the e-way bill. Both carry the same invoice number, and the IRN shows on the slip.
 
+Made a mistake on one you’ve already generated? See [how to fix a wrong transporter ID on an e-way bill](/blog/fix-e-way-bill-wrong-transporter-id).
+
 ## FAQ
 
 ### Do I need e-invoicing to generate e-way bills in GST Pro?

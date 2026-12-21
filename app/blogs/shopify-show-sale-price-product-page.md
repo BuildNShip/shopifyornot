@@ -99,6 +99,8 @@ Google reads prices from your Shopify catalog, and live pricing only changes wha
 2. Set a lower price in Shopify, with the old price in **Compare-at price**, if the feed must show the lower number.
 3. If you do that, remove those products from your campaigns, or they’re discounted twice.
 
+For the checks to run, see [fixing a Google Shopping price mismatch](/blog/google-shopping-price-mismatch-shopify-discount).
+
 ## How Dana uses it now
 
 Dana ran **Auto set-up with AI**, enabled live pricing on her automatic sale, and previewed it with a test value of 20. Her bags now show the struck-through price on the collection page. Next, she wanted a message at the top of every page saying the sale was on, which is part 12.

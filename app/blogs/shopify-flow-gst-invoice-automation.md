@@ -116,6 +116,8 @@ Above ₹50,000, goods movements may also need an e-way bill under [Rule 138](ht
 
 For more workflows beyond invoices, see [Shopify Flow Templates and Workflow Examples to Start With](/blog/shopify-flow-templates).
 
+To send your packing team their own copy, see [emailing packing slips to your warehouse automatically](/blog/email-packing-slips-warehouse-shopify).
+
 ## FAQ
 
 ### Can Shopify Flow send GST invoices?

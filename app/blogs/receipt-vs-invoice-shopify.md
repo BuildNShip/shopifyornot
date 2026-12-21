@@ -103,6 +103,8 @@ Nisha replied to the studio’s bookkeeper with the transfer amount, the date an
 
 She also changed her first question. When a buyer asks for “the receipt”, she asks: “Do you need the bill, or proof that it was paid?” Most want the invoice. For the few who want proof of payment, she has a saved reply with gaps for the amount, date and reference.
 
+Need the invoice to carry its own number? See [Shopify invoice number vs order number](/blog/shopify-invoice-number-vs-order-number).
+
 ## FAQ
 
 ### Is a Shopify order confirmation a receipt?

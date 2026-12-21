@@ -139,6 +139,8 @@ After setup, she placed a test order to Karnataka and one to another State, and 
 - **Checking a buyer’s GSTIN:** see [how to verify a GSTIN](/blog/verify-gstin-online).
 - **The rest of GST on Shopify:** see our [complete Shopify GST guide](/blog/gst-for-shopify-sellers-guide) for registration, invoices, returns and credit.
 
+To look up the two digits behind each State, use the [GST state code list](/blog/gst-state-code-list).
+
 ## FAQ
 
 ### Is GST always split 50:50 between CGST and SGST?

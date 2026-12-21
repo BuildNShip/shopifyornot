@@ -83,6 +83,8 @@ Code editing is a Plus plan feature. On lower plans, a template with code change
 
 Nisha picked an invoice design under **Final Order**, added her logo, switched the colours to her brand palette, and sent the boutique its first proper invoice. The next problem showed up at the packing table, which is where part 3 begins.
 
+If you print in more than one script, see [why Japanese, Korean or Arabic text goes missing in a PDF](/blog/invoice-pdf-missing-japanese-korean-arabic).
+
 ## FAQ
 
 ### How do I create an invoice template on Shopify with Pixi?

@@ -85,7 +85,7 @@ Shopify keeps a billing address and a shipping address on each order. Its [addre
 
 For the boutique’s order, Ananya puts the boutique’s Pune address as the billing address and the hotel as the shipping address.
 
-[GST Pro](https://apps.shopify.com/gst-invoice-pro) creates her GST invoice, with CGST+SGST or IGST split by place of supply. It also records the boutique’s GSTIN and company name (see [collecting buyer GSTIN](/blog/gst-pro-collect-gstin-b2b)). GST Pro’s docs don’t say whether the split follows the billing or shipping State when they differ. For the Pune order it doesn’t matter: Maharashtra and Goa both give IGST. For a Karnataka boutique shipping to Goa it does, so she checks one such invoice before sending it.
+[GST Pro](https://apps.shopify.com/gst-invoice-pro) creates her GST invoice, with CGST+SGST or IGST split by place of supply. It also records the boutique’s GSTIN and company name (see [collecting buyer GSTIN](/blog/gst-pro-collect-gstin-b2b)). When the billing and shipping States differ, **Tax Split Method** in GST Pro’s [tax settings](https://docs.gstproindia.com/docs/tax-settings-242f8448-4268-4faf-9cbf-9e0fea618cb0) decides which one is used. The default is the shipping address. For the Pune order it doesn’t matter: Maharashtra and Goa both give IGST. For a Karnataka boutique shipping to Goa it does, so she checks one such invoice, and asks her CA, before sending it.
 
 Her CA gets the monthly **GSTR 1 B2B** report from **Reports** (see [GSTR-1 reports in GST Pro](/blog/gst-pro-gstr1-reports)).
 
@@ -97,6 +97,8 @@ If you take orders like these, test one invoice where the billing and shipping S
 - **Check the boutique’s GSTIN:** its State code shows where it’s registered. See [how to verify a GSTIN](/blog/verify-gstin-online).
 - **Returns and refunds:** if the hotel sends cartons back, the credit note goes to the boutique, the party you invoiced. See [revised tax invoices and credit notes](/blog/revised-tax-invoice-credit-note-shopify).
 - **Shipping charges:** delivery you charge as part of the sale usually follows the goods’ rate. See [GST on shipping charges](/blog/gst-on-shipping-charges-shopify).
+
+When the buyer is billed abroad but the parcel stays in India, see [which GST applies](/blog/foreign-billing-address-indian-delivery-gst).
 
 ## FAQ
 

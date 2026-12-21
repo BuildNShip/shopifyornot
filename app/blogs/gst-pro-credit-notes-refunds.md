@@ -45,7 +45,8 @@ An order gets a credit note as soon as its payment status in Shopify is one of t
 | Refunded | Yes, for the refunded amount |
 | Partially refunded | Yes, for the refunded amount only |
 | Voided | Yes |
-| Cancelled but not refunded | No, not until the payment is refunded or voided |
+| Paid, then cancelled without a refund | No, not until the money is refunded |
+| Unpaid, then cancelled | Yes. Shopify marks it Voided |
 
 One credit note covers all the refunds on an order.
 
@@ -79,7 +80,7 @@ To get the invoice for an order that has a credit note, find the order on the **
 
 **Why a cancelled order still shows.** Cancelled orders stay in the Orders list with their Shopify payment status, such as Voided or Refunded. They are part of your records and are still needed for reports. When you use **Bulk download as ZIP**, the option **Leave out cancelled orders** keeps them out of the invoice download.
 
-**Why the invoice still shows an amount.** The invoice shows what was originally sold. For voided orders, stores that have **Include voided order amounts** in **Settings → Taxes** can choose:
+**Why the invoice still shows an amount.** The invoice shows what was originally sold. On the earlier version of GST Pro, **Include voided order amounts** in **Settings → Taxes** sets what voided orders show:
 
 - **On:** the invoice and reports show the original amounts.
 - **Off:** voided orders show zero.
@@ -122,6 +123,8 @@ The 24-hour limit comes from the e-invoice system itself. GSTN’s [e-invoicing 
 - **E-invoice credit notes aren’t automatic.** For e-invoiced B2B orders you click **Generate Credit Note** yourself.
 - **No check on your buyer.** For B2B credit notes, whether the buyer has reversed their input tax credit is outside GST Pro. Talk to your CA and the buyer.
 
+Accountant asking why the credit note carries the invoice’s number? See [what GST rules say about credit note numbers](/blog/credit-note-number-series-gst).
+
 ## FAQ
 
 ### Does GST Pro create a credit note when I cancel a Shopify order?
@@ -130,7 +133,7 @@ Not by itself. The credit note is created when the order is refunded, partially 
 
 ### Why does a refunded order still show its invoice with the full amount?
 
-GST Pro keeps the original invoice because the sale happened. The credit note reverses it. For voided orders, **Include voided order amounts** in **Settings → Taxes** controls whether the amounts show.
+GST Pro keeps the original invoice because the sale happened. The credit note reverses it. On the earlier version of GST Pro, **Include voided order amounts** in **Settings → Taxes** controls whether a voided order’s amounts show.
 
 ### Why is there a credit note in my report with no sale in the same month?
 

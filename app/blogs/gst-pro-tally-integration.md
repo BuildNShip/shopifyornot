@@ -127,7 +127,7 @@ From the Gateway of Tally, click **GST Pro**. The docs list three import options
 | Option | What it imports |
 | --- | --- |
 | **Sales** | Sales orders for a date range |
-| **Credit Note** | Refund and return orders for a date range |
+| **Credit Note** | Credit notes for orders placed in a date range that were later refunded or cancelled |
 | **Single Loader** | One order, by its order number |
 
 ![The Gateway of Tally with the GST Pro menu item highlighted and an arrow pointing to it.](/blog/gst-pro/tally-integration-14.webp)
@@ -145,7 +145,7 @@ From the Gateway of Tally, click **GST Pro**. The docs list three import options
 
 GST Pro sends the orders to Tally and the sales vouchers are created automatically. A summary then shows the total records processed and the total vouchers created. Compare those two numbers with what you expected before you move on.
 
-Credit notes work the same way from the **Credit Note** option, for refund and return orders in a date range. The docs don’t give separate steps for it. For how GST Pro creates credit notes from refunds, see [credit notes and revised invoices](/blog/revised-tax-invoice-credit-note-shopify).
+Credit notes work the same way from the **Credit Note** option, with one catch: the date range is matched against the **order date**, not the refund date. A June refund on a May order is imported only if the range includes the day the order was placed. For a refund on an older order, use the single-order import. For how GST Pro creates credit notes from refunds, see [credit notes and revised invoices](/blog/revised-tax-invoice-credit-note-shopify).
 
 ### Import a single order
 
@@ -171,6 +171,8 @@ The docs list four checks to run before you import:
 - **The extension is loaded.** If the GST Pro menu is missing from the Gateway of Tally, the TDL file did not load. Repeat Step 4.
 - **You are online.** Every import needs an active internet connection.
 - **The date range has orders.** Check that the range you enter contains valid orders.
+
+If the totals still don’t agree, work through [the Tally and Shopify mismatch checks](/blog/tally-not-matching-shopify-sales).
 
 ## What it doesn’t do
 
@@ -199,7 +201,7 @@ The extension isn’t loaded. Go to Help → TDL & Add-ons → Manage Local TDLs
 
 ### Can I import refunds into Tally?
 
-Yes. The Credit Note option imports refund and return orders for a date range.
+Yes. The Credit Note option imports credit notes for orders placed in the date range you enter, even if the refund came later.
 
 ### Can I import just one Shopify order?
 

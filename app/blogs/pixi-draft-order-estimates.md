@@ -104,6 +104,8 @@ The full field list is in [part 8](/blog/pixi-shopify-flow-send-document).
 
 When a boutique asks for a quote, Nisha builds a draft order in Shopify, checks the estimate preview, and quick sends it from More actions. Once the boutique says yes, the same draft becomes the order. With the paperwork working, her next wish was to make every document look properly hers.
 
+If the buyer pays later, see [Net 30 invoices on Shopify](/blog/shopify-net-30-invoice).
+
 ## FAQ
 
 ### How do I send a quote from a Shopify draft order?

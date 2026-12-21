@@ -59,6 +59,8 @@ Then test around the threshold in the market you are changing:
 
 The last one catches a common surprise. A discount can change the subtotal, so check what shipping options appear at checkout once the promotion is applied.
 
+If the offer doesn’t show at checkout, see [free shipping discount not applying](/blog/shopify-free-shipping-discount-not-working).
+
 ## Step 5: Measure profit, not just order value
 
 After launch, track contribution per order and checkout completion. Average order value is worth watching, but it is not the test. A threshold can raise order value and lower profit at the same time, as the example above shows.

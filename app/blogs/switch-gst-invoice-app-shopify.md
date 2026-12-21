@@ -51,7 +51,7 @@ Both are acceptable. What is not acceptable is a gap or a repeated number within
 
 ## Continue the series in GST Pro
 
-1. Go to **GST Pro → Settings → General > Custom invoice numbers**.
+1. In GST Pro, go to **Settings → Invoice number & formatting** and choose **Custom invoice numbers**.
 
    ![The Invoice number format setting in GST Pro with Custom Invoice Numbers selected and a table of financial years.](/blog/gst-pro/customize-invoice-number-1.webp)
 
@@ -98,6 +98,8 @@ In the month you switch, part of your invoices are in each app. For that month:
 Do not use GST Pro’s [Automatic Filing](/blog/gst-pro-push-gstr1-gst-portal) for the switching month. It builds the GSTR-1 for the whole month from all your Shopify orders, including those the old app invoiced, so its numbers would not match the invoices customers actually received.
 
 From the next month, GST Pro covers everything. Watch for refunds on old-app orders in later months, which GST Pro reports as credit notes in the month of the refund.
+
+Found a gap in the numbers after switching? See [whether skipped GST invoice numbers are a problem](/blog/skipped-gst-invoice-numbers).
 
 ## FAQ
 

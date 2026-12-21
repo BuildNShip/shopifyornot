@@ -122,6 +122,8 @@ If shoppers start leaving at checkout after you add a limit, our guide to [aband
 - **Setting a minimum without the math.** Find the order size where you break even first.
 - **Hiding limits until checkout.** Show them on the product page and cart.
 
+For how discounts affect that total, see [minimum spend before or after discounts](/blog/shopify-minimum-spend-before-after-discount).
+
 ## FAQ
 
 ### Can I set a minimum order amount on Shopify without an app?

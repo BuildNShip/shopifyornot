@@ -104,6 +104,8 @@ Whichever way you list a bundle, decide the tax treatment first, then set up the
 - **Exempt items in a hamper:** if one item may be exempt, ask your CA how the highest-rate rule applies to the hamper.
 - **Gift cards in a hamper:** these follow separate rules; see [GST on Shopify gift cards and vouchers](/blog/gst-on-gift-cards-vouchers-shopify).
 
+Putting food in the hamper? Check [the FSSAI number rules for invoices](/blog/fssai-number-on-invoice).
+
 ## FAQ
 
 ### What is the GST rate on a gift hamper?

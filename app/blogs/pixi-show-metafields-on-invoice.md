@@ -116,6 +116,8 @@ Then list them in Liquid:
 
 Nisha’s invoice template had metafield settings, so she added burn time and wax type with Add Metafield and didn’t touch any code. Boutique buyers now see both on every invoice, and Arjun sees them on his slip. Her next request came from Arjun himself: he wanted something he could scan.
 
+Choices from a product-options app aren’t metafields. See [showing custom options on a Shopify invoice](/blog/shopify-custom-options-on-invoice).
+
 ## FAQ
 
 ### How do I show metafields on a Shopify invoice?

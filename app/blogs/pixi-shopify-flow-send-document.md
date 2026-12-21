@@ -125,6 +125,8 @@ To copy in everyone at a B2B company, see [emailing invoices to every company co
 
 Every paid B2B order now emails the invoice to the buyer, with their accounts team copied in, without Nisha touching it. Retail stays on the order confirmation link. Next, she turned to the packing table, where weekend market orders were piling up faster than Arjun could print them.
 
+You can also use this to [send invoices in your customer’s language](/blog/shopify-invoice-translation-by-country).
+
 ## FAQ
 
 ### How do I send invoices with Shopify Flow?

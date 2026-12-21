@@ -105,6 +105,8 @@ If you add return fees, check one refund end to end: Shopify’s refund, the cre
 - **Late payment fees.** Circular 178 treats a fee for paying late as ancillary to the main supply, taxed at the same rate. On that reasoning, a late fee on a boutique’s overdue invoice would take the rate of the goods.
 - **Lost or damaged parcels.** RTOs and write-offs are a different topic: see [GST on lost, damaged and RTO shipments](/blog/gst-lost-damaged-rto-shipments).
 
+For the refund screen itself, see [how to refund minus a return fee on Shopify](/blog/shopify-refund-minus-return-fee).
+
 ## FAQ
 
 ### Is GST payable on cancellation charges?

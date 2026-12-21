@@ -85,6 +85,8 @@ The banner shows only on product pages of products under **Customer buys**, and 
 
 With **Multiple rules** on, Hype auto-adds only the gifts of the first **Auto-add to cart** rule the cart meets, so add the rule with the highest minimum first. If a shopper adds the gift of another rule the cart also meets, checkout discounts it too ([docs](https://discount-docs.usehype.com/docs/gift-with-purchase-89e7ed6a-54cf-4b5d-befe-fc7f0adf7857)).
 
+For a worked example, see [tiered free gifts on Shopify](/blog/shopify-tiered-free-gift).
+
 ## Gifts on code and link campaigns
 
 On a code campaign, Hype adds the gift once the code is on the cart. A code typed only at checkout doesn’t add it. A link campaign keeps the code applied while the shopper browses, so it suits an email-list gift.
@@ -110,6 +112,8 @@ Click **Save**. The example suits a theme that redraws on a `cache.cart_render` 
 - **The gift isn’t added?** Check **Customer gets**, the cart against **Customer buys**, and the gift’s stock.
 - **The gift stays at full price?** Another product discount may already be on that line. Exclude the gift from the other discount.
 - **At POS,** gift auto-add doesn’t run. Staff add the gift to the sale.
+
+Set up but nothing lands in the cart? See [why a free gift isn’t added on Shopify](/blog/shopify-free-gift-not-added-to-cart).
 
 ## How Dana uses it now
 

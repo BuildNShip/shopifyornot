@@ -90,6 +90,8 @@ The docs don’t show an “exclude customers” list. What you can do, under **
 
 Shopify allows 100 segments on one discount code, but only 5 on one automatic discount. And Shopify adds a customer to a segment only after their first order, so a first-time buyer may not match yet.
 
+If those customers are wholesale buyers, see [keeping retail discounts off B2B customers](/blog/shopify-exclude-b2b-from-discounts).
+
 ## How Dana uses it now
 
 Dana opened the 15% discount, the one covering **All products and collections**, and excluded the gift box collection and the single-origin beans there too. Each product was now in one discount. She cleared Hype’s cache, placed a second test order in a private window, and the gift box came through at full price. Her rule now: anything in two discounts gets excluded from the broader one.

@@ -66,6 +66,8 @@ GST Pro also produces packing slips: a list of items without prices, for the war
 
 If one invoice keeps running onto a second sheet, see [how to fit a GST invoice on one page](/blog/gst-invoice-two-pages-one-page).
 
+Using a label printer? See [printing a GST invoice on a 4x6 thermal label](/blog/gst-invoice-4x6-thermal-label).
+
 ## FAQ
 
 ### How do I print multiple GST invoices on Shopify?

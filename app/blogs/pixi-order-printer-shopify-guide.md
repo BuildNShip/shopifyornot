@@ -95,6 +95,8 @@ Nisha installed Pixi and made a short list: an invoice for the boutique, a packi
 
 Not sure which document a customer is asking for? See [receipt vs invoice on Shopify](/blog/receipt-vs-invoice-shopify).
 
+Coming from Shopify’s own app? See [moving from Shopify Order Printer](/blog/switch-shopify-order-printer-to-pixi).
+
 ## FAQ
 
 ### What is Pixi Order Printer?

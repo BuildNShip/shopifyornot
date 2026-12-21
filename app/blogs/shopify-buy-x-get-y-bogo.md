@@ -53,6 +53,8 @@ These rows come from Hype’s “Which discount type should I use?” page:
 
 The last row is a regular free gift ([part 6](/blog/shopify-free-gift-with-purchase)).
 
+If the second item is discounted rather than free, see [buy one, get one 50% off](/blog/shopify-buy-one-get-one-half-off).
+
 ## How to set up buy X get Y on Shopify
 
 Start with a Gift with Purchase discount on the campaign’s **Discount** step:

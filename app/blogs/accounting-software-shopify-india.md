@@ -124,6 +124,8 @@ Whatever you choose, test it with one real month of your own reports before you 
 - **Switching mid-year:** carry opening balances and keep invoice numbering unique. See [switching GST invoice apps](/blog/switch-gst-invoice-app-shopify).
 - **Invoice fields:** see [what a GST invoice must show](/blog/gst-invoice-format).
 
+Using Zoho Books? See [two ways to get Shopify’s GST data into Zoho Books](/blog/shopify-zoho-books-gst).
+
 ## FAQ
 
 ### Do I need accounting software if my CA files my GST returns?

@@ -31,12 +31,12 @@ Keep that 16-character limit in mind when you choose a prefix. `INV/2026-27/0000
 
 ## Set up your invoice series
 
-1. Go to **GST Pro → Settings → General > Custom invoice numbers**.
+1. In GST Pro, go to **Settings → Invoice number & formatting** and choose **Custom invoice numbers**.
 
    ![The Invoice number format setting in GST Pro with Custom Invoice Numbers selected and a table of financial years.](/blog/gst-pro/customize-invoice-number-1.webp)
 
 2. Pick the financial year to edit, or click **Add** to set up a new one.
-3. Enter a **prefix** and **suffix**, and the first invoice number.
+3. Enter a **prefix** and **suffix**. To run your own series instead of Shopify’s order numbers, turn on **Start with custom number every financial year** and enter the **First invoice number**.
 4. Check the **preview** and adjust until the sample looks right, then save.
 
    ![The Add new invoice format dialog in GST Pro with prefix, suffix, first invoice number, and a preview.](/blog/gst-pro/customize-invoice-number-2.webp)
@@ -75,11 +75,13 @@ Print the invoice for that order to confirm before going live.
 
 - [Switching GST invoice apps mid-year](/blog/switch-gst-invoice-app-shopify)
 
+Format saved but the order number still prints? See [why your custom invoice number isn’t showing](/blog/custom-invoice-number-not-showing).
+
 ## FAQ
 
 ### Can I add a prefix to GST invoice numbers in GST Pro?
 
-Yes. Go to Settings → General > Custom invoice numbers and add a prefix and suffix.
+Yes. Go to **Settings → Invoice number & formatting**, choose **Custom invoice numbers** and add a prefix and suffix.
 
 ### Can the invoice number restart every financial year?
 

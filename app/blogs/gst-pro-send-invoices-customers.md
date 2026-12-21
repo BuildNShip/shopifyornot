@@ -152,6 +152,8 @@ Invoices can also go out on WhatsApp through Wavy, a third-party WhatsApp app th
 - [Bulk print GST invoices](/blog/bulk-print-gst-invoices-shopify)
 - [Invoice download button in customer accounts](/blog/shopify-invoice-download-button-customer-accounts)
 
+Away from your desk? See [how to print or share a Shopify invoice from your phone](/blog/print-shopify-invoice-from-phone).
+
 ## FAQ
 
 ### How do I email GST invoices automatically from my own address?

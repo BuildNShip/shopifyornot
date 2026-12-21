@@ -112,6 +112,8 @@ She still wanted the returns note, so she put it on her list for when she moves 
 
 If you do move to Plus, the [Pixi AI guide](/blog/pixi-ai-template-editor) and the [Liquid and schema guide](/blog/pixi-liquid-schema-custom-templates) cover what you can do next.
 
+If the invoice prints but some products aren’t on it, see [items missing from a large order’s invoice](/blog/shopify-invoice-missing-items-large-orders).
+
 ## FAQ
 
 ### Why is the print button disabled on my Pixi template?

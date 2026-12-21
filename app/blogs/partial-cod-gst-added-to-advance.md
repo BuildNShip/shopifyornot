@@ -144,6 +144,8 @@ With partial COD, the customer has already paid the advance, so a returned parce
 5. She opened the new order’s GST Pro invoice: ₹1,000 taxable value, ₹50 GST, ₹1,050 total.
 6. She refunded the extra ₹5 on the few orders that came through before the fix. GST Pro created a credit note for each refund, and she turned on **Credit Notes** under **Automation** so customers got them by email.
 
+If the parcel is refused and you keep the money, see [GST on the advance when a partial COD order is cancelled](/blog/partial-cod-cancelled-gst-on-advance).
+
 ## FAQ
 
 ### Why is GST added only to the partial COD advance and not to my prepaid orders?

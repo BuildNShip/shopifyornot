@@ -91,6 +91,8 @@ GST Pro’s docs don’t say which date prints on the standard invoice, or wheth
 
 If you’d rather invoice at dispatch, that works too, as long as every invoice is issued on or before the day the parcel leaves.
 
+If an order leaves in more than one box, see [one GST invoice or two for a partial shipment](/blog/partial-shipment-gst-invoice).
+
 ## FAQ
 
 ### Should the GST invoice date be the order date or the dispatch date?

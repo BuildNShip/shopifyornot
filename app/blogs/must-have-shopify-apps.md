@@ -113,7 +113,7 @@ For setup steps, see [Start an Affiliate Program With Shopify Collabs](/blog/sho
 
 ## Invoices: GST Pro and Pixi (our apps)
 
-Shopify’s own Order Printer app page said “This app is not currently available on the Shopify App Store” when we checked. So for invoices, you’ll need a third-party app. Here are the two we build, and who each one is for.
+Shopify’s own Order Printer app page said “This app is not currently available on the Shopify App Store” when we checked. Shopify can print basic invoices and packing slips from its own admin, using the [order document templates](https://help.shopify.com/en/manual/fulfillment/managing-orders/printing-orders) under **Settings → Shipping and delivery**. You need an app for GST invoices, or for PDFs emailed automatically. Here are the two we build, and who each one is for.
 
 - **[GST Pro](https://apps.shopify.com/gst-invoice-pro) (our app)** is for Indian stores that must issue GST invoices. According to its App Store listing, December 2026, the free plan covers up to 50 orders a month, with automatic IGST or CGST/SGST and several invoice templates. Paid plans add bulk printing, invoice emails, GSTR-1 reports and e-invoicing. Our [GST Pro review](/blog/gst-pro-shopify-app-review) covers the plans in detail, including when a cheaper app suits you better.
 - **[Pixi](https://apps.shopify.com/pixi-order-printer) (our app)** is an order printer for invoices, packing slips, receipts and quotes, for stores anywhere. According to its App Store listing, December 2026, its free plan prints your first 100 orders each month and is limited to stores on Shopify’s Basic plan. Paid plans add unlimited orders and email sending. The [Pixi guide](/blog/pixi-order-printer-shopify-guide) walks through setup.
@@ -150,4 +150,4 @@ There’s no right number. Install an app when it does a job your admin can’t,
 
 ### Does Shopify have its own invoice app?
 
-When we checked in December 2026, Shopify’s Order Printer app page said it was not currently available on the App Store. Most stores now use a third-party invoice app.
+When we checked in December 2026, Shopify’s Order Printer app page said it was not currently available on the App Store. Shopify’s admin can print basic invoices without an app. For GST invoices or automatic PDF emails, you need a third-party app.

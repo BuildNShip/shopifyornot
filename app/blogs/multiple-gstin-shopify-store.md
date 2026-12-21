@@ -74,7 +74,9 @@ To avoid splits, Shopify’s guide suggests [order routing rules](https://help.s
 - **E-way bills.** The [e-way bill guide](https://docs.gstproindia.com/docs/generate-e-way-bills-from-orders-dfbdcf2c-d1e0-4cba-a142-33ea57c577f1) asks you to pick the GSTIN the invoice was raised from, and shows an error if it doesn’t match the order’s invoice supplier GSTIN. Orders shipped in multiple parcels aren’t supported yet. See [e-way bills in GST Pro](/blog/gst-pro-e-way-bill-shopify).
 - **GSTR-1 filing.** The [automatic filing guide](https://docs.gstproindia.com/docs/push-gstr-1-to-the-gst-portal-automatic-filing-1643baef-046b-4486-84d4-1839a7b5cebc) says stores with multiple GSTINs get one filing per GSTIN.
 
-GST Pro’s docs don’t cover whether invoice numbering runs separately per GSTIN, how a split order is invoiced, or what happens to an invoice when a fulfilment location changes. Ananya placed a test order from each location, and one split order, then checked the GSTIN, series and tax head on each invoice. For anything unclear, she asked GST Pro support before going live.
+If one order is split between two locations, the whole invoice uses one of them: the first location that still has items to fulfil, per the [locations and GSTINs guide](https://docs.gstproindia.com/docs/store-address-locations-and-multiple-gstins-f82250e6-c39f-4bc0-a610-709860848ee7). When two GSTINs supply one order, see [one GST invoice or two](/blog/partial-shipment-gst-invoice).
+
+We didn’t find the docs saying whether invoice numbering runs separately per GSTIN. Ananya placed a test order from each location, and one split order, then checked the GSTIN, series and tax head on each invoice. For anything unclear, she asked GST Pro support before going live.
 
 **Month-end.** Her CA files GSTR-1 and GSTR-3B separately for each GSTIN (see [GST return filing dates](/blog/gst-return-filing-dates)).
 

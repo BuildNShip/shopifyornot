@@ -46,7 +46,7 @@ GST Pro’s docs don’t describe a list of earlier downloaded report files, so 
 Two things to expect in a past month:
 
 - **Refunds sit in the month they were made.** The [credit notes page](https://docs.gstproindia.com/docs/credit-notes-and-cancelled-orders-in-gst-pro-75f1be37-8312-49b5-bd36-23a7b9371443) says a refund is reported in the month of the refund, not the month of the sale. A March sale refunded in April shows as a credit note in April.
-- **Voided orders.** Stores with **Include voided order amounts** in **Settings → Taxes** can choose: on, reports show the original amounts; off, voided orders show zero.
+- **Voided orders.** On the earlier version of GST Pro, **Include voided order amounts** in **Settings → Taxes** decides: on, reports show the original amounts; off, voided orders show zero.
 
 ## 4. Automatic Filing is stuck or failed
 

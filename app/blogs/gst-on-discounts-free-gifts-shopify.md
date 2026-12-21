@@ -107,6 +107,8 @@ Before a big sale, place one test order with each discount type and check the in
 - **Gift cards are different:** a gift card is a voucher, not a discount. See [GST on Shopify gift cards and vouchers](/blog/gst-on-gift-cards-vouchers-shopify).
 - **Setup first:** rates and home State need to be right before discount math works. See the [GST Pro setup guide](/blog/gst-pro-setup-guide-shopify).
 
+If you want buyers to see the saving against MRP, here’s [how to show MRP and discount on a GST invoice](/blog/mrp-discount-on-gst-invoice).
+
 ## FAQ
 
 ### Is GST charged on the price before or after discount?

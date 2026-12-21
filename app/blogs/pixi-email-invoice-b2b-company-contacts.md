@@ -124,6 +124,8 @@ Nisha replaced the typed-in address with the loop and tested it on the hotel gro
 
 Now, when someone joins or leaves the hotel’s accounts team, she updates the company’s contacts in Shopify and leaves the workflow alone.
 
+Does the buyer’s accounts team need a purchase order reference? See [adding a PO number to a Shopify B2B invoice](/blog/po-number-on-shopify-invoice).
+
 ## FAQ
 
 ### Can Shopify send a B2B invoice to more than one email?

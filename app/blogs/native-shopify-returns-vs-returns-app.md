@@ -54,6 +54,8 @@ Compare the recurring cost of an app with the staff work that remains without it
 
 For the setup itself, use the [self-serve returns setup guide](/blog/shopify-self-serve-returns-by-market) to test market rules. If domestic Canada is in scope, the [Canadian return labels guide](/blog/shopify-canada-return-labels) covers Shopify-generated labels.
 
+If you charge for returns, see [how to refund minus a return fee on Shopify](/blog/shopify-refund-minus-return-fee).
+
 ## FAQs
 
 ### Does Shopify’s built-in self-serve flow handle exchanges?

@@ -70,7 +70,7 @@ Shopify’s tax lines are one record; the GST invoice is another. [GST Pro](http
 
 **Check:** the GSTIN in **Settings → General** belongs to your home State, and the store address in **Settings → Addresses** is in that State. If you invoice from more than one GSTIN, each location needs its own GST number: under **Settings → Locations** (turn on **My store has multiple GST Numbers**) or **Settings → Addresses**, depending on which page your settings show.
 
-GST Pro’s docs don’t say whether its split follows the billing or shipping State when the two differ. So after any change, test both cases yourself (below).
+When the billing and shipping States differ, **Tax Split Method** in GST Pro’s [tax settings](https://docs.gstproindia.com/docs/tax-settings-242f8448-4268-4faf-9cbf-9e0fea618cb0) decides which one is used. The default is the shipping address. After any change, test both cases yourself (below).
 
 ## How Ananya handles it on Shopify
 

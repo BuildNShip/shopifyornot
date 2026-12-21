@@ -28,6 +28,8 @@ Most app charges are billed through Shopify, not by the app developer directly:
 
 To see what you’ve been charged, go to **Settings** > **Billing** in your Shopify admin. **View current charges** shows what’s pending; **Past bills** shows what you’ve paid. For a single app, go to **Settings** > **Apps**, open the app and check its **Billing and usage charges** section. It shows the plan, its status, the billing cycle and any free trial.
 
+Paying from India? See [whether you can pay your Shopify bill with UPI](/blog/pay-shopify-bill-upi-india).
+
 ## How the 30-day cycle works
 
 Your Shopify subscription is invoiced every 30 days and paid in advance. Each app with a subscription has its **own** 30-day cycle, which usually doesn’t line up with your Shopify bill.
@@ -98,6 +100,8 @@ The limit counts orders placed in the calendar month, not invoices printed. Past
 **Still billed?** The subscription doesn’t stop because you stopped printing invoices. Check the active plan in **Plans and Pricing**, find the charge and its date in **Settings** > **Billing**, and unsubscribe if you don’t need the paid plan. If it still doesn’t make sense, message us on chat with the date of the charge.
 
 For whether GST applies to these charges and how your CA should book them, see [GST on Shopify fees and app subscriptions](/blog/gst-on-shopify-fees-app-subscriptions).
+
+If an app’s plan depends on order volume, check [what importing old orders changes](/blog/import-old-orders-shopify) first.
 
 ## FAQ
 

@@ -84,7 +84,7 @@ If the customer is charged more than the price at checkout, for example a ₹100
 ## The total itself is different
 
 - **Refunded or cancelled orders.** The invoice keeps the original sale; the reversal is on a credit note. Cancelling without a refund creates no credit note until the payment is refunded or voided, per the docs on [credit notes and cancelled orders](https://docs.gstproindia.com/docs/credit-notes-and-cancelled-orders-in-gst-pro-75f1be37-8312-49b5-bd36-23a7b9371443). See [credit notes and refunds in GST Pro](/blog/gst-pro-credit-notes-refunds).
-- **Voided orders.** Stores with **Include voided order amounts** in **Settings → Taxes** choose whether voided orders show the original amounts or zero.
+- **Voided orders.** On the earlier version of GST Pro, **Include voided order amounts** in **Settings → Taxes** sets whether voided orders show the original amounts or zero.
 - **Export orders.** With **International / Export orders should have zero GST** on, orders shipped outside India get 0% GST, and GST isn’t included in the invoice totals.
 
 ## A paisa or two off: rounding
@@ -94,6 +94,8 @@ When tax is worked out line by line and each line is rounded to the paisa, the l
 Example: three items at ₹99 each, GST included at 18%. Each line’s tax is ₹15.10, so the lines add to ₹45.30. Tax on the ₹297 together is ₹45.31.
 
 A ₹0.01 difference between the invoice and another report is usually this. A difference of rupees isn’t, so go back to the causes above.
+
+For the rule itself, see [GST invoice round off](/blog/gst-invoice-round-off).
 
 ## Check one order end to end
 

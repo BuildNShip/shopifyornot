@@ -123,6 +123,8 @@ For a saving on a pair, see [discounts when two products are bought together](/b
 
 For a surprise item as the reward, see [mystery gift promotions](/blog/shopify-mystery-gift-promotion).
 
+For what to refund when one item comes back, see [returns on discounted orders](/blog/shopify-return-discounted-order).
+
 ## FAQ
 
 ### How do I set up a BOGO discount on Shopify?

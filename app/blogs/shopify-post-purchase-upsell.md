@@ -91,7 +91,8 @@ Per the docs, Shopify skips this page when:
 - The customer pays with an installment or wallet service, such as Klarna, Apple Pay or Google Pay.
 - The customer pays with a gift card or anything other than a credit card.
 - Your payment provider needs the card’s security code kept, such as Braintree or Eway.
-- The order has duties and multiple currencies, is for local delivery, or is under $0.50.
+- The customer pays in a currency other than your store’s default, or the order has duties ([Shopify’s developer docs](https://shopify.dev/docs/apps/build/checkout/product-offers)).
+- The order is for local delivery or is under $0.50.
 - The order comes from a sales channel other than the Online Store.
 - Shopify is under extreme load, such as during a flash sale.
 
@@ -126,6 +127,8 @@ You can’t undo this. Orders that already include the upsell don’t change. To
 ## How Dana uses it now
 
 Dana’s upsell offers the $8 filters to orders that include the dripper, on the post-purchase page. Since some of her customers pay with Apple Pay, she’s adding a thank-you offer next.
+
+For what to offer, see [post-purchase upsell ideas by product type](/blog/shopify-post-purchase-upsell-ideas).
 
 ## FAQ
 

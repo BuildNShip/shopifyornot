@@ -100,6 +100,8 @@ To set the tags up automatically first, see [Shopify Flow Tags: Auto-Tag Custome
 
 List still in a spreadsheet? See [importing customers with a CSV](/blog/shopify-import-customers-csv).
 
+To bring back people who stopped ordering, see [win-back discounts](/blog/shopify-win-back-discount).
+
 ## FAQ
 
 ### Can I email all Shopify customers with a specific tag?

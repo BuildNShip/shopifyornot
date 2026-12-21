@@ -137,6 +137,8 @@ Dana switched the campaign off, honored the early orders and set the start again
 
 Now she keeps one line at the top of her sale plan: “All times New York.” Next to each item she notes whose clock it uses. She also does her scheduling before she travels, not from a hotel.
 
+Running the same hours every week? See [happy hour sales on autopilot](/blog/shopify-happy-hour-discount).
+
 ## FAQ
 
 ### What time zone do Shopify discounts use?

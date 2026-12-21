@@ -103,6 +103,8 @@ Each stage offers something different. Change one stage at a time so you can tel
 - **Fulfilling unpaid items.** If your thank-you offer uses a separate payment, check payment status first.
 - **Ignoring skipped orders.** Wallet, installment and non-Online Store orders don’t see the post-purchase page.
 
+For product ideas, see [post-purchase upsells by product type](/blog/shopify-post-purchase-upsell-ideas).
+
 ## FAQ
 
 ### Is a post-purchase upsell better than a cart upsell?

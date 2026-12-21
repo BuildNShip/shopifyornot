@@ -142,6 +142,8 @@ Suppression also matters for your bill. Klaviyo prices by active profiles, and o
 
 Dana didn’t yet have the 500 ordering customers predictive analytics needs, so she estimated her cycle from how long a bag lasts, plus leeway. Campaigns now go to her engaged segment, and she suppresses sunset-tagged profiles monthly.
 
+Not using Klaviyo? See [win-back discounts with Shopify’s own tools](/blog/shopify-win-back-discount).
+
 ## FAQ
 
 ### What triggers a Klaviyo winback flow?

@@ -121,6 +121,8 @@ The line behaves as one item: changing its quantity changes every product in it,
 
 Dana’s “Pick your pairing” set has two categories: “Coffee” (min 1, max 1) with her whole-bean bags, and “Ceramics” (min 1, max 2) with mugs and a carafe, with **Allow multiple units of the same product** ticked. It’s priced with a 15% **Percentage discount** and shows on her coffee pages, next to the fixed set.
 
+For a “pick any 4” sample set, see [building a starter kit](/blog/shopify-starter-kit-bundle).
+
 ## FAQ
 
 ### How do I make a build your own bundle on Shopify?

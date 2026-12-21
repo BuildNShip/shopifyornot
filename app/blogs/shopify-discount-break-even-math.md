@@ -115,6 +115,8 @@ None of this says gifts or bundles always win. It says you should price the offe
 - **Counting the gift at retail.** Use what it costs you.
 - **Ignoring per-order costs.** They make every discount more expensive than the table shows.
 
+To choose the offer type, see [percent off or dollars off](/blog/shopify-percentage-vs-dollar-off) and [free shipping or 10% off](/blog/shopify-free-shipping-vs-discount).
+
 ## FAQ
 
 ### What’s the formula for discount break-even?

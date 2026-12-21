@@ -127,6 +127,8 @@ Dana sent the warehouse the contents of the 14 waiting orders in a short table, 
 
 Her test order came back with five filter packs, as it should. Now no bundle goes live until the warehouse has the mapping table and has sent back the right totals for one test order.
 
+For partial returns, see [returning one item from a bundle](/blog/shopify-return-one-item-from-bundle).
+
 ## FAQ
 
 ### Do Shopify bundles have their own SKU?

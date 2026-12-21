@@ -119,6 +119,8 @@ Dana’s Black Friday campaign now holds three discounts: the Multi Products Dis
 
 Code accepted but nothing comes off? See [how to find the cause](/blog/shopify-discount-code-accepted-no-discount).
 
+If both offers hit one product, see [two discounts on the same item](/blog/shopify-two-discounts-same-item).
+
 ## FAQ
 
 ### Why are my Shopify discounts not combining?

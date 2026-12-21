@@ -128,6 +128,8 @@ Dana sent the café its $90 by bank transfer the same day, then added the transf
 
 For damaged coffee, she clears **Restock items** every time, so her stock count doesn’t include a bag in someone’s trash.
 
+For a missed code, see [customer forgot the discount code](/blog/shopify-customer-forgot-discount-code). For a sale order, see [refunds on discounted orders](/blog/shopify-return-discounted-order).
+
 ## FAQ
 
 ### Can I undo a refund on Shopify?

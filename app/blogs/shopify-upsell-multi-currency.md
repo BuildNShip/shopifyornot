@@ -16,7 +16,7 @@ If your store sells in more than one currency, the discount type you pick for an
 
 We’re a Shopify agency, and we don’t build Hype Upsell or have any tie to its developer. This guide is an independent walkthrough based on [Hype Upsell’s public documentation](https://upsell-docs.usehype.com/).
 
-**Steps checked against the Hype Upsell docs on December 11, 2026.** This is one of our [Hype Upsell guides](/blog/hype-upsell-review).
+**Steps checked against the Hype Upsell docs on December 11, 2026.** The section on skipped orders was corrected against Shopify’s developer docs on December 21, 2026. This is one of our [Hype Upsell guides](/blog/hype-upsell-review).
 
 ## Dana’s story
 
@@ -72,11 +72,16 @@ Two things help:
 - **Write the offer around the percentage.** An **Offer heading** like “15% off a mug for your coffee” stays true in every currency, even if the card price looks off.
 - **Refresh saved details after a price change.** Hype saves a product’s name when you pick it, and its price too if only one variant is on offer. After you change a price in Shopify, open the upsell, click **Edit products (N)**, confirm the picker and click **Save**.
 
-## Some multi-currency orders skip the post-purchase page
+## Orders in another currency skip the post-purchase page
 
-Shopify decides which orders get the post-purchase page, not Hype. One of the cases it skips, per the [post-purchase docs](https://upsell-docs.usehype.com/docs/post-purchase-page-0430557c-d09f-4135-b997-cc3b2380698d), is an order with duties and multiple currencies. Wallet payments such as Apple Pay and Google Pay are skipped too.
+Shopify decides which orders get the post-purchase page, not Hype. [Shopify’s developer docs](https://shopify.dev/docs/apps/build/checkout/product-offers) say it’s skipped in two international cases:
 
-If many of your international orders charge duties, a **Thank-you page** upsell alongside your post-purchase one reaches those customers. One order can get an offer on each surface.
+- The customer checks out in a currency other than your store’s default.
+- The order has duties.
+
+So for a US store, a Canadian paying in Canadian dollars goes straight to the order confirmation. Wallet payments such as Apple Pay and Google Pay are skipped too.
+
+That makes the **Thank-you page** the surface to rely on for customers paying in another currency. Run one alongside your post-purchase upsell. One order can get an offer on each surface.
 
 ## Translate the text too
 
@@ -84,7 +89,7 @@ Currency and language often go together. Customers see an upsell in the language
 
 ## How Dana uses it now
 
-Dana switched her mug upsell from **Amount off** to **Percentage off** at 15%, and rewrote the heading to mention the percentage instead of a dollar figure. She added a thank-you upsell for orders that skip the post-purchase page, and she now refreshes the products in each upsell whenever she reprices her mugs.
+Dana switched her mug upsell from **Amount off** to **Percentage off** at 15%, and rewrote the heading to mention the percentage instead of a dollar figure. She added a thank-you upsell, because her Canadian and UK customers never see the post-purchase page when they pay in their own currency, and she now refreshes the products in each upsell whenever she reprices her mugs.
 
 ## FAQ
 
@@ -102,6 +107,6 @@ On the thank-you page and in checkout, the card price isn’t converted between 
 
 ### Why don’t international customers see my post-purchase upsell?
 
-Shopify skips the post-purchase page for some orders, including ones with duties and multiple currencies and wallet payments. Add a thank-you page upsell to reach them.
+Shopify skips the post-purchase page when the customer pays in a currency other than your store’s default, when the order has duties, and for wallet payments. Add a thank-you page upsell to reach them.
 
 **Next:** [Refund or Cancel an Accepted Shopify Upsell](/blog/shopify-refund-cancel-upsell).

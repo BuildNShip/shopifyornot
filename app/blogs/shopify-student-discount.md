@@ -143,6 +143,8 @@ She deleted the ID photos. In August she’ll start a new tag for the next year 
 
 For new buyers instead, see [first-order discounts](/blog/shopify-first-order-discount).
 
+For your own team, see [employee discounts on Shopify](/blog/shopify-employee-discount).
+
 ## FAQ
 
 ### How do I verify students on Shopify without an app?

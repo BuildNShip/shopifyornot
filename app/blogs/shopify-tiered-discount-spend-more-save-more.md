@@ -112,6 +112,8 @@ Only products under **Customer buys from** count toward the goals. If you exclud
 
 Dana’s Cyber Monday ladder runs free US shipping at $50, 10% off at $100 and a free dripper at $200, with **Grant reward for all completed goals** and **Show offers** set to **Next goal**, so shoppers can see the dripper waiting. Her bags still had no reward for buying several of the same kind, which is part 9.
 
+To stop a percentage growing too large, see [how to cap a discount](/blog/shopify-maximum-discount-amount-cap).
+
 ## FAQ
 
 ### How do I set up spend more, save more on Shopify?

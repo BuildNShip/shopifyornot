@@ -121,6 +121,8 @@ Code failing at the till? See [discount code not working in Shopify POS](/blog/s
 
 For emailed links, see [discount links across markets and domains](/blog/shopify-discount-link-market-domains).
 
+To decide between the two types, see [percent off or dollars off](/blog/shopify-percentage-vs-dollar-off).
+
 ## FAQ
 
 ### Why is my Shopify automatic discount not working on POS?

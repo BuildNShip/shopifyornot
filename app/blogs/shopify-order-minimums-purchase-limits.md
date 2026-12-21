@@ -124,6 +124,8 @@ If shoppers start leaving at checkout after you add a limit, our guide to [aband
 
 For how discounts affect that total, see [minimum spend before or after discounts](/blog/shopify-minimum-spend-before-after-discount).
 
+For a limit on the saving itself, see [20% off, up to $50](/blog/shopify-maximum-discount-amount-cap).
+
 ## FAQ
 
 ### Can I set a minimum order amount on Shopify without an app?

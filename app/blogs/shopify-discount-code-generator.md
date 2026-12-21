@@ -110,6 +110,8 @@ Once you have the codes, you still need to get them to customers. Our guide to [
 
 For how every Shopify discount type works, and our other discount guides in one place, see our [Shopify discounts guide](/blog/shopify-discounts-guide).
 
+Want a word instead of random letters? See [36 discount code names](/blog/shopify-discount-code-name-ideas).
+
 ## FAQ
 
 ### Is there a free discount code generator for Shopify?

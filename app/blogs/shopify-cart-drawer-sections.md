@@ -60,7 +60,7 @@ Progress uses the cart total after any discounts. If you link a Hype Discounts C
 
 **Trust badges** show short reassurances, like “Worldwide shipping” or “100% secure”, as a row of icons.
 
-Open **Trust badges** in the module list, pick an **Icon** and type a **Label** for each badge, click **Add badge** for more (up to five), then click **Save**. New carts start with those two badges. Keep each label to two or three words so the row fits on one line.
+Open **Trust badges** in the module list, pick an **Icon** and type a **Label** for each badge, click **Add badge** for more (up to five), then click **Save**. New carts start with those two badges, so check that both are true for your store before you publish. Keep each label to two or three words so the row fits on one line.
 
 ## Shipping protection
 
@@ -119,7 +119,9 @@ Click **+** on **Top bar**, **Content** or **Footer** in the module list, choose
 
 ## How Dana uses it now
 
-Dana’s **Progress bar** shows the goals from her linked Hype Discounts Cart Goals campaign, which replace the drawer’s own: free shipping at $75, then her free sample at $100. She also turned on **Order note** labeled for gift messages. She kept the two default trust badges, swapped in the payment logos she accepts, and left the announcement bar and shipping protection off for now.
+Dana’s **Progress bar** shows the goals from her linked Hype Discounts Cart Goals campaign, which replace the drawer’s own: free shipping at $75, then her free sample at $100. She also turned on **Order note** labeled for gift messages. She changed the default “Worldwide shipping” badge to “Ships US, CA, UK”, because that’s where she ships, swapped in the payment logos she accepts, and left the announcement bar and shipping protection off for now.
+
+For whether to show the code field, see [discount code box: add it or not](/blog/shopify-discount-code-box-cart). For wording, see [20 cart drawer messages](/blog/shopify-cart-drawer-messages). For gifts, see [adding a gift message box](/blog/shopify-cart-gift-message).
 
 ## FAQ
 

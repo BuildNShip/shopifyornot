@@ -146,6 +146,8 @@ Shopify’s FAQ lists a few common causes. A code can show as already used while
 - [App discounts on draft orders and subscriptions](/blog/shopify-discounts-draft-orders-subscriptions): what applies outside a normal checkout.
 - [Upsell not showing](/blog/shopify-upsell-not-showing): fixes for post-purchase, thank-you and checkout offers.
 
+For planning, see the [2027 sale calendar](/blog/shopify-sale-calendar-2027) and [percent off or dollars off](/blog/shopify-percentage-vs-dollar-off).
+
 ## FAQ
 
 ### How do I create a discount code on Shopify?

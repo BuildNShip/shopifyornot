@@ -115,6 +115,8 @@ Maya renamed her tiers Wick, Flame and Hearth and set **Amount spent** with a **
 
 For how tiers fit with points, referrals and Shopify’s predicted spend tier, see our [Shopify loyalty programs guide](/blog/shopify-loyalty-programs-guide).
 
+Only need one group and no app? See [giving VIPs their own discount](/blog/shopify-vip-customer-discount).
+
 ## FAQ
 
 ### What plan do I need for VIP tiers in Flits?

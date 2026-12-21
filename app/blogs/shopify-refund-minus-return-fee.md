@@ -128,6 +128,8 @@ She sets the fee to zero for anything damaged, like the chipped mug, and for any
 
 For ordinary full and partial refunds, see [how to refund a Shopify order](/blog/how-to-refund-shopify-order).
 
+If the order had a discount, see [how much to refund](/blog/shopify-return-discounted-order).
+
 ## FAQ
 
 ### Can I refund less than the full amount on Shopify?

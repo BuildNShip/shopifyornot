@@ -128,6 +128,8 @@ Kira chose **Display below inventory threshold** with a threshold of 3 and exclu
 
 To act on stock levels behind the scenes, see [Shopify Flow Out of Stock: Hide and Restock Products](/blog/shopify-flow-out-of-stock).
 
+To end the offer as well, see [stopping a discount when stock runs low](/blog/shopify-stop-discount-low-stock).
+
 ## FAQ
 
 ### How do I show “only X left” on Shopify product pages?

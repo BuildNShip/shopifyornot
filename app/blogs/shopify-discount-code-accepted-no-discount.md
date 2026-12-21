@@ -130,6 +130,8 @@ Dana left the two discounts apart, since 35% off beans would have wiped out her 
 
 Before she starts any automatic discount, she now opens a private window and tries every code she has in print against it.
 
+Deciding where shoppers type the code? See [a discount code box in your cart](/blog/shopify-discount-code-box-cart).
+
 ## FAQ
 
 ### Why does my Shopify discount code say it’s valid but not change the price?

@@ -139,6 +139,8 @@ Dana set up two variants and chose Shopify’s own discount, since her email cou
 
 Before launch she ran three test carts: three bags, four bags and eight bags. She wanted no free bag, one and one, and that’s what she got.
 
+For a full plan to move slow stock, see [clearing old stock on Shopify](/blog/shopify-clearance-sale-old-stock).
+
 ## FAQ
 
 ### Can Shopify pick a random item to send?

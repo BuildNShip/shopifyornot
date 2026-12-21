@@ -127,6 +127,8 @@ Dana took `WELCOME10` out of her header. The header now says “New here? Sign u
 
 The code works only for customers with zero orders, once each, and doesn’t combine with sales. She tested it with a fresh email, her own account and an address that had never signed up. Regulars who ask get a different offer, made for them.
 
+For lapsed buyers, see [win-back discounts](/blog/shopify-win-back-discount). For your best ones, see [VIP discounts](/blog/shopify-vip-customer-discount).
+
 ## FAQ
 
 ### How do I give a discount only to first-time customers on Shopify?

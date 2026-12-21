@@ -117,6 +117,8 @@ A/B variants live inside one cart. Separate carts are a different tool: you migh
 
 Dana’s cart runs an **Even split** between A and a B whose checkout button **Label** is the only change. She checks the **Experiment results** table now and then, remembering that its revenue counts only items added inside the drawer, and plans to copy the better label to A after the holidays.
 
+For lines worth testing, see [what to write in your cart drawer](/blog/shopify-cart-drawer-messages).
+
 ## FAQ
 
 ### Can I A/B test my Shopify cart drawer?

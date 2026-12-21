@@ -116,6 +116,8 @@ Dana’s campaign has one tier at $50, free shipping for **Selected countries** 
 
 For how every Shopify discount type works, and our other discount guides in one place, see our [Shopify discounts guide](/blog/shopify-discounts-guide).
 
+For the words on it, see [20 cart drawer messages](/blog/shopify-cart-drawer-messages).
+
 ## FAQ
 
 ### How do I add a free shipping bar to Shopify?

@@ -156,6 +156,8 @@ Nisha added the question to her cart page and made a gift form with space for a 
 
 Arjun’s rule is now simple: if a gift slip has arrived for an order, no invoice goes inside the box. Before each festival season, Nisha places one gift order to herself and opens it like a customer would.
 
+To collect the message, see [adding a gift message box to your cart](/blog/shopify-cart-gift-message).
+
 ## FAQ
 
 ### Does a Shopify packing slip show prices?

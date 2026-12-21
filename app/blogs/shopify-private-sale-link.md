@@ -125,6 +125,8 @@ She limited the code to a segment of repeat customers, capped total uses and set
 
 Selling on more than one domain? [Make one discount link per market](/blog/shopify-discount-link-market-domains).
 
+For staff and their guests, see [employee and friends-and-family discounts](/blog/shopify-employee-discount).
+
 ## FAQ
 
 ### How do I make a secret sale on Shopify?

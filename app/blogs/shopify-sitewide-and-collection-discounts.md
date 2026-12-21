@@ -119,6 +119,8 @@ Dana built one Multi Products Discount with two groups: 20% off her Coffee colle
 
 For how every Shopify discount type works, and our other discount guides in one place, see our [Shopify discounts guide](/blog/shopify-discounts-guide).
 
+For gift cards in detail, see [can a code buy a gift card?](/blog/shopify-discount-code-gift-cards)
+
 ## FAQ
 
 ### How do I make a sitewide discount on Shopify?

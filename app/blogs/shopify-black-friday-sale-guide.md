@@ -136,6 +136,8 @@ After the sale, our [Hype Discounts guides](/blog/hype-discounts-review) cover t
 
 Dana taped the checklist next to the roaster. Her first decision: should the sale apply on its own, or should customers need a code? That’s part 2.
 
+Planning ahead? The [2027 sale calendar](/blog/shopify-sale-calendar-2027) has next year’s dates.
+
 ## FAQ
 
 ### How do I set up a Black Friday sale on Shopify?

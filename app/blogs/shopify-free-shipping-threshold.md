@@ -67,6 +67,8 @@ After launch, track contribution per order and checkout completion. Average orde
 
 If you sell bundles, test discounted bundles and mixed carts against the same threshold with the [bundle launch checklist](/blog/test-shopify-bundle-before-launch).
 
+Not sure free shipping is the right offer? [Compare it with 10% off](/blog/shopify-free-shipping-vs-discount).
+
 ## FAQs
 
 ### Should I use the same free-shipping threshold in every market?

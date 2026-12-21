@@ -112,6 +112,8 @@ Shopify’s documentation gives one example here: an automatic free-shipping dis
 - If you sell bundles, test the bundle with the sale code using the [bundle launch rehearsal](/blog/test-shopify-bundle-before-launch).
 - If the sale runs on a schedule, remember that a discount keeps its own active dates. Our [Rollouts guide](/blog/shopify-rollouts) explains how that interacts with a scheduled event.
 
+For one product with two offers, see [two discounts on the same item](/blog/shopify-two-discounts-same-item).
+
 ## FAQs
 
 ### Do Shopify discounts stack automatically?

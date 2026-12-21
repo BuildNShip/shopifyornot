@@ -143,6 +143,8 @@ Dana went with one bundle in Shopify Bundles and a size picker for each item. Th
 
 She left the XL apron out of the $60 set and made a second bundle for it at $66. Then she placed a test order with two different sizes, and checked that the cart, the order email and the packing view named both. If one piece doesn’t fit, she swaps only that piece at no extra charge, and the bundle page says so.
 
+If one item comes back, see [returning one item from a bundle](/blog/shopify-return-one-item-from-bundle).
+
 ## FAQ
 
 ### Can customers choose different sizes in a Shopify bundle?

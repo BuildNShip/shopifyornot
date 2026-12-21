@@ -146,6 +146,8 @@ On the 5th of each month, she exports the orders from two months back, since her
 
 Selling from India and sending free products? Check [the GST side](/blog/free-samples-influencer-orders-gst).
 
+For names people can type after hearing them once, see [discount code name ideas](/blog/shopify-discount-code-name-ideas).
+
 ## FAQ
 
 ### How do I track influencer sales in Shopify?

@@ -139,6 +139,8 @@ Dana’s bags come in two sizes, and she rarely marks down both, so she chose th
 
 She also has an end-of-sale list: restore the price, clear the compare-at price, remove the tag.
 
+For tidy endings, see [keeping .99 prices after a discount](/blog/shopify-prices-ending-99-after-discount).
+
 ## FAQ
 
 ### Does the compare-at price change what customers pay?

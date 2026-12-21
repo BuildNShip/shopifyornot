@@ -102,6 +102,8 @@ If any of these matter to your store, ask Flits support before you decide.
 
 Maya kept store credit for refunds and goodwill fixes, since it stays with the customer and carries a reason she can look up later. She noted the gift card reward as an idea for customers who want to share points, and left it switched off for now. Next, she wanted shoppers to see what they’d earn before buying, which is part 8.
 
+Want to discount the card itself? See [discount codes and gift cards](/blog/shopify-discount-code-gift-cards).
+
 ## FAQ
 
 ### What does store credit mean in Flits?

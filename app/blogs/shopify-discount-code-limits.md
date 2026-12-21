@@ -116,6 +116,8 @@ She sent the file only after the batch showed **Complete** and the **Created** c
 
 Automatic discounts are different: see [one use per customer](/blog/shopify-automatic-discount-once-per-customer).
 
+At 25 automatic discounts? See [how to free up a slot](/blog/shopify-25-automatic-discount-limit).
+
 ## FAQ
 
 ### How many discount codes can I create on Shopify?

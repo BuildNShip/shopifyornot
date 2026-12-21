@@ -135,6 +135,8 @@ Shopify’s documentation is clear that [Shopify Bundles doesn’t support mix-a
 - **Ignoring stacking.** A bundle price plus a sitewide code can go below your floor. Run the [worst-case basket check](/blog/shopify-discount-stacking).
 - **Mixing very different costs in one pool.** Shoppers will pick the most valuable items.
 
+For a worked example with shipping and fees, see [pricing a starter kit](/blog/shopify-starter-kit-bundle).
+
 ## FAQ
 
 ### What discount should a Shopify bundle have?

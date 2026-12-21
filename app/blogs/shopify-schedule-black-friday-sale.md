@@ -122,6 +122,8 @@ Dana set the Black Friday campaign to start at 12:00 AM on November 27 and end o
 
 Did it start at the wrong hour? See [which clock each part of a sale uses](/blog/shopify-sale-wrong-start-time).
 
+For a sale that repeats every week, see [happy hour and weekend sales](/blog/shopify-happy-hour-discount). When it’s over, use the [end-of-sale checklist](/blog/shopify-end-sale-checklist).
+
 ## FAQ
 
 ### Can you schedule a sale on Shopify?

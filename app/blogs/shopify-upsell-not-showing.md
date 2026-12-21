@@ -45,7 +45,8 @@ Selecting Hype Upsell replaces any other post-purchase app. Even then, Shopify s
 
 - Payments by wallet or installment service (such as Apple Pay, Google Pay or Klarna), gift card, or anything other than a credit card.
 - Payment providers that need the card’s security code kept, such as Braintree or Eway.
-- Orders with duties and multiple currencies, for local delivery, under $0.50, or from a sales channel other than the Online Store.
+- Orders in a currency other than your store’s default, or with duties ([Shopify’s developer docs](https://shopify.dev/docs/apps/build/checkout/product-offers)).
+- Orders for local delivery, under $0.50, or from a sales channel other than the Online Store.
 - Times of extreme load, such as a flash sale.
 
 To reach those customers, run a thank-you upsell as well.

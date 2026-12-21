@@ -100,6 +100,8 @@ Write the start and end date for each sale before it goes live, and set the end 
 - **Forgetting the gift has a cost.** A free item costs you its product cost and any extra shipping.
 - **Assuming the free item is added automatically.** With Shopify’s Buy X get Y, it isn’t.
 
+For dates to choose from, see the [2027 sale calendar](/blog/shopify-sale-calendar-2027).
+
 ## FAQ
 
 ### How do I know if my customers are waiting for sales?

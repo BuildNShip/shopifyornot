@@ -113,6 +113,8 @@ Write down your baseline before the sale starts, then compare:
 
 For every change in those rules, see our [India e-commerce rules checklist for January 2027](/blog/ecommerce-rules-2027-shopify-india).
 
+For the rest of the year, see the [2027 sale calendar](/blog/shopify-sale-calendar-2027). For stock that still won’t move, see [clearing old stock in steps](/blog/shopify-clearance-sale-old-stock).
+
 ## FAQ
 
 ### When should a January sale on Shopify start?

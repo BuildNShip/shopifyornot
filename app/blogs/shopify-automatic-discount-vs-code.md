@@ -130,6 +130,8 @@ For how every Shopify discount type works, and our other discount guides in one 
 
 Need a cap per person? See [limiting an automatic discount to one use per customer](/blog/shopify-automatic-discount-once-per-customer).
 
+Running many automatic offers? See [Shopify’s 25 automatic discount limit](/blog/shopify-25-automatic-discount-limit).
+
 ## FAQ
 
 ### Can I make a Shopify discount without a code?

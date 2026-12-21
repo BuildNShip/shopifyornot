@@ -170,6 +170,8 @@ Delivery instructions print in a box at the top of the packing slip, where Arjun
 
 Nisha moved her private remarks to timeline comments and told her team one rule: *if you wouldn’t say it to the customer, don’t type it in Notes.* The “security guard” customer’s next order arrived first time.
 
+For gift notes, see [adding a gift message box](/blog/shopify-cart-gift-message).
+
 ## FAQ
 
 ### Can customers see order notes in Shopify?

@@ -109,6 +109,8 @@ The **Plan** page shows your paid orders this cycle, your tier and your next cha
 
 Dana read each campaign on its own summary page rather than adding up **All Campaigns**, and noted which campaigns had shared orders. She’ll keep the automatic sale with live pricing, the email link, the Thursday test order and end dates on every campaign. Next year she’ll set the UK and Canadian amounts earlier, create the Google Merchant Center promotion with the campaign, and add blocks to the Cyber Monday copy the moment she duplicates it. She won’t cancel for January either: if a cycle stays at 100 paid orders or fewer, it’s free.
 
+Before you count results, [end the sale cleanly](/blog/shopify-end-sale-checklist).
+
 ## FAQ
 
 ### How do I see Shopify Black Friday discount results?

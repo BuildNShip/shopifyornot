@@ -146,6 +146,8 @@ An accepted upsell is an extra line on the order, labeled with its discount (suc
 
 Dana’s coffee upsell runs for **All orders** at **Percentage off**, and her re-created filters upsell targets dripper orders. Each has its own **Discount title**, so she can spot them on her Shopify orders, and she asks Sidekick how many times each is shown and how many accept clicks it gets.
 
+For a three-offer plan, see [post-purchase upsell ideas](/blog/shopify-post-purchase-upsell-ideas).
+
 ## FAQ
 
 ### Can I target a Shopify upsell by cart value?

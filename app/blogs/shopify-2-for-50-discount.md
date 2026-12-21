@@ -120,6 +120,8 @@ Her new $36 long-sleeve stays out of the collection. She labels the offer “Any
 
 For three-packs that repeat, see [a discount for every 3 items](/blog/shopify-discount-every-3-items).
 
+For single items, see [keeping .99 prices after a percentage discount](/blog/shopify-prices-ending-99-after-discount).
+
 ## FAQ
 
 ### Can I do 2 for $50 on Shopify without an app?

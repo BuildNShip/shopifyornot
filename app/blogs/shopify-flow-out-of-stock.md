@@ -98,6 +98,8 @@ Flow handles the back office. For what shoppers see, pair it with a storefront w
 
 Maya’s Shopify Flow out of stock setup ended up as three workflows: sold-out candles leave the online store only when every scent is gone, they return when any scent is restocked, and she gets an email when a scent drops to 5.
 
+To act before you hit zero, see [stopping a discount at low stock](/blog/shopify-stop-discount-low-stock).
+
 ## FAQ
 
 ### Can Shopify Flow hide out of stock products automatically?

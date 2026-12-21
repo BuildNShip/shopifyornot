@@ -116,6 +116,8 @@ Each order line records which terms version was accepted, and Shopify’s **Buy 
 
 Kira’s dinner sets take a 25% deposit, with the balance due when the order is fulfilled and collected automatically. Her new glaze offer has a 10% discount, and the terms checkbox links to her shipping page. Canadian shoppers see prices in their own currency’s format. Next, she needed to sort out ship dates and carts that mix mugs in stock with pre-orders.
 
+For custom work billed by hand, see [deposit invoices](/blog/shopify-deposit-balance-due-invoice).
+
 ## FAQ
 
 ### Can Shopify pre-orders take a deposit?

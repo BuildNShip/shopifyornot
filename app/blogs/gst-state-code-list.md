@@ -111,6 +111,8 @@ The GSTIN was right. The boutique’s staff had picked Andhra Pradesh out of hab
 
 It was IGST either way, because both States are outside Karnataka. Next time it might not be. So she now compares the first two digits of every new wholesale buyer’s GSTIN with the State on the order before anything ships.
 
+For which Union Territories use which tax, see [UTGST explained](/blog/utgst-shopify-orders).
+
 ## FAQ
 
 ### What does POS mean on a GST invoice?

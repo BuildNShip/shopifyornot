@@ -107,7 +107,7 @@ On Shopify Plus, tags let a campaign and another product discount apply to the s
 ## Good to know
 
 - **A code plus an automatic discount** can both apply, as long as each allows the other.
-- **Combinations work only** on the Online Store, the Storefront API and Shopify POS.
+- **Combinations work only** on the Online Store, the Storefront API and Shopify POS. At the till, combining discounts [needs a POS Pro location](https://help.shopify.com/en/manual/sell-in-person/shopify-pos/discount-management/combining-discounts).
 - **Shopify Buy X get Y items** can’t take another product discount. On Shopify Plus, the “get” items can.
 - **Still missing a discount?** A store with checkout.liquid customizations or the Licensify app can’t combine product and order discounts.
 - **Live pricing shows one Hype discount,** so the cart can end up lower than the product page price.

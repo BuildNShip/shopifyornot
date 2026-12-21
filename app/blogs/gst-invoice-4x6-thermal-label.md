@@ -125,6 +125,8 @@ Both labels now come off one printer. Boutique orders are the exception, and sti
 
 Print too light or too small? See [fixing faint, blurry or tiny invoices](/blog/invoice-print-faint-blurry-tiny).
 
+For a label with only From and To, see [packing slips in GST Pro](/blog/gst-pro-packing-slips).
+
 ## FAQ
 
 ### Is a GST invoice on a 4x6 label valid?

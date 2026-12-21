@@ -107,6 +107,8 @@ Whatever your setup, check GSTR-1 against your store’s reports before filing G
 - **Wrong tax head:** if a mistake moved a sale between CGST + SGST and IGST, it isn’t a simple amendment. Ask your CA.
 - **Buyer rejections:** if a buyer rejects a record in IMS after you file, you amend or re-report it in GSTR-1A or a later GSTR-1.
 
+A refund isn’t a mistake to amend: see [when a later credit note counts](/blog/credit-note-month-cancelled-orders-gst).
+
 ## FAQ
 
 ### Can I revise GSTR-1 after filing?

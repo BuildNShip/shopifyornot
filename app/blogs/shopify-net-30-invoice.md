@@ -159,6 +159,8 @@ Nisha saved net 30 on the gift shop’s company profile. Its next order came in 
 
 She turned on two reminders: one on the due date and one seven days later. Each Monday she opens her saved **Due** view. She only clicks **Mark as paid** with her bank app open beside it.
 
+For part paid now, see [showing paid and balance due](/blog/shopify-deposit-balance-due-invoice).
+
 ## FAQ
 
 ### Can Shopify do net 30 without Plus?

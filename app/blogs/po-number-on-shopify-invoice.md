@@ -107,7 +107,7 @@ Draft orders have their own [`poNumber` field](https://shopify.dev/docs/api/admi
 
 If you’re not on Plus, you can print the number from an order metafield instead. Most Pixi templates have an **Order Metafields** setting, and it isn’t a code change.
 
-1. In Shopify, go to **Settings → Custom data → Orders** and add a single-line text field called “PO number”.
+1. In Shopify, go to **Settings → Metafields and metaobjects → Orders** and add a single-line text field called “PO number”.
 2. Open the order and fill it in.
 3. In Pixi, open the template, click **Customize**, find **Order Metafields** and click **Add Metafield**.
 4. Pick the PO number field and check the preview.
@@ -131,6 +131,8 @@ If it’s a tax invoice, check with your accountant whether you can reissue it o
 Nisha added the PO number to her template, printed the order again and sent it with “PO 7741” in the subject line. The accounts team could match it.
 
 She changed one habit too. Before she accepts a corporate order, she asks: “Do you need a PO number on the bill?” If the answer is yes and the field is empty, she adds the number before the invoice goes out.
+
+To show it only on wholesale orders, see [wholesale and retail templates](/blog/wholesale-retail-invoice-templates-shopify).
 
 ## FAQ
 

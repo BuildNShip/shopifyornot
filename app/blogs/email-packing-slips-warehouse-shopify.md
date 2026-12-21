@@ -115,6 +115,8 @@ Ananya built one workflow: **Order created**, product type is Bed Linen, then tw
 
 Her test order showed one gap. Orders she edited after a customer’s call reached the warehouse with the old quantity. Now she adds a rule: if she changes an order, she sends the new slip herself and writes “REPLACES” in the message. The evening email is gone.
 
+To set up the slip itself, see [packing slips in GST Pro](/blog/gst-pro-packing-slips), or [a pick list for many orders](/blog/shopify-pick-list).
+
 ## FAQ
 
 ### Can Shopify email a packing slip automatically?

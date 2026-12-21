@@ -108,6 +108,8 @@ Dana set the discount’s total limit to 1 so each code works once, then downloa
 
 For the next market, she printed 200 cards from a second batch to hand out at the stall. After two weeks, she opened the discount in Shopify to see how many codes had been used.
 
+For a welcome offer, see [first-order discounts](/blog/shopify-first-order-discount).
+
 ## FAQ
 
 ### Can Cody email codes to my customers?

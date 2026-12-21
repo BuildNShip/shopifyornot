@@ -133,6 +133,8 @@ She also made a list of every app that emails customers, with its reply address 
 
 To get fewer of those messages, see [cutting “Where is my order?” emails](/blog/shopify-where-is-my-order-emails).
 
+Indian stores have extra contact duties: see the [January 2027 e-commerce rules checklist](/blog/ecommerce-rules-2027-shopify-india).
+
 ## FAQ
 
 ### How do I change the contact email on my Shopify store?

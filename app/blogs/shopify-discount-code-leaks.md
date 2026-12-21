@@ -49,7 +49,7 @@ A few details from Shopify’s [discount codes page](https://help.shopify.com/en
 - Start and end times use the store time zone set in your admin.
 - A one-per-customer limit applies only to that specific discount. If you delete it and create a duplicate with the same limit, customers who used the old one can use the new one once.
 
-Shopify’s documentation doesn’t explain how it identifies a customer for the one-per-customer limit. Its [discounts FAQ](https://help.shopify.com/en/manual/discounts/discounts-faq) suggests searching **Orders** for the customer to check whether they’ve already used a code. So don’t treat one per customer as your only control on a valuable code; pair it with a total cap or an eligibility rule.
+Shopify tracks the one-per-customer limit [by email address or phone number](https://help.shopify.com/en/manual/discounts/discount-types/percentage-fixed-amount), so a shopper with a second email and phone can use the code again. Its [discounts FAQ](https://help.shopify.com/en/manual/discounts/discounts-faq) suggests searching **Orders** for the customer to check whether they’ve already used a code. So don’t treat one per customer as your only control on a valuable code; pair it with a total cap or an eligibility rule.
 
 ### Segments are the strongest control
 
@@ -105,6 +105,8 @@ If you use combinable discounts, Shopify notes the same order can appear once fo
 Running a student offer? See [student discounts on Shopify](/blog/shopify-student-discount).
 
 Codes also leak from paperwork: see [hiding the discount code on invoices and slips](/blog/hide-discount-code-shopify-invoice).
+
+For creators, see [influencer codes you can track](/blog/shopify-influencer-discount-codes).
 
 ## FAQ
 

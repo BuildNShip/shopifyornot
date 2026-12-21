@@ -43,7 +43,7 @@ Together the namespace and key identify it: `custom.material`.
 
 ## Step 1: Create the metafield in Shopify
 
-1. In Shopify admin, go to **Settings → Custom data**.
+1. In Shopify admin, go to **Settings → Metafields and metaobjects**.
 2. Choose **Products** or **Variants**.
 3. Click **Add definition**, give it a name, and note the namespace and key Shopify creates, such as `custom.material`.
 4. Pick a type, such as single-line text.
@@ -116,7 +116,7 @@ Yes. Turn on product or variant metafields under Line items in the template, and
 
 ### How do I find a metafield’s namespace and key?
 
-In Shopify admin, under Settings → Custom data, open the definition. It shows the namespace and key, such as `custom.size`.
+In Shopify admin, under Settings → Metafields and metaobjects, open the definition. It shows the namespace and key, such as `custom.size`.
 
 ### Can I show more than one metafield?
 

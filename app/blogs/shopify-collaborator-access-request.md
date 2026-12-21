@@ -104,6 +104,8 @@ If you’re setting the app up for the first time, our [GST Pro setup guide](/bl
 
 If the request came by email, first check [whether the Shopify email is real](/blog/shopify-phishing-emails-fake-apps).
 
+For an accountant, see [giving your CA access to Shopify safely](/blog/shopify-accountant-access).
+
 ## FAQ
 
 ### Who is asking for collaborator access to my Shopify store, and is it safe?

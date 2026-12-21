@@ -138,6 +138,8 @@ For the bank side, see [matching payment gateway payouts to orders](/blog/match-
 
 If marketplace orders are in your Shopify export, see [avoiding double-counted Amazon orders](/blog/amazon-orders-shopify-gst-invoice).
 
+Refunds that cross a month end are covered in [refunded next month](/blog/credit-note-month-cancelled-orders-gst). Running two stores? See [two stores, one GSTIN](/blog/two-shopify-stores-one-gstin).
+
 ## FAQ
 
 ### What is GST reconciliation for a Shopify store?

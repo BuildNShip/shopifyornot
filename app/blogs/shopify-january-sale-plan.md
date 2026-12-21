@@ -111,6 +111,8 @@ Write down your baseline before the sale starts, then compare:
 - **Forgetting bundle prices.** Marked-down components don’t change the bundle’s price.
 - **Ignoring old combinations.** A December code that combines with your markdown can cut deeper than you planned.
 
+For every change in those rules, see our [India e-commerce rules checklist for January 2027](/blog/ecommerce-rules-2027-shopify-india).
+
 ## FAQ
 
 ### When should a January sale on Shopify start?

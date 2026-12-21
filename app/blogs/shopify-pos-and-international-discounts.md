@@ -117,6 +117,8 @@ The docs’ advice on subscriptions: don’t discount shipping in a campaign tha
 
 Dana’s counter location doesn’t have POS Pro, so she made a separate code campaign for POS only and taped the code next to the till for Marcus. He adds the free mug to qualifying sales by hand. Online, she overrode the mug minimum with £60 for the UK and a round Canadian dollar amount. Then she needed to test everything before Friday, which is part 14.
 
+Code failing at the till? See [discount code not working in Shopify POS](/blog/shopify-pos-discount-not-working).
+
 ## FAQ
 
 ### Why is my Shopify automatic discount not working on POS?

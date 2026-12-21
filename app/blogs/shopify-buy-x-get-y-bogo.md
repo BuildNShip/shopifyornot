@@ -119,6 +119,8 @@ To turn this into a set price, see [2 for $50 on Shopify](/blog/shopify-2-for-50
 
 To cap how often it repeats, see [one free gift per order](/blog/shopify-limit-free-gift-one-per-order).
 
+For a saving on a pair, see [discounts when two products are bought together](/blog/shopify-discount-two-products-together).
+
 ## FAQ
 
 ### How do I set up a BOGO discount on Shopify?

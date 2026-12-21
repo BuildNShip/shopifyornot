@@ -127,6 +127,8 @@ Every paid B2B order now emails the invoice to the buyer, with their accounts te
 
 You can also use this to [send invoices in your customer’s language](/blog/shopify-invoice-translation-by-country).
 
+To pick a template by order type, see [wholesale and retail invoice templates](/blog/wholesale-retail-invoice-templates-shopify).
+
 ## FAQ
 
 ### How do I send invoices with Shopify Flow?

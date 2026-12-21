@@ -126,6 +126,8 @@ With **Add-ons**, the main product stays on its own line at full price, and the 
 
 Dana’s “Brew it right” offer uses **Add-ons**, shows on her single-origin bags through **Specific collections**, and suggests a dripper and a pack of filters at 10% off. The bag stays at $19 on its own line, and the extras keep their discount as long as the bag stays in the cart.
 
+To discount only when both items are in the cart, see [two products bought together](/blog/shopify-discount-two-products-together).
+
 ## FAQ
 
 ### How do I add frequently bought together to Shopify?

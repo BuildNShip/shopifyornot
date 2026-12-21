@@ -89,7 +89,7 @@ Shared premises use the same documents. Ananya’s godown is rented, so she uplo
 
 Registration happens on the GST portal, not in Shopify. But the new godown should exist in both places, under the same name.
 
-Shopify’s [location setup guide](https://help.shopify.com/en/manual/fulfillment/setup/locations/setup) describes adding a location: go to **Settings** > **Locations**, click **Add location** in the **All locations** section, set the name and address, and save. A new location can fulfill online orders by default; the option **Inventory at this location is available to fulfill online orders** controls that. The new location goes to the bottom of the order routing list, and the maximum number of locations depends on the Shopify plan.
+Shopify’s [location setup guide](https://help.shopify.com/en/manual/inventory-and-locations/locations/setup) describes adding a location: go to **Settings** > **Locations**, click **Add location** in the **All locations** section, set the name and address, and save. A new location can fulfill online orders by default; the option **Inventory at this location is available to fulfill online orders** controls that. The new location goes to the bottom of the order routing list, and the maximum number of locations depends on the Shopify plan.
 
 Ananya names the location “Godown 2”, matching her REG-14 entry, so her bookkeeper can tie stock records to the address on the certificate. Moving stock between her two godowns stays a non-taxable movement under one GSTIN, on a delivery challan (see [stock transfers and delivery challans](/blog/stock-transfer-delivery-challan-shopify)).
 
@@ -104,7 +104,7 @@ If you’re adding a warehouse in your own State, file REG-14 as soon as the lea
 
 ## Good to know
 
-- **Moving your main premises:** a change of principal place of business still goes to an officer, and since November 1, 2026 it takes effect from the approval date.
+- **Moving your main premises:** for most taxpayers, a change of principal place of business still goes to an officer, and since November 1, 2026 it takes effect from the approval date. People registered under Rule 14A are the exception. See [updating the address on your invoices](/blog/change-business-address-gst-invoice).
 - **A godown in another State:** you can’t add it by amendment. Registration is State-wise, so you need a separate GSTIN there (see [GST registration for online sellers](/blog/gst-registration-online-sellers)).
 - **Closing a godown:** use the same tab’s **DELETE** option, within fifteen days of the change.
 - **Pending applications:** if a principal place of business change is still waiting for an officer, the portal warns you before you start another amendment, and the pending changes won’t show in the new form.

@@ -84,6 +84,8 @@ If your same-State orders show IGST, run the same two-order test after each fix,
 
 If the order was collected from your store, see [which GST applies to store pickup](/blog/gst-store-pickup-orders-shopify).
 
+If a buyer in a Union Territory questions the IGST, see [when UTGST applies](/blog/utgst-shopify-orders).
+
 ## FAQ
 
 ### Buyer and seller are in the same State, but IGST was charged. Why?

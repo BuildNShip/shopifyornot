@@ -65,7 +65,7 @@ To avoid splits, Shopify’s guide suggests [order routing rules](https://help.s
 
 ## How Ananya handles it on Shopify
 
-**Shopify.** Both places are [locations](https://help.shopify.com/en/manual/fulfillment/setup/locations/setup) under **Settings > Locations**, each with its own address. She added the **Minimize split fulfillments** and **Ship from closest location** routing rules, so Pune orders go to Mumbai when it has stock.
+**Shopify.** Both places are [locations](https://help.shopify.com/en/manual/inventory-and-locations/locations/setup) under **Settings > Locations**, each with its own address. She added the **Minimize split fulfillments** and **Ship from closest location** routing rules, so Pune orders go to Mumbai when it has stock.
 
 **GST Pro.** [GST Pro](https://apps.shopify.com/gst-invoice-pro)’s docs cover several multi-GSTIN settings:
 
@@ -81,6 +81,8 @@ We didn’t find the docs saying whether invoice numbering runs separately per G
 **Month-end.** Her CA files GSTR-1 and GSTR-3B separately for each GSTIN (see [GST return filing dates](/blog/gst-return-filing-dates)).
 
 Each GSTIN also needs [its own e-invoice API user](/blog/e-invoice-api-user-gstin) if you e-invoice.
+
+Have it the other way round? See [two Shopify stores, one GSTIN](/blog/two-shopify-stores-one-gstin).
 
 ## FAQ
 

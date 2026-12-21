@@ -128,6 +128,8 @@ Now, whenever she changes an address setting, she prints one order from each loc
 
 If it’s the buyer’s details that are blank, see [customer name or address missing](/blog/customer-name-missing-gst-invoice). For the signature, see [whether a GST invoice needs one](/blog/signature-on-gst-invoice).
 
+If the address is the part that’s out of date, see [updating it after a move](/blog/change-business-address-gst-invoice).
+
 ## FAQ
 
 ### Why is my GSTIN not showing on the invoice?

@@ -116,6 +116,8 @@ If you also want customers to refer friends, an affiliate app may not be the che
 
 To give each affiliate a unique code in bulk, see [how to send unique discount codes in Shopify](/blog/shopify-send-unique-discount-codes).
 
+Before you pay for an app, see [tracking influencer sales with discount codes](/blog/shopify-influencer-discount-codes).
+
 ## FAQ
 
 ### What is the best affiliate marketing app for Shopify?

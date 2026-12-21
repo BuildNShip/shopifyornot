@@ -96,6 +96,8 @@ These steps cover **Send via Pixi** and **Send via SMTP Configuration**, which b
 
 Nisha set up one automation for online orders with her invoice attached, a short thank-you message, and the invoice number in the subject. The “where’s my invoice?” emails stopped. But the emails came from a Pixi address, and she wanted them from her own, which is part 5.
 
+To copy your bookkeeper, see [sending every invoice to your accountant](/blog/send-shopify-invoices-to-accountant).
+
 ## FAQ
 
 ### How do I email invoices automatically on Shopify?

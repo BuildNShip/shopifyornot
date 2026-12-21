@@ -108,6 +108,8 @@ Dana ran **Auto set-up with AI**, enabled live pricing on her automatic sale, an
 
 If the price is right on the product page but not in the grid, see [sale price not showing on collection pages](/blog/shopify-sale-price-collection-page).
 
+Selling in India? Read the [e-commerce rules from January 2027](/blog/ecommerce-rules-2027-shopify-india) before your next sale.
+
 ## FAQ
 
 ### Why is my Shopify sale price not showing on the product page?

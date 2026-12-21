@@ -118,6 +118,8 @@ Dana opened her admin and found no warning, no unpaid bill and no hold. The emai
 
 She then added a passkey, gave her part-time helper a separate login, and saved a bookmark for her admin. The rule at her store is simple: bad news about Shopify gets checked in the admin, never through the email.
 
+If a real app has stopped loading, see [Shopify app won’t open](/blog/shopify-app-wont-open-admin).
+
 ## FAQ
 
 ### Is an email saying my Shopify store will be suspended real?

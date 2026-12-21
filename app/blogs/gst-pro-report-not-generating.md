@@ -99,6 +99,8 @@ Check these before assuming the report is wrong:
 - **Plan order limit.** Each plan covers a number of orders a month. GST Pro’s docs say invoice printing, links and emails pause past the limit, but they don’t say whether those orders still appear in reports. Compare the order count in the report with Shopify’s for the same dates.
 - **More than one GSTIN.** Automatic Filing makes one filing per GSTIN, so each covers only its own orders.
 
+If the app itself won’t load, see [Shopify app won’t open or shows a blank page](/blog/shopify-app-wont-open-admin).
+
 ## FAQ
 
 ### Why is my GST report not generating?

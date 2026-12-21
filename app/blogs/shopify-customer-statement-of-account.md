@@ -134,6 +134,8 @@ Nisha sent the sheet above with one line: “₹45,000 is open, of which ₹30,0
 
 She kept the file. On the last working day of each month she opens the saved view for the chain, updates the rows and sends a new copy. She also writes the date of every bank transfer beside the order it paid.
 
+If it’s only two orders, see [combining them into one invoice](/blog/combine-shopify-orders-one-invoice).
+
 ## FAQ
 
 ### Can Shopify create a customer statement?

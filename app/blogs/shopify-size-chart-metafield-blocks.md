@@ -49,7 +49,7 @@ Metafields keep product facts on the product. The chart reads them, so one chart
 
 This shows a whole chart on every product with a specific metafield value. Jotly supports **boolean**, **single_line_text_field** and **color** metafields here, and says it can add types on request.
 
-1. **Check your products have the metafield.** Open a product in Shopify admin and scroll to **Metafields**. Note the namespace and key (for example `custom.fabric_type`) and the values. No metafields? Create definitions under **Settings** → **Custom data** → **Products**.
+1. **Check your products have the metafield.** Open a product in Shopify admin and scroll to **Metafields**. Note the namespace and key (for example `custom.fabric_type`) and the values. No metafields? Create definitions under **Settings** → **Metafields and metaobjects** → **Products**.
 2. **Create or open the chart.** In Jotly, click **Create New Chart** or open an existing chart.
 3. **Target the metafield.** In the **Product Targeting** (or **Where to Show This Chart**) section, select **Product Metafield**, choose the metafield and enter the exact value. Click **Save**.
 4. **Test it** on a few product pages with that value.
@@ -74,7 +74,7 @@ A dynamic block shows a value from each product’s metafield, so one chart can 
 | **Dynamic image** | An image from the metafield | File (image), list of files (first image shown), and JSON |
 | **Dynamic fit scale** | A scale bar positioned by the metafield | Single line text, number, rating, and JSON |
 
-**Before you start:** the metafield needs a definition under **Settings** → **Custom data** → **Products**, or it won’t appear in Jotly. Fill it in on the products where you want the block.
+**Before you start:** the metafield needs a definition under **Settings** → **Metafields and metaobjects** → **Products**, or it won’t appear in Jotly. Fill it in on the products where you want the block.
 
 1. Click **Create** for a new chart, or **Edit** on an existing one.
 2. Click **Add block to size guide**, scroll to the **Dynamic** group at the bottom and pick **Dynamic text**, **Dynamic image** or **Dynamic fit scale**. The block gets a **Dynamic** badge.

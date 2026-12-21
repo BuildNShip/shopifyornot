@@ -128,6 +128,8 @@ Does the buyer’s accounts team need a purchase order reference? See [adding a 
 
 To list everything a company still owes, see [statement of account for Shopify](/blog/shopify-customer-statement-of-account).
 
+For a separate wholesale design, see [different templates for wholesale and retail](/blog/wholesale-retail-invoice-templates-shopify).
+
 ## FAQ
 
 ### Can Shopify send a B2B invoice to more than one email?

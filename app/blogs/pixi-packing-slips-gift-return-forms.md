@@ -86,6 +86,8 @@ Arjun now packs from a packing slip with the product details he needs, gift orde
 
 To let buyers mark an order as a gift, see [sending a slip without prices](/blog/shopify-gift-invoice-without-prices).
 
+To get a signature on delivery, see [making a delivery note](/blog/shopify-delivery-note).
+
 ## FAQ
 
 ### How do I make a packing slip for Shopify orders in Pixi?

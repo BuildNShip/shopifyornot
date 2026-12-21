@@ -123,6 +123,8 @@ Her invoice template shows the IEC and AD code on every order, and the endorseme
 
 She keeps two reminders: a fresh LUT before April 1, and the IEC update between April and June. For each export, she saves the shipping bill details next to the order number, so her CA can fill in the export table without chasing the courier.
 
+For what customs needs in the destination country, see [commercial invoices for Shopify orders](/blog/shopify-commercial-invoice-customs).
+
 ## FAQ
 
 ### Is the IEC number mandatory on an export invoice?

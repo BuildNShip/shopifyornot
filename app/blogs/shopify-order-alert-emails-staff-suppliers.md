@@ -118,6 +118,8 @@ To hide sold-out products and bring them back automatically, see [Shopify Flow O
 
 If each supplier should ship only its own items, see [splitting an order by vendor](/blog/split-shopify-order-by-vendor).
 
+For the packing table, see [printing one pick list for several orders](/blog/shopify-pick-list).
+
 ## FAQ
 
 ### Can Shopify Flow send internal emails?

@@ -135,6 +135,8 @@ Dana chose Option 1. Her “Gift box picks” collection holds every variant und
 
 When she changes the numbers, she redoes the sum first. For $120 and 4 items, the limit becomes $120 ÷ 3 = $40. Then she runs the same test carts before the offer goes out.
 
+A minimum quantity counts any two items. For a specific pair, see [two products bought together](/blog/shopify-discount-two-products-together).
+
 ## FAQ
 
 ### Can a Shopify discount have a minimum quantity and a minimum amount?

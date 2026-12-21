@@ -90,6 +90,8 @@ Dana’s Thursday test turned up two things: her Cyber Monday copy had no blocks
 
 For how every Shopify discount type works, and our other discount guides in one place, see our [Shopify discounts guide](/blog/shopify-discounts-guide).
 
+For in-person sales, see [discount code not working in POS](/blog/shopify-pos-discount-not-working).
+
 ## FAQ
 
 ### Why is my Shopify discount code not working?

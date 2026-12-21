@@ -112,6 +112,8 @@ Now nobody deletes an order without asking Ananya. In the first week of the mont
 
 If the gaps come from testing, see [test orders and GST invoice numbers](/blog/shopify-test-orders-gst-invoice-numbers).
 
+Two numbers for one order? See [courier invoice or your GST invoice](/blog/shiprocket-invoice-vs-gst-invoice).
+
 ## FAQ
 
 ### Is it illegal to skip an invoice number under GST?

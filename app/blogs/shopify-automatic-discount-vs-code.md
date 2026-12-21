@@ -128,6 +128,8 @@ Dana set up the public sale as an automatic campaign titled “Black Friday at R
 
 For how every Shopify discount type works, and our other discount guides in one place, see our [Shopify discounts guide](/blog/shopify-discounts-guide).
 
+Need a cap per person? See [limiting an automatic discount to one use per customer](/blog/shopify-automatic-discount-once-per-customer).
+
 ## FAQ
 
 ### Can I make a Shopify discount without a code?

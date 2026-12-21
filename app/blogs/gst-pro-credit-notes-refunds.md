@@ -125,6 +125,8 @@ The 24-hour limit comes from the e-invoice system itself. GSTN’s [e-invoicing 
 
 Accountant asking why the credit note carries the invoice’s number? See [what GST rules say about credit note numbers](/blog/credit-note-number-series-gst).
 
+For a sale and refund in different months, see [when the credit note counts](/blog/credit-note-month-cancelled-orders-gst).
+
 ## FAQ
 
 ### Does GST Pro create a credit note when I cancel a Shopify order?

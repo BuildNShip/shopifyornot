@@ -135,10 +135,10 @@ For stores that pack a printed invoice in every box:
 
 1. In Shopify admin, go to **Orders**.
 2. Select orders with their checkboxes, or tick the header box to select the whole page.
-3. Click **Print**, below the search and filter bar, and choose **GST Pro**.
-4. In the print preview, click **Continue to Print**, then print or save as PDF.
+3. Click the **⋯** (More actions) button and choose **Print GST Invoice**.
+4. Choose the documents, wait for the previews to load, then click **Print** or save as PDF.
 
-You can select more than 50 orders at a time.
+You can print up to 250 orders at a time.
 
 ## And WhatsApp?
 
@@ -172,7 +172,7 @@ Yes. Add GST Pro’s Download GST Invoice button through App embeds in the check
 
 ### How do I bulk print invoices?
 
-Select the orders in Shopify admin, click Print below the search and filter bar, choose GST Pro, then Continue to Print. It needs the Startup plan or above.
+Select the orders in Shopify admin, click the ⋯ (More actions) button, choose Print GST Invoice, then click Print once the previews load. It needs the Startup plan or above.
 
 ### Can GST Pro send invoices through Shopify Flow?
 

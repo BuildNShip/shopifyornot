@@ -119,6 +119,8 @@ To change what each file is called, see [naming invoice PDFs by invoice number](
 
 For what else to keep and for how long, see [backing up Shopify invoices](/blog/back-up-shopify-invoices).
 
+Moving office? [Save old invoices before you change the address](/blog/change-business-address-gst-invoice).
+
 ## FAQ
 
 ### How many invoices can I download at once?

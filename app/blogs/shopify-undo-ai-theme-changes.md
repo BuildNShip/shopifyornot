@@ -71,7 +71,7 @@ Watch your theme library while you do this. Shopify’s [adding themes page](htt
 
 ## Shopify’s own file history
 
-Shopify’s code editor has a **Timeline** view that can restore one file to an earlier version. Per [Shopify’s edit theme code page](https://help.shopify.com/en/manual/online-store/themes/theme-structure/extend/edit-theme-code):
+Shopify’s code editor has a **Timeline** view that can restore one file to an earlier version. Per [Shopify’s edit theme code page](https://help.shopify.com/en/manual/online-store/themes/customizing-themes/edit-code/edit-theme-code):
 
 1. Go to **Online Store** and open **Edit code** for the theme.
 2. Open the file you want to restore.

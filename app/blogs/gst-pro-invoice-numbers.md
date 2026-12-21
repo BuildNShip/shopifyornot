@@ -81,6 +81,8 @@ Before a new financial year starts, read [orders around March 31](/blog/march-31
 
 Want a fresh 001 each month? See [whether GST invoice numbers can restart every month](/blog/restart-gst-invoice-number-every-month).
 
+With a second store on the same GSTIN, [give each store its own prefix](/blog/two-shopify-stores-one-gstin).
+
 ## FAQ
 
 ### Can I add a prefix to GST invoice numbers in GST Pro?

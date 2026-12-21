@@ -128,6 +128,8 @@ In the first week of each month, her bookkeeper downloads the three files and ru
 
 November left two rows unexplained. One was an order paid with two references, which the lookup had missed. The other was a refund for an October order. Both were settled in ten minutes. The gateway’s fee now goes to charges, its GST to input credit once her CA confirms the invoice, and COD sits in its own tab.
 
+If the export looks broken in Excel, see [exporting Shopify orders without broken rows](/blog/export-shopify-orders-excel).
+
 ## FAQ
 
 ### Why is my Razorpay settlement less than my Shopify sales?

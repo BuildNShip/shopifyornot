@@ -146,6 +146,8 @@ For larger B2B volumes, your CA may prefer the government’s Returns Offline To
 
 If your accountant wants other columns, you can [build a custom GST report](/blog/gst-pro-custom-reports).
 
+To share these with your CA, see [giving an accountant access safely](/blog/shopify-accountant-access).
+
 ## FAQ
 
 ### Can GST Pro generate GSTR-1 from Shopify orders?

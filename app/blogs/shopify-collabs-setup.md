@@ -116,6 +116,8 @@ Uninstalling ends your affiliate programs and creator partnerships ([uninstallin
 
 Maya set up one invite program with a 10% customer discount and a product gift of her best-selling candle, left open access off for now, and added the online store page to her footer.
 
+With only a few creators, [one discount code each](/blog/shopify-influencer-discount-codes) may be enough.
+
 ## FAQ
 
 ### Is Shopify Collabs free?

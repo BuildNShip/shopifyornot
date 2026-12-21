@@ -107,7 +107,7 @@ Keeping the GSTIN means filing returns, nil in months with no sales, which is us
 
 ## How Ananya handles it on Shopify
 
-Shopify’s help center on [pausing or deactivating a store](https://help.shopify.com/en/manual/your-account/pause-close-store) says store information is kept for 2 years after deactivation, and apps must be uninstalled to stop their charges. Its [India GST guide](https://help.shopify.com/en/manual/taxes/india-gst) says Shopify doesn’t issue GST-compliant invoices or file returns.
+Shopify’s help center on [deactivating a store](https://help.shopify.com/en/manual/your-account/manage-orgs-and-stores/manage-pricing-plan/deactivate-store) says store information is kept for 2 years, and deactivating uninstalls your apps. Apps that bill you directly must be cancelled separately. Its [India GST guide](https://help.shopify.com/en/manual/taxes/india-gst) says Shopify doesn’t issue GST-compliant invoices or file returns.
 
 [Section 36](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter8/section36_v1.00.html) requires GST records until 72 months after the due date of that year’s annual return, so export everything first.
 
@@ -124,6 +124,8 @@ GST Pro doesn’t file REG-16, GSTR-10 or any return; the CA does that. Export y
 - **Annual return:** ask your CA whether a [GSTR-9](/blog/gstr-9-annual-return-shopify) is due for the final year.
 - **Cash ledger balance:** claim it back before closing. See [GST cash and credit ledgers](/blog/gst-electronic-cash-credit-ledger).
 - **Status:** the GSTIN shows as suspended once you apply, which buyers see through [GSTIN verification](/blog/verify-gstin-online).
+
+Only taking a break? See [pausing your Shopify store](/blog/pause-shopify-store-app-charges).
 
 ## FAQ
 

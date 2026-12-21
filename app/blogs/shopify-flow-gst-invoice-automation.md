@@ -118,6 +118,8 @@ For more workflows beyond invoices, see [Shopify Flow Templates and Workflow Exa
 
 To send your packing team their own copy, see [emailing packing slips to your warehouse automatically](/blog/email-packing-slips-warehouse-shopify).
 
+For a copy to your CA, see [sending invoices to your accountant automatically](/blog/send-shopify-invoices-to-accountant).
+
 ## FAQ
 
 ### Can Shopify Flow send GST invoices?

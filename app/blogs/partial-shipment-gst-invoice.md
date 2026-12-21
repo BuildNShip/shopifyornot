@@ -113,6 +113,8 @@ Now she asks one question before confirming a bulk order: “Is everything ready
 
 For how to split the parcels in Shopify, see [splitting an order by vendor](/blog/split-shopify-order-by-vendor).
 
+To record what was handed over each time, see [making a delivery note](/blog/shopify-delivery-note).
+
 ## FAQ
 
 ### Can I ship one order in two parts with a single GST invoice?

@@ -96,6 +96,8 @@ Code editing is a Plus plan feature. On lower plans, a template with code change
 
 Nisha set her currency format in Settings using one of the listed variables, and now her overseas invoices read the way her customers expect. With her store now selling to boutiques, market shoppers and customers abroad, she asked a developer friend to build one custom template her whole team could adjust without code.
 
+For the customs paperwork, see [commercial invoices for international orders](/blog/shopify-commercial-invoice-customs).
+
 ## FAQ
 
 ### How do I change the currency on a Shopify invoice?

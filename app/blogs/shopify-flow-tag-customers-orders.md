@@ -112,6 +112,8 @@ Tags become inputs for later steps:
 
 Maya now has three workflows: high-value order tags with a VIP customer tag, a `repeat-buyer` tag from a segment, and the `win-back` cleanup.
 
+One use for this: [limiting an automatic discount to one per customer](/blog/shopify-automatic-discount-once-per-customer).
+
 ## FAQ
 
 ### How do I automatically tag customers in Shopify?

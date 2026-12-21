@@ -100,6 +100,8 @@ She reprinted the boutique’s order once to be sure, and the two lines were sti
 
 Then she changed her launch routine. Before a new product goes live, every variant has a SKU and an HSN code. She places one test order, prints the invoice and checks that each line has both. She also turned on SKUs for her packing slips, so her packer and the boutique now check the same codes.
 
+SKUs also make a [pick list](/blog/shopify-pick-list) far quicker to use.
+
 ## FAQ
 
 ### How do I add the SKU to my Shopify invoice?

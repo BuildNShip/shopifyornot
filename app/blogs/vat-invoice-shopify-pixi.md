@@ -107,6 +107,8 @@ For structured e-invoices to EU businesses, see [Peppol e-invoicing for Shopify]
 
 Refunding a business customer? See [Shopify credit notes for UK and EU stores](/blog/shopify-credit-note-refund-vat).
 
+Shipping outside your VAT area? See [commercial invoices for customs](/blog/shopify-commercial-invoice-customs).
+
 ## FAQ
 
 ### How do I add the customer’s VAT number to a Shopify invoice?

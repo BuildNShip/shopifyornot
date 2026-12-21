@@ -23,7 +23,7 @@ A wholesale buyer wants their PO number on the bill. A customer left a gift mess
 | **Order note** | The **Notes** section of the order. Customers can add one if order notes are on in your store; staff can add or edit it | `order.note` |
 | **Order tags** | The **Tags** section of the order, added by you, staff or apps | `order.tags` |
 | **Custom fields** from the cart (delivery date, PO number, gift message) | Collected on the cart as cart attributes and saved on the order | `order.attributes` |
-| **Order metafields** | Custom data defined for orders under **Settings → Custom data** | `order.metafields` |
+| **Order metafields** | Custom data defined for orders under **Settings → Metafields and metaobjects** | `order.metafields` |
 
 Shopify’s help page says staff need the **Manage order information** permission to add or edit notes.
 

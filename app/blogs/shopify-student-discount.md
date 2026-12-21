@@ -141,6 +141,8 @@ Dana turned off `STUDENT15` and moved to Level 2. Her poster now says “Email u
 
 She deleted the ID photos. In August she’ll start a new tag for the next year and switch off the old discount. If requests ever pass what she can check in a few minutes a day, she’ll price a verification service.
 
+For new buyers instead, see [first-order discounts](/blog/shopify-first-order-discount).
+
 ## FAQ
 
 ### How do I verify students on Shopify without an app?

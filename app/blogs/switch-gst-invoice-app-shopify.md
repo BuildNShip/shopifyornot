@@ -101,6 +101,8 @@ From the next month, GST Pro covers everything. Watch for refunds on old-app ord
 
 Found a gap in the numbers after switching? See [whether skipped GST invoice numbers are a problem](/blog/skipped-gst-invoice-numbers).
 
+After you uninstall the old app, [check your theme for leftover code](/blog/uninstall-shopify-app-leftover-code).
+
 ## FAQ
 
 ### Can I change GST invoice apps in the middle of the year?

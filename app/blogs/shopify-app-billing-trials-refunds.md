@@ -103,6 +103,8 @@ For whether GST applies to these charges and how your CA should book them, see [
 
 If an app’s plan depends on order volume, check [what importing old orders changes](/blog/import-old-orders-shopify) first.
 
+Next steps: [remove leftover app code](/blog/uninstall-shopify-app-leftover-code), or see [what happens to app charges when you pause your store](/blog/pause-shopify-store-app-charges).
+
 ## FAQ
 
 ### I cancelled the app but was still charged. Why?

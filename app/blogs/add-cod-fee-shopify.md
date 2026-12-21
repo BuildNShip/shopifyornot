@@ -136,6 +136,8 @@ Ananya isn’t on Plus, so she compared the rate-plus-rule setup with a fee app.
 
 Then she placed six test orders, and matched each invoice to the amount shown at checkout.
 
+The rest of the changes are in our [India e-commerce rules checklist](/blog/ecommerce-rules-2027-shopify-india).
+
 ## FAQ
 
 ### Can I charge extra for cash on delivery on Shopify without an app?

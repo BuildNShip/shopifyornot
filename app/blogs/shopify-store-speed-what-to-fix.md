@@ -90,6 +90,8 @@ We will not quote a “one second equals X% more sales” figure, because none o
 
 If the product page is where the problem is, pair this with the [30-minute product page audit](/blog/shopify-product-page-audit).
 
+For scripts from apps you’ve removed, see [finding leftover app code](/blog/uninstall-shopify-app-leftover-code).
+
 ## FAQs
 
 ### What is a good LCP for a Shopify store?

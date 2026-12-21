@@ -162,6 +162,8 @@ She now keeps that order as a test and previews it whenever the template changes
 
 If only the shipping line is off, see [shipping doubled or wrong on an invoice](/blog/shipping-wrong-on-shopify-invoice).
 
+Editing because the customer ordered twice? See [combining two orders into one invoice](/blog/combine-shopify-orders-one-invoice).
+
 ## FAQ
 
 ### Why is a removed item still on my Shopify invoice?

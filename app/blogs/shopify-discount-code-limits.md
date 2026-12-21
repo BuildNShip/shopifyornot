@@ -114,6 +114,8 @@ For the settings screen by screen, see [how to generate thousands of codes](/blo
 
 She sent the file only after the batch showed **Complete** and the **Created** count matched her order. For the next partner run, she’s asking for the print date two weeks ahead and starting the batch as soon as the discount is agreed.
 
+Automatic discounts are different: see [one use per customer](/blog/shopify-automatic-discount-once-per-customer).
+
 ## FAQ
 
 ### How many discount codes can I create on Shopify?

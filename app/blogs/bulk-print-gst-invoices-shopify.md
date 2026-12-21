@@ -13,7 +13,7 @@ cover:
     alt: "Poster-style cover: three selected orders ready to print as one PDF of GST invoices"
 ---
 
-Many Indian D2C stores pack a printed GST invoice in every box, which makes bulk GST invoice printing on Shopify a daily job. Printing them one order at a time is slow, and it is easy to miss one. GST Pro, the app we build, adds a **GST Pro** print option to Shopify’s Orders page so you can print a whole batch at once. Bulk printing is on the Startup plan and above.
+Many Indian D2C stores pack a printed GST invoice in every box, which makes bulk GST invoice printing on Shopify a daily job. Printing them one order at a time is slow, and it is easy to miss one. GST Pro, the app we build, adds **Print GST Invoice** to Shopify’s Orders page so you can print a whole batch at once. Bulk printing is on the Startup plan and above.
 
 We’re a Shopify agency running stores for Indian brands, and GST Pro is the GST invoice app we build and use across them. The steps below are the ones we follow on our clients’ stores.
 
@@ -37,10 +37,11 @@ A printed copy in the box still helps:
 
    ![Shopify’s Orders page with the header checkbox that selects every order on the page.](/blog/gst-pro/how-to-bulk-print-gst-invoices-with-gst-pro-on-shopify-0.webp)
 
-4. Click **Print** below the search and filter bar, then click **GST Pro**.
-5. A print preview opens. Click **Continue to Print**, or choose **Save as PDF** in the print dialog to keep a file.
+4. Click the **⋯** (More actions) button and choose **Print GST Invoice** under **Apps**.
+5. On the GST Pro print page, choose the documents under **Templates** and the copies under **Select invoice types**.
+6. Wait for the previews to load, then click **Print**. Choose **Save as PDF** in the print dialog to keep a file.
 
-**Need more than 50 orders in one batch?** Move up the Shopify order list to select more than 50 orders at a time.
+The [GST Pro docs](https://docs.gstproindia.com/docs/bulk-print-gst-invoices-5ae786a3-3e4b-4cbd-a265-9f81d2c8deae) set the limit at 250 orders at a time, so split a bigger day into batches.
 
 Need separate PDFs for your accountant instead of a print run? [Download the invoices as a ZIP](/blog/bulk-download-gst-invoices-zip).
 
@@ -68,11 +69,13 @@ If one invoice keeps running onto a second sheet, see [how to fit a GST invoice 
 
 Using a label printer? See [printing a GST invoice on a 4x6 thermal label](/blog/gst-invoice-4x6-thermal-label).
 
+If your courier panel prints an invoice too, see [which invoice to use](/blog/shiprocket-invoice-vs-gst-invoice). For a sheet with no prices, see [packing slips in GST Pro](/blog/gst-pro-packing-slips).
+
 ## FAQ
 
 ### How do I print multiple GST invoices on Shopify?
 
-Select orders on Shopify’s Orders page, click **Print** below the search and filter bar, choose **GST Pro**, then click **Continue to Print**.
+Select orders on Shopify’s Orders page, click the **⋯** (More actions) button, choose **Print GST Invoice**, then click **Print** once the previews load.
 
 ### How many invoices can I print at once?
 

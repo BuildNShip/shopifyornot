@@ -141,6 +141,8 @@ After setup, she placed a test order to Karnataka and one to another State, and 
 
 To look up the two digits behind each State, use the [GST state code list](/blog/gst-state-code-list).
 
+Shipping to Chandigarh or Ladakh? See [UTGST explained](/blog/utgst-shopify-orders).
+
 ## FAQ
 
 ### Is GST always split 50:50 between CGST and SGST?

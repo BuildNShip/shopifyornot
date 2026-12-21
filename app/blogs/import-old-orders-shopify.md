@@ -114,6 +114,8 @@ Dana archived and deleted her 40 test orders. She then imported only the past tw
 
 The four older years sit in a spreadsheet and a folder of invoices. When a customer asks about a 2021 order, she searches the file.
 
+Going the other way? See [exporting Shopify orders to Excel](/blog/export-shopify-orders-excel).
+
 ## FAQ
 
 ### Can I import orders to Shopify with a CSV?

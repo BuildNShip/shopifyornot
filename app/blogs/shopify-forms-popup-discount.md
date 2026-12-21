@@ -128,6 +128,8 @@ A duplicate copies all fields and settings except translations and inline placem
 
 Maya ended up with an overlay popup on product and collection pages only, triggered on the second page view after a delay, with the teaser set to show if a visitor closes the form without subscribing.
 
+To keep regulars out of the offer, see [first-order discounts for new customers only](/blog/shopify-first-order-discount).
+
 ## FAQ
 
 ### How do I add a discount to a Shopify Forms popup?

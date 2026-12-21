@@ -155,6 +155,8 @@ Nisha put the closure on hold for a week. She exported two financial years of or
 
 Only then did she cancel the plan. On her main store, a copy of each new invoice now goes to a records mailbox, and she does the export every April.
 
+To keep copies as you go, [send every invoice to your accountant automatically](/blog/send-shopify-invoices-to-accountant).
+
 ## FAQ
 
 ### Does Shopify keep my invoices forever?

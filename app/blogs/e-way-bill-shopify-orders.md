@@ -130,6 +130,8 @@ If you sell wholesale like a distributor, make the e-way bill a step in your bil
 - **Penalties:** goods moved in breach of the rules can be detained under [Section 129 of the CGST Act](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter19/section129_v1.00.html) until a penalty is paid.
 - **Invoice basics:** see [what a GST invoice must show](/blog/gst-invoice-format).
 
+If the courier panel makes its own invoice, see [which invoice number to use](/blog/shiprocket-invoice-vs-gst-invoice).
+
 ## FAQ
 
 ### What is the e-way bill limit?

@@ -106,6 +106,8 @@ When a boutique asks for a quote, Nisha builds a draft order in Shopify, checks 
 
 If the buyer pays later, see [Net 30 invoices on Shopify](/blog/shopify-net-30-invoice).
 
+To take part of the money first, see [deposit invoices with a balance due](/blog/shopify-deposit-balance-due-invoice).
+
 ## FAQ
 
 ### How do I send a quote from a Shopify draft order?

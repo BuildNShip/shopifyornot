@@ -137,6 +137,8 @@ If you’ve handed your login to someone else, take ten minutes this week to log
 - **Invoices you issue:** a correct login won’t fix a wrong invoice. See [what a GST invoice must show](/blog/gst-invoice-format).
 - **Checking a buyer:** see [how to verify a GSTIN](/blog/verify-gstin-online).
 
+For the Shopify side, see [giving your CA access to your store](/blog/shopify-accountant-access).
+
 ## FAQ
 
 ### How do I log in to the GST portal for the first time?

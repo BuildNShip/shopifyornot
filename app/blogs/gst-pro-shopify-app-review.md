@@ -2,7 +2,7 @@
 title: "GST Pro Review: Our GST Invoice App for Shopify India"
 description: "An honest maker’s review of GST Pro, the GST invoice app we build for Shopify India: features, use cases, pricing by plan, what it lacks, and the alternatives."
 date: "2026-12-05"
-updated: "2026-12-10"
+updated: "2026-12-22"
 author: "Team ShopifyOrNot"
 category: "Apps & Builders"
 tags: ["Shopify Apps", "GST", "Invoices", "India", "App Review"]
@@ -125,7 +125,7 @@ We would rather you hear this from us than find it after installing:
 
 ## Pricing
 
-As listed on the [App Store](https://apps.shopify.com/gst-invoice-pro) for an Indian store, billed in your store’s currency every 30 days. Order limits are based on the previous month’s orders. Every paid plan has a 7-day free trial, given once per store.
+As listed on the [App Store](https://apps.shopify.com/gst-invoice-pro) for an Indian store, billed in your store’s currency every 30 days. Each plan’s limit counts the orders placed this calendar month (IST); last month’s orders only decide which plans you can choose. Every paid plan has a 7-day free trial, given once per store.
 
 | Plan | Monthly | Yearly | Orders a month | Adds |
 | --- | --- | --- | --- | --- |

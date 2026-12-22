@@ -2,6 +2,7 @@
 title: "Which Email Sends Your GST Pro Invoices?"
 description: "See which address customers see on GST Pro invoice emails with Send via GST Pro, your own SMTP or Shopify Flow, and how to get a copy to your own inbox."
 date: "2026-12-11"
+updated: "2026-12-22"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["GST Pro", "Email", "SMTP", "Shopify Flow"]
@@ -43,7 +44,7 @@ According to GST Pro’s [email automation guide](https://docs.gstproindia.com/d
 
 The trade-off is the sender. Every email comes from GST Pro’s own sending address, not yours. Some customers won’t recognise it, as Ananya found.
 
-You can’t swap in your own address on this route. GST Pro’s [sender email FAQ](https://docs.gstproindia.com/docs/can-i-change-the-sender-email-to-a-constant-email-my-email-when-sending-invoices-3d88f0a5-2600-4a00-9ed5-080a7464b062) says neither Send via GST Pro nor SMTP can be set to a custom internal sender address. Invoices go out using the store’s default settings for that route.
+GST Pro’s [automatic email guide](https://docs.gstproindia.com/docs/send-invoices-automatically-by-email-f1fd0f96-2276-4146-8784-e0bbdeafa9c0) says there is nothing to configure on this route, and its docs describe no way to change the sender. To send from your own address, use SMTP. Either way, replies go to your Shopify store’s sender email.
 
 ## SMTP: your own address
 
@@ -66,7 +67,7 @@ This route doesn’t send a separate email. You paste GST Pro’s snippet into S
 
 This is usually what merchants mean when they ask to “use my own email”. They want the invoice to reach them, not only the customer.
 
-- **CC or BCC on the default automation.** GST Pro’s [Flow FAQ](https://docs.gstproindia.com/docs/can-shopify-flow-be-used-to-send-invoices-to-my-own-email-id-e004ccc0-c38c-4306-be33-5f650250b444) says Send via GST Pro and SMTP always send to the customer, with the store email in CC or BCC if configured. If you aren’t getting copies, check that setting first.
+- **CC or BCC on the default automation.** GST Pro’s [email FAQ](https://docs.gstproindia.com/docs/email-faq-dbd1e84b-4078-418e-bb06-ebf9373d2bd9) says automatic emails always go to the customer’s address on the order. To get a copy, click **Customize** next to the document in **Automation** and add your address, or your CA’s, under CC or BCC. Each document has its own setting.
 - **Shopify Flow for anything else.** Build a workflow with GST Pro’s **Send document** action. In **Send To Email** you can enter several addresses separated by commas, such as `{{order.email}}, accounts@yourstore.in`, or only your internal address. Add CC and BCC recipients there too.
 
 Flow lets you filter as well: send copies only for customers tagged B2B, or only above an order value. GST Pro’s [Flow integration guide](https://docs.gstproindia.com/docs/shopify-flow-integration-65af8721-376e-4a96-a8aa-9f5d9b7f1e9f) lists the fields, and our [Shopify Flow invoice automation post](/blog/shopify-flow-gst-invoice-automation) has ready-made workflows. Flow needs GST Pro’s Startup plan or above.

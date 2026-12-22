@@ -2,7 +2,7 @@
 title: "How to Customize Your GST Invoice Template in GST Pro"
 description: "Part five of our GST Pro series: add tracking details, metafields, translations, a UPI QR code, and label-printer styles to your Shopify GST invoice."
 date: "2026-12-06"
-updated: "2026-12-21"
+updated: "2026-12-22"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["GST Pro", "Invoice Template", "Metafields", "UPI", "Tutorial"]
@@ -62,7 +62,7 @@ Metafields let you print details Shopify does not have a field for, such as size
 
 ## Rename fields and translate the invoice
 
-**Settings → Translations** lists every label on the invoice. Clear a label and type your own.
+In **Templates**, click **Customize** on the template, then open **Translate labels & content**. Type your own wording into any field, or click **Translate All** and pick a language. Column headings and totals lines aren’t in that list: rename them under **Line Items → Line Items Order** and **Order Totals → Totals Order**. Translations are set per template.
 
 You can use it two ways:
 
@@ -123,7 +123,7 @@ Yes. GST Pro can print product, variant and order metafields. In templates with 
 
 ### Can I translate my GST invoice?
 
-Yes. Settings → Translations lets you replace every label with your own text or language.
+Yes. In the template’s Customize panel, **Translate labels & content** lets you replace labels with your own text or another language. Rename column headings and totals lines under Line Items and Order Totals.
 
 ### Can I add a UPI QR code to an invoice?
 

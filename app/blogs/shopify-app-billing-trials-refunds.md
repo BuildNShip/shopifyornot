@@ -2,6 +2,7 @@
 title: "Shopify App Billing: Trials, Cancelling and Refunds"
 description: "How Shopify app charges work: where they show on your Shopify bill, 30-day cycles, trials, how to cancel without a surprise charge, and who handles app refunds."
 date: "2026-12-11"
+updated: "2026-12-22"
 author: "Team ShopifyOrNot"
 category: "Apps & Builders"
 tags: ["Shopify Apps", "Billing", "GST Pro"]
@@ -83,7 +84,7 @@ Everything above applies to GST Pro. Here’s what the [GST Pro plans and billin
 | Business | 2,500 |
 | Advanced | Unlimited |
 
-The limit counts orders placed in the calendar month, not invoices printed. Past the limit, invoice printing, invoice links and automatic emails pause for new orders until you upgrade or the next month starts. GST Pro never charges extra for going over. The Free plan’s 50-order limit [can’t be raised](https://docs.gstproindia.com/docs/can-i-increase-the-order-limit-on-the-free-plan-c9f7f282-7513-455d-8190-cdc9038000a3) without moving to a paid plan.
+The limit counts orders placed in the calendar month, not invoices printed. Past the limit, invoice printing, PDF downloads, invoice links and automatic emails pause for the orders beyond the limit until you upgrade or the next month starts. GST Pro never charges extra for going over. The Free plan’s 50-order limit [can’t be raised](https://docs.gstproindia.com/docs/can-i-increase-the-order-limit-on-the-free-plan-c9f7f282-7513-455d-8190-cdc9038000a3) without moving to a paid plan.
 
 **Eligibility.** GST Pro checks last month’s order count. Plans with a lower limit show **Not eligible**: a store with 400 orders last month can pick Business or Advanced, not Free or Startup.
 
@@ -105,6 +106,8 @@ If an app’s plan depends on order volume, check [what importing old orders cha
 
 Next steps: [remove leftover app code](/blog/uninstall-shopify-app-leftover-code), or see [what happens to app charges when you pause your store](/blog/pause-shopify-store-app-charges).
 
+If GST Pro invoices stopped partway through a month, see [what pauses past the order limit](/blog/gst-pro-monthly-order-limit).
+
 ## FAQ
 
 ### I cancelled the app but was still charged. Why?
@@ -125,4 +128,4 @@ No. The 7-day trial on paid plans is given once per store.
 
 ### Will I be charged extra if I cross my GST Pro order limit?
 
-No. GST Pro never charges for going over. Invoicing for new orders pauses until you upgrade or the next month starts.
+No. GST Pro never charges for going over. Invoicing for the orders beyond the limit pauses until you upgrade or the next month starts.

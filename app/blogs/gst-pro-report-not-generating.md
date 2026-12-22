@@ -2,6 +2,7 @@
 title: "GST Pro Report Not Generating? Download Past Reports"
 description: "GST report not generating in GST Pro, or need last month’s GSTR-1? Check plan and mode, fix stuck filings, get past reports, add columns and pick the right format."
 date: "2026-12-11"
+updated: "2026-12-22"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["GST Pro", "GSTR-1", "Reports", "Troubleshooting"]
@@ -96,12 +97,14 @@ The Push GSTR-1 page says the downloadable reports tab also produces offline JSO
 Check these before assuming the report is wrong:
 
 - **Date range.** Periods in Automatic Filing follow Indian Standard Time, per the docs. An order placed just after midnight on the 1st belongs to the new month.
-- **Plan order limit.** Each plan covers a number of orders a month. GST Pro’s docs say invoice printing, links and emails pause past the limit, but they don’t say whether those orders still appear in reports. Compare the order count in the report with Shopify’s for the same dates.
+- **Plan order limit.** Each plan covers a number of orders a month. GST Pro’s docs say invoice printing, PDF downloads, links and emails pause past the limit, but they don’t say whether those orders still appear in reports. Compare the order count in the report with Shopify’s for the same dates.
 - **More than one GSTIN.** Automatic Filing makes one filing per GSTIN, so each covers only its own orders.
 
 If the app itself won’t load, see [Shopify app won’t open or shows a blank page](/blog/shopify-app-wont-open-admin).
 
 To track down each missing order, see [orders missing from your GST report](/blog/shopify-orders-missing-gst-report).
+
+If printing and emails stopped mid-month too, see [checking your monthly order limit](/blog/gst-pro-monthly-order-limit).
 
 ## FAQ
 

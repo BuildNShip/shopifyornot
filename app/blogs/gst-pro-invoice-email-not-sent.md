@@ -2,6 +2,7 @@
 title: "GST Invoice Email Not Sent? Fix Automatic Invoices"
 description: "GST invoice email not sending from your Shopify store? Check the plan, the order limit, SMTP details, the Shopify email snippet and Flow, then resend one invoice."
 date: "2026-12-11"
+updated: "2026-12-22"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["GST Pro", "Email", "Invoices", "Troubleshooting"]
@@ -43,7 +44,7 @@ Per GST Pro’s [plans page](https://docs.gstproindia.com/docs/gst-pro-plans-eli
 
 This is the one that catches stores that were working fine. Each plan covers a number of orders per calendar month: up to 50 on Free, 300 on Startup, 2,500 on Business and unlimited on Advanced.
 
-When you pass the limit, the plans page says invoice printing, invoice links and automatic invoice emails pause **for new orders**. They resume when you upgrade or when the next month starts. GST Pro doesn’t charge extra for going over.
+When you pass the limit, the plans page says invoice printing, PDF downloads, invoice links and automatic invoice emails pause **for the orders beyond the limit**. They resume when you upgrade or when the next month starts. GST Pro doesn’t charge extra for going over.
 
 **Check:** if emails stopped partway through the month, compare this month’s order count with your limit.
 
@@ -79,8 +80,8 @@ Saving SMTP details doesn’t start sending. The [email automation steps](https:
 ## 6. The email arrived, from an address the customer didn’t expect
 
 - With **Send via GST Pro**, emails come from GST Pro’s default sender address, not yours, so customers may not recognise it. Move to SMTP to send from your own address.
-- You can’t set a separate fixed sender for invoices. GST Pro’s [sender email FAQ](https://docs.gstproindia.com/docs/can-i-change-the-sender-email-to-a-constant-email-my-email-when-sending-invoices-3d88f0a5-2600-4a00-9ed5-080a7464b062) says neither Send via GST Pro nor SMTP can change the sender to a custom internal address.
-- The default automation sends to the customer, with the store email in CC or BCC if you set that up. If **you** want a copy and aren’t getting one, check the CC/BCC setting.
+- With SMTP, the sender is the **From Email** and **From Name** you enter, per GST Pro’s [email FAQ](https://docs.gstproindia.com/docs/email-faq-dbd1e84b-4078-418e-bb06-ebf9373d2bd9). Whichever method you use, replies go to your Shopify store’s sender email.
+- Automatic emails always go to the customer’s address on the order. If **you** want a copy, click **Customize** next to the document in **Automation** and add your address under CC or BCC, as GST Pro’s [automatic email guide](https://docs.gstproindia.com/docs/send-invoices-automatically-by-email-f1fd0f96-2276-4146-8784-e0bbdeafa9c0) describes.
 
 ## 7. The invoice link is missing from Shopify’s confirmation email
 
@@ -118,6 +119,8 @@ Orders from earlier months can always be reprinted, and that doesn’t count aga
 
 If the order has no email address at all, see [how to add one](/blog/shopify-orders-without-email).
 
+For the limit itself, including how to catch up on paused orders, see [GST Pro invoices stopped by the monthly order limit](/blog/gst-pro-monthly-order-limit).
+
 ## FAQ
 
 ### Why is the GST invoice not going to the customer automatically?
@@ -126,7 +129,7 @@ The usual causes are the Free plan, crossing this month’s order limit, or SMTP
 
 ### Emails were working, now they stopped. What changed?
 
-Most often you’ve passed your plan’s monthly order limit, which pauses automatic emails for new orders. A changed Gmail app password is the next thing to check.
+Most often you’ve passed your plan’s monthly order limit, which pauses automatic emails for the orders beyond it. A changed Gmail app password is the next thing to check.
 
 ### Can invoices come from my own email ID?
 

@@ -88,7 +88,7 @@ Shopify calculates tax at checkout, but its [India GST guide](https://help.shopi
 
 [GST Pro](https://apps.shopify.com/gst-invoice-pro) creates GST invoices for her Shopify orders, with HSN codes and rates set per product and invoice numbers customizable per financial year. An asset sale isn’t a Shopify order, so her bookkeeper raises those invoices in her accounting software, on a separate series, and her CA works out the Section 18(6) amount.
 
-At month end, GST Pro’s **GSTR 1 Full Report and Summary** under **Reports** covers her Shopify sales, and her CA adds the asset invoices before filing GSTR-1 ([GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports); [reconciling Shopify sales with GSTR-1](/blog/reconcile-shopify-gstr1-excel)).
+At month end, GST Pro’s **GSTR-1 Full Report** under **Reports & Filing** covers her Shopify sales, and her CA adds the asset invoices before filing GSTR-1 ([GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports); [reconciling Shopify sales with GSTR-1](/blog/reconcile-shopify-gstr1-excel)).
 
 Whenever your business sells, gives away or scraps something it bought, check first whether credit was taken on it; that one fact decides most of the GST answer.
 

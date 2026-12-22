@@ -101,13 +101,13 @@ The government occasionally extends a due date by notification. Treat the dates 
 
 Shopify calculates tax at checkout, but it [doesn’t create a GST-compliant bill or file your taxes for you](https://help.shopify.com/en/manual/taxes/india-gst). Filing happens on the GST portal; for Ananya, her CA does it.
 
-[GST Pro](https://apps.shopify.com/gst-invoice-pro) issues a GST invoice for every Shopify order and turns orders and refunds into the reports her CA files from. Under **Reports** she uses:
+[GST Pro](https://apps.shopify.com/gst-invoice-pro) issues a GST invoice for every Shopify order and turns orders and refunds into the reports her CA files from. Under **Reports & Filing** she uses:
 
-- **GSTR 1 Full Report and Summary**, plus separate **GSTR 1 B2B** and **GSTR 1 B2C** reports.
-- **GSTR 3B Supply Summary**, for the totals that should match GSTR-3B.
-- **Custom Report** for order or refund listings over any date range.
+- **GSTR-1 Full Report**, plus separate **GSTR-1 B2B** and **GSTR-1 B2C** reports.
+- **GSTR-3B Supply Summary**, for the totals that should match GSTR-3B.
+- Custom report for order or refund listings over any date range.
 
-Her month runs on the calendar above: she generates last month’s GSTR-1 report in the first week, sends it to her CA before the 11th (it would be the 13th if she filed quarterly), and generates the GSTR 3B Supply Summary before the 20th. For larger B2B volumes, the **GSTR-1 B2B Offline (CSV)** report works with the government’s Returns Offline Tool; see [filing GSTR-1 B2B with the offline tool](/blog/gstr1-b2b-offline-tool-shopify).
+Her month runs on the calendar above: she generates last month’s GSTR-1 report in the first week, sends it to her CA before the 11th (it would be the 13th if she filed quarterly), and generates the GSTR-3B Supply Summary before the 20th. For larger B2B volumes, the **GSTR-1 B2B Offline (CSV)** report works with the government’s Returns Offline Tool; see [filing GSTR-1 B2B with the offline tool](/blog/gstr1-b2b-offline-tool-shopify).
 
 GST Pro doesn’t file returns; it prepares the figures. Walkthrough: [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports).
 

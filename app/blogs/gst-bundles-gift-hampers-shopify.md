@@ -2,6 +2,7 @@
 title: "GST on Bundles and Gift Hampers on Shopify"
 description: "Mixed supply GST for Shopify bundles: how gift hampers and combo offers are taxed, composite vs mixed supply, the highest-rate rule and separate pricing."
 date: "2026-12-08"
+updated: "2026-12-22"
 author: "Team ShopifyOrNot"
 category: "GST for Shopify Sellers"
 tags: ["GST", "Shopify India", "Composite and Mixed Supply", "GST Pro"]
@@ -89,10 +90,10 @@ That gives Ananya two ways to set up the hamper:
 
 Shopify calculates tax at checkout, but its [India GST guide](https://help.shopify.com/en/manual/taxes/india-gst) says it doesn’t issue GST-compliant invoices or file returns.
 
-[GST Pro](https://apps.shopify.com/gst-invoice-pro) issues the GST invoice for every order, with CGST + SGST or IGST by place of supply. HSN codes and GST rates are set per product in the app, individually, by bulk edit or by CSV. If the app’s menu shows **Products & HSN**, the rate belongs to the HSN code instead, and a product takes the rate of the HSN assigned to it ([GST Pro docs](https://docs.gstproindia.com/docs/why-gst-pro-shows-18-gst-instead-of-the-shopify-tax-rate-c63f2a30-0971-46de-9228-c6e6061e16a9)). The practical result:
+[GST Pro](https://apps.shopify.com/gst-invoice-pro) issues the GST invoice for every order, with CGST + SGST or IGST by place of supply. In GST Pro 2.0, where the menu shows **Products & HSN**, the rate belongs to the HSN code, and a product takes the rate of the HSN assigned to it ([GST Pro docs](https://docs.gstproindia.com/docs/how-hsn-classification-works-5e32371a-242e-4553-ab70-042b01426444)). The practical result:
 
-- **A hamper sold as one product** gets one HSN code and one rate, so Ananya sets it to the rate of the highest-taxed item, with the HSN her CA chose. See [HSN codes and GST rates in GST Pro](/blog/gst-pro-hsn-codes-gst-rates).
-- **Price-based rates:** if the clothing and footwear setting is on, check the hamper product. GST Pro picks **GST** or **Min GST** by the line’s selling price, which may not suit a mixed bundle.
+- **A hamper sold as one product** gets one HSN code and so one rate. Ananya adds the HSN her CA chose under **All HSN’s**, checks that its rate is the highest item’s rate, and assigns it to the hamper with a manual override, so no collection rule gives it a kurta code. See [HSN codes and GST rates in GST Pro](/blog/gst-pro-hsn-codes-gst-rates).
+- **Price-based rates:** if the hamper’s HSN has **GST rate varies with selling price** turned on, GST Pro picks the rate by the line’s selling price, which may not suit a mixed bundle. On the earlier version (V1), where the menu shows **Products**, the same check applies to the **GST** and **Min GST** fields when **I sell clothes / footwear** is on.
 - **Test invoices:** she placed one test order for each Diwali product and checked the HSN, rate and tax split on the invoice before launch.
 
 Whichever way you list a bundle, decide the tax treatment first, then set up the product to match it.

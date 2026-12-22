@@ -102,8 +102,8 @@ Shopify calculates tax at checkout, but it doesn’t issue GST-compliant invoice
 Her sales side comes from [GST Pro](https://apps.shopify.com/gst-invoice-pro), which issues a GST invoice for every Shopify order. Three things in the app feed the claim:
 
 - **Correct rates per product.** The refund turns on the rate gap, so her HSN codes and rates must be right, including the price-based apparel slabs. See [HSN codes and GST rates in GST Pro](/blog/gst-pro-hsn-codes-gst-rates).
-- **Outward turnover by rate.** Each month she generates **GSTR 1 Full Report and Summary** from **Reports**, which summarizes consumer sales by State and rate. Her CA uses it for the inverted rated turnover and the adjusted total turnover. See [GSTR-1 reports in GST Pro](/blog/gst-pro-gstr1-reports).
-- **Credit notes.** Returns reduce turnover, so the refund report from **Custom Report** goes to her CA with the rest.
+- **Outward turnover by rate.** Each month she generates **GSTR-1 Full Report** from **Reports & Filing**, which summarizes consumer sales by State and rate. Her CA uses it for the inverted rated turnover and the adjusted total turnover. See [GSTR-1 reports in GST Pro](/blog/gst-pro-gstr1-reports).
+- **Credit notes.** Returns reduce turnover, so the refund report from custom report goes to her CA with the rest.
 
 GST Pro doesn’t compute or file refunds. Her bookkeeper sorts purchase bills into inputs, input services and capital goods, as Annexure-B now asks.
 

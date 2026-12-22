@@ -2,6 +2,7 @@
 title: "Add a Godown to Your GST Registration (REG-14)"
 description: "GST registration amendment for a new godown: how to add an additional place of business in REG-14, the documents for rented premises, and what changed in 2026."
 date: "2026-12-08"
+updated: "2026-12-22"
 author: "Team ShopifyOrNot"
 category: "GST for Shopify Sellers"
 tags: ["GST", "Shopify India", "GST Registration", "GST Pro"]
@@ -93,10 +94,11 @@ Shopify’s [location setup guide](https://help.shopify.com/en/manual/inventory-
 
 Ananya names the location “Godown 2”, matching her REG-14 entry, so her bookkeeper can tie stock records to the address on the certificate. Moving stock between her two godowns stays a non-taxable movement under one GSTIN, on a delivery challan (see [stock transfers and delivery challans](/blog/stock-transfer-delivery-challan-shopify)).
 
-[GST Pro](https://apps.shopify.com/gst-invoice-pro) has no part in the registration itself. It creates a GST invoice for every Shopify order, with her GSTIN and the CGST+SGST or IGST split by place of supply. Its [docs](https://docs.gstproindia.com/docs/set-up-and-generate-e-invoices-37874fe7-0845-4b24-a1bc-98fce2e375b1) set the invoice’s supplier address in one of two places, depending on the layout:
+[GST Pro](https://apps.shopify.com/gst-invoice-pro) has no part in the registration itself. It creates a GST invoice for every Shopify order, with her GSTIN and the CGST+SGST or IGST split by place of supply. Its [docs on locations and GSTINs](https://docs.gstproindia.com/docs/store-address-locations-and-multiple-gstins-f82250e6-c39f-4bc0-a610-709860848ee7) set the invoice’s supplier address under **Settings → Addresses**:
 
-- **Settings → Addresses**, where turning off **Override supplier address from Shopify** takes the address from the Shopify location; or
-- on older layouts, **Use supplier address from Shopify** under **Settings → General**, with per-location GSTINs under **Settings → Locations**.
+- With **Override supplier address from Shopify** on (the default), every invoice uses the one store address on that page.
+- With it off, each order uses its Shopify location’s address. She clicks the pencil next to Godown 2 under **Locations** and enters her same GSTIN as its **GST Number**.
+- On the earlier version (V1), where the menu shows **Products**, this was **Use supplier address from Shopify** under **Settings → General**, with per-location GSTINs under **Settings → Locations**.
 
 Multiple locations are a Business plan feature. If Ananya uses the Shopify location address, orders packed at Godown 2 would show that address on the invoice, which is one more reason to get it onto her registration first. For the full list of invoice fields, see [what a GST invoice must show](/blog/gst-invoice-format).
 

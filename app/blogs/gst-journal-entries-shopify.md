@@ -173,8 +173,8 @@ Shopify calculates tax at checkout, but it [doesn’t create a GST-compliant bil
 
 - a GST invoice for every Shopify order, with **CGST+SGST or IGST** split by place of supply, which feeds entries 1 and 2;
 - credit notes and refund data, which feed entry 5;
-- the **GSTR 1 Full Report and Summary** and **GSTR 3B Supply Summary** under **Reports & Filing** (**Reports** on older versions), which give monthly output tax totals by head for the set-off;
-- a **Custom Report** (order or refund report) for any date range, if the bookkeeper prefers to post summary entries.
+- the **GSTR-1 Full Report** and **GSTR-3B Supply Summary** under **Reports & Filing** (**Reports** on older versions), which give monthly output tax totals by head for the set-off;
+- a custom report (order or refund report) for any date range, if the bookkeeper prefers to post summary entries.
 
 Input tax credit (entries 3 and 4) comes from her purchase bills and GSTR-2B. If she records those bills in GST Pro’s [Purchases](https://docs.gstproindia.com/docs/purchases-record-vendor-bills-and-track-input-tax-credit-89c2a56f-d244-4225-b9ab-8e5e68c36826) section, it adds a month-wise ITC summary and a purchase register CSV to post from. Before posting, Ananya checks the totals; see [reconciling Shopify sales with GSTR-1 in Excel](/blog/reconcile-shopify-gstr1-excel) and [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports).
 

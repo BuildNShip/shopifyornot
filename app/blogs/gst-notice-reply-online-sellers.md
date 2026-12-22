@@ -90,9 +90,9 @@ Shopify calculates tax at checkout, but its [India GST guide](https://help.shopi
 
 She uses [GST Pro](https://apps.shopify.com/gst-invoice-pro) for invoices, and its reports gave her CA the numbers to work from:
 
-- **Sales for the year:** **GSTR 1 Full Report and Summary** from **Reports**, run for April 2024 to March 2025, to check against what was filed. See [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports).
-- **Tax paid view:** **GSTR 3B Supply Summary** for the same months.
-- **Refunds:** a **Custom Report** set to refunds, with the fields her CA wanted and the same date range, downloaded or sent by email.
+- **Sales for the year:** **GSTR-1 Full Report** from **Reports & Filing**, run for April 2024 to March 2025, to check against what was filed. See [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports).
+- **Tax paid view:** **GSTR-3B Supply Summary** for the same months.
+- **Refunds:** a custom report set to refunds, with the fields her CA wanted and the same date range, downloaded or sent by email.
 - **Credit notes:** the credit notes GST Pro issued for those refunds, to attach as evidence. Our guide to [revised tax invoices and credit notes](/blog/revised-tax-invoice-credit-note-shopify) covers how they work.
 
 GST Pro doesn’t reply to notices, file returns or reconcile your books. Her CA used the reports to build the reconciliation and filed the ASMT-11. If a notice lands on your dashboard, the fastest reply starts with reports that show what you invoiced and what you refunded, month by month.

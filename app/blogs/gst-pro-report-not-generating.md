@@ -13,9 +13,9 @@ cover:
     alt: "Poster-style cover: “Report stuck in the queue?” beside checks for the date range, a report that isn’t ready, picking past months and downloading Excel"
 ---
 
-It’s the 9th, your CA wants last month’s GSTR-1, and the report won’t come. Or there’s no Reports page at all. Or the file came out but your CA needs a column it doesn’t have. This checklist covers the reasons a report doesn’t generate in [GST Pro](https://apps.shopify.com/gst-invoice-pro), how to get a report for any past month, and which file format to use.
+It’s the 9th, your CA wants last month’s GSTR-1, and the report won’t come. Or there’s no **Reports & Filing** page at all. Or the file came out but your CA needs a column it doesn’t have. This checklist covers the reasons a report doesn’t generate in [GST Pro](https://apps.shopify.com/gst-invoice-pro), how to get a report for any past month, and which file format to use.
 
-**Steps checked against the [GST Pro documentation](https://docs.gstproindia.com/) on December 11, 2026.**
+**Steps checked against the [GST Pro documentation](https://docs.gstproindia.com/) on December 22, 2026.**
 
 For a full walkthrough of the reports themselves, see [how to generate GSTR-1 with GST Pro](/blog/gst-pro-gstr1-reports). This post is for when something isn’t working.
 
@@ -23,35 +23,38 @@ For a full walkthrough of the reports themselves, see [how to generate GSTR-1 wi
 
 Two settings switch reports off completely.
 
-**The plan.** GST Pro’s [plans page](https://docs.gstproindia.com/docs/gst-pro-plans-eligibility-billing-and-cancellation-649578cb-a420-4e4c-a540-8e90934e9c98) lists GST reports from the Startup plan up. On the Free plan there are no reports. Check **Plans and Pricing** in the app. If you cancelled a paid plan, the store moved to Free and paid features stopped straight away.
+**The plan.** GST Pro’s [plans page](https://docs.gstproindia.com/docs/plans-order-limits-billing-and-cancellation-649578cb-a420-4e4c-a540-8e90934e9c98) lists GST reports from the Startup plan up. On the Free plan there are no reports. Check **Plans and Pricing** in the app. If you cancelled a paid plan, the store moved to Free and paid features stopped straight away.
 
-**The mode.** If your **Settings → Taxes** page has a **Tax Behaviour** option, check it. GST Pro’s page on [Default Mode vs Invoice Only Mode](https://docs.gstproindia.com/docs/default-mode-vs-invoice-only-mode-5bcc1511-639a-4d62-beb8-376140fddf31) says Invoice Only mode has no reports or analytics. Switch to Default Mode to get them back, after reading that page: the modes work out GST differently.
+**The mode.** If the reports page shows *Tax fields are not compatible when using Invoice only mode*, your store is in Invoice Only mode. GST Pro’s page on [Default Mode vs Invoice Only Mode](https://docs.gstproindia.com/docs/default-mode-vs-invoice-only-mode-5bcc1511-639a-4d62-beb8-376140fddf31) says that mode has no reports or analytics. Click **Change settings** on the message and set the tax behaviour to **Default** after reading that page: the modes work out GST differently.
 
 ## 2. How a report gets generated
 
-The steps from GST Pro’s [reports guide](https://docs.gstproindia.com/docs/generating-reports-in-gst-pro-fcc6a981-8341-4afc-b0c7-98e41b6c4ff0):
+The steps from GST Pro’s [Generate GST reports](https://docs.gstproindia.com/docs/generate-gst-reports-fcc6a981-8341-4afc-b0c7-98e41b6c4ff0) doc, for GST Pro 2.0:
 
-1. Go to **Reports** in GST Pro. On the current version of the app the menu item reads **Reports & Filing**.
+1. Go to **Reports & Filing** and stay on the **Generate GST Reports** tab.
 2. Click **Generate Report** next to the report you want.
-3. Choose the date range.
-4. Click **Create Report**.
+3. Choose the period, or click a start and end date on the calendar.
+4. Under **Select Email**, pick where the file should go.
+5. Click **Create report**.
 
-The app then processes the request and builds the file. The docs don’t say how long a downloadable report takes, or whether you can run several at once. If one is slow, give it a few minutes before clicking again.
+A banner shows **Report generation in progress**. Large periods take a few minutes. You can leave the page; GST Pro emails you when the file is ready. If the **History** tab shows **Failed**, generate it again, then try a shorter period to find the order causing it.
+
+On the earlier version (V1), where the menu shows **Reports**, you choose the dates and click **Create Report**.
 
 ## 3. Getting last month’s report, or any past month
 
-You don’t need to have downloaded it at the time. Every report is built for the date range you choose, so pick the month you need and generate it again. The [Duplicate GSTR-1 page](https://docs.gstproindia.com/docs/duplicate-gstr-1-report-63a54f09-be83-4eb9-8a98-3cc4c6c3030b) says you can select any date range or period before generating.
+You don’t need to have downloaded it at the time. Every report is built for the period you choose, so pick the month you need and generate it again. The [custom report types page](https://docs.gstproindia.com/docs/create-custom-report-types-63a54f09-be83-4eb9-8a98-3cc4c6c3030b) says a saved report can be generated for any period, as often as you like.
 
 Reports you’ve already generated are listed on the [**History** tab of **Reports & Filing**](https://docs.gstproindia.com/docs/generate-gst-reports-fcc6a981-8341-4afc-b0c7-98e41b6c4ff0), with their status and period. Click **Download** on a completed one. Still save each file you send your CA. If you change product settings later, check a regenerated month against the copy you filed before relying on it.
 
 Two things to expect in a past month:
 
-- **Refunds sit in the month they were made.** The [credit notes page](https://docs.gstproindia.com/docs/credit-notes-and-cancelled-orders-in-gst-pro-75f1be37-8312-49b5-bd36-23a7b9371443) says a refund is reported in the month of the refund, not the month of the sale. A March sale refunded in April shows as a credit note in April.
-- **Voided orders.** On the earlier version of GST Pro, **Include voided order amounts** in **Settings → Taxes** decides: on, reports show the original amounts; off, voided orders show zero.
+- **Refunds sit in the month they were made.** The [credit notes page](https://docs.gstproindia.com/docs/credit-notes-for-refunds-and-cancelled-orders-75f1be37-8312-49b5-bd36-23a7b9371443) says a refund is reported in the month of the refund, not the month of the sale. A March sale refunded in April shows as a credit note in April.
+- **Voided orders.** On GST Pro 2.0, a cancelled unpaid order gets a credit note in the month you cancelled it; the sale stays in its own month. On V1, **Include voided order amounts** in **Settings → Taxes** decides: on, reports show the original amounts; off, voided orders show zero.
 
 ## 4. Automatic Filing is stuck or failed
 
-On the current version, the **Automatic Filing** tab builds your GSTR-1 for a month and saves it to the GST portal as a draft. It has its own statuses, listed on the [Push GSTR-1 page](https://docs.gstproindia.com/docs/push-gstr-1-to-the-gst-portal-automatic-filing-1643baef-046b-4486-84d4-1839a7b5cebc):
+On GST Pro 2.0, the **Automatic Filing** tab builds your GSTR-1 for a month and saves it to the GST portal as a draft. It has its own statuses, listed on the [Push GSTR-1 page](https://docs.gstproindia.com/docs/push-gstr-1-to-the-gst-portal-1643baef-046b-4486-84d4-1839a7b5cebc):
 
 | Status | What to do |
 | --- | --- |
@@ -62,7 +65,7 @@ On the current version, the **Automatic Filing** tab builds your GSTR-1 for a mo
 
 The docs list these causes for generation stopping:
 
-- **Products without an HSN code** in the period. Set the HSN, or a default HSN under **Settings**, and regenerate. See [HSN codes and GST rates in GST Pro](/blog/gst-pro-hsn-codes-gst-rates).
+- **Products without an HSN code** in the period. Set the HSN in **Products & HSN**, or a default HSN under **Collection Rules**, and regenerate. See [HSN codes and GST rates in GST Pro](/blog/gst-pro-hsn-codes-gst-rates).
 - **Orders with a missing or unresolved Indian place of supply.** The message names up to five of them. Correct the customer’s address on each order in Shopify, then regenerate. Export orders don’t cause this.
 - **Duplicate invoice numbers** once characters the GST portal doesn’t allow are removed. Numbers must be unique and at most 16 characters, using letters, digits, `/` and `-`.
 - **Refund details not fetched from Shopify.** Retry the filing.
@@ -71,26 +74,27 @@ Also check that the GSTIN shows **Connected** under **Settings → Integrations*
 
 ## 5. The report doesn’t have the column you need
 
-Duplicate the GSTR-1 report and add fields:
+Duplicate the GSTR-1 Full Report and add fields:
 
-1. On **Reports**, click the **⋯** next to **Generate Report** on GSTR-1 and choose **Duplicate**.
-2. Name it, select the fields and save.
-3. Generate your saved copy from the Reports page.
+1. On the **Generate GST Reports** tab, click the **⋯** next to **Generate Report** on **GSTR-1 Full Report** and choose **Duplicate**.
+2. Name it, tick the extra fields and click **Save**.
+3. Your copy appears in the list marked **Custom**. Click **Generate Report** on it.
 
 New fields go at the end, and the original columns keep their order. The docs say this is on purpose, so Excel summaries keep working, and advise against reordering the default columns in Excel.
 
-For something that isn’t GSTR-1 shaped, such as an order list for your bookkeeper, use **Custom Report**: name it, choose **Order** or **Refund** as the type, and pick the fields.
+For something that isn’t GSTR-1 shaped, such as an order list for your bookkeeper, click **New Report Type**: name it, choose **Order report** or **Refund report** as the **Category**, and pick the fields. These download as CSV. On V1 the button was **Custom Report**.
 
 ## 6. CSV, Excel or JSON: which file?
 
 | You need | Use |
 | --- | --- |
-| GSTR-1 working file for your CA | GSTR-1 reports, which download as Excel (.xlsx) |
-| B2B invoices for the GST Returns Offline Tool | **GSTR-1 — B2B Offline (CSV)** |
+| GSTR-1 working file for your CA | **GSTR-1 Full Report**, which downloads as Excel (.xlsx) |
+| Table 12 HSN figures | **HSN-wise summary of outward supplies (B2B)** and **(B2C)** |
+| GSTR-1 sections for the GST Returns Offline Tool | **GSTR-1 B2B Offline (CSV)** and the other **Offline (CSV)** reports |
 | GSTR-1 saved straight to the portal as a draft | **Automatic Filing**, which builds the return as JSON and uploads it |
-| Monthly summary figures | **GSTR 3B — Supply Summary** |
+| Monthly summary figures | **GSTR-3B Supply Summary** |
 
-The Push GSTR-1 page says the downloadable reports tab also produces offline JSON/CSV files for you or your CA. Excel is the one to send for checking; the offline files are for upload. To match the report against Shopify and the filed return, see [reconciling Shopify sales with GSTR-1 in Excel](/blog/reconcile-shopify-gstr1-excel).
+Excel is the one to send for checking; the offline CSVs are for upload through the Offline Tool. To match the report against Shopify and the filed return, see [reconciling Shopify sales with GSTR-1 in Excel](/blog/reconcile-shopify-gstr1-excel).
 
 ## 7. Orders seem to be missing
 
@@ -114,15 +118,15 @@ Check you’re on the Startup plan or above and in Default Mode. If Automatic Fi
 
 ### How do I download last month’s GSTR-1?
 
-Open **Reports**, click **Generate Report** on the GSTR-1 report, choose last month’s dates and click **Create Report**. You can do this for any past period. If you’ve generated it before, look on the **History** tab first.
+Open **Reports & Filing → Generate GST Reports**, click **Generate Report** on **GSTR-1 Full Report**, choose last month’s dates and click **Create report**. You can do this for any past period. If you’ve generated it before, look on the **History** tab first.
 
 ### Can I add order ID or other columns to the GSTR-1 report?
 
-Yes. Duplicate the GSTR-1 report, add the fields and save. New fields appear at the end so the original columns stay in place.
+Yes. Duplicate the GSTR-1 Full Report, tick the fields and save. New fields appear at the end so the original columns stay in place.
 
 ### Is the report CSV or Excel?
 
-GSTR-1 reports download as Excel (.xlsx). The B2B Offline report is CSV, for the GST Returns Offline Tool.
+GSTR-1 reports download as Excel (.xlsx). The **Offline (CSV)** reports, such as GSTR-1 B2B Offline (CSV), are CSV for the GST Returns Offline Tool. Custom report types are CSV too.
 
 ### My filing shows “Upload failed, retry”. Do I generate it again?
 

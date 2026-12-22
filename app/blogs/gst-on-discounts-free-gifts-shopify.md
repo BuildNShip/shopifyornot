@@ -94,7 +94,7 @@ For invoices she uses [GST Pro](https://apps.shopify.com/gst-invoice-pro). It cr
 
 - **HSN codes and rates:** set per product. See [HSN codes and GST rates in GST Pro](/blog/gst-pro-hsn-codes-gst-rates).
 - **Credit notes:** GST Pro creates one only when an order is refunded, partially refunded or voided in Shopify. So she processes the Kochi boutique’s ₹1,000 as a partial refund, and the credit note appears on **Orders → Credit Notes** ([GST Pro docs](https://docs.gstproindia.com/docs/credit-notes-and-cancelled-orders-in-gst-pro-75f1be37-8312-49b5-bd36-23a7b9371443)).
-- **Reports:** at month end, the **GSTR 1 Full Report and Summary** and the **GSTR 3B Supply Summary** from **Reports & Filing** (**Reports** on older versions) go to her CA. See [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports).
+- **Reports:** at month end, the **GSTR-1 Full Report** and the **GSTR-3B Supply Summary** from **Reports & Filing** (**Reports** on older versions) go to her CA. See [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports).
 
 The influencer kurtas didn’t go through checkout, so there’s no order or tax invoice for them; the credit reversal sits with her bookkeeper and CA.
 

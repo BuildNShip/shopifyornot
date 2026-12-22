@@ -119,10 +119,10 @@ GSTR-1 reconciliation covers sales. The purchase side is **GSTR-2B**, the auto-d
 
 Shopify calculates tax at checkout, but it [doesn’t create a GST-compliant bill or file your taxes](https://help.shopify.com/en/manual/taxes/india-gst). Its exports give Ananya the order and payment side of the reconciliation; the invoice side comes from her GST invoicing.
 
-She uses [GST Pro](https://apps.shopify.com/gst-invoice-pro), our app, which issues a GST invoice for every Shopify order, with CGST+SGST or IGST split by place of supply, and builds reports from them under **Reports**:
+She uses [GST Pro](https://apps.shopify.com/gst-invoice-pro), our app, which issues a GST invoice for every Shopify order, with CGST+SGST or IGST split by place of supply, and builds reports from them under **Reports & Filing**:
 
-- **GSTR 1 Full Report and Summary:** her invoice-side list and totals for the month, exported to Excel.
-- **GSTR 3B Supply Summary:** the totals to compare against GSTR-3B.
+- **GSTR-1 Full Report:** her invoice-side list and totals for the month, exported to Excel.
+- **GSTR-3B Supply Summary:** the totals to compare against GSTR-3B.
 - **Custom Report:** an **order report** or a **refund report** with the fields she chooses, for any date range.
 
 Each month the GSTR-1 report gives her the invoice rows, and a refund custom report for the month gives her the refunds. She pastes both into the workbook, matches them against her Shopify export, and sends the summary tab to her CA. GST Pro doesn’t do the reconciliation or check GSTR-2B for her; it gives her clean invoice-side data to reconcile against. More in [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports).

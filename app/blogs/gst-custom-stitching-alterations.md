@@ -2,6 +2,7 @@
 title: "GST on Custom Stitching and Alterations"
 description: "GST on tailoring services for Shopify sellers: when stitching is a garment sale, when alterations are a service, the SAC, the 5% rate and place of supply."
 date: "2026-12-08"
+updated: "2026-12-22"
 author: "Team ShopifyOrNot"
 category: "GST for Shopify Sellers"
 tags: ["GST", "Shopify India", "Tailoring Services", "GST Pro"]
@@ -82,10 +83,10 @@ Ananya lists each offer as a product. Shopify’s help center on [selling servic
 
 Then [GST Pro](https://apps.shopify.com/gst-invoice-pro) turns each order into a GST invoice, split into CGST+SGST or IGST by place of supply. Her setup:
 
-- **Codes and rates per product:** each kurta has its HSN code and rate, and the alteration product gets its service code and 5%. GST Pro sets codes and rates per product, in bulk or by CSV. See [HSN codes and GST rates in GST Pro](/blog/gst-pro-hsn-codes-gst-rates). The docs call the field an HSN code, so she placed a test order to check how the SAC prints.
-- **Price-based slabs:** with **I sell clothes / footwear** turned on, made-to-measure kurtas switch between 5% and 18% by price. Products then show both **GST** and **Min GST** fields. For the flat-rate alteration product, she set both to 5% and checked a test order at a few prices, since the docs don’t cover service products.
-- **Custom items:** if she adds an alteration as a custom item on an order, GST Pro applies the **Default GST Rate** from **Settings → Taxes**. That holds when the app’s menu shows **Products**. If it shows **Products & HSN**, custom items fall back to 18% unless **Apply Default HSN** is set on the **Collection Rules** tab ([GST Pro docs](https://docs.gstproindia.com/docs/why-gst-pro-shows-18-gst-instead-of-the-shopify-tax-rate-c63f2a30-0971-46de-9228-c6e6061e16a9)). She checks that rate before using custom items for services.
-- **Reports:** her CA gets the **GSTR 1 Full Report and Summary** each month. See [GSTR-1 reports in GST Pro](/blog/gst-pro-gstr1-reports).
+- **Codes and rates:** in GST Pro 2.0, the rate belongs to the HSN code. Under **Products & HSN → All HSN’s**, she keeps her kurta codes, and adds the alteration’s service code at 5%, typed straight into **HSN Code**. A collection rule or a manual override assigns each product its code. See [HSN codes and GST rates in GST Pro](/blog/gst-pro-hsn-codes-gst-rates). The docs call the field an HSN code, so she placed a test order to check how the SAC prints.
+- **Price-based slabs:** made-to-measure kurtas switch between 5% and 18% by price because their HSN has **GST rate varies with selling price** turned on. The alteration’s code leaves it off, so it stays at a flat 5% at any price. She checked a test order at a few prices, since the docs don’t cover service products.
+- **Custom items:** if she adds an alteration as a custom item on an order, it takes the **Apply Default HSN** set on the **Collection Rules** tab, or 18% if none is set ([GST Pro docs](https://docs.gstproindia.com/docs/default-hsn-and-custom-items-18e579d4-185a-45b7-91ec-248fee02ad7b)). Her default is her kurta code, so she uses **Edit HSN & GST** on the order’s print page to give that one line the service code. On the earlier version (V1), where the menu shows **Products**, custom items take the **Default GST Rate** from **Settings → Taxes** instead.
+- **Reports:** her CA gets the **GSTR-1 Full Report** from **Reports & Filing** each month. See [GSTR-1 reports in GST Pro](/blog/gst-pro-gstr1-reports).
 
 If you add a service to a goods store, decide first whether each offer is goods or a service, then give every product the code and rate that matches.
 

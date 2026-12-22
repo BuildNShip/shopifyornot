@@ -2,6 +2,7 @@
 title: "GST on Jewellery for Shopify Sellers: 3% and Making"
 description: "GST on jewellery for Shopify sellers: the 3% rate for HSN 7113 and imitation jewellery 7117, making charges, karigar job work, hallmark details and invoice setup."
 date: "2026-12-11"
+updated: "2026-12-22"
 author: "Team ShopifyOrNot"
 category: "GST for Shopify Sellers"
 tags: ["GST", "Jewellery", "HSN Codes", "GST Pro"]
@@ -77,11 +78,11 @@ Which districts are covered is in the Mandatory Hallmarking Order. Check the cur
 
 ## How Ananya handles it on Shopify
 
-**Rates in [GST Pro](https://apps.shopify.com/gst-invoice-pro).** Her 18% earring invoice had one cause. GST Pro takes the rate from the product’s HSN and GST setting in the app, not from Shopify’s checkout tax, and falls back to 18% when a product has none, per its [docs on the 18% rate](https://docs.gstproindia.com/docs/why-gst-pro-shows-18-gst-instead-of-the-shopify-tax-rate-c63f2a30-0971-46de-9228-c6e6061e16a9). She made two collections, Gold and Fashion Jewellery, and used **Bulk Edit Filtered Products** from the [update GST and HSN guide](https://docs.gstproindia.com/docs/update-gst-and-hsn-for-products-a7cc9c42-43bf-4ca1-905c-c901e9621c28) to set 3% with 7113 on one and 3% with 7117 on the other. If your menu shows **Products & HSN** instead, add each HSN with its 3% rate under **All HSN’s** and assign it, as the 18% docs explain.
+**Rates in [GST Pro](https://apps.shopify.com/gst-invoice-pro).** Her 18% earring invoice had one cause. GST Pro takes the rate from the HSN code assigned to the product in the app, not from Shopify’s checkout tax, and falls back to 18% when a product has none, per its [docs on the 18% rate](https://docs.gstproindia.com/docs/why-gst-pro-shows-18-gst-instead-of-the-shopify-tax-rate-c63f2a30-0971-46de-9228-c6e6061e16a9). Under **Products & HSN** > **All HSN’s**, she clicked **Add HSN** for 7113 and 7117, each with a **GST Rate** of 3%. She made two collections, Gold and Fashion Jewellery, and gave each a rule on the **Collection Rules** tab, one per HSN ([collection rules docs](https://docs.gstproindia.com/docs/assign-hsn-codes-with-collection-rules-efe219dd-5a11-49e7-a7e5-0aabef965915)). The **With Missing HSN’s** view on the **Products** tab showed nothing left at 18%. On the earlier version (V1), where the menu shows **Products**, you set 3% and the HSN on the products themselves, for example with **Bulk Edit Filtered Products** ([V1 guide](https://docs.gstproindia.com/docs/update-gst-and-hsn-for-products-v1-a7cc9c42-43bf-4ca1-905c-c901e9621c28)).
 
 Her ₹799 earrings, prices including tax, now print as ₹775.73 plus ₹23.27 GST. Old orders fix themselves: GST Pro builds the invoice fresh each time it’s printed, downloaded or sent. PDFs already sent don’t change, so she resent the one that went out at 18%.
 
-**Hallmark details on the invoice.** GST Pro’s template docs don’t cover jewellery fields like net weight, purity or hallmarking charges. What they do cover, in [customizing the invoice template](https://docs.gstproindia.com/docs/customize-the-invoice-template-and-its-fields-299e5335-11b6-4d9e-911e-47fae415c4fa), is showing product, variant and order metafields, plus GST Pro AI (paid plans) and the Code Editor for template changes. Ananya keeps net weight, purity, HUID and the hallmarking charge in variant metafields and asked GST Pro AI to print them under each gold item. She checked a test invoice against the Q19 list before going live.
+**Hallmark details on the invoice.** GST Pro’s template docs don’t cover jewellery fields like net weight, purity or hallmarking charges. What they do cover, in [customizing the invoice template](https://docs.gstproindia.com/docs/customize-a-template-without-code-299e5335-11b6-4d9e-911e-47fae415c4fa), is showing product, variant and order metafields, plus GST Pro AI (paid plans) and the Code Editor for template changes. Ananya keeps net weight, purity, HUID and the hallmarking charge in variant metafields and asked GST Pro AI to print them under each gold item. She checked a test invoice against the Q19 list before going live.
 
 **Making charges.** She shows the making charge as its own line in the description from a metafield, while the line’s price and 3% tax cover the whole piece. Have your CA check a format like this before you use it.
 
@@ -103,7 +104,7 @@ When you sell a finished piece, our reading of Section 15 is that the making cha
 
 ### Why does my jewellery invoice show 18% GST?
 
-The product has no rate set in GST Pro, so it falls back to 18%. Set 3% and the right HSN on the product, then reopen the invoice.
+The product has no HSN in GST Pro, so it falls back to 18%. Add the HSN with a 3% rate under **Products & HSN** > **All HSN’s**, assign it to the product, then reopen the invoice. On V1, where the menu shows **Products**, set 3% and the HSN on the product.
 
 ### What should a hallmarked jewellery invoice show?
 

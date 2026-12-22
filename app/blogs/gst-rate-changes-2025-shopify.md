@@ -2,6 +2,7 @@
 title: "GST 2.0 Rate Changes: Updating Your Shopify Store"
 description: "The new GST rate change of September 22, 2025 explained for Shopify sellers: the GST 2.0 slabs, which orders took the new rate, and how to update settings."
 date: "2026-12-08"
+updated: "2026-12-22"
 author: "Team ShopifyOrNot"
 category: "GST for Shopify Sellers"
 tags: ["GST", "Shopify India", "GST Rates", "GST Pro"]
@@ -86,21 +87,21 @@ So Ananya grouped her products into collections by their new rate, updated each 
 
 Shopify’s [tax override settings](https://help.shopify.com/en/manual/taxes/tax-overrides) work by collection and region. The help center doesn’t describe an override that changes with an item’s price, so a kurta that crosses ₹2,500 in a sale needs its checkout tax watched.
 
-**GST Pro.** Her invoices come from [GST Pro](https://apps.shopify.com/gst-invoice-pro), and the app’s guide to the new slabs takes three steps:
+**GST Pro.** Her invoices come from [GST Pro](https://apps.shopify.com/gst-invoice-pro). In GST Pro 2.0, the rate belongs to the HSN code, and every product assigned to that code uses it. Her steps for the new slabs:
 
-1. Go to **Settings → Taxes**.
-2. Find **I sell clothes / footwear**.
-3. Enable **Selling price – Lower slab (After Sept 22, 2025)**, and add a threshold.
+1. Go to **Products & HSN** and open the **All HSN’s** tab.
+2. Edit the code for her kurtas: **GST Rate** 18, turn on **GST rate varies with selling price**, **Selling price threshold** 2500, **GST Rate upto threshold** 5.
+3. Do the same for her bed linen’s code, then click **Save Changes**.
 
-The **Products** page then shows a **GST** field and a **Min GST** field for each product. If the selling price is below the threshold, the invoice uses Min GST, and at or above it, GST. So she set GST to 18 and Min GST to 5 on her apparel and bed linen.
+The lower rate applies at or below the threshold, so 2500 matches the law’s “up to and including ₹2,500”. Each HSN also keeps a second period, **Jan 1, 2024 → Sep 22, 2025**, for the old rate and ₹1,000 threshold. GST Pro picks the period by the order date. For an order like the COD example above, where the time of supply differs from the order date, her CA checks the invoice.
 
-The law gives 5% to items **up to and including** ₹2,500, so the threshold has to match the app version. On the current GST Pro (menu: **Products & HSN**), the lower rate applies at or below the threshold, so she’d enter 2500. On the earlier version, the higher rate starts at prices **equal to or above** the threshold, so it has to be just above ₹2,500, such as 2501 for whole-rupee prices. Our [clothing and footwear slabs guide](/blog/gst-pro-clothing-footwear-gst-slabs) walks through this and the edge-case test orders.
+On the earlier version (V1), where the menu shows **Products**, the setting is **I sell clothes / footwear** under **Settings → Taxes**, with a **GST** and a **Min GST** field on each product. V1 applies the higher rate at prices **equal to or above** the threshold, so it needs just above ₹2,500, such as 2501. Our [clothing and footwear slabs guide](/blog/gst-pro-clothing-footwear-gst-slabs) walks through both versions and the edge-case test orders.
 
-For products whose rate doesn’t depend on price, she updated both fields to the same rate, using bulk edit by collection or a CSV upload. See [HSN codes and GST rates in GST Pro](/blog/gst-pro-hsn-codes-gst-rates) and [bulk updating HSN codes by CSV](/blog/bulk-update-hsn-codes-csv-shopify).
+For products whose rate doesn’t depend on price, she updated each HSN code’s rate once, then checked that every product was assigned a code, by collection rule or CSV upload. See [HSN codes and GST rates in GST Pro](/blog/gst-pro-hsn-codes-gst-rates) and [bulk updating HSN codes by CSV](/blog/bulk-update-hsn-codes-csv-shopify).
 
 With shipping GST on automatic, shipping takes the highest product rate in the order, so it moved with her rates (see [GST on shipping charges](/blog/gst-on-shipping-charges-shopify)).
 
-Finally, she pulled the **GSTR 1 Full Report and Summary** from **Reports & Filing** (**Reports** on older versions) for September 2025 so her CA could check the orders either side of the date (see [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports)).
+Finally, she pulled the **GSTR-1 Full Report** from **Reports & Filing** (**GSTR 1 Full Report and Summary** under **Reports** on V1) for September 2025 so her CA could check the orders either side of the date (see [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports)).
 
 Whenever rates change, update the rate in two places, your checkout and your invoices, from the same date, and test an order before the first real one goes through.
 

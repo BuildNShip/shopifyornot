@@ -93,7 +93,7 @@ She uses [GST Pro](https://apps.shopify.com/gst-invoice-pro) for the documents:
 
 - **Invoices.** Every order gets a GST invoice with the CGST+SGST or IGST split, numbered in her series for the financial year. See [invoice numbering in GST Pro](/blog/gst-pro-invoice-numbers).
 - **Credit notes.** When she refunds an RTO in Shopify, GST Pro prepares the credit note against the original invoice automatically. She finds it on **Orders → Credit Notes**, and its layout is under **Templates → Refund** ([GST Pro docs](https://docs.gstproindia.com/docs/credit-notes-and-cancelled-orders-in-gst-pro-75f1be37-8312-49b5-bd36-23a7b9371443)).
-- **Reports.** At month end she pulls the **GSTR 1 Full Report and Summary** from **Reports & Filing** (**Reports** on older versions), plus a **Custom Report** set as a **refund report** for the month, so her CA sees every RTO and refund in one list. See [How to Generate GSTR-1 from Shopify with GST Pro](/blog/gst-pro-gstr1-reports).
+- **Reports.** At month end she pulls the **GSTR-1 Full Report** from **Reports & Filing** (**Reports** on older versions), plus a custom report set as a **refund report** for the month, so her CA sees every RTO and refund in one list. See [How to Generate GSTR-1 from Shopify with GST Pro](/blog/gst-pro-gstr1-reports).
 
 The bed linen write-off is a purchase-side ITC reversal: her CA reports it in GSTR-3B, and her bookkeeper records the loss. If she logs purchase bills in GST Pro’s [Purchases](https://docs.gstproindia.com/docs/purchases-record-vendor-bills-and-track-input-tax-credit-89c2a56f-d244-4225-b9ab-8e5e68c36826) section, a bill can be marked **Blocked credit (Section 17(5))** for goods lost, and its ITC summary shows it under 4(B)(1).
 

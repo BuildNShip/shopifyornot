@@ -2,6 +2,7 @@
 title: "Selling From Two States: Two GSTINs on One Store"
 description: "Two GSTINs, one Shopify store: which GSTIN goes on each invoice, why each needs its own series and returns, split orders, and setting it up in Shopify and GST Pro."
 date: "2026-12-11"
+updated: "2026-12-22"
 author: "Team ShopifyOrNot"
 category: "GST for Shopify Sellers"
 tags: ["GST", "GSTIN", "Multi-Location", "GST Pro"]
@@ -69,7 +70,7 @@ To avoid splits, Shopify’s guide suggests [order routing rules](https://help.s
 
 **GST Pro.** [GST Pro](https://apps.shopify.com/gst-invoice-pro)’s docs cover several multi-GSTIN settings:
 
-- **GST number per location.** The [e-invoice setup guide](https://docs.gstproindia.com/docs/set-up-and-generate-e-invoices-37874fe7-0845-4b24-a1bc-98fce2e375b1) has you set a GST number for each location: under **Settings → Locations** (turn on **My store has multiple GST Numbers**) or **Settings → Addresses**, depending on your layout. It also has a setting so the seller address comes from the Shopify location, so it matches that location’s GSTIN.
+- **GST number per location.** Per GST Pro’s [locations and GSTINs guide](https://docs.gstproindia.com/docs/store-address-locations-and-multiple-gstins-f82250e6-c39f-4bc0-a610-709860848ee7), go to **Settings → Addresses**, turn off **Override supplier address from Shopify**, then click the pencil next to each location and enter its **GST Number**. Each order then uses its location’s address, so it matches that location’s GSTIN. On V1, this was **Settings → Locations** (**My store has multiple GST Numbers**).
 - **Plan.** The [plans page](https://docs.gstproindia.com/docs/gst-pro-plans-eligibility-billing-and-cancellation-649578cb-a420-4e4c-a540-8e90934e9c98) lists multiple locations on the Business plan and above.
 - **E-way bills.** The [e-way bill guide](https://docs.gstproindia.com/docs/generate-e-way-bills-from-orders-dfbdcf2c-d1e0-4cba-a142-33ea57c577f1) asks you to pick the GSTIN the invoice was raised from, and shows an error if it doesn’t match the order’s invoice supplier GSTIN. Orders shipped in multiple parcels aren’t supported yet. See [e-way bills in GST Pro](/blog/gst-pro-e-way-bill-shopify).
 - **GSTR-1 filing.** The [automatic filing guide](https://docs.gstproindia.com/docs/push-gstr-1-to-the-gst-portal-automatic-filing-1643baef-046b-4486-84d4-1839a7b5cebc) says stores with multiple GSTINs get one filing per GSTIN.

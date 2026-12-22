@@ -85,7 +85,7 @@ Shopify calculates tax at checkout but, per its [India GST guide](https://help.s
 - **Taxing options:** GST Pro’s **Taxes** settings offer **Tax all products** or **Tax only “Taxable” products**, the second following Shopify’s “Charge tax on this product” setting. She checked how her gift card product is set and which option she uses. See the [GST Pro setup guide](/blog/gst-pro-setup-guide-shopify).
 - **A test gift card order:** she bought a ₹1,000 card herself, checked whether any GST was added at checkout, and looked at what document GST Pro produced for it. She showed both to her CA.
 - **A test redemption:** she paid for a T-shirt with the card and checked the invoice showed the T-shirt’s full taxable value and GST.
-- **Reports:** at month end, her CA gets the **GSTR 1 Full Report and Summary** from **Reports & Filing** (**Reports** on older versions). She asked the CA to confirm that gift card sales stay out of her outward supplies. See [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports).
+- **Reports:** at month end, her CA gets the **GSTR-1 Full Report** from **Reports & Filing** (**Reports** on older versions). She asked the CA to confirm that gift card sales stay out of her outward supplies. See [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports).
 
 If you sell gift cards, run the same two test orders before the festive rush and let your CA see the results.
 

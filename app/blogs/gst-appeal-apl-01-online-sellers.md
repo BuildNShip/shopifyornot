@@ -106,8 +106,8 @@ Shopify calculates tax at checkout, but its [India GST guide](https://help.shopi
 She uses [GST Pro](https://apps.shopify.com/gst-invoice-pro) for invoices, and her CA built the appeal file from it:
 
 - **Credit notes:** the credit notes GST Pro issued for the refunded orders, the heart of her argument. See [revised tax invoices and credit notes](/blog/revised-tax-invoice-credit-note-shopify).
-- **Sales for the period:** **GSTR 1 Full Report and Summary** from **Reports**, for April 2024 to March 2025. Our guide to [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports) shows how.
-- **Refunds:** a **Custom Report** set to refunds, with the order number, date and amount fields her CA asked for.
+- **Sales for the period:** **GSTR-1 Full Report** from **Reports & Filing**, for April 2024 to March 2025. Our guide to [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports) shows how.
+- **Refunds:** a custom report set to refunds, with the order number, date and amount fields her CA asked for.
 - **Original invoices:** copies of the invoices behind those refunds, so each credit note matches an invoice that follows [the GST invoice format](/blog/gst-invoice-format).
 
 GST Pro doesn’t file appeals, pay pre-deposits or reconcile her returns. Her CA did the reconciliation and filed APL-01. If you get an order you disagree with, start the clock on day one and pull your invoice and refund records before you need them.

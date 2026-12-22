@@ -2,6 +2,7 @@
 title: "GST on Selling Fabric Offcuts and Scrap"
 description: "GST on sale of scrap for Shopify sellers: why fabric offcuts and old cartons are taxable, which HSN and invoice to use, reverse charge, ITC and GSTR-1."
 date: "2026-12-08"
+updated: "2026-12-22"
 author: "Team ShopifyOrNot"
 category: "GST for Shopify Sellers"
 tags: ["GST", "Shopify India", "Scrap Sales", "GST Pro"]
@@ -82,9 +83,9 @@ Stock that is genuinely damaged and thrown away is a different case, covered in 
 
 Shopify calculates tax at checkout but doesn’t issue GST-compliant invoices or file returns ([Shopify’s India GST guide](https://help.shopify.com/en/manual/taxes/india-gst)). Scrap doesn’t go through her storefront, so she has two ways to bill it.
 
-**Option 1: through Shopify and GST Pro.** [GST Pro](https://apps.shopify.com/gst-invoice-pro) creates an invoice for Shopify orders. Shopify’s help center describes [creating draft orders](https://help.shopify.com/en/manual/fulfillment/managing-orders/create-orders) on a customer’s behalf and marking them paid when payment has already been received. Ananya could create unlisted products such as “Cotton offcuts (scrap)” and “Waste cartons,” set each one’s HSN code and GST rate in GST Pro ([HSN codes and GST rates in GST Pro](/blog/gst-pro-hsn-codes-gst-rates)), and record each pickup as a draft order. The invoice would then use her normal numbering and land in GST Pro’s **GSTR 1** reports.
+**Option 1: through Shopify and GST Pro.** [GST Pro](https://apps.shopify.com/gst-invoice-pro) creates an invoice for Shopify orders. Shopify’s help center describes [creating draft orders](https://help.shopify.com/en/manual/fulfillment/managing-orders/create-orders) on a customer’s behalf and marking them paid when payment has already been received. Ananya could create unlisted products such as “Cotton offcuts (scrap)” and “Waste cartons,” add each scrap code with its rate under **Products & HSN → All HSN’s** in GST Pro 2.0, give each product its code with a manual override ([HSN codes and GST rates in GST Pro](/blog/gst-pro-hsn-codes-gst-rates)), and record each pickup as a draft order. The invoice would then use her normal numbering and land in GST Pro’s **GSTR-1** reports.
 
-One caution from GST Pro’s docs: a custom line item, typed into an order instead of picked from products, takes the **Default GST Rate** set under **Settings > Taxes**. On versions whose menu shows **Products & HSN**, it takes the **Apply Default HSN** set on **Collection Rules** instead, or 18% if none is set ([GST Pro docs](https://docs.gstproindia.com/docs/why-gst-pro-shows-18-gst-instead-of-the-shopify-tax-rate-c63f2a30-0971-46de-9228-c6e6061e16a9)). If either default is her kurta rate, a custom “scrap” line would carry the wrong rate. Using real products with their own HSN codes avoids that. Test with one order before the dealer’s next visit.
+One caution from GST Pro’s docs: a custom line item, typed into an order instead of picked from products, takes the **Apply Default HSN** set on the **Collection Rules** tab, or 18% if none is set ([GST Pro docs](https://docs.gstproindia.com/docs/default-hsn-and-custom-items-18e579d4-185a-45b7-91ec-248fee02ad7b)). If her default is her kurta code, a custom “scrap” line would carry the wrong code and rate. **Edit HSN & GST** on the order’s print page can fix one line, but real products with their own HSN codes avoid the problem. On the earlier version (V1), where the menu shows **Products**, custom items take the **Default GST Rate** under **Settings → Taxes** instead. Test with one order before the dealer’s next visit.
 
 **Option 2: outside Shopify.** Her bookkeeper issues the scrap bill from her accounting software in a separate series and gives her CA the total for GSTR-1. That keeps scrap out of her Shopify sales reports.
 

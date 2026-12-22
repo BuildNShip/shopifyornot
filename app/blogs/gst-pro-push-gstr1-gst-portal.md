@@ -12,7 +12,7 @@ cover:
     alt: "Poster-style cover: “GSTR-1, drafted for you” beside rows showing GSTR-1 built from orders, saved to the portal as a draft, and filed by you with EVC or DSC"
 ---
 
-Automatic Filing in GST Pro, the app we build, turns a month of Shopify orders and refunds into a GSTR-1 and saves it to the GST portal for you. It is available to all stores on the current version of GST Pro (V2). On those stores the **Reports** menu item reads **Reports & Filing**, and the Reports page has an **Automatic Filing** tab. Stores on the earlier version don't have it and can ask GST Pro support to move them.
+Automatic Filing in GST Pro, the app we build, turns a month of Shopify orders and refunds into a GSTR-1 and saves it to the GST portal for you. It is available to all stores on the current version of GST Pro (V2). On those stores the **Reports & Filing** menu item reads **Reports & Filing**, and the Reports page has an **Automatic Filing** tab. Stores on the earlier version don't have it and can ask GST Pro support to move them.
 
 We’re a Shopify agency running stores for Indian brands, and GST Pro is the GST invoice app we build and use across them. The steps below are the ones we follow on our clients’ stores.
 

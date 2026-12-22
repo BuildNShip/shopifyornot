@@ -122,7 +122,7 @@ Shopify calculates tax at checkout, but its [India GST guide](https://help.shopi
 
 Ananya uses [GST Pro](https://apps.shopify.com/gst-invoice-pro) for a GST invoice on every Shopify order, with buyer GSTINs collected for her B2B boutiques. Now that she has her own login, she can compare the two sides:
 
-- **Before her CA files:** she generates the **GSTR 1 Full Report and Summary** and **GSTR 3B Supply Summary** from **Reports** in GST Pro. See [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports).
+- **Before her CA files:** she generates the **GSTR-1 Full Report** and **GSTR-3B Supply Summary** from **Reports & Filing** in GST Pro. See [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports).
 - **After filing:** she logs in and [checks the return and payment status](/blog/gst-return-payment-status).
 - **When a boutique asks about credit:** she checks that their GSTIN on her invoice is right, then that the invoice went into her GSTR-1. See [collecting GSTIN for B2B orders](/blog/gst-pro-collect-gstin-b2b).
 

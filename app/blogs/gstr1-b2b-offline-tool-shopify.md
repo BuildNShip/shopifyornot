@@ -2,7 +2,7 @@
 title: "File GSTR-1 B2B from Shopify with the Offline Tool"
 description: "Upload Shopify B2B invoices to GSTR-1 with the GST Returns Offline Tool: generate the CSV in GST Pro, import it, create the JSON, and upload it to the portal."
 date: "2026-12-05"
-updated: "2026-12-21"
+updated: "2026-12-22"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["GSTR-1", "GST Returns", "Offline Tool", "GST Pro", "B2B"]
@@ -48,13 +48,13 @@ The offline CSV covers the B2B section of GSTR-1, Table 4: invoices to registere
 
 ## Step 1: Generate the CSV in GST Pro
 
-1. Go to **GST Pro → Reports**. On GST Pro V2, go to **Reports & Filing → Generate GST Reports**.
+1. Go to **GST Pro → Reports & Filing** and stay on the **Generate GST Reports** tab. On V1, the menu reads **Reports**.
 2. Select **GSTR-1 B2B Offline (CSV)** and click **Generate Report**.
-3. Choose the date range for the return period and click **Create Report**.
+3. Choose the return period, pick the address under **Select Email**, and click **Create report**.
 
-   ![GST Pro’s Reports page with GSTR-1 B2B Offline (CSV) highlighted.](/blog/gst-pro/gstr1-b2b-offline-csv-file-0.webp)
+   ![GST Pro V1’s Reports page with GSTR-1 B2B Offline (CSV) highlighted.](/blog/gst-pro/gstr1-b2b-offline-csv-file-0.webp)
 
-4. Download the file.
+4. Download the file from the email, or from the **History** tab.
 
 ## Step 2: Install the Returns Offline Tool
 

@@ -100,7 +100,7 @@ Never share your portal password or OTP, even with a caller claiming to be the h
 Most GST portal problems have nothing to do with her store, but a few habits keep the Shopify side out of the way when something goes wrong:
 
 - **She keeps her invoice data clean.** If a GSTR-1 upload fails, her CA checks the file before blaming the portal. Our [GSTR-1 B2B offline tool guide](/blog/gstr1-b2b-offline-tool-shopify) covers common errors.
-- **She keeps reports for each period.** GST Pro’s presets under **Reports**, including **GSTR 1 Full Report and Summary** and **GSTR 3B Supply Summary**, let her re-export what she declared. See [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports).
+- **She keeps reports for each period.** GST Pro’s presets under **Reports & Filing**, including **GSTR-1 Full Report** and **GSTR-3B Supply Summary**, let her re-export what she declared. See [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports).
 - **E-invoice errors:** she isn’t required to e-invoice, but if she were, an IRN error could come from the invoice data or the IRP. GST Pro generates e-invoices through the IRP; see [e-invoicing setup](/blog/gst-pro-e-invoice-setup) for the app side.
 
 For problems with GST Pro itself, she contacts the app’s support through its [Shopify App Store listing](https://apps.shopify.com/gst-invoice-pro), not the GST helpdesk. GST Pro doesn’t file returns or make payments, so the portal side stays with her and her CA.

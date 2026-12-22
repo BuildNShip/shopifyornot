@@ -96,7 +96,7 @@ Shopify’s help center says that to give customers a download link you need an 
 - **Foreign buyers:** **International / Export orders should have zero GST**, under **Settings → Taxes**, was already on for her clothing exports. See [zero GST on export orders](/blog/zero-gst-export-orders-shopify).
 - **Test orders:** a digital-only order usually has no shipping address, so she placed test orders from a Karnataka and a Maharashtra billing address and checked each invoice’s split.
 
-Each month her CA gets the **GSTR 1 Full Report and Summary** from **Reports & Filing** (**Reports** on older versions), plus a **Custom Report** of orders to pick out digital and foreign sales; see [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports). GST Pro doesn’t choose SAC codes, file the LUT or file returns.
+Each month her CA gets the **GSTR-1 Full Report** from **Reports & Filing** (**Reports** on older versions), plus a custom report of orders to pick out digital and foreign sales; see [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports). GST Pro doesn’t choose SAC codes, file the LUT or file returns.
 
 If you’re adding digital products, settle the SAC and place of supply with your CA, then test one domestic and one overseas order before launch.
 

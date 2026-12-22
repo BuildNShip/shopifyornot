@@ -97,7 +97,7 @@ The one place they touch Shopify is product cost. Shopify’s [cost per item](ht
 
 [GST Pro](https://apps.shopify.com/gst-invoice-pro) isn’t involved in the import. It handles the sales side: an invoice for every Shopify order, with CGST+SGST or IGST split by place of supply. The HSN code she sets per product is the code for the finished kurta or bed sheet, not the imported fabric ([HSN codes in GST Pro](/blog/gst-pro-hsn-codes-gst-rates)).
 
-Each month, her CA takes the **GSTR 3B Supply Summary** report from GST Pro for her output tax. The import IGST comes from GSTR-2B and IMS. The credit then pays down her output tax through the credit ledger ([how the GST ledgers work](/blog/gst-electronic-cash-credit-ledger)).
+Each month, her CA takes the **GSTR-3B Supply Summary** report from GST Pro for her output tax. The import IGST comes from GSTR-2B and IMS. The credit then pays down her output tax through the credit ledger ([how the GST ledgers work](/blog/gst-electronic-cash-credit-ledger)).
 
 GST Pro doesn’t reconcile GSTR-2B, do accounting or file returns.
 

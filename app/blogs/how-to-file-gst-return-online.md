@@ -105,10 +105,10 @@ Shopify calculates tax at checkout, but its [India GST guide](https://help.shopi
 
 Her figures come from [GST Pro](https://apps.shopify.com/gst-invoice-pro), which creates a GST invoice for every order with CGST+SGST or IGST by place of supply. Under **Reports & Filing** (**Reports** on older versions), she used:
 
-- **GSTR 1 Full Report and Summary**, for the totals in each GSTR-1 tile.
-- **GSTR 1 B2B**, for typing the boutique invoices into the B2B tile, and **GSTR 1 B2C**, for the consumer totals.
-- **GSTR 3B Supply Summary**, to compare against the system-generated GSTR-3B before paying.
-- **Custom Report**, a refund report for November, to check her credit notes.
+- **GSTR-1 Full Report**, for the totals in each GSTR-1 tile.
+- **GSTR-1 B2B**, for typing the boutique invoices into the B2B tile, and **GSTR-1 B2C**, for the consumer totals.
+- **GSTR-3B Supply Summary**, to compare against the system-generated GSTR-3B before paying.
+- Custom report, a refund report for November, to check her credit notes.
 
 Walkthrough: [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports). GST Pro doesn’t file returns or reconcile GSTR-2B, so the credit check stayed with her bookkeeper’s purchase list. On the current version (V2), monthly filers can use [Automatic Filing](https://docs.gstproindia.com/docs/push-gstr-1-to-the-gst-portal-automatic-filing-1643baef-046b-4486-84d4-1839a7b5cebc) to save GSTR-1 to the portal as a draft instead of typing it in. It covers B2B, B2CL, B2CS, credit notes and the HSN summary, not exports, amendments, advances, nil-rated or exempt supplies, or Table 13. You still submit and file on gst.gov.in.
 

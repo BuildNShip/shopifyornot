@@ -102,8 +102,8 @@ Shopify calculates tax at checkout but [doesn’t issue GST-compliant invoices o
 
 She uses [GST Pro](https://apps.shopify.com/gst-invoice-pro). Every report under **Reports & Filing** (**Reports** on older versions) is generated for a date range she picks, so the same reports work for a month or a quarter:
 
-- **Monthly filer (today):** the **GSTR 1 Full Report and Summary** and **GSTR 3B Supply Summary** for last month, sent to her CA before the 11th.
-- **If she joined QRMP:** the **GSTR 1 B2B** report for month 1 and month 2, for IFF by the 13th; then the full GSTR-1 report and the **GSTR 3B Supply Summary** for the whole quarter.
+- **Monthly filer (today):** the **GSTR-1 Full Report** and **GSTR-3B Supply Summary** for last month, sent to her CA before the 11th.
+- **If she joined QRMP:** the **GSTR-1 B2B** report for month 1 and month 2, for IFF by the 13th; then the full GSTR-1 report and the **GSTR-3B Supply Summary** for the whole quarter.
 
 GST Pro doesn’t file returns or pay challans; her CA does that from these reports. On the current version (V2), [Automatic Filing](https://docs.gstproindia.com/docs/push-gstr-1-to-the-gst-portal-automatic-filing-1643baef-046b-4486-84d4-1839a7b5cebc) can save a GSTR-1 to the portal as a draft, but only for monthly filers. Quarterly filing (QRMP and IFF) is listed as coming soon, so QRMP filers keep using the reports or the offline CSV. Buyer GSTINs are captured at checkout, which is what separates B2B invoices for IFF; see [collecting customer GSTIN](/blog/gst-pro-collect-gstin-b2b). Our [GSTR-1 reports guide](/blog/gst-pro-gstr1-reports) walks through each report.
 

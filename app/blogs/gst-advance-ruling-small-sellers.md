@@ -2,6 +2,7 @@
 title: "GST Advance Ruling: Should a Small Seller Apply?"
 description: "GST advance ruling for small sellers: what you can ask, Form GST ARA-01, the fee, the 90-day timeline, appeals, who it binds, and when a CA opinion is enough."
 date: "2026-12-09"
+updated: "2026-12-22"
 author: "Team ShopifyOrNot"
 category: "GST for Shopify Sellers"
 tags: ["GST", "Shopify India", "Advance Ruling", "GST Pro"]
@@ -103,9 +104,9 @@ Ananya’s decision: charge the cautious rate while the bundle is small, and app
 
 Shopify calculates tax at checkout but [doesn’t issue GST-compliant invoices or file returns](https://help.shopify.com/en/manual/taxes/india-gst), and it can’t tell her whether a bundle is a composite supply.
 
-[GST Pro](https://apps.shopify.com/gst-invoice-pro) issues her invoices, and they follow the HSN code and GST rate set on each product. It won’t decide the classification for her. So the bundle gets its own product, set up the way her CA advises for now. With **I sell clothes / footwear** set up under **Settings → Taxes**, its price decides 5% or 18%, as our [clothing and footwear slabs](/blog/gst-pro-clothing-footwear-gst-slabs) post describes.
+[GST Pro](https://apps.shopify.com/gst-invoice-pro) issues her invoices, and they follow the HSN code assigned to each product and that code’s GST rate. It won’t decide the classification for her. So the bundle gets its own product, set up the way her CA advises for now. With **GST rate varies with selling price** turned on for its HSN under **Products & HSN** > **All HSN’s**, one unit’s price after discounts decides 5% or 18% ([GST Pro docs](https://docs.gstproindia.com/docs/gst-rates-that-vary-with-selling-price-b418887f-f588-45af-b954-dba279734032)). Our [clothing and footwear slabs](/blog/gst-pro-clothing-footwear-gst-slabs) post has the steps. On the earlier version (V1), where the menu shows **Products**, this was the **I sell clothes / footwear** setting under **Settings → Taxes**.
 
-If a ruling arrives, she updates the bundle’s HSN code and rate under **Products** in GST Pro (one product, in bulk or by CSV; see [HSN codes and GST rates in GST Pro](/blog/gst-pro-hsn-codes-gst-rates)). If her menu shows **Products & HSN** instead, the rate belongs to the HSN code, so she edits it on the **All HSN’s** tab and assigns that HSN to the bundle ([GST Pro docs](https://docs.gstproindia.com/docs/why-gst-pro-shows-18-gst-instead-of-the-shopify-tax-rate-c63f2a30-0971-46de-9228-c6e6061e16a9)). Then she places a test order to check the invoice. Earlier invoices issued at the wrong rate need correcting through credit or debit notes (see [revised tax invoices and credit notes](/blog/revised-tax-invoice-credit-note-shopify)).
+If a ruling arrives, she adds the ruled HSN and its **GST Rate** on the **All HSN’s** tab under **Products & HSN**. Then, on the **Products** tab, she clicks **⋯** on the bundle’s row and, in the **HSN Classification** window, turns on **Manually override** to assign it ([GST Pro docs](https://docs.gstproindia.com/docs/set-the-hsn-for-a-single-product-or-variant-cfab36d5-f3f0-444d-bd1c-9eabbfa26398); see [HSN codes and GST rates in GST Pro](/blog/gst-pro-hsn-codes-gst-rates)). On V1, where the menu shows **Products**, she would edit the bundle’s HSN and GST there. Then she places a test order to check the invoice. Earlier invoices issued at the wrong rate need correcting through credit or debit notes (see [revised tax invoices and credit notes](/blog/revised-tax-invoice-credit-note-shopify)).
 
 Whatever answer you get, from an authority or your CA, the invoice app only applies it: the classification decision stays with you.
 

@@ -2,7 +2,7 @@
 title: "GSTR-1 Report from Shopify: Generate It with GST Pro"
 description: "Generate a GSTR-1 report from Shopify orders with GST Pro: B2B, B2C and HSN tables, a GSTR-3B summary, a GSTR-1 draft on the GST portal, and reports for your CA."
 date: "2026-12-07"
-updated: "2026-12-21"
+updated: "2026-12-22"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["GST Pro", "GSTR-1", "GST Returns", "Reports", "Tutorial"]
@@ -17,9 +17,9 @@ A GSTR-1 report from Shopify is where monthly GST filing either drops straight i
 
 We’re a Shopify agency running stores for Indian brands, and GST Pro is the GST invoice app we build and use across them. The steps below are the ones we follow on our clients’ stores.
 
-**Steps checked against the [GST Pro documentation](https://docs.gstproindia.com/) on December 10, 2026.** This is part 9 of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify).
+**Steps checked against the [GST Pro documentation](https://docs.gstproindia.com/) on December 22, 2026.** This is part 9 of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify).
 
-GST Pro prepares the reports and, on the current version of the app, can save your GSTR-1 to the portal as a draft. Filing itself still happens on the [GST portal](https://www.gst.gov.in), by you or your CA.
+GST Pro prepares the reports and, on GST Pro 2.0, can save your GSTR-1 to the portal as a draft. Filing itself still happens on the [GST portal](https://www.gst.gov.in), by you or your CA.
 
 ## A typical case
 
@@ -27,23 +27,25 @@ GST Pro prepares the reports and, on the current version of the app, can save yo
 
 A store’s CA builds GSTR-1 each month from Shopify order exports: sorting B2B from B2C, matching HSN codes by hand, and working out which orders were interstate. Refunds from the previous month are easy to miss.
 
-What we do in a case like this: generate the GSTR-1 Full Report and Summary for last month and send it to the CA alongside their usual working, so they can compare the two once before switching. If they want extra columns, such as order ID or payment gateway, we duplicate the GSTR-1 report with those fields added at the end.
+What we do in a case like this: generate the GSTR-1 Full Report for last month and send it to the CA alongside their usual working, so they can compare the two once before switching. If they want extra columns, such as order ID or payment gateway, we duplicate the GSTR-1 Full Report with those fields added at the end.
 
 ## The preset GST reports for a Shopify store
 
-Go to **Reports** in GST Pro (on the current version, **Reports & Filing**). These are the presets most stores use:
+In GST Pro 2.0, go to **Reports & Filing** and open the **Generate GST Reports** tab. These are the presets most stores use, per the [Generate GST reports](https://docs.gstproindia.com/docs/generate-gst-reports-fcc6a981-8341-4afc-b0c7-98e41b6c4ff0) doc:
 
-| Report | What it is for |
-| --- | --- |
-| GSTR-1 Full Report and Summary | The complete outward supplies return, with a summary |
-| GSTR-1 B2B Transactions | Invoices to registered buyers |
-| GSTR-1 B2C Transactions | Sales to consumers |
-| GSTR-3B Supply Summary | Totals for the monthly summary return |
-| GSTR-1 B2B Offline (CSV) | B2B invoices for the government’s Returns Offline Tool |
-| HSN-wise summary of outward supplies (B2B) | B2B totals by HSN code |
-| HSN-wise summary of outward supplies (B2C) | B2C totals by HSN code, on the current version |
+| Report | What it is for | Format |
+| --- | --- | --- |
+| GSTR-1 Full Report | Sales invoices, credit notes and a sales summary for GSTR-1 | Excel |
+| GSTR-1 B2B | Invoices and credit notes for registered buyers | Excel |
+| GSTR-1 B2C | Invoices and credit notes for consumers | Excel |
+| GSTR-3B Supply Summary | Your GST liability for the period | Excel |
+| HSN-wise summary of outward supplies (B2B) | B2B totals by HSN code | Excel |
+| HSN-wise summary of outward supplies (B2C) | B2C totals by HSN code | Excel |
+| GSTR-1 B2B Offline (CSV) | B2B invoices for the government’s Returns Offline Tool | CSV |
 
-The current version also has an offline CSV for [each GSTR-1 section](https://docs.gstproindia.com/docs/gstr-1-offline-csv-files-6055ebed-2bcf-4b63-a27c-465290c90a2c): B2B, B2CL, small B2C, credit notes and exports. For the two HSN files, see [filling Table 12](/blog/hsn-summary-gstr-1-table-12).
+There is also an offline CSV for [each other GSTR-1 section](https://docs.gstproindia.com/docs/gstr-1-offline-csv-files-6055ebed-2bcf-4b63-a27c-465290c90a2c): GSTR-1 B2CL Offline (CSV), GSTR-1 B2C Offline Small (CSV), GSTR-1 CDNR Offline (CSV), GSTR-1 CDNUR Offline (CSV) and GSTR-1 Export Offline (CSV). For the two HSN files, see [filling Table 12](/blog/hsn-summary-gstr-1-table-12).
+
+On the earlier version (V1), where the menu shows **Reports**, the presets had longer names, such as GSTR-1 Full Report and Summary.
 
 ## GSTR-1 format: what the return asks for
 
@@ -63,20 +65,21 @@ The ₹1 lakh line for Table 5 was lowered from ₹2.5 lakh by Notification 12/2
 
 ## Generate a report
 
-1. Click **Generate Report** next to the report you need.
+1. On **Reports & Filing → Generate GST Reports**, click **Generate Report** next to the report you need.
 
-   ![GST Pro’s Reports page with the preset GST reports, including GSTR-1 B2B Offline (CSV).](/blog/gst-pro/gstr1-b2b-offline-csv-file-0.webp)
+   ![GST Pro’s Reports page on the earlier version (V1), with the preset GST reports.](/blog/gst-pro/gstr1-b2b-offline-csv-file-0.webp)
 
-2. Choose the date range, such as the whole of last month.
-3. Click **Create Report** and wait for it to build.
+2. Choose the period. For the whole of last month, click its first and last day on the calendar.
+3. Under **Select Email**, pick where the file should go.
+4. Click **Create report**. You can leave the page while it builds.
 
-GSTR-1 reports come out in Excel (.xlsx), so your CA can check them before filing.
+GST Pro emails you the file. You can also download it from the **History** tab once its status is **Completed**. GSTR-1 reports come out in Excel (.xlsx), so your CA can check them before filing.
 
 ## Check the data before you file
 
 The report is only as good as the orders behind it. Before each filing:
 
-- **HSN codes.** Filter GST Pro’s Products page for anything missing. Since May 2025, GSTR-1 Table 12 splits HSN into B2B and B2C tabs and requires HSN from a dropdown, per the [GSTN advisory](https://tutorial.gst.gov.in/downloads/news/updated_advisory_hsn_table12_25042025.pdf). See [adding HSN codes](/blog/gst-pro-hsn-codes-gst-rates).
+- **HSN codes.** Check **Products & HSN → Products → With Missing HSN's** for anything missing (on V1, filter the **Products** page). Since May 2025, GSTR-1 Table 12 splits HSN into B2B and B2C tabs and requires HSN from a dropdown, per the [GSTN advisory](https://tutorial.gst.gov.in/downloads/news/updated_advisory_hsn_table12_25042025.pdf). See [adding HSN codes](/blog/gst-pro-hsn-codes-gst-rates).
 - **B2B GSTINs.** Orders from businesses without a GSTIN land in B2C. See [collecting GSTIN](/blog/gst-pro-collect-gstin-b2b).
 - **Refunds.** Check they appear as credit notes in the period they were issued.
 - **Interstate split.** Glance at IGST against CGST+SGST. A sudden change usually means a tax setting changed.
@@ -100,24 +103,27 @@ Our full walkthrough is in [Push GSTR-1 to the GST portal](/blog/gst-pro-push-gs
 
 For anything the presets do not cover, such as an order listing for your bookkeeper:
 
-1. On the **Reports** page, click **Custom Report** and name it.
-2. Choose whether it is an **order report** or a **refund report**, and add a description.
-3. Select the fields to include, such as customer name, order total, or item type.
-4. Save, then generate it for any date range.
+1. On **Reports & Filing**, click **New Report Type**.
+2. Enter a **Name** and a **Description**.
+3. Choose the **Category**: **Order report** or **Refund report**.
+4. Add the fields you need, such as customer name or order total, and drag them into order.
+5. Click **Save**. The report type appears in the list marked **Custom**. Generate it for any period, as a CSV.
+
+On V1, this was the **Custom Report** button on the **Reports** page.
 
 ## Duplicate GSTR-1 for your CA
 
 If your CA wants the GSTR-1 report with extra columns:
 
-1. On the **Reports** page, click the **⋯** next to **Generate Report** under GSTR-1, and choose **Duplicate**.
+1. On the **Generate GST Reports** tab, find **GSTR-1 Full Report**, click the **⋯** next to **Generate Report**, and choose **Duplicate**.
 
-   ![The Duplicate option next to the GSTR-1 report on GST Pro’s Reports page.](/blog/gst-pro/gstr1-report-duplication-0.webp)
+   ![The Duplicate option next to the GSTR-1 report, on the earlier version (V1) of GST Pro.](/blog/gst-pro/gstr1-report-duplication-0.webp)
 
-2. Name the copy, choose the fields to include, and save.
+2. Name the copy, tick the extra fields, and click **Save**.
 
-   ![The Duplicate Report form in GST Pro with a name, description, and fields to include.](/blog/gst-pro/gstr1-report-duplication-1.webp)
+   ![The Duplicate Report form on the earlier version (V1) of GST Pro, with a name, description, and fields to include.](/blog/gst-pro/gstr1-report-duplication-1.webp)
 
-3. Generate it from the Reports page in Excel (.xlsx).
+3. Your copy appears in the list marked **Custom**. Click **Generate Report** on it.
 
 New fields are added at the end of the report. This keeps the original columns in place, because the Excel summary calculations rely on their positions. Do not reorder the original fields.
 
@@ -125,7 +131,7 @@ New fields are added at the end of the report. This keeps the original columns i
 
 For larger B2B volumes, your CA may prefer the government’s Returns Offline Tool over typing invoices into the portal. If you file monthly and are on the current version of GST Pro, [Automatic Filing](/blog/gst-pro-push-gstr1-gst-portal) is the quicker alternative: it saves the whole GSTR-1, not only B2B, as a draft on the portal.
 
-1. In GST Pro, go to **Reports** and generate **GSTR-1 B2B Offline (CSV)**.
+1. In GST Pro, go to **Reports & Filing → Generate GST Reports** and generate **GSTR-1 B2B Offline (CSV)**.
 2. On the GST portal, go to **Downloads → Offline Tools → Returns Offline Tool**, then download and install it.
 3. Open the tool and click **New**. Enter your GSTIN, return period, and financial year carefully, then **Proceed**.
 4. Click **Import Files** and choose **B2B, SEZ, DE Invoices – 4A, 4B, 6B, 6C**.
@@ -136,7 +142,7 @@ For larger B2B volumes, your CA may prefer the government’s Returns Offline To
 ## A monthly routine we would follow
 
 1. **First week of the month:** check for products missing HSN, and orders from businesses missing a GSTIN.
-2. **Before the GSTR-1 due date:** generate GSTR-1 Full Report and Summary for the previous month and send it to your CA, or save the return to the portal with Automatic Filing and let your CA review and file it.
+2. **Before the GSTR-1 due date:** generate the GSTR-1 Full Report for the previous month and send it to your CA, or save the return to the portal with Automatic Filing and let your CA review and file it.
 3. **Before GSTR-3B:** generate the GSTR-3B Supply Summary so the totals match GSTR-1. Our [GSTR-3B report guide](/blog/gstr-3b-report-shopify) walks through that match table by table.
 4. **Year-end:** review credit notes before the November 30 deadline under [section 34](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter7/section34_v1.00.html).
 
@@ -154,7 +160,7 @@ Order count too low? See [orders missing from your GST report](/blog/shopify-ord
 
 ### Can GST Pro generate GSTR-1 from Shopify orders?
 
-Yes. Reports → GSTR-1 Full Report and Summary, plus separate B2B and B2C reports.
+Yes. Go to **Reports & Filing → Generate GST Reports** and generate the GSTR-1 Full Report. There are also separate GSTR-1 B2B and GSTR-1 B2C reports.
 
 ### Does GST Pro file my GST return?
 
@@ -162,7 +168,7 @@ No. It prepares the reports, and on the current version its Automatic Filing tab
 
 ### Can I add fields to the GSTR-1 report?
 
-Yes. Duplicate the GSTR-1 report, choose extra fields, and save. New fields are added at the end.
+Yes. Duplicate the GSTR-1 Full Report, tick the extra fields, and save. New fields are added at the end.
 
 ### Can I upload B2B invoices with the Returns Offline Tool?
 

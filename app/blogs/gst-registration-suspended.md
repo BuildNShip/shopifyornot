@@ -103,8 +103,8 @@ For the Kochi order, she uses [GST Pro](https://apps.shopify.com/gst-invoice-pro
 
 For her own missed returns, she downloads from **Reports & Filing** (**Reports** on older versions):
 
-- the **GSTR 1 Full Report and Summary**, for each missing month;
-- the **GSTR 3B Supply Summary**, for each missing month.
+- the **GSTR-1 Full Report**, for each missing month;
+- the **GSTR-3B Supply Summary**, for each missing month.
 
 She sends them to her CA, so the returns go in without waiting for her to rebuild the numbers. GST Pro doesn’t file returns; her CA does. On the current version (V2), [Automatic Filing](https://docs.gstproindia.com/docs/push-gstr-1-to-the-gst-portal-automatic-filing-1643baef-046b-4486-84d4-1839a7b5cebc) can save a monthly GSTR-1 to the portal as a draft, using its own portal connection, but the filing itself stays on gst.gov.in. See [GSTR-1 reports in GST Pro](/blog/gst-pro-gstr1-reports).
 

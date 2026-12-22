@@ -2,6 +2,7 @@
 title: "GSTR-3B Report from Shopify: Tables 3.1, 3.2 and 4"
 description: "A GSTR-3B report from Shopify sales: what Tables 3.1, 3.2 and 4 ask for, due dates, how to match GSTR-3B to GSTR-1, and the refund and export gaps to check."
 date: "2026-12-14"
+updated: "2026-12-22"
 author: "Team ShopifyOrNot"
 category: "GST for Shopify Sellers"
 tags: ["GST", "Shopify India", "GST Returns", "GSTR-3B", "GST Pro"]
@@ -66,11 +67,11 @@ Table 4A takes eligible credit from GSTR-2B. Reversals in 4B, such as blocked cr
 
 Shopify calculates tax at checkout, but it doesn’t produce return data. Ananya uses GST Pro, the GST invoice app we build, which issues a GST invoice for each Shopify order and a credit note for each refund.
 
-**The sales side: GSTR-3B Supply Summary.** In GST Pro, open **Reports** (**Reports & Filing** on the current version). The presets, per the [reports documentation](https://docs.gstproindia.com/docs/generating-reports-in-gst-pro-fcc6a981-8341-4afc-b0c7-98e41b6c4ff0), include **GSTR 3B — Supply Summary** alongside the GSTR-1 reports.
+**The sales side: GSTR-3B Supply Summary.** In GST Pro, open **Reports & Filing** (**Reports** on V1) and stay on the **Generate GST Reports** tab. The presets, per the [reports documentation](https://docs.gstproindia.com/docs/generate-gst-reports-fcc6a981-8341-4afc-b0c7-98e41b6c4ff0), include **GSTR-3B Supply Summary** alongside the GSTR-1 reports.
 
-1. Click **Generate Report** next to GSTR 3B — Supply Summary.
-2. Choose the date range: the whole of last month.
-3. Click **Create Report**.
+1. Click **Generate Report** next to **GSTR-3B Supply Summary**.
+2. Choose the period: the whole of last month.
+3. Under **Select Email**, choose where to send it, then click **Create report**. The file is emailed to you and can also be downloaded from the **History** tab.
 
 Generate it for the same month as your GSTR-1 report, so both come from the same orders and refunds. Our [GSTR-1 report guide](/blog/gst-pro-gstr1-reports) covers the other presets.
 

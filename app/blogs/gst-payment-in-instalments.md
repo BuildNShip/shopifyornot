@@ -107,7 +107,7 @@ The Section 80 proviso applies: the full remaining balance falls due immediately
 
 Shopify calculates tax at checkout, but its [India GST guide](https://help.shopify.com/en/manual/taxes/india-gst) says it doesn’t issue GST-compliant invoices or file returns. Nothing in Shopify touches a GST demand or a DRC-20.
 
-She uses [GST Pro](https://apps.shopify.com/gst-invoice-pro) for invoices, and it isn’t involved in instalments either: it doesn’t file applications, pay demands or track them. Where it helps is the cause. The audit found tax short paid, so she rechecked her product rates in the app (see [HSN codes and GST rates in GST Pro](/blog/gst-pro-hsn-codes-gst-rates)) and now checks the **GSTR 3B Supply Summary** under **Reports** against what her CA files each month.
+She uses [GST Pro](https://apps.shopify.com/gst-invoice-pro) for invoices, and it isn’t involved in instalments either: it doesn’t file applications, pay demands or track them. Where it helps is the cause. The audit found tax short paid, so she rechecked her product rates in the app (see [HSN codes and GST rates in GST Pro](/blog/gst-pro-hsn-codes-gst-rates)) and now checks the **GSTR-3B Supply Summary** under **Reports & Filing** against what her CA files each month.
 
 The plan itself lives on the GST portal; her bookkeeper put each due date into the payment calendar, ahead of supplier payments. If a demand lands on your store, ask your CA early whether to appeal or apply for instalments: both have clocks, and the three-month window is shared.
 

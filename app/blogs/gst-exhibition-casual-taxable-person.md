@@ -2,6 +2,7 @@
 title: "Selling at an Exhibition in Another State: GST"
 description: "Casual taxable person GST rules for an exhibition stall in another State: registration before the event, the advance tax deposit, invoices, returns and refunds."
 date: "2026-12-08"
+updated: "2026-12-22"
 author: "Team ShopifyOrNot"
 category: "GST for Shopify Sellers"
 tags: ["GST", "Shopify India", "GST Registration", "GST Pro"]
@@ -89,9 +90,9 @@ Orders she takes at the stall but ships later from Bengaluru are different. Her 
 
 Shopify calculates tax at checkout but, as its [India GST guide](https://help.shopify.com/en/manual/taxes/india-gst) says, doesn’t create a GST-compliant bill or file returns. Ananya adds the stall as a Shopify POS location so stall sales and stock stay separate. Before the show, she rings up a test sale at that location to check what tax Shopify computes there, because she needs CGST plus Delhi SGST, not IGST.
 
-[GST Pro](https://apps.shopify.com/gst-invoice-pro) prints her invoices from Shopify POS (see [GST invoices on Shopify POS](/blog/gst-invoice-shopify-pos)). Her store is set up with her Karnataka GSTIN, though, and stall invoices must carry the Delhi GSTIN. GST Pro can hold a GSTIN per location: under **Settings → Locations** she turns on **My store has multiple GST Numbers** and sets the Delhi GSTIN on the stall location (newer layouts use **Settings → Addresses**). Multiple locations need the Business plan or above ([GST Pro docs](https://docs.gstproindia.com/docs/set-up-and-generate-e-invoices-37874fe7-0845-4b24-a1bc-98fce2e375b1)). Before the show she rings up a test sale there and checks the invoice carries the Delhi GSTIN. If her plan doesn’t cover it, she issues Delhi invoices separately, in their own number series.
+[GST Pro](https://apps.shopify.com/gst-invoice-pro) prints her invoices from Shopify POS (see [GST invoices on Shopify POS](/blog/gst-invoice-shopify-pos)). Her store is set up with her Karnataka GSTIN, though, and stall invoices must carry the Delhi GSTIN. GST Pro can hold a GSTIN per location: under **Settings → Addresses** she turns off **Override supplier address from Shopify**, clicks the pencil next to the stall location under **Locations**, and enters the Delhi GSTIN as its **GST Number** (on V1, **Settings → Locations**). Multiple locations need the Business plan or above ([GST Pro docs](https://docs.gstproindia.com/docs/store-address-locations-and-multiple-gstins-f82250e6-c39f-4bc0-a610-709860848ee7)). Before the show she rings up a test sale there and checks the invoice carries the Delhi GSTIN. If her plan doesn’t cover it, she issues Delhi invoices separately, in their own number series.
 
-After the show she pulls a **Custom Report** from **Reports & Filing** (**Reports** on older versions) for the stall dates, so her CA can separate the Delhi orders for the Delhi GSTR-1 and keep the Karnataka **GSTR 1 Full Report and Summary** clean. If she uses Automatic Filing, it makes one GSTR-1 draft per GSTIN. See [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports).
+After the show she pulls a custom report from **Reports & Filing** (**Reports** on older versions) for the stall dates, so her CA can separate the Delhi orders for the Delhi GSTR-1 and keep the Karnataka **GSTR-1 Full Report** clean. If she uses Automatic Filing, it makes one GSTR-1 draft per GSTIN. See [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports).
 
 If you’re selling at an out-of-State fair, sort out the registration, deposit and invoice GSTIN before you pack, not at the stall.
 

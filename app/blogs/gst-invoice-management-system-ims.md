@@ -93,7 +93,7 @@ IMS is about the invoices Ananya receives. Shopify and [GST Pro](https://apps.sh
 
 Her own sales do show up in IMS, though: in her wholesale buyers’ dashboards. When the Kochi or Pune boutique orders with a GSTIN, the invoice reaches their IMS once her CA reports it in GSTR-1. A wrong GSTIN sends it to someone else’s dashboard, and wrong details invite a rejection. And if a boutique rejects a credit note she issues, her own liability goes back up.
 
-So she has GST Pro collect the buyer’s GSTIN and company name at checkout ([collecting GSTIN for B2B](/blog/gst-pro-collect-gstin-b2b)), and sends her CA the **GSTR 1 B2B** report from **Reports** each month.
+So she has GST Pro collect the buyer’s GSTIN and company name at checkout ([collecting GSTIN for B2B](/blog/gst-pro-collect-gstin-b2b)), and sends her CA the **GSTR-1 B2B** report from **Reports & Filing** each month.
 
 If you buy from GST-registered suppliers, set a monthly slot between the 14th and your GSTR-3B date to work through IMS.
 

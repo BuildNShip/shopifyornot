@@ -111,9 +111,9 @@ Shopify’s help center on [deactivating a store](https://help.shopify.com/en/ma
 
 [Section 36](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter8/section36_v1.00.html) requires GST records until 72 months after the due date of that year’s annual return, so export everything first.
 
-Ananya uses [GST Pro](https://apps.shopify.com/gst-invoice-pro) for invoices. Under **Reports**, she would download:
+Ananya uses [GST Pro](https://apps.shopify.com/gst-invoice-pro) for invoices. Under **Reports & Filing**, she would download:
 
-- the **GSTR 1 Full Report and Summary** and **GSTR 3B Supply Summary** for the final months, so the CA can file every return Rule 20 needs;
+- the **GSTR-1 Full Report** and **GSTR-3B Supply Summary** for the final months, so the CA can file every return Rule 20 needs;
 - **Custom Reports** of orders and refunds for the whole trading period.
 
 GST Pro doesn’t file REG-16, GSTR-10 or any return; the CA does that. Export your GST data before uninstalling anything.

@@ -87,7 +87,7 @@ For the boutique’s order, Ananya puts the boutique’s Pune address as the bil
 
 [GST Pro](https://apps.shopify.com/gst-invoice-pro) creates her GST invoice, with CGST+SGST or IGST split by place of supply. It also records the boutique’s GSTIN and company name (see [collecting buyer GSTIN](/blog/gst-pro-collect-gstin-b2b)). When the billing and shipping States differ, **Tax Split Method** in GST Pro’s [tax settings](https://docs.gstproindia.com/docs/tax-settings-242f8448-4268-4faf-9cbf-9e0fea618cb0) decides which one is used. The default is the shipping address. For the Pune order it doesn’t matter: Maharashtra and Goa both give IGST. For a Karnataka boutique shipping to Goa it does, so she checks one such invoice, and asks her CA, before sending it.
 
-Her CA gets the monthly **GSTR 1 B2B** report from **Reports** (see [GSTR-1 reports in GST Pro](/blog/gst-pro-gstr1-reports)).
+Her CA gets the monthly **GSTR-1 B2B** report from **Reports & Filing** (see [GSTR-1 reports in GST Pro](/blog/gst-pro-gstr1-reports)).
 
 If you take orders like these, test one invoice where the billing and shipping States differ before you trust the split.
 

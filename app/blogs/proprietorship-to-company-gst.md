@@ -96,7 +96,7 @@ In [GST Pro](https://apps.shopify.com/gst-invoice-pro), she sets up a fresh invo
 
 The invoices must carry the company’s name, address and new GSTIN from January 1, as [Rule 46](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter6/rule46_v1.00.html) requires. She places a test order and checks the invoice before live orders come in.
 
-Her CA wants December’s data under the old GSTIN and January’s under the new one. She downloads the **GSTR 1 Full Report and Summary** for December from **Reports** before the switch, and a **Custom Report** of December refunds. A refund after January 1 against a December invoice is one to ask the CA about. See [GSTR-1 reports in GST Pro](/blog/gst-pro-gstr1-reports).
+Her CA wants December’s data under the old GSTIN and January’s under the new one. She downloads the **GSTR-1 Full Report** for December from **Reports & Filing** before the switch, and a custom report of December refunds. A refund after January 1 against a December invoice is one to ask the CA about. See [GSTR-1 reports in GST Pro](/blog/gst-pro-gstr1-reports).
 
 If you’re incorporating, fix the effective date first; every GST step counts 30 days from it.
 

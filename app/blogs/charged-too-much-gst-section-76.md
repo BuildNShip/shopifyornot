@@ -2,6 +2,7 @@
 title: "Charged Too Much GST? Section 76 Explained"
 description: "Excess GST collected from customers? Section 76 says it must reach the government. Here’s how to refund buyers with credit notes, or pay it over, the right way."
 date: "2026-12-09"
+updated: "2026-12-22"
 author: "Team ShopifyOrNot"
 category: "GST for Shopify Sellers"
 tags: ["GST", "Shopify India", "Credit Notes", "GST Pro"]
@@ -99,9 +100,9 @@ Shopify calculates tax at checkout, but [it doesn’t issue GST-compliant invoic
 
 In [GST Pro](https://apps.shopify.com/gst-invoice-pro), she corrects the rate behind the invoices:
 
-- With **I sell clothes / footwear** set up under **Settings → Taxes** (she enables **Selling price – Lower slab (After Sept 22, 2025)** and sets the threshold), each product shows a **GST** and a **Min GST** field. The new T-shirts had GST at 18 and no Min GST, so she sets **Min GST** to 5 on the range with a bulk edit. See [clothing and footwear GST by price](/blog/gst-pro-clothing-footwear-gst-slabs) and [HSN codes and GST rates in GST Pro](/blog/gst-pro-hsn-codes-gst-rates).
+- In GST Pro 2.0, the rate belongs to the HSN code. On **Products & HSN → All HSN’s**, she checks her apparel code: **GST Rate** 18, **GST rate varies with selling price** on, **Selling price threshold** 2500 and **GST Rate upto threshold** 5. The new range had landed on a flat 18% code, so she moves it to the apparel code with a collection rule. The docs say invoices and reports use the current HSN and rate, so she saves October’s invoices as issued first. On the earlier version (V1), where the menu shows **Products**, the same fix is **I sell clothes / footwear** under **Settings → Taxes** and **Min GST** set to 5 on each product. See [clothing and footwear GST by price](/blog/gst-pro-clothing-footwear-gst-slabs) and [HSN codes and GST rates in GST Pro](/blog/gst-pro-hsn-codes-gst-rates).
 - GST Pro prepares a credit note automatically for each order she refunds in Shopify, and lists it under **Orders → Credit Notes**. She checks a few before they reach the CA. Our [revised invoice and credit note guide](/blog/revised-tax-invoice-credit-note-shopify) covers the format.
-- Each month, a **Custom Report** set to a **refund report** lists the refunds for the date range, next to the **GSTR 1 Full Report and Summary**. See [GSTR-1 reports in GST Pro](/blog/gst-pro-gstr1-reports).
+- Each month, a custom report type under **Reports & Filing**, with **Refund report** as its category, lists the refunds for the date range, next to the **GSTR-1 Full Report**. See [GSTR-1 reports in GST Pro](/blog/gst-pro-gstr1-reports).
 
 GST Pro doesn’t file returns; her CA does.
 

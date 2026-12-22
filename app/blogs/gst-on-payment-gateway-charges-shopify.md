@@ -92,7 +92,7 @@ Ananya uses [GST Pro](https://apps.shopify.com/gst-invoice-pro) on the sales sid
 
 - **Customer invoices.** A GST invoice for every Shopify order, with CGST and SGST or IGST by place of supply. See our [setup guide](/blog/gst-pro-setup-guide-shopify).
 - **Shipping GST.** Set in the app, for delivery fees she charges. See our [shipping GST guide](/blog/gst-on-shipping-charges-shopify).
-- **Reports.** The **GSTR 1 Full Report and Summary** and **GSTR 3B Supply Summary** give her CA the output side. See our [GSTR-1 reports guide](/blog/gst-pro-gstr1-reports).
+- **Reports.** The **GSTR-1 Full Report** and **GSTR-3B Supply Summary** give her CA the output side. See our [GSTR-1 reports guide](/blog/gst-pro-gstr1-reports).
 
 GST Pro doesn’t calculate gateway fees, reconcile GSTR-2B, or post journal entries. Its [Purchases](https://docs.gstproindia.com/docs/purchases-record-vendor-bills-and-track-input-tax-credit-89c2a56f-d244-4225-b9ab-8e5e68c36826) section can record the gateway’s GST invoice as a Services bill from a registered vendor, and shows the claimable credit in a GSTR-3B Table 4 summary. The rest belongs in her books, kept by her bookkeeper; our guide to [GST journal entries](/blog/gst-journal-entries-shopify) shows one way to record a gateway fee with input tax credit.
 

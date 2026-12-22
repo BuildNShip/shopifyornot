@@ -92,7 +92,7 @@ Shopify’s [India GST guide](https://help.shopify.com/en/manual/taxes/india-gst
 
 For her Shopify orders, she uses [GST Pro](https://apps.shopify.com/gst-invoice-pro), which creates a GST invoice for every order, with CGST+SGST or IGST by place of supply. Her marketplace orders don’t go through Shopify, so the marketplace’s own statement covers them. Each month, her CA gets two separate sets of figures:
 
-- **Shopify sales:** the **GSTR 1 Full Report and Summary** and **GSTR 3B Supply Summary** from **Reports** in GST Pro. A **Custom Report** for the same date range covers anything else the CA asks for. See [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports).
+- **Shopify sales:** the **GSTR-1 Full Report** and **GSTR-3B Supply Summary** from **Reports & Filing** in GST Pro. A custom report for the same date range covers anything else the CA asks for. See [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports).
 - **Marketplace sales:** the marketplace’s monthly statement, with the TCS collected.
 
 Keeping them apart makes it easy to see which sales should appear in Table 14 and in the operator’s GSTR-8. It also shows which TCS records to accept. If you sell on your own store and a marketplace, keep the two sets of numbers separate from day one.

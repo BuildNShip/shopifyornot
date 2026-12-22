@@ -82,7 +82,7 @@ First the root cause. Shopify’s [shipping tax guide](https://help.shopify.com/
 
 On the invoice side, [GST Pro](https://apps.shopify.com/gst-invoice-pro) has its own **Shipping GST** setting under **Settings → Taxes**. **Automatic Shipping GST** applies the highest GST rate among the products in the order to shipping; **Manual Shipping GST** uses one rate she enters. She checked it, then placed a test order with shipping to confirm both checkout and invoice showed tax on the fee.
 
-To help her CA size the gap, she ran GST Pro’s **GSTR 1 Full Report and Summary** for the three months from **Reports & Filing** (**Reports** on older versions), and a **Custom Report** (an order report with the fields he asked for) over the same dates. See [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports). GST Pro doesn’t file returns or make the DRC-03 payment; her CA does that on the portal.
+To help her CA size the gap, she ran GST Pro’s **GSTR-1 Full Report** for the three months from **Reports & Filing** (**Reports** on older versions), and a custom report (an order report with the fields he asked for) over the same dates. See [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports). GST Pro doesn’t file returns or make the DRC-03 payment; her CA does that on the portal.
 
 If you find a past error after the November cut-off, fix the setting first, then let your CA work out tax and interest before the department does.
 

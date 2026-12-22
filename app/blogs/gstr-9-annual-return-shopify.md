@@ -110,12 +110,12 @@ There’s also a hard stop. Under [Section 44(2)](https://taxinformation.cbic.go
 
 Shopify calculates tax at checkout, but its [India GST guide](https://help.shopify.com/en/manual/taxes/india-gst) is clear that it doesn’t issue GST-compliant invoices or file returns. GSTR-9 is filed on the GST portal, by Ananya or her CA.
 
-What she can do is hand over clean sales figures. She uses [GST Pro](https://apps.shopify.com/gst-invoice-pro) for invoices, and under **Reports** she generated two of the preset reports for April 1, 2025 to March 31, 2026:
+What she can do is hand over clean sales figures. She uses [GST Pro](https://apps.shopify.com/gst-invoice-pro) for invoices, and under **Reports & Filing** she generated two of the preset reports for April 1, 2025 to March 31, 2026:
 
-- **GSTR 1 Full Report and Summary:** the year’s outward supplies, laid out along the GSTR-1 tables. Her CA compares it with the figures auto-filled in Tables 4 and 5.
-- **GSTR 3B Supply Summary:** the year’s supply totals by tax head, to check against Table 9.
+- **GSTR-1 Full Report:** the year’s outward supplies, laid out along the GSTR-1 tables. Her CA compares it with the figures auto-filled in Tables 4 and 5.
+- **GSTR-3B Supply Summary:** the year’s supply totals by tax head, to check against Table 9.
 
-She also built a **Custom Report** as a refund report for the same dates, so the CA could see every refund and match the credit notes to the returns they were declared in. See [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports) for the steps.
+She also built a custom report as a refund report for the same dates, so the CA could see every refund and match the credit notes to the returns they were declared in. See [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports) for the steps.
 
 GST Pro doesn’t file GSTR-9. If she records vendor bills in its [Purchases section](/blog/gst-pro-purchases-input-tax-credit), its month-wise ITC summaries help with the ITC tables, but those still have to agree with her bookkeeper’s purchase register and GSTR-2B. If your monthly returns were built from the same invoice data, the annual return is mostly a check that the twelve months add up, so start that check before the last week of December.
 

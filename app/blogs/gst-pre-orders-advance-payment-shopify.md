@@ -89,7 +89,7 @@ For tax, Shopify calculates GST at checkout, but its [India GST guide](https://h
 [GST Pro](https://apps.shopify.com/gst-invoice-pro) issues the GST invoice for every Shopify order, with CGST + SGST or IGST by place of supply. For pre-orders, the date that matters is when that invoice is created:
 
 - **Check when your app issues the invoice.** If an invoice is created when the order is placed in October, that invoice date sets the time of supply. Ananya confirmed how her setup dates pre-order invoices before launch.
-- **Reports:** at month end she sends her CA the **GSTR 1 Full Report and Summary** from **Reports**. A **Custom Report** for refunds, over a date range, lists cancelled pre-orders. See [GSTR-1 reports in GST Pro](/blog/gst-pro-gstr1-reports).
+- **Reports:** at month end she sends her CA the **GSTR-1 Full Report** from **Reports & Filing**. A custom report for refunds, over a date range, lists cancelled pre-orders. See [GSTR-1 reports in GST Pro](/blog/gst-pro-gstr1-reports).
 
 Whatever app you use, test one pre-order end to end and see which date lands on the invoice, since that date decides your return period.
 

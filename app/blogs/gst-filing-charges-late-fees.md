@@ -108,10 +108,10 @@ Shopify calculates tax at checkout, but its [India GST guide](https://help.shopi
 
 She uses [GST Pro](https://apps.shopify.com/gst-invoice-pro), which issues a GST invoice for every order with CGST+SGST or IGST by place of supply, then hands her CA ready figures from **Reports & Filing** (**Reports** on older versions):
 
-- **GSTR 1 Full Report and Summary**, laid out along the GSTR-1 tables.
-- **GSTR 1 B2B** and **GSTR 1 B2C**, so wholesale invoices and consumer totals arrive separately. A B2B CSV also works with the government’s offline tool; see [the offline tool guide](/blog/gstr1-b2b-offline-tool-shopify).
-- **GSTR 3B Supply Summary**, for the sales side of GSTR-3B.
-- **Custom Report**, a refund report for the month, so credit notes aren’t missed.
+- **GSTR-1 Full Report**, laid out along the GSTR-1 tables.
+- **GSTR-1 B2B** and **GSTR-1 B2C**, so wholesale invoices and consumer totals arrive separately. A B2B CSV also works with the government’s offline tool; see [the offline tool guide](/blog/gstr1-b2b-offline-tool-shopify).
+- **GSTR-3B Supply Summary**, for the sales side of GSTR-3B.
+- Custom report, a refund report for the month, so credit notes aren’t missed.
 
 On the current version, **Automatic Filing** goes a step further: it builds the month’s GSTR-1 (Tables 4A, 5, 7, 9B and 12) from her orders and saves it to the portal as a draft. Her CA then reviews and files, which cuts the keying work a CA charges for. See [pushing GSTR-1 to the portal](/blog/gst-pro-push-gstr1-gst-portal).
 

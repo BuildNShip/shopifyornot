@@ -82,7 +82,7 @@ Shopify calculates tax at checkout, but its [India GST page](https://help.shopif
 
 - **Taxing options:** in the app’s **Taxes** settings she uses **Tax only “Taxable” products**, so the charity product, with Shopify’s tax charge cleared, isn’t taxed on the invoice.
 - **Tips:** GST Pro’s documentation doesn’t describe how tip lines appear on invoices. She placed a test order with a tip and the charity add-on, then checked the invoice with her CA: where the tip showed, whether tax was worked out of it, and whether the totals matched the order.
-- **Reports:** she pulled a **Custom Report** of orders for the campaign dates, so her CA could match the charity total to the transfer.
+- **Reports:** she pulled a custom report of orders for the campaign dates, so her CA could match the charity total to the transfer.
 
 If you add tips or donations at checkout, decide the GST treatment with your CA first, then run one test order and read the invoice line by line.
 

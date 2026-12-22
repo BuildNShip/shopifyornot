@@ -113,11 +113,11 @@ But [Section 10(2)(c)](https://taxinformation.cbic.gov.in/content/html/tax_repos
 
 Shopify calculates tax at checkout, but its [India GST guide](https://help.shopify.com/en/manual/taxes/india-gst) says it doesn’t create GST-compliant bills or file returns. Filing happens on the GST portal.
 
-[GST Pro](https://apps.shopify.com/gst-invoice-pro) issues a GST invoice for every Shopify order, with CGST+SGST or IGST split by place of supply, and builds the sales-side reports under **Reports**:
+[GST Pro](https://apps.shopify.com/gst-invoice-pro) issues a GST invoice for every Shopify order, with CGST+SGST or IGST split by place of supply, and builds the sales-side reports under **Reports & Filing**:
 
-- **GSTR 1 Full Report and Summary**, **GSTR 1 B2B** and **GSTR 1 B2C**, for her CA’s GSTR-1.
-- **GSTR 3B Supply Summary**, for the sales totals in GSTR-3B.
-- **Custom Report**, for order or refund listings over a date range.
+- **GSTR-1 Full Report**, **GSTR-1 B2B** and **GSTR-1 B2C**, for her CA’s GSTR-1.
+- **GSTR-3B Supply Summary**, for the sales totals in GSTR-3B.
+- Custom report, for order or refund listings over a date range.
 - A **GSTR-1 B2B** CSV for the government’s Returns Offline Tool. See [the offline tool guide](/blog/gstr1-b2b-offline-tool-shopify).
 
 GST Pro doesn’t file returns. Its [Purchases section](/blog/gst-pro-purchases-input-tax-credit) can track purchase credit if she records her bills there, but the GSTR-2B check stays with her bookkeeper and CA. Walkthrough: [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports).

@@ -96,7 +96,7 @@ Ananya’s CA reviewed how she offers it and told her which treatment to use. If
 - **Shipping GST:** under **Settings → Taxes**, choose automatic (the highest product rate in the order) or a fixed manual rate.
 - **Products:** each product has its own HSN code and GST rate, so a gift box sold as a product gets the rate her CA confirms. See [HSN codes and GST rates in GST Pro](/blog/gst-pro-hsn-codes-gst-rates).
 
-GST Pro’s docs don’t describe a separate setting for COD fees or handling charges. So before going live, Ananya placed a COD test order with gift wrap and a handling charge, then checked each line on the invoice: the taxable value, the rate and the tax head. She also checks the monthly totals in the **GSTR 1 Full Report and Summary**, as described in [GSTR-1 reports in GST Pro](/blog/gst-pro-gstr1-reports).
+GST Pro’s docs don’t describe a separate setting for COD fees or handling charges. So before going live, Ananya placed a COD test order with gift wrap and a handling charge, then checked each line on the invoice: the taxable value, the rate and the tax head. She also checks the monthly totals in the **GSTR-1 Full Report**, as described in [GSTR-1 reports in GST Pro](/blog/gst-pro-gstr1-reports).
 
 Any extra charge you add at checkout belongs on the invoice too, at a rate you’ve agreed with your CA, so test one order end to end whenever you add a new fee.
 

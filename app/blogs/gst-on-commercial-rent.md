@@ -88,7 +88,7 @@ Shopify calculates tax at checkout but [doesn’t issue GST invoices or file ret
 
 The studio does touch her sales, though. Once she stocks and sells from it, it’s a new place of business, so her CA files the amendment described in [adding a godown to your GST registration](/blog/gst-registration-amendment-add-godown). Walk-in sales there go through Shopify POS like her weekend pop-up counter.
 
-[GST Pro](https://apps.shopify.com/gst-invoice-pro) handles the sales side: an invoice for every online and POS order with the CGST+SGST or IGST split, following the [GST invoice format](/blog/gst-invoice-format) (see [GST invoices for Shopify POS](/blog/gst-invoice-shopify-pos)). Each month her CA pulls the **GSTR 3B Supply Summary** and **GSTR 1 Full Report and Summary** from **Reports** for her outward supplies.
+[GST Pro](https://apps.shopify.com/gst-invoice-pro) handles the sales side: an invoice for every online and POS order with the CGST+SGST or IGST split, following the [GST invoice format](/blog/gst-invoice-format) (see [GST invoices for Shopify POS](/blog/gst-invoice-shopify-pos)). Each month her CA pulls the **GSTR-3B Supply Summary** and **GSTR-1 Full Report** from **Reports & Filing** for her outward supplies.
 
 The rent lines mostly come from elsewhere. GST Pro’s [Purchases section](/blog/gst-pro-purchases-input-tax-credit) can log the studio landlord’s bills and show the claimable credit, but it doesn’t record reverse charge purchases, raise self-invoices, reconcile GSTR-2B or keep books. Her bookkeeper records both leases, raises the godown self-invoice, and checks that the studio landlord’s invoices reach her GSTR-2B before her CA claims the credit.
 

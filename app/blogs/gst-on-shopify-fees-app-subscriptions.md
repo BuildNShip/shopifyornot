@@ -94,7 +94,7 @@ Shopify calculates tax at checkout but [doesn’t issue GST-compliant invoices o
 
 Her bookkeeper keeps a register (date, supplier, country, dollar amount, rupee value, GST on the bill or not), which the CA uses for Table 3.1(d), Table 4(A)(2) and the self-invoices.
 
-[GST Pro](https://apps.shopify.com/gst-invoice-pro) sits on the other side of her books. It issues GST invoices for the orders she sells, with CGST+SGST or IGST split by place of supply, and its **GSTR 1 Full Report and Summary** and **GSTR 3B Supply Summary** presets give her CA the outward supply figures (see [GSTR-1 reports in GST Pro](/blog/gst-pro-gstr1-reports)). Its [Purchases section](/blog/gst-pro-purchases-input-tax-credit) doesn’t record reverse charge purchases, and it doesn’t raise self-invoices or file returns, so those stay with her CA.
+[GST Pro](https://apps.shopify.com/gst-invoice-pro) sits on the other side of her books. It issues GST invoices for the orders she sells, with CGST+SGST or IGST split by place of supply, and its **GSTR-1 Full Report** and **GSTR-3B Supply Summary** presets give her CA the outward supply figures (see [GSTR-1 reports in GST Pro](/blog/gst-pro-gstr1-reports)). Its [Purchases section](/blog/gst-pro-purchases-input-tax-credit) doesn’t record reverse charge purchases, and it doesn’t raise self-invoices or file returns, so those stay with her CA.
 
 If you run a Shopify store in India, add your GSTIN to your Shopify billing profile and give your CA a monthly list of every foreign software bill.
 

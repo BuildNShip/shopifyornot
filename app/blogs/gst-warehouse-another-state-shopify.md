@@ -2,6 +2,7 @@
 title: "Shipping From a Warehouse in Another State: GST"
 description: "GST registration in multiple states for Shopify sellers: why a warehouse in another State needs its own GSTIN, how stock transfers are taxed and who files what."
 date: "2026-12-08"
+updated: "2026-12-22"
 author: "Team ShopifyOrNot"
 category: "GST for Shopify Sellers"
 tags: ["GST", "Shopify India", "GST Registration", "GST Pro"]
@@ -76,7 +77,7 @@ Shopify’s [location setup guide](https://help.shopify.com/en/manual/inventory-
 
 Shopify’s [India GST guide](https://help.shopify.com/en/manual/taxes/india-gst) adds that Shopify calculates tax at checkout but doesn’t issue GST-compliant invoices or file returns. The important point for Ananya: an order packed in Maharashtra is a Maharashtra supply. Its invoice needs the **Maharashtra GSTIN**, and its tax follows that State (CGST+SGST to Pune, IGST to Bengaluru).
 
-[GST Pro](https://apps.shopify.com/gst-invoice-pro) creates a GST invoice for every Shopify order, with the split set by place of supply. Its [e-invoice setup guide](https://docs.gstproindia.com/docs/set-up-and-generate-e-invoices-37874fe7-0845-4b24-a1bc-98fce2e375b1) sets a GST number per Shopify location, under **Settings → Locations** (**My store has multiple GST Numbers**) or, on newer layouts, **Settings → Addresses**. A supplier address setting takes the address from the Shopify location. Multiple locations need the Business plan or above. On the current version (V2), [Automatic Filing](https://docs.gstproindia.com/docs/push-gstr-1-to-the-gst-portal-automatic-filing-1643baef-046b-4486-84d4-1839a7b5cebc) builds one GSTR-1 per GSTIN, and an e-way bill uses the GSTIN the invoice was raised from. The docs don’t describe how invoice numbering splits by GSTIN. Before going live, Ananya asks GST Pro’s support how a second GSTIN flows through her invoice numbering, then places a test order from each location to check.
+[GST Pro](https://apps.shopify.com/gst-invoice-pro) creates a GST invoice for every Shopify order, with the split set by place of supply. Its [e-invoice setup guide](https://docs.gstproindia.com/docs/set-up-and-generate-e-invoices-37874fe7-0845-4b24-a1bc-98fce2e375b1) sets a GST number per Shopify location. Per its [locations and GSTINs guide](https://docs.gstproindia.com/docs/store-address-locations-and-multiple-gstins-f82250e6-c39f-4bc0-a610-709860848ee7), you turn off **Override supplier address from Shopify** under **Settings → Addresses**, then click the pencil next to each location and enter its **GST Number**; each order then uses its location’s address. On V1, this was **Settings → Locations**. Multiple locations need the Business plan or above. On the current version (V2), [Automatic Filing](https://docs.gstproindia.com/docs/push-gstr-1-to-the-gst-portal-automatic-filing-1643baef-046b-4486-84d4-1839a7b5cebc) builds one GSTR-1 per GSTIN, and an e-way bill uses the GSTIN the invoice was raised from. The docs don’t describe how invoice numbering splits by GSTIN. Before going live, Ananya asks GST Pro’s support how a second GSTIN flows through her invoice numbering, then places a test order from each location to check.
 
 If you add a warehouse in another State, set up the second GSTIN, the Shopify location and your invoice settings before the first carton moves.
 

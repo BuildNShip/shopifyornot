@@ -95,8 +95,8 @@ Rule 37A is about purchases, and her Shopify store records sales. Shopify calcul
 
 [GST Pro](https://apps.shopify.com/gst-invoice-pro) works on the sales side of the same GSTR-3B:
 
-- **Sales figures.** Each month she downloads the **GSTR 3B Supply Summary** and the **GSTR 1 Full Report and Summary** from **Reports & Filing** (**Reports** on older versions) and sends them to her CA. See [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports).
-- **Her side of the same rule.** Her boutiques in Kochi and Pune claim credit on her invoices, so her own GSTR-3B matters to them. The **GSTR 1 B2B** report lists those invoices with each buyer’s GSTIN for her CA. See [collecting buyer GSTINs](/blog/gst-pro-collect-gstin-b2b) and [what a GST invoice must show](/blog/gst-invoice-format).
+- **Sales figures.** Each month she downloads the **GSTR-3B Supply Summary** and the **GSTR-1 Full Report** from **Reports & Filing** (**Reports** on older versions) and sends them to her CA. See [GSTR-1 and GSTR-3B reports in GST Pro](/blog/gst-pro-gstr1-reports).
+- **Her side of the same rule.** Her boutiques in Kochi and Pune claim credit on her invoices, so her own GSTR-3B matters to them. The **GSTR-1 B2B** report lists those invoices with each buyer’s GSTIN for her CA. See [collecting buyer GSTINs](/blog/gst-pro-collect-gstin-b2b) and [what a GST invoice must show](/blog/gst-invoice-format).
 
 GST Pro’s [Purchases section](/blog/gst-pro-purchases-input-tax-credit) can record a reversal once her CA decides on one: a bill marked **Ineligible now, reclaimable later** shows in 4(B)(2) of its ITC summary. But it doesn’t reconcile GSTR-2B or track supplier filings, so the Rule 37A check stays with her and her CA. Their routine now:
 

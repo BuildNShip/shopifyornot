@@ -89,7 +89,7 @@ Director pay never touches the storefront. Shopify calculates tax at checkout bu
 So the work splits like this:
 
 - **Her bookkeeper** books Ananya’s pay to salaries, raises the self-invoice and payment voucher for each board fee, and records the reverse charge payment. Our [GST journal entries guide](/blog/gst-journal-entries-shopify) shows how a cash payment and its matching credit are booked.
-- **Her CA** confirms the salary TDS treatment, adds the board fees to Table 3.1(d) and 4(A)(3), and works from GST Pro’s **GSTR 3B Supply Summary** for the sales side.
+- **Her CA** confirms the salary TDS treatment, adds the board fees to Table 3.1(d) and 4(A)(3), and works from GST Pro’s **GSTR-3B Supply Summary** for the sales side.
 
 For any founder who incorporates, the rule of thumb is the same: book your own pay as salary with salary TDS if that’s what it is, and treat every other director payment as reverse charge until your CA says otherwise.
 

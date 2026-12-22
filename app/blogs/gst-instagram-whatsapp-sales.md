@@ -2,6 +2,7 @@
 title: "GST on Instagram and WhatsApp Orders"
 description: "GST for Instagram sellers: why DM and WhatsApp orders need a tax invoice, when an Instagram business must register, and how to record these sales on Shopify."
 date: "2026-12-08"
+updated: "2026-12-22"
 author: "Team ShopifyOrNot"
 category: "GST for Shopify Sellers"
 tags: ["GST", "Shopify India", "Social Selling", "GST Pro"]
@@ -94,10 +95,10 @@ The draft becomes a regular order on the Orders page, and the customer gets an o
 
 **Invoices and reports.** [GST Pro](https://apps.shopify.com/gst-invoice-pro) creates a GST invoice for every Shopify order, with CGST+SGST or IGST split by place of supply. Its docs don’t specifically mention orders created from drafts, so Ananya placed a test DM order and confirmed the invoice appeared before relying on it. Do the same with your invoice app. Other settings she checked:
 
-- **Custom items:** if she types an item into a draft rather than picking a product, the **Default GST Rate** under **Settings** > **Taxes** applies to it. On versions whose menu shows **Products & HSN**, it falls back to 18% unless **Apply Default HSN** is set under **Collection Rules** ([GST Pro docs](https://docs.gstproindia.com/docs/why-gst-pro-shows-18-gst-instead-of-the-shopify-tax-rate-c63f2a30-0971-46de-9228-c6e6061e16a9)). Products still carry their own HSN code and rate ([setup guide](/blog/gst-pro-hsn-codes-gst-rates)).
+- **Custom items:** if she types an item into a draft rather than picking a product, it has no product record. It falls back to 18% unless she sets a default under **Products & HSN** > **Collection Rules** > **Apply Default HSN** > **Pick default HSN**. For one order, **Edit HSN & GST** on the print page changes it ([default HSN and custom items](https://docs.gstproindia.com/docs/default-hsn-and-custom-items-18e579d4-185a-45b7-91ec-248fee02ad7b)). Products get their rate from their HSN code ([setup guide](/blog/gst-pro-hsn-codes-gst-rates)). On the earlier version (V1), where the menu shows **Products**, the **Default GST Rate** under **Settings** > **Taxes** covers custom items.
 - **Boutiques ordering on WhatsApp:** for a wholesale buyer with a GSTIN, she uses **Add B2B Customer** under **Customers** in GST Pro to add the GSTIN and company name ([collecting buyer GSTIN](/blog/gst-pro-collect-gstin-b2b)).
 - **Invoices on WhatsApp:** GST Pro invoice PDFs can go to customers on WhatsApp through **Wavy**, a WhatsApp automation app. We don’t build Wavy; GST Pro is ours. Wavy can attach the tax invoice, credit note, estimate or packing slip ([sending GST Pro invoices with Wavy](/blog/wavy-gst-pro-invoices-whatsapp)).
-- **Monthly check:** her bookkeeper exports the **GSTR 1 Full Report and Summary** from **Reports & Filing** (**Reports** on older versions) and matches order totals against UPI credits. See [reconciling Shopify sales with GSTR-1](/blog/reconcile-shopify-gstr1-excel).
+- **Monthly check:** her bookkeeper exports the **GSTR-1 Full Report** from **Reports & Filing** (on V1, the **GSTR 1 Full Report and Summary** under **Reports**) and matches order totals against UPI credits. See [reconciling Shopify sales with GSTR-1](/blog/reconcile-shopify-gstr1-excel).
 
 If you sell through chats too, the rule is simple: no parcel leaves until the sale is a Shopify order.
 

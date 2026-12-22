@@ -118,6 +118,8 @@ If editing theme code is not an option, GST Pro can collect the GSTIN through Sh
 
 For the cart page itself, see [GSTIN box missing or not wanted](/blog/gstin-box-shopify-cart-missing-or-remove).
 
+Prefer no code? You can [collect the GSTIN on the product page](/blog/collect-gstin-product-page-shopify) instead, before the product reaches the drawer.
+
 ## FAQ
 
 ### Why don’t GST fields show in my cart drawer?

@@ -1,8 +1,8 @@
 ---
 title: "How to Add HSN Codes and GST Rates in GST Pro"
-description: "Part two of our GST Pro series: add HSN codes and GST rates to Shopify products one at a time, by collection, in bulk, by CSV, or by syncing Shopify HS codes."
+description: "Part two of our GST Pro series: add HSN codes and GST rates to Shopify products one at a time, by collection rule, with a default HSN, by CSV, or from the Shopify admin."
 date: "2026-12-06"
-updated: "2026-12-10"
+updated: "2026-12-22"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["GST Pro", "HSN Codes", "GST", "Shopify Apps", "Tutorial"]
@@ -13,11 +13,11 @@ cover:
     alt: "Poster-style cover: a table of items with HSN codes and GST rates set"
 ---
 
-Every line on a GST invoice needs an HSN code and a GST rate, and GST Pro takes both from the product. This guide shows the five ways to fill them in, from a single product to a catalogue of thousands. We build GST Pro, so these are the routes we point merchants to most.
+Every line on a GST invoice needs an HSN code and a GST rate, and GST Pro takes both from the HSN assigned to the product. This guide shows the five ways to fill them in on GST Pro 2.0, from a single product to a catalogue of thousands, with short notes for the earlier version. We build GST Pro, so these are the routes we point merchants to most.
 
 We’re a Shopify agency running stores for Indian brands, and GST Pro is the GST invoice app we build and use across them. The steps below are the ones we follow on our clients’ stores.
 
-**Steps checked against the [GST Pro documentation](https://docs.gstproindia.com/) on December 10, 2026.** This is part 2 of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify).
+**Steps checked against the [GST Pro documentation](https://docs.gstproindia.com/) on December 22, 2026.** This is part 2 of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify).
 
 ## How many HSN digits you need
 
@@ -30,87 +30,86 @@ This depends on your aggregate turnover in the previous financial year. From Apr
 
 Even where 4 digits is enough, using 6 digits throughout costs nothing and keeps you ready as you grow. Your CA can confirm the right code for each product.
 
+## First: add your HSN codes and rates
+
+In GST Pro 2.0, where the menu shows **Products & HSN**, each HSN code carries its GST rate and products are assigned to a code. So start with the code list.
+
+1. Go to **Products & HSN** and open the **All HSN's** tab.
+2. Click **Add HSN**.
+3. In **HSN Code**, click **Find HSN** and type a code or a description, such as `6109` or `t-shirt`.
+4. Pick the matching entry. GST Pro fills in the code and a suggested GST rate.
+5. Check the **GST Rate**, then click **Save Changes**.
+
+Confirm suggested rates with your CA. Each code also stores a rate for orders before 22 September 2025. See the docs on [adding HSN codes and GST rates](https://docs.gstproindia.com/docs/add-hsn-codes-and-gst-rates-a0f978a5-4edf-4c65-8538-4adbb7cb02ad).
+
 ## Option 1: One product at a time
 
 Use this for a handful of products or a correction.
 
-1. Open **Products** in GST Pro.
-2. Select the product and click **Edit Products**.
+1. Go to **Products & HSN** and stay on the **Products** tab.
+2. Find the product, then click the **⋯** button on its row. The **HSN Classification** window opens.
+3. Turn on **Manually override**, select the HSN, and click **Save changes**.
 
-   ![A product selected on GST Pro’s Products page, with the Edit Products button.](/blog/gst-pro/setting-up-hsn-and-gst-1.webp)
+The product’s **Source** now shows **Manual**, and this override beats every route below. For several ticked products, use **Edit HSN Manually...** above the list.
 
-3. Enter the HSN code and GST rate, then **Save**.
-
-   ![GST Pro’s edit dialog with fields for the HSN number and GST percentage.](/blog/gst-pro/setting-up-hsn-and-gst-2.webp)
-
-## Option 2: A whole category or collection
+## Option 2: A whole collection
 
 Useful when every product in a collection shares a code, such as all men’s T-shirts.
 
-1. Open **Products** in GST Pro and click the search button.
-2. Click **Filter** and choose the category or collection.
+1. Go to **Products & HSN** and open the **Collection Rules** tab.
+2. Click **New Rule** (or **Create rules** if you have none yet) and enter a **Rule name**.
+3. Under **Applying to collections**, pick one or more collections.
+4. Under **HSN to be set by Rule**, click **Select HSN** and pick the code.
+5. Check the **Results** panel, then click **Save**.
 
-   ![The Filter menu on GST Pro’s Products page, choosing a collection.](/blog/gst-pro/setting-up-hsn-and-gst-6.webp)
-
-3. Select all the products shown, then click **Edit** (or **Bulk Edit Filtered Products**).
-
-   ![All products in a filtered collection selected on GST Pro’s Products page, with the Edit Products button.](/blog/gst-pro/setting-up-hsn-and-gst-7.webp)
-
-4. Enter the HSN code and GST rate, then **Save**.
-
-Every product in that filter now carries the same code and rate.
+A rule keeps working: new products in that collection pick up the code. Our guide to [collection rules and a default HSN](/blog/hsn-collection-rules-default-hsn) covers ordering and exceptions.
 
 ## Option 3: Every product at once
 
-If your entire catalogue shares one HSN code and rate:
+If your entire catalogue shares one HSN code, set it as the default HSN:
 
-1. Go to **GST Pro → Products**.
-2. Click **More Actions** and choose **Bulk Edit for All Products**.
+1. Add the code on the **All HSN's** tab.
+2. Open the **Collection Rules** tab and turn on the **Apply Default HSN** switch.
+3. Click **Pick default HSN**, choose the code, and click **Save**.
 
-   ![The Bulk edit all products dialog in GST Pro with HSN number and GST percentage fields.](/blog/gst-pro/bulk-edit-gst-and-hsn-1.webp)
-
-3. Enter the GST rate and HSN code, then **Save**.
-
-Use this carefully. It overwrites every product, including any you had already set differently.
+The default only fills gaps, including new products and custom items on orders. It never replaces a code set another way. See the docs on the [default HSN](https://docs.gstproindia.com/docs/default-hsn-and-custom-items-18e579d4-185a-45b7-91ec-248fee02ad7b).
 
 ## Option 4: Edit a CSV
 
 The best route for a large catalogue with many different codes.
 
-1. On the GST Pro **Products** page, click **Bulk Edit as CSV**.
+1. On the **Products** tab, click **Apply HSN manually → Bulk edit as CSV**.
 2. Enter your email address and click **Send**. The product CSV arrives in that inbox as an attachment.
-3. Open the file in Excel or Google Sheets and fill in the HSN and GST columns. Leave the column headers and product IDs as they are.
-4. Back in GST Pro, click **Upload Updated CSV** to import your changes.
+3. Fill in the `hsn` and `gst` columns, and set `set manually` to `true` on each row you want applied. Leave the product and variant IDs as they are.
+4. Back in **Bulk edit as CSV**, click **Upload updated CSV**, then review any flagged codes and confirm.
 
-## Option 5: Sync HS codes already in Shopify
+Each imported row becomes a manual override. Our [CSV guide](/blog/bulk-update-hsn-codes-csv-shopify) covers the spreadsheet mistakes to avoid.
 
-This option is documented for the earlier version of GST Pro (V1), where the menu shows **Products**. The current version keeps its own HSN list, so use [collection rules and a default HSN](/blog/hsn-collection-rules-default-hsn) there.
+## Option 5: From the Shopify admin
 
-If you sell internationally, you may already have HS codes on your products in Shopify, in the **HS tariff code** field described in [Shopify’s HS code guide](https://help.shopify.com/en/manual/fulfillment/shopify-shipping/hs-codes).
+You can also pick an HSN without opening GST Pro. On a product page in your Shopify admin, add the **Edit Product HSN** block from **Blocks**, then search for the code and click **Select**. On the product list, tick several products and choose **Edit HSN/GST**.
 
-1. Go to **GST Pro → Products**.
-2. Click **More Actions**.
-3. Choose **Sync HSN Codes from Shopify**.
+That code isn’t a manual override, so a matching collection rule still wins.
 
-   ![The More actions menu on GST Pro’s Products page with Sync HSN Codes from Shopify.](/blog/gst-pro/hs-code-sync-from-shopify-2.webp)
+The current version doesn’t read the HS tariff codes on your Shopify products, which are for customs per [Shopify’s HS code guide](https://help.shopify.com/en/manual/international/shipping/hs-codes).
 
-Shopify’s field needs at least 6 digits, per its [India GST guide](https://help.shopify.com/en/manual/taxes/india-gst). The first digits of an international HS code generally match India’s HSN at the same level, but India’s HSN extends to 8 digits for some uses, so check a sample after syncing.
+## On the earlier version (V1)
 
-Sync with care. Where a product has an HS code in Shopify, it replaces the code already saved in GST Pro for that product, and the sync cannot be undone. If you corrected codes in GST Pro, export a CSV first so you have a copy.
+If your menu shows **Products**, you’re on V1, where the rate sits on each product:
 
-## If your menu shows Products & HSN
+- **One product:** select it on **Products**, click **Edit Products**, enter the HSN and GST, and save.
+- **A collection:** click **Filter**, choose the collection, select all, and use **Bulk Edit Filtered Products**.
+- **Every product:** **More Actions → Bulk Edit for All Products**. It overwrites every product.
+- **CSV:** **Bulk Edit as CSV**, then **Upload Updated CSV**.
+- **Shopify HS codes:** **More Actions → Sync HSN Codes from Shopify**. It replaces codes already in GST Pro and can’t be undone, so export a CSV first.
 
-Some stores run a newer version of GST Pro, where the menu on the left shows **Products & HSN** instead of **Products**. There, the GST rate belongs to the HSN code:
+![GST Pro V1’s edit dialog with fields for the HSN number and GST percentage.](/blog/gst-pro/setting-up-hsn-and-gst-2.webp)
 
-1. Open the **All HSN's** tab, click **Add HSN**, enter the code and its **GST Rate**, and save.
-2. On the **Products** tab, open a product, choose **Edit HSN Manually...**, turn on **Manually override** and pick the HSN.
-3. For a large catalogue, use **Bulk edit as CSV** on the **Products** tab, or assign an HSN to every product in a collection on the **Collection Rules** tab.
-
-If everything you sell shares one HSN, enable **Apply Default HSN** on the **Collection Rules** tab. Products without an HSN of their own use it instead of falling back to 18%.
+The [V1 docs](https://docs.gstproindia.com/docs/update-gst-and-hsn-for-products-v1-a7cc9c42-43bf-4ca1-905c-c901e9621c28) cover each route.
 
 ## Find products you missed
 
-Use the **Missing HSN and GST** filter on the GST Pro **Products** page to show products that still need a code or rate (on the newer version, the **With Missing HSN's** view). Run it after every import and before every month-end; a single new product without a code produces an incomplete invoice and an HSN summary that does not match.
+On the **Products** tab, open the **With Missing HSN's** view. It lists products that print without an HSN and fall back to 18%. Run it after every import and before every month-end; a single new product without a code produces an incomplete invoice and an HSN summary that does not match. On V1, use the **Missing HSN and GST** filter on the **Products** page.
 
 ## Why it matters at filing time
 
@@ -124,18 +123,18 @@ Since May 2025, GSTR-1 Table 12 is split into B2B and B2C tabs and HSN codes mus
 
 ### Can I bulk update HSN codes in GST Pro?
 
-Yes. Use Bulk Edit for All Products, bulk edit a filtered collection, or use Bulk Edit as CSV to email yourself the product CSV, edit it, and upload it.
+Yes. On GST Pro 2.0, use a collection rule, a default HSN, **Edit HSN Manually...** on ticked products, or **Apply HSN manually → Bulk edit as CSV** on the **Products & HSN → Products** tab.
 
 ### Does GST Pro read HS codes from Shopify?
 
-On the earlier version, yes. Use More Actions → Sync HSN Codes from Shopify on the GST Pro Products page. It replaces existing codes in GST Pro and cannot be undone.
+Not on the current version. It keeps its own HSN list under Products & HSN. On the earlier version (V1), More Actions → Sync HSN Codes from Shopify copies them, replacing existing codes, and can’t be undone.
 
 ### How do I find products without an HSN code?
 
-Filter the GST Pro Products page for products missing HSN or GST.
+Open the With Missing HSN's view on the Products tab under Products & HSN. On V1, filter the Products page for missing HSN or GST.
 
 ### Where is the product CSV sent?
 
-To the email address you enter after clicking Bulk Edit as CSV.
+To the email address you enter after clicking Bulk edit as CSV.
 
 **Next:** [Set GST for clothing and footwear by sale price](/blog/gst-pro-clothing-footwear-gst-slabs).

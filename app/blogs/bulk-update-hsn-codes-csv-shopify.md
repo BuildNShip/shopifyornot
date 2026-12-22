@@ -2,7 +2,7 @@
 title: "Bulk Update HSN Codes with a CSV on Shopify"
 description: "Update HSN codes and GST rates for a whole Shopify catalogue with a CSV in GST Pro, and avoid the Excel mistakes, like lost leading zeros, that break invoices."
 date: "2026-12-07"
-updated: "2026-12-10"
+updated: "2026-12-22"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["HSN Codes", "CSV", "Bulk Edit", "GST Pro"]
@@ -13,11 +13,11 @@ cover:
     alt: "Poster-style cover: a CSV table of SKUs with updated HSN codes"
 ---
 
-For a catalogue of a few hundred products with different HSN codes and rates, a spreadsheet is the fastest route. GST Pro, the app we build, emails you every product as a CSV, lets you fill in HSN codes and GST rates, and upload it back. The process is simple. The mistakes happen in the spreadsheet, so most of this guide is about those.
+For a catalogue of a few hundred products with different HSN codes and rates, a spreadsheet is the fastest route. GST Pro, the app we build, emails you every product as a CSV, lets you fill in HSN codes and GST rates, and you upload it back. The process is simple. The mistakes happen in the spreadsheet, so most of this guide is about those.
 
 We’re a Shopify agency running stores for Indian brands, and GST Pro is the GST invoice app we build and use across them. The steps below are the ones we follow on our clients’ stores.
 
-**Checked December 10, 2026.** Part of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify).
+**Checked December 22, 2026,** for GST Pro 2.0, where the menu shows **Products & HSN**. V1 notes are [at the end](#on-the-earlier-version-v1). Part of our [GST Pro setup series](/blog/gst-pro-setup-guide-shopify).
 
 ## A typical case
 
@@ -25,14 +25,16 @@ We’re a Shopify agency running stores for Indian brands, and GST Pro is the GS
 
 A gourmet food store with tea, spices, and dry fruits fills in HSN codes in Excel for a catalogue of several hundred products and uploads the CSV. The next invoices show codes like `902` and `910`: Excel has dropped the leading zero from tea (0902) and spices (0910).
 
-What we do in a case like this: re-download the CSV, import it into Excel with the HSN column set to Text, fix the codes, and upload again. Then we filter GST Pro’s Products page for missing HSN and spot-check one product from each chapter that starts with zero.
+What we do in a case like this: re-download the CSV, import it into Excel with the HSN column set to Text, fix the codes, and upload again. Then we open the **With Missing HSN's** view in GST Pro and spot-check one product from each chapter that starts with zero.
 
 ## Step 1: Get the CSV
 
-1. Go to **GST Pro → Products**.
-2. Click **Bulk Edit as CSV**.
-3. Enter your email address and click **Send**.
-4. Check that inbox: the email has the product CSV attached. Download the file.
+1. In GST Pro, go to **Products & HSN** and stay on the **Products** tab.
+2. Click **Apply HSN manually → Bulk edit as CSV**.
+3. Under **Step 1**, enter your email address and click **Send**.
+4. Download the `Gst-pro-products.csv` attached to the email.
+
+Imported rows become manual overrides and won’t cover new products. If your products sit in collections, [collection rules](/blog/hsn-collection-rules-default-hsn) need less upkeep.
 
 ## Step 2: Edit it safely
 
@@ -49,11 +51,12 @@ To avoid it:
 
 - Keep every column and header exactly as it is.
 - Do not add, delete, or reorder columns.
-- Do not change product or variant IDs. They link each row to its product. Edit only the HSN and GST value columns.
+- Do not change the `product id` or `variant id` columns. Keep them as text: Excel can turn long IDs into `8.12E+12`, and GST Pro then rejects the file.
+- Set `set manually` to `true` on every row you want applied. Rows left `false` are skipped.
 
 ### Use valid rates
 
-Since September 22, 2025, the main GST rates are 5% and 18%, with 40% for a short list of goods and special rates such as 3% for gold and jewellery. Enter the number only, such as `18`, not `18%`. For clothing and footwear, use both the GST and Min GST columns; see [price-based GST for clothing](/blog/gst-pro-clothing-footwear-gst-slabs).
+Since September 22, 2025, the main GST rates are 5% and 18%, with 40% for a short list of goods and special rates such as 3% for gold and jewellery. Enter the number only, such as `18`, not `18%`. The rate belongs to the HSN code, so use the same rate on every row with that code. For clothing and footwear, also fill `minGst` and `thresholdValue`; see [price-based GST for clothing](/blog/gst-pro-clothing-footwear-gst-slabs).
 
 ### Use the right length
 
@@ -62,15 +65,13 @@ HSN codes need 6 digits on all invoices if your previous year’s turnover was a
 ## Step 3: Upload it
 
 1. Save the file as **CSV**, not as an Excel workbook.
-2. Back on **GST Pro → Products**, choose **Upload Updated CSV**.
-
-   ![The Bulk edit as CSV dialog in GST Pro with the Upload updated CSV button highlighted.](/blog/gst-pro/how-to-get-upload-csv-file-in-gst-pro-4.webp)
-
-3. Select the file and upload.
+2. Back in **Bulk edit as CSV**, under **Step 2**, click **Upload updated CSV**, choose the file and click **Upload**.
+3. If every HSN in the file has one clear rate, click **Confirm and proceed**.
+4. Otherwise, resolve the flags, such as **Conflict** (one HSN with different rates), then click **Update N HSN codes**. A large import can take up to 10 minutes.
 
 ## Step 4: Check
 
-1. Use the **Missing HSN and GST** filter on the GST Pro **Products** page. It should show none.
+1. Open the **With Missing HSN's** view on the **Products** tab. It should show none.
 2. Spot-check products from each category, especially those whose HSN starts with zero.
 3. Print an invoice for an order containing several categories.
 
@@ -78,21 +79,23 @@ HSN codes need 6 digits on all invoices if your previous year’s turnover was a
 
 A CSV is best when codes vary a lot. If they do not:
 
-- **One code for everything:** **More Actions → Bulk Edit for All Products**.
-- **One code per collection:** filter by collection and use **Bulk Edit Filtered Products**.
-- **HS codes already in Shopify:** **More Actions → Sync HSN Codes from Shopify**. It overwrites codes already in GST Pro wherever Shopify has one, and cannot be undone, so run it before your CSV edits, not after.
+- **One code for everything:** turn on **Apply Default HSN** on the **Collection Rules** tab and pick the code.
+- **One code per collection:** create a rule on the **Collection Rules** tab.
+- **A few odd products:** tick them on the **Products** tab and use **Edit HSN Manually...**.
 
 All of these are in [the HSN codes guide](/blog/gst-pro-hsn-codes-gst-rates).
 
-## If your menu shows Products & HSN
+## On the earlier version (V1)
 
-On the newer version of GST Pro, where the menu on the left shows **Products & HSN**, the GST rate belongs to the HSN code. Add each code and its rate on the **All HSN's** tab first, then use **Bulk edit as CSV** on the **Products** tab to assign HSNs. The **With Missing HSN's** view lists products still falling back to 18%. If one HSN covers everything, enable **Apply Default HSN** on the **Collection Rules** tab instead.
+If your menu shows **Products**, use **Bulk Edit as CSV** and **Upload Updated CSV** on the **Products** page, then check the **Missing HSN and GST** filter. V1’s **More Actions → Sync HSN Codes from Shopify** overwrites codes and can’t be undone, so run it before your CSV edits, not after.
+
+![The Bulk edit as CSV dialog in GST Pro V1, with the Upload updated CSV button highlighted.](/blog/gst-pro/how-to-get-upload-csv-file-in-gst-pro-4.webp)
 
 ## FAQ
 
 ### How do I bulk update HSN codes in Shopify?
 
-In GST Pro, click Bulk Edit as CSV, enter your email and click Send, fill in HSN and GST in the file you receive, and upload it with Upload Updated CSV.
+In GST Pro’s Products & HSN page, click Apply HSN manually → Bulk edit as CSV, enter your email and click Send. Fill in HSN and GST, set `set manually` to true, and upload the file.
 
 ### Why did my HSN code lose its first zero?
 
@@ -104,6 +107,6 @@ The number only: 18.
 
 ### Where does GST Pro send the product CSV?
 
-To the email address you enter after clicking Bulk Edit as CSV.
+To the email address you enter under Step 1 after clicking Bulk edit as CSV.
 
 **Back to:** [Add HSN codes and GST rates](/blog/gst-pro-hsn-codes-gst-rates).

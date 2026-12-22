@@ -117,6 +117,8 @@ At the stall, Ananya tapped **Open in browser** and the preview loaded in Chrome
 
 Back home, she turned on automatic invoice emails. She also added the download button, so “can you send my invoice?” now has a one-line answer. Before the next exhibition, she’ll test the printer with her phone and print one A4 page, so she isn’t finding out at the stall.
 
+For error banners and blocked downloads, see [what to do when a GST Pro invoice won’t print](/blog/gst-pro-invoice-not-printing).
+
 ## FAQ
 
 ### Can I print an invoice from the Shopify mobile app?

@@ -71,6 +71,8 @@ Using a label printer? See [printing a GST invoice on a 4x6 thermal label](/blog
 
 If your courier panel prints an invoice too, see [which invoice to use](/blog/shiprocket-invoice-vs-gst-invoice). For a sheet with no prices, see [packing slips in GST Pro](/blog/gst-pro-packing-slips).
 
+If the print window never opens or a preview stays blank, see [GST Pro invoice won’t print, preview or download](/blog/gst-pro-invoice-not-printing).
+
 ## FAQ
 
 ### How do I print multiple GST invoices on Shopify?

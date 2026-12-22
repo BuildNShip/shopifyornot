@@ -158,6 +158,8 @@ To set the attachment’s name, see [naming GST invoice PDFs](/blog/gst-invoice-
 
 Thinking about texts? Read [sending invoices by SMS in India](/blog/send-invoice-sms-india) first.
 
+To change the wording, variables and CC or BCC, see [customizing the GST invoice email](/blog/customize-gst-invoice-email).
+
 ## FAQ
 
 ### How do I email GST invoices automatically from my own address?

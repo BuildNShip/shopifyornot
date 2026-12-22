@@ -79,6 +79,8 @@ Flow lets you filter as well: send copies only for customers tagged B2B, or only
 - **You want one email, not two:** add the link to Shopify’s order confirmation.
 - **Your team needs copies, or only some orders should go to them:** CC/BCC on the automation, or a Flow workflow.
 
+To change what the email says rather than who sends it, see [customizing the GST invoice email](/blog/customize-gst-invoice-email).
+
 ## FAQ
 
 ### Can I change the sender email on GST Pro invoices?

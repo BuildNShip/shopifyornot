@@ -2,6 +2,7 @@
 title: "GST Pro E-Invoice Errors: HSN Rejected and More"
 description: "E-invoice rejected by the IRP? Fix invalid HSN codes, buyer GSTIN and pincode errors, duplicate IRNs and late cancellations for Shopify B2B orders in GST Pro."
 date: "2026-12-11"
+updated: "2026-12-22"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["GST Pro", "E-Invoicing", "Troubleshooting", "HSN Codes"]
@@ -14,7 +15,7 @@ cover:
 
 You clicked **Push to IRP** and the portal sent the e-invoice back: HSN “invalid”, buyer GSTIN “inactive”, IRN “duplicate”. These messages come from the government’s Invoice Registration Portal (IRP), and most point to one field you can fix in minutes. Here are the common ones, what each means, and where to fix it in [GST Pro](https://apps.shopify.com/gst-invoice-pro).
 
-**Steps checked against the [GST Pro documentation](https://docs.gstproindia.com/) and the [e-invoice portal’s error code list](https://einvoice1.gst.gov.in/others/geterrorcodes/INV) on December 11, 2026.**
+**Steps checked against the [GST Pro documentation](https://docs.gstproindia.com/) and the [e-invoice portal’s error code list](https://einvoice1.gst.gov.in/others/geterrorcodes/INV) on December 22, 2026.**
 
 Haven’t connected the IRP yet? Start with [how to set up e-invoicing with GST Pro](/blog/gst-pro-e-invoice-setup). This post is for when it’s set up and an order won’t go through.
 
@@ -22,10 +23,10 @@ Haven’t connected the IRP yet? Start with [how to set up e-invoicing with GST 
 
 Per GST Pro’s [e-invoice guide](https://docs.gstproindia.com/docs/set-up-and-generate-e-invoices-37874fe7-0845-4b24-a1bc-98fce2e375b1), generating an e-invoice has three steps, and errors can appear at two of them:
 
-- **Step 1, Verify details.** GST Pro shows errors in the seller, bill-to, item and value details before anything goes to the portal. You can edit the **Bill to** details here, and use **Edit HSN & GST** to correct an item’s HSN code or GST rate.
+- **Step 1, Verify details.** GST Pro shows errors in the seller, bill-to, item and value details before anything goes to the portal. You can edit the **Bill to** details here, click **Fetch official buyer details** to fill them from the buyer’s GSTIN, and use **Edit HSN & GST** to correct an item’s HSN code or GST rate.
 - **Step 2, Preview & push to IRP.** If the portal rejects the invoice, click **Go Back & Make Changes**, fix it and push again.
 
-GST Pro’s docs don’t list the portal’s messages. The codes and wording below are the IRP’s own, so the app may word them a little differently.
+Apart from the HSN length message below, GST Pro’s docs don’t list the portal’s messages. The codes and wording below are the IRP’s own, so the app may word them a little differently.
 
 ## “HSN code is invalid”
 
@@ -33,13 +34,13 @@ GST Pro’s docs don’t list the portal’s messages. The codes and wording bel
 
 **What it means:** the HSN on that line isn’t in the portal’s HSN master, or a goods code was sent where a service code was expected, or the other way round.
 
-**The digit rule.** Under [Notification 78/2020–Central Tax](https://www.gstcouncil.gov.in/sites/default/files/2024-05/notfctn-78-central-tax-english-2020.pdf), businesses with previous-year aggregate turnover above ₹5 crore must show 6-digit HSN codes, and those up to ₹5 crore 4 digits. The [e-invoice portal](https://einvoice1.gst.gov.in/) says it will stop accepting 4-digit HSN codes from taxpayers above ₹5 crore, and asks them to report 6 digits. Since e-invoicing starts at ₹5 crore aggregate turnover (see the [setup guide](/blog/gst-pro-e-invoice-setup)), most e-invoicing stores should use 6 digits or more.
+**The digit rule.** Under [Notification 78/2020–Central Tax](https://www.gstcouncil.gov.in/sites/default/files/2024-05/notfctn-78-central-tax-english-2020.pdf), businesses with previous-year aggregate turnover above ₹5 crore must show 6-digit HSN codes, and those up to ₹5 crore 4 digits. The [e-invoice portal](https://einvoice1.gst.gov.in/) says it will stop accepting 4-digit HSN codes from taxpayers above ₹5 crore, and asks them to report 6 digits. Since e-invoicing starts at ₹5 crore aggregate turnover (see the [setup guide](/blog/gst-pro-e-invoice-setup)), most e-invoicing stores should use 6 digits or more. GST Pro’s [e-invoice guide](https://docs.gstproindia.com/docs/set-up-and-generate-e-invoices-37874fe7-0845-4b24-a1bc-98fce2e375b1) asks for 6 or 8 digits. A shorter code isn’t caught until you push, which then fails with *The portal needs 6 or 8 digit HSN or SAC codes*.
 
 **Fix:**
 
 1. For this order, go back to step 1 and use **Edit HSN & GST** on the line.
 2. Check the code on the e-invoice portal under **Search → Master → HSN Codes**, or with the [GST HSN search](https://services.gst.gov.in/services/searchhsnsac).
-3. Fix the product itself so the next order is right: on GST Pro’s Products page, the [Missing HSN and GST filter](https://docs.gstproindia.com/docs/update-gst-and-hsn-for-products-a7cc9c42-43bf-4ca1-905c-c901e9621c28) shows products still missing a code. For many products, use a CSV: see [bulk HSN updates by CSV](/blog/bulk-update-hsn-codes-csv-shopify).
+3. Fix the product itself so the next order is right. In GST Pro 2.0, add the full code on **Products & HSN → All HSN’s**, then assign it through the product’s collection rule or a manual override. The **With Missing HSN’s** view on the **Products** tab lists products with no code at all. For many products, use a CSV: see [bulk HSN updates by CSV](/blog/bulk-update-hsn-codes-csv-shopify). On the earlier version (V1), use the **Missing HSN and GST** filter on the **Products** page.
 
 If you’re sure a code is right and it’s still rejected, the portal says to raise it with the e-invoice helpdesk. Choosing codes: [HSN codes and GST rates in GST Pro](/blog/gst-pro-hsn-codes-gst-rates).
 
@@ -52,7 +53,7 @@ If you’re sure a code is right and it’s still rejected, the portal says to r
 | *Recipient GSTIN state code does not match with the state code passed in recipient details* | 2265 | The first two digits of the GSTIN don’t match the buyer’s state |
 | *The recipient GSTIN cannot be URP* | 2212 | A B2B invoice was sent without a buyer GSTIN |
 
-**Fix:** look the GSTIN up with the GST portal’s [taxpayer search](https://services.gst.gov.in/services/searchtp). If it’s a typo, correct it in the **Bill to** details in step 1, and fix the customer record too (see [collecting GSTIN for B2B orders](/blog/gst-pro-collect-gstin-b2b)). If the address state is wrong, fix the billing state. If the buyer’s GSTIN really is cancelled, don’t push it as B2B; talk to the buyer and your CA.
+**Fix:** look the GSTIN up with the GST portal’s [taxpayer search](https://services.gst.gov.in/services/searchtp). If it’s a typo, correct it in the **Bill to** details in step 1 (or use **Fetch official buyer details**), and fix the customer record too (see [collecting GSTIN for B2B orders](/blog/gst-pro-collect-gstin-b2b)). If the address state is wrong, fix the billing state. If the buyer’s GSTIN really is cancelled, don’t push it as B2B; talk to the buyer and your CA.
 
 To stop typos reaching orders, GST Pro can [verify GSTINs on the cart page](https://docs.gstproindia.com/docs/verify-customer-gstins-on-the-cart-page-91bc337c-ea5a-4a01-b945-e2d1c81882a8) against the GST registry.
 
@@ -61,7 +62,7 @@ To stop typos reaching orders, GST Pro can [verify GSTINs on the cart page](http
 - *Supplier GSTIN state code does not match with the state code passed in supplier details* (2258). The seller address doesn’t match the GSTIN’s state.
 - *Invalid login credentials* (1008, 3000) or *Inactive User* (1014, GSTIN not active or not enabled for e-invoicing).
 
-**Fix:** set the right GST number on each location, and turn on **Use supplier address from Shopify** (or turn off **Override supplier address from Shopify** on the Addresses layout). For credentials, open **Settings → Integrations**: if the GSTIN shows **Not connected**, use the **⋮** menu, choose **Edit**, enter the portal username and password again and click **Save and Validate**. Selling from more than one state? See [multiple GSTINs on one Shopify store](/blog/multiple-gstin-shopify-store).
+**Fix:** in **Settings → Addresses**, turn off **Override supplier address from Shopify**, then set the **GST Number** on each location and check its State. On the earlier version (V1), tick **Use supplier address from Shopify** under **Settings → General** instead. For credentials, open **Settings → Integrations → E-Invoicing**. If the GSTIN shows **Not connected**, click **Connect**, enter the API username and password and click **Save and Validate**. For a connected GSTIN, **Test** checks the saved credentials and **⋮ → Edit** changes them. Selling from more than one state? See [multiple GSTINs on one Shopify store](/blog/multiple-gstin-shopify-store).
 
 For “Invalid GSTIN for this user”, [create a separate API user for each GSTIN](/blog/e-invoice-api-user-gstin).
 
@@ -106,7 +107,7 @@ Rejected over a long name, a quote mark or a service line? See [e-invoice produc
 
 ### HSN code rejected in e-invoice but it’s correct, what to do?
 
-Check it under Search → Master → HSN Codes on the e-invoice portal and make sure it has 6 digits if your turnover is above ₹5 crore. If it’s listed and still rejected, the portal asks you to report it to the e-invoice helpdesk.
+Check it under Search → Master → HSN Codes on the e-invoice portal. GST Pro needs a 6- or 8-digit code for e-invoices. If it’s listed and still rejected, the portal asks you to report it to the e-invoice helpdesk.
 
 ### Can I cancel an e-invoice after 24 hours?
 

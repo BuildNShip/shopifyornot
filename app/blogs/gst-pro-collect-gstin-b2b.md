@@ -153,6 +153,8 @@ Box not showing, or you don’t want it? See [GSTIN box missing from your cart](
 
 Bringing existing buyers over from desktop billing? See [importing B2B customers with their GSTINs](/blog/billing-software-to-shopify-b2b-customers).
 
+If buyers skip your cart page, [collect the GSTIN on the product page](/blog/collect-gstin-product-page-shopify) instead.
+
 ## FAQ
 
 ### Does Shopify checkout have a GSTIN field?

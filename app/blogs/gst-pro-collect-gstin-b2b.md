@@ -151,6 +151,8 @@ GSTIN turning up on orders where it shouldn’t? See [customer GSTIN on the wron
 
 Box not showing, or you don’t want it? See [GSTIN box missing from your cart](/blog/gstin-box-shopify-cart-missing-or-remove).
 
+Bringing existing buyers over from desktop billing? See [importing B2B customers with their GSTINs](/blog/billing-software-to-shopify-b2b-customers).
+
 ## FAQ
 
 ### Does Shopify checkout have a GSTIN field?

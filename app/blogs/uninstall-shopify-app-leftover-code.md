@@ -129,6 +129,8 @@ Before you install the next one, [check what it asks for](/blog/shopify-app-perm
 
 For a discount app, plan the offers first: see [what happens to your discounts](/blog/shopify-uninstall-discount-app).
 
+Choosing a replacement? See [how to check an app is safe before installing](/blog/vet-shopify-app-security).
+
 ## FAQ
 
 ### Does uninstalling a Shopify app remove its code?

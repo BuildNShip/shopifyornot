@@ -116,6 +116,8 @@ For one product with two offers, see [two discounts on the same item](/blog/shop
 
 To see if stacked codes cost you money, see [finding orders sold at a loss](/blog/shopify-orders-sold-at-a-loss).
 
+If shoppers see “Discount couldn’t be used with your existing discounts”, see [what it means and how to fix it](/blog/shopify-discount-couldnt-be-used-existing-discounts).
+
 ## FAQs
 
 ### Do Shopify discounts stack automatically?

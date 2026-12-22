@@ -129,6 +129,8 @@ She had two honest choices: lower the minimum to $65 while the code runs, or say
 
 If you’re also wondering whether $75 is the right number, work that out separately with our [threshold guide](/blog/shopify-free-shipping-threshold).
 
+If gift cards are pushing small orders over your threshold, see [keeping gift cards out of free shipping](/blog/shopify-gift-cards-free-shipping-threshold).
+
 ## FAQ
 
 ### Why does my free shipping code say it can’t be used with other discounts?

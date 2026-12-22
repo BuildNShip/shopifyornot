@@ -47,7 +47,7 @@ These are the columns most stores use:
 | Column | What to put in it |
 | --- | --- |
 | **First Name**, **Last Name** | One name part in each |
-| **Email** | The column must be there, though a cell can be blank |
+| **Email** | The customer’s email. Shopify needs at least one of the **Customer ID**, **Email** or **Phone** columns in the file; a cell can be blank |
 | **Phone** | The full number with country code, such as +1 and the area code |
 | **Accepts Email Marketing** | `yes` or `no` only |
 | **Accepts SMS Marketing** | `yes` or `no` only |
@@ -149,6 +149,8 @@ This doesn’t bring back details you overwrote. For those, you need the export 
 Dana split her sheet before importing. The 96 people who’d ticked the box got `yes`, and the rest got `no`. She removed the 30 regulars from the file and added the show tag to their profiles by hand.
 
 Her three-row test paid off: the phone numbers had lost their “+1”. She fixed the column, imported the rest and wrote to the business-card contacts one by one. At the next show, the sign-up form will have a separate email box, so she won’t have to guess.
+
+Importing wholesale buyers with GSTINs? See [moving B2B customers from billing software](/blog/billing-software-to-shopify-b2b-customers).
 
 ## FAQ
 

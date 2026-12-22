@@ -136,6 +136,8 @@ Now, when two offers will run together, she builds a cart just above the minimum
 
 Need an item count as well? See [requiring both 3 items and a $100 spend](/blog/shopify-discount-minimum-quantity-and-spend).
 
+For free shipping specifically, see [gift cards and the free shipping threshold](/blog/shopify-gift-cards-free-shipping-threshold).
+
 ## FAQ
 
 ### Is a Shopify minimum purchase amount before or after discounts?

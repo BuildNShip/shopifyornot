@@ -150,6 +150,8 @@ Dana chose method 3. `CLASS5` stayed as it was, and she made a new code, `BREWCL
 
 Her class handout now says what the student will pay, $29, instead of listing two discounts. She writes the final price first now, then picks the setting.
 
+For the checkout message when codes won’t combine, see [fixing “discount couldn’t be used”](/blog/shopify-discount-couldnt-be-used-existing-discounts).
+
 ## FAQ
 
 ### Can Shopify apply two discount codes to the same product?

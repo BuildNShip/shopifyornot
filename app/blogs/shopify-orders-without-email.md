@@ -134,6 +134,8 @@ Dana added the customer’s email, sent a short apology with the tracking link, 
 
 At the market, her helper now asks for an email before taking payment. On Mondays she checks the `no-email` view, which is usually empty.
 
+If the email is there but bounces, see [fixing bounced Shopify order emails](/blog/shopify-order-emails-bouncing).
+
 ## FAQ
 
 ### Can customers check out on Shopify without an email?

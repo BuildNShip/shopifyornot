@@ -158,6 +158,8 @@ To open a link campaign, send the shopper to a URL with `?hypecampaign=` and the
 
 The new cart page has a promo field that calls `applyDiscountCode`, a total that updates on `hype:cart-update-complete`, and a “clear” link that uses `replaceCartDiscount('')`. Dana’s counter cards now work in the custom cart the same way they work at checkout.
 
+On Hydrogen or another headless front end, see [discounts on a headless store](/blog/shopify-discounts-headless-hydrogen).
+
 ## FAQ
 
 ### How do I apply a discount code with JavaScript on Shopify using Hype?

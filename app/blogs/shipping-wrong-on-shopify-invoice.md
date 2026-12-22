@@ -168,6 +168,8 @@ Nisha deleted the extra total and kept the two named rows, ₹80 and ₹60. She 
 
 She keeps that split order as a test for template changes. She also gave her pre-order rate a clearer name.
 
+If the tax total is short by the shipping tax, see [adding shipping tax to the invoice breakdown](/blog/invoice-tax-breakdown-shipping-tax).
+
 ## FAQ
 
 ### Why does shipping appear twice on my Shopify invoice?

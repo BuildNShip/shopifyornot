@@ -118,6 +118,8 @@ Going the other way? See [exporting Shopify orders to Excel](/blog/export-shopif
 
 For the people rather than the orders, see [importing customers to Shopify](/blog/shopify-import-customers-csv).
 
+Moving to a whole new store? See [keeping GST invoice numbers unique after the move](/blog/new-shopify-store-gst-invoice-numbers).
+
 ## FAQ
 
 ### Can I import orders to Shopify with a CSV?

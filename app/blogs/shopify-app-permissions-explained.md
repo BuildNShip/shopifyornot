@@ -137,6 +137,8 @@ She wrote to the bar app’s developer and asked why it wanted past orders. The 
 
 Now she keeps a list of her apps with one line each: what it does and which data it needs. Twice a year she opens **Settings > Apps**, compares the two, and removes anything she’s stopped using.
 
+Before you install, see [questions to ask an app developer about security](/blog/vet-shopify-app-security).
+
 ## FAQ
 
 ### Is it safe to give a Shopify app access to my orders?

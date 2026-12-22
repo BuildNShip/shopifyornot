@@ -106,6 +106,8 @@ The [bulk editing options](/blog/gst-pro-hsn-codes-gst-rates) work here too, so 
 - **Shipping.** With automatic shipping GST, shipping takes the highest rate in the order. See [the tax settings guide](/blog/gst-pro-setup-guide-shopify).
 - **Shopify’s checkout tax.** GST Pro sets the rate on the invoice. Make sure Shopify’s tax setup charges customers consistently, or the tax collected and the invoice will differ.
 
+Running a sale near the line? See [whether a discount moves a piece under ₹2,500](/blog/gst-2500-clothing-slab-discount).
+
 ## FAQ
 
 ### What is the GST rate on clothes under ₹2,500?

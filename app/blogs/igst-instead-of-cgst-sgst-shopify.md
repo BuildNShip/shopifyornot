@@ -86,6 +86,8 @@ If the order was collected from your store, see [which GST applies to store pick
 
 If a buyer in a Union Territory questions the IGST, see [when UTGST applies](/blog/utgst-shopify-orders).
 
+For the rest of the setup, including rate overrides and shipping tax, see [setting up Shopify taxes for India](/blog/shopify-tax-settings-india).
+
 ## FAQ
 
 ### Buyer and seller are in the same State, but IGST was charged. Why?

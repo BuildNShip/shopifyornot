@@ -138,6 +138,8 @@ The CGST/SGST versus IGST split follows the place of supply, which for goods is 
 - [Zero GST on export orders](/blog/zero-gst-export-orders-shopify)
 - [Shopify GST: the complete guide for Indian sellers](/blog/gst-for-shopify-sellers-guide)
 
+Shopify’s own checkout tax is set separately: see [Shopify tax settings for India](/blog/shopify-tax-settings-india).
+
 ## FAQ
 
 ### What is the difference between Default and Invoice Only mode in GST Pro?

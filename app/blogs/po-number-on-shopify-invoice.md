@@ -134,6 +134,8 @@ She changed one habit too. Before she accepts a corporate order, she asks: “Do
 
 To show it only on wholesale orders, see [wholesale and retail templates](/blog/wholesale-retail-invoice-templates-shopify).
 
+Ordering stock from your own suppliers instead? See [Shopify purchase orders](/blog/shopify-purchase-orders).
+
 ## FAQ
 
 ### Can customers enter a PO number at Shopify checkout?

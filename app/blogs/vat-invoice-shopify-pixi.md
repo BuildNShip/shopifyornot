@@ -109,6 +109,8 @@ Refunding a business customer? See [Shopify credit notes for UK and EU stores](/
 
 Shipping outside your VAT area? See [commercial invoices for customs](/blog/shopify-commercial-invoice-customs).
 
+Selling through two companies from one store? See [showing the right seller on each invoice](/blog/two-companies-one-shopify-store-invoice).
+
 ## FAQ
 
 ### How do I add the customer’s VAT number to a Shopify invoice?

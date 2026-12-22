@@ -83,6 +83,8 @@ Want a fresh 001 each month? See [whether GST invoice numbers can restart every 
 
 With a second store on the same GSTIN, [give each store its own prefix](/blog/two-shopify-stores-one-gstin).
 
+Rebuilding on a new Shopify account? See [invoice numbers when you move to a new store](/blog/new-shopify-store-gst-invoice-numbers).
+
 ## FAQ
 
 ### Can I add a prefix to GST invoice numbers in GST Pro?

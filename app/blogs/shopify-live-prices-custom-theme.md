@@ -150,6 +150,8 @@ Both can be on for one campaign, which helps when an app draws some prices (such
 
 Theo wrote a `product-card` and a `product-page` rule, checked them with `?hype-dynamic-price-test=20`, and saved a copy of the JSON. For January, Dana plans a Multi Products Discount so Theo can try SSR live pricing on a duplicate theme.
 
+Running a headless store? See [what discount apps can and can’t do there](/blog/shopify-discounts-headless-hydrogen).
+
 ## FAQ
 
 ### Why is my Shopify discounted price not showing on a custom theme?

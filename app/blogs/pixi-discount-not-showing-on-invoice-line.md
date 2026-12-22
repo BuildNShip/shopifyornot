@@ -105,6 +105,8 @@ If the order was edited after checkout, see [invoice totals wrong after an order
 
 Related fixes: [show the original price and savings](/blog/show-original-price-shopify-invoice) and [hide the discount code](/blog/hide-discount-code-shopify-invoice).
 
+Tax total off by a little? See [shipping tax and rounding on invoices](/blog/invoice-tax-breakdown-shipping-tax).
+
 ## FAQ
 
 ### Why does my invoice show the original price instead of the discounted price?

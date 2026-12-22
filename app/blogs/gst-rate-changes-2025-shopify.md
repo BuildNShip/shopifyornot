@@ -111,6 +111,8 @@ Whenever rates change, update the rate in two places, your checkout and your inv
 - **Input tax credit:** the government’s FAQs say credit already in your ledger can still be used after the change, in line with Section 49(4) of the CGST Act.
 - **Later amendments:** Notification 9/2025 has been amended since September 2025. Check the current rate in the portal search rather than relying on an old copy.
 
+For clothing priced near ₹2,500, see [how discounts affect the slab](/blog/gst-2500-clothing-slab-discount).
+
 ## FAQ
 
 ### When did the new GST rates take effect?

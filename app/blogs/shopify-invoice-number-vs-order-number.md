@@ -103,6 +103,8 @@ The two missing numbers were test orders she had deleted. She wrote that down. S
 
 For refunds, see [credit notes for UK and EU stores](/blog/shopify-credit-note-refund-vat).
 
+If two companies share one store, see [the seller and numbering on each invoice](/blog/two-companies-one-shopify-store-invoice).
+
 ## FAQ
 
 ### Can I change my Shopify order number to start from 1?

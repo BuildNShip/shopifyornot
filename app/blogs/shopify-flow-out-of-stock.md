@@ -100,6 +100,8 @@ Maya’s Shopify Flow out of stock setup ended up as three workflows: sold-out c
 
 To act before you hit zero, see [stopping a discount at low stock](/blog/shopify-stop-discount-low-stock).
 
+To reorder from suppliers inside Shopify, see [native purchase orders](/blog/shopify-purchase-orders).
+
 ## FAQ
 
 ### Can Shopify Flow hide out of stock products automatically?

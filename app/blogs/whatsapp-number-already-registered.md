@@ -121,6 +121,8 @@ Ananya doesn’t delete anything. She backs up, moves her number from WhatsApp t
 
 Order updates now go out automatically, and she still answers sizing questions from her phone. Her portfolio holds the number, not an agency’s, and she’s written down which provider has access.
 
+If the app says no account or number was found, see [fixing “WhatsApp Business account or phone number not found”](/blog/whatsapp-business-account-phone-number-not-found).
+
 ## FAQ
 
 ### Why does it say my number is registered when I’ve uninstalled WhatsApp?

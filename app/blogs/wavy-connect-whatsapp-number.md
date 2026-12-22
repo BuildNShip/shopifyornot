@@ -123,6 +123,8 @@ Ananya updated the WhatsApp Business app, added a payment method in Meta, then c
 
 If Meta says the number is taken, see [WhatsApp number already registered](/blog/whatsapp-number-already-registered).
 
+If Wavy can’t find your number after Meta’s window, see [fixing a WhatsApp account or number not found](/blog/whatsapp-business-account-phone-number-not-found).
+
 ## FAQ
 
 ### Can I use my existing WhatsApp number with Wavy?

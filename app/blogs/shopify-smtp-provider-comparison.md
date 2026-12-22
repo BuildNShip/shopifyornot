@@ -141,6 +141,8 @@ FlowSend’s deliverability checklist:
 
 Leah is staying on Google Workspace for now, since her volume is well inside its cap and it needed no DNS work. She noted Amazon SES as the provider to add later, as a backup or for volume. Next she wanted her first customer-facing email: an order confirmation, which is part 5.
 
+For Shopify’s own order emails that bounce, see [finding and fixing bounced order emails](/blog/shopify-order-emails-bouncing).
+
 ## FAQ
 
 ### What is the best SMTP provider for Shopify?

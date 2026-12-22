@@ -87,6 +87,8 @@ If you add a warehouse in another State, set up the second GSTIN, the Shopify lo
 - **Marketplace warehouses:** a new [Rule 14B](https://taxinformation.cbic.gov.in/view-pdf/1010782/ENG/Notifications), from November 1, 2026, lets sellers supplying through an e-commerce operator that collects TCS register in another State using that operator’s warehouse, with conditions. It covers marketplace sales, not a Shopify store’s own fulfilment partner; ask your CA if you sell on both.
 - **Stock moves within one State:** those stay on a delivery challan (see [stock transfers and delivery challans](/blog/stock-transfer-delivery-challan-shopify)), and a new godown in your home State is an amendment, not a new GSTIN (see [adding a godown with REG-14](/blog/gst-registration-amendment-add-godown)).
 
+Stock in a marketplace warehouse instead? See [Amazon FBA in other States and Rule 14B](/blog/amazon-fba-other-state-gst-registration).
+
 ## FAQ
 
 ### Do I need a separate GSTIN for each State?

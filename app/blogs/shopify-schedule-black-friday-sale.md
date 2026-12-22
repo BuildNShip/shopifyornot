@@ -126,6 +126,8 @@ For a sale that repeats every week, see [happy hour and weekend sales](/blog/sho
 
 Before it starts, [test the discount with 10 carts](/blog/shopify-test-discount-before-launch) and [write the sale emails](/blog/shopify-sale-announcement-emails).
 
+Running a December 26 sale? See [the last-minute Boxing Day setup](/blog/shopify-boxing-day-sale).
+
 ## FAQ
 
 ### Can you schedule a sale on Shopify?

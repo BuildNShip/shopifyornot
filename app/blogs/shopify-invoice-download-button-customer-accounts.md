@@ -67,6 +67,8 @@ The button complements emailed invoices rather than replacing them. A common set
 
 See [sending GST invoices](/blog/gst-pro-send-invoices-customers) for the other options.
 
+Not sure which accounts you have? See [legacy vs new customer accounts](/blog/shopify-legacy-vs-new-customer-accounts).
+
 ## FAQ
 
 ### Can customers download invoices from their Shopify account?

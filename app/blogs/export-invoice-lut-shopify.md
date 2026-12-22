@@ -119,6 +119,8 @@ For the layout itself, see [the export invoice format with IEC, LUT and AD code]
 
 Above ₹5 crore turnover? Check [whether your export orders need an e-invoice](/blog/e-invoice-export-orders-shopify).
 
+Pricing in dollars? See [which exchange rate GST uses for the rupee value](/blog/export-invoice-exchange-rate-gst).
+
 ## FAQ
 
 ### Do I need an LUT to sell to customers abroad?

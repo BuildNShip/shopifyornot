@@ -129,6 +129,8 @@ You can also use this to [send invoices in your customer’s language](/blog/sho
 
 To pick a template by order type, see [wholesale and retail invoice templates](/blog/wholesale-retail-invoice-templates-shopify).
 
+To send documents for older orders, see [running a Shopify Flow on past orders](/blog/shopify-flow-past-orders).
+
 ## FAQ
 
 ### How do I send invoices with Shopify Flow?

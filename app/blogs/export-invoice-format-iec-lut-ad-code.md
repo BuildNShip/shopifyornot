@@ -125,6 +125,8 @@ She keeps two reminders: a fresh LUT before April 1, and the IEC update between 
 
 For what customs needs in the destination country, see [commercial invoices for Shopify orders](/blog/shopify-commercial-invoice-customs).
 
+For the rupee value of a foreign-currency invoice, see [the Rule 34 exchange rate](/blog/export-invoice-exchange-rate-gst).
+
 ## FAQ
 
 ### Is the IEC number mandatory on an export invoice?

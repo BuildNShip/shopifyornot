@@ -83,6 +83,8 @@ For where this choice fits in the bigger picture, see [our guide to WhatsApp for
 
 If an old provider left your number on the On-Premises API, see [how to move it to the Cloud API](/blog/whatsapp-on-premises-number-cloud-api).
 
+Still on personal WhatsApp? Start with [moving to WhatsApp Business on the same number](/blog/personal-whatsapp-to-business-number).
+
 ## FAQs
 
 ### Is the WhatsApp Business API free?

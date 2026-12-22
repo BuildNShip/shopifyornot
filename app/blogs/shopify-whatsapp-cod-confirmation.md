@@ -100,6 +100,8 @@ Ananya submitted the **COD order created** template from **Library**, renamed th
 
 Charging extra for COD? See [adding a COD fee on Shopify](/blog/add-cod-fee-shopify).
 
+If messages reach the wrong number, see [fixing phone numbers without a country code](/blog/shopify-phone-number-country-code).
+
 ## FAQ
 
 ### How do I confirm COD orders on WhatsApp in Shopify?

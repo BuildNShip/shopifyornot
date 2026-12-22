@@ -125,6 +125,8 @@ Ananya found two apps she’d stopped using, a former packer’s active login, a
 
 Now she reviews apps and users on the first of each month. The packing sheet has no phone numbers, and only two people can open it. Her order confirmation says the store never asks for an OTP or extra delivery fees.
 
+For invoice links specifically, see [what the DPDP Act means for them](/blog/dpdp-act-invoice-links-shopify).
+
 ## FAQ
 
 ### Why do my customers get scam calls right after ordering from my Shopify store?

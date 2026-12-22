@@ -123,6 +123,8 @@ Her team still packs from Shopify, so she kept the import. Every Amazon order ge
 
 One number is checked before filing: website plus Amazon must equal the GSTR-1 total, and the Amazon part must match Table 14. GST Pro’s numbers follow Shopify’s order sequence, so Amazon orders leave unused ones. Those go in her [gap log](/blog/skipped-gst-invoice-numbers).
 
+If Amazon holds your stock in another State, see [GST registration for FBA warehouses](/blog/amazon-fba-other-state-gst-registration).
+
 ## FAQ
 
 ### Do I need to report Amazon sales in GSTR-1 if Amazon files GSTR-8?

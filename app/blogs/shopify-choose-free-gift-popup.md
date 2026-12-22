@@ -141,6 +141,8 @@ Dana moved the offer from Gift with Purchase to a one-step Cart Goals campaign. 
 
 She now tests each offer by buying like a customer in a hurry: phone in one hand, straight to checkout.
 
+Offering more than 100 gifts? See [free gifts with 100+ choices](/blog/shopify-free-gift-many-choices).
+
 ## FAQ
 
 ### Can customers choose their own free gift on Shopify without an app?

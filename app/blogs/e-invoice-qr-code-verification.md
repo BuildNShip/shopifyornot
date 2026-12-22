@@ -122,6 +122,8 @@ If you buy from suppliers who e-invoice, make the scan part of filing each bill.
 
 The e-invoice QR isn’t the same as the [dynamic QR code on B2C invoices](/blog/dynamic-qr-code-b2c-invoice-gst).
 
+To check a whole month at once, see [downloading your e-invoice list and matching it to GSTR-1](/blog/e-invoice-irn-list-gstr1-match).
+
 ## FAQ
 
 ### Is an IRN the same as an invoice number?

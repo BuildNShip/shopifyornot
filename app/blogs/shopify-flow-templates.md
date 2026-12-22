@@ -129,6 +129,8 @@ Add an error template alongside your first workflows. “Get a Shopify alert whe
 
 Maya started with three templates: the low-stock alert, the sold-out hide, and the error alert. She tested each with a past order or a stock change before turning it on.
 
+To run a workflow on orders placed before you built it, see [running Flow on past orders](/blog/shopify-flow-past-orders).
+
 ## FAQ
 
 ### Are Shopify Flow templates free?

@@ -118,6 +118,8 @@ When invoices stop now, she first checks whether the attached template has code 
 
 If a large attachment is the problem, see [making an invoice PDF smaller](/blog/shopify-invoice-pdf-too-large).
 
+For Zoho and IONOS hosts, see [Pixi SMTP for Zoho, IONOS and Microsoft 365](/blog/pixi-smtp-zoho-ionos-microsoft-365).
+
 ## FAQ
 
 ### Why does Pixi say SMTP failed to authenticate?

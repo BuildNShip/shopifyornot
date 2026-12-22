@@ -132,6 +132,8 @@ Her CA worked out how to deal with the Toronto order and two others like it. To 
 
 Tagged orders wait in their own saved view. One person creates the IRN with the portal’s Excel sheet, attaches the PDF and only then books the courier. It takes a few extra minutes per parcel, and month-end no longer brings a list of missing IRNs.
 
+For the exchange rate itself, see [which rate GST uses on a dollar invoice](/blog/export-invoice-exchange-rate-gst).
+
 ## FAQ
 
 ### Is an e-invoice needed for an export to an individual?

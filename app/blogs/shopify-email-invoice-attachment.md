@@ -113,6 +113,8 @@ Open **Shopify Flow › Templates** and search for FlowSend, or pick one from th
 
 Wholesale orders now trigger **Send Email with Dynamic Attachment** on **Order paid**, with the invoice link from the order metafield, the boutique in **To** and her bookkeeper in **CC**. She also built a small workflow on **Attachment Fetch Failed** that emails her. Next she wanted to ask retail customers for reviews, which is part 8.
 
+Invoices carry personal data, so see [DPDP Act basics for invoice links](/blog/dpdp-act-invoice-links-shopify) too.
+
 ## FAQ
 
 ### Can Shopify send an invoice PDF by email automatically?

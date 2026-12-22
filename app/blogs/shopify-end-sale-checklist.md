@@ -149,6 +149,8 @@ Dana fixed the grinders and the banner that morning. She sent the eleven people 
 
 For the next sale she filled in the checklist on the day she built the discount, not on the day it ended. Each time she adds a banner or an email, she adds a line.
 
+Before the next one, see [setting up a Boxing Day sale](/blog/shopify-boxing-day-sale).
+
 ## FAQ
 
 ### How do I end a sale early on Shopify?

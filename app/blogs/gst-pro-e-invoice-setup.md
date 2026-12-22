@@ -123,6 +123,8 @@ For buyers abroad without a GSTIN, see [e-invoices for export orders](/blog/e-in
 
 Before your first push, check your [product names against the portal’s limits](/blog/e-invoice-product-name-too-long).
 
+At month-end, [match your e-invoice list to GSTR-1](/blog/e-invoice-irn-list-gstr1-match) before your CA files.
+
 ## FAQ
 
 ### Do Shopify B2C orders need e-invoices?

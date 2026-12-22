@@ -79,6 +79,8 @@ Coexistence does not change the consent rules. Customers who chat with you have 
 
 Can’t add the number at all? See [where it may still be in use](/blog/whatsapp-number-already-registered).
 
+Coming from a personal number? See [moving personal WhatsApp to the Business app first](/blog/personal-whatsapp-to-business-number).
+
 ## FAQs
 
 ### Can I use the WhatsApp Business app and API on the same number?

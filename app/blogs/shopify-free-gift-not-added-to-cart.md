@@ -114,6 +114,8 @@ Dana’s code worked; it just reached the order too late to add anything. She re
 
 She also excluded the spoon from her sitewide sale and ticked the auto-remove setting. Before each send, she opens the email’s own link in a private window and fills a cart.
 
+If your gift list is very long, see [keeping a 100+ choice free gift working](/blog/shopify-free-gift-many-choices).
+
 ## FAQ
 
 ### Does Shopify add a free gift to the cart automatically?

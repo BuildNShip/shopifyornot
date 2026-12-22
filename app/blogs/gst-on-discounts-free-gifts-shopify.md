@@ -111,6 +111,8 @@ If you want buyers to see the saving against MRP, here’s [how to show MRP and 
 
 Sending products to creators? See [GST on free samples and influencer orders](/blog/free-samples-influencer-orders-gst).
 
+When one order code covers items at different rates, see [how the discount splits across GST rates](/blog/gst-order-discount-mixed-rates).
+
 ## FAQ
 
 ### Is GST charged on the price before or after discount?

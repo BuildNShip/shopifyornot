@@ -122,6 +122,8 @@ Her bed linen has no MRP tag, so she left the unit price column’s label alone.
 
 Selling outside India? See [showing the original price on a Shopify invoice](/blog/show-original-price-shopify-invoice).
 
+For an order-wide code on items at 5% and 18%, see [splitting an order discount across GST rates](/blog/gst-order-discount-mixed-rates).
+
 ## FAQ
 
 ### Is GST calculated on MRP or the discounted price?

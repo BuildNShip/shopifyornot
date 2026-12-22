@@ -143,6 +143,8 @@ Ananya’s store had used Free’s 100 messages. Each order was getting an order
 
 She also turned off an old **Order created** template she’d forgotten about, which had been sending a second message with every order.
 
+Numbers stored without +91 cause many failures: see [fixing phone country codes on Shopify](/blog/shopify-phone-number-country-code).
+
 ## FAQ
 
 ### Why are my Wavy messages not sending to customers?

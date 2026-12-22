@@ -99,6 +99,8 @@ Draft order templates and templates set as the POS default need the Plus plan.
 
 Nisha connected her Gmail account, set the From Name to her store name, and switched her invoice automation to **Send via SMTP Configuration**. Invoices now come from the address her customers know. Some customers still found two emails per order too many, which is where part 6 comes in.
 
+Using Zoho, IONOS or Microsoft 365 instead? See [their SMTP settings for Pixi](/blog/pixi-smtp-zoho-ionos-microsoft-365).
+
 ## FAQ
 
 ### What are the Gmail SMTP settings for Shopify invoice emails in Pixi?

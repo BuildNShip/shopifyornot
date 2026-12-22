@@ -125,6 +125,8 @@ The drawer is a slide-out panel that opens from the account icon, for guests and
 
 Maya added **Points & referrals summary** and **Store credit summary** to her new customer accounts and put both in the account menu. She turned on the mini account drawer with the **Re-order** button, so a refill is two taps from any page. She skipped OTP and asked Flits whether social login fits her account setup. Then a customer asked about points from Maya’s 2024 program, which is part 14.
 
+Still on legacy accounts? See [what changes when you switch](/blog/shopify-legacy-vs-new-customer-accounts).
+
 ## FAQ
 
 ### Can Shopify’s new customer accounts show loyalty points?

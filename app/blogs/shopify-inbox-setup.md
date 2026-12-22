@@ -115,6 +115,8 @@ From a chat in Shopify Inbox you can send product links (price tag icon, up to t
 - **Trying to delete chats.** You can close conversations, but not delete them.
 - **Trusting AI text blindly.** Shopify says you’re responsible for the accuracy of suggested replies and generated instant answers. Read them before they go out.
 
+If the button sits on top of **Add to cart** on phones, see [fixing a chat button that covers add to cart](/blog/shopify-chat-button-covering-add-to-cart).
+
 ## FAQ
 
 ### Why isn’t the Shopify Inbox chat button showing on my store?

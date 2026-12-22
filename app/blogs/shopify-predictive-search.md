@@ -104,6 +104,8 @@ Maya typed “lavendar” and “3 wick” on the **Search preview** page in Sea
 
 To see what shoppers search after these changes, read [Shopify Search Analytics in Search & Discovery](/blog/shopify-search-analytics).
 
+If search shows the full price during a sale, see [sale prices in search results](/blog/shopify-sale-price-search-results).
+
 ## FAQ
 
 ### What is predictive search on Shopify?

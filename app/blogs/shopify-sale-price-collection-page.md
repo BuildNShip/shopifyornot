@@ -120,6 +120,8 @@ Now she checks every sale the same way: the collection page, one product page an
 
 For the strikethrough price Shopify gives you, see [compare-at price explained](/blog/shopify-compare-at-price-guide).
 
+Full price in the search bar too? See [sale prices missing from search results](/blog/shopify-sale-price-search-results).
+
 ## FAQ
 
 ### Why does my sale price show on the product page but not the collection page?

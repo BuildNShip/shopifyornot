@@ -162,6 +162,8 @@ Selling tax-free goods? See [nil-rated products on Shopify](/blog/nil-rated-exem
 
 Next to the HSN sits a unit code: see [which UQC fits your products](/blog/gst-uqc-unit-codes-shopify).
 
+For rates by category, see GST on [cosmetics and skincare](/blog/gst-on-cosmetics-skincare-shopify), [candles and home decor](/blog/gst-on-candles-home-decor-shopify), [toys and board games](/blog/gst-on-toys-games-shopify) and [packaged snacks and sweets](/blog/gst-on-packaged-food-snacks-shopify).
+
 ## FAQ
 
 ### Where can I find the official HSN code list?

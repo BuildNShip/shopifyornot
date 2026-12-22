@@ -128,6 +128,8 @@ The gift box turned out to be the expensive one. Her CA read it as a mixed suppl
 
 Before each launch, she sends her CA the product, material and proposed HSN.
 
+Some everyday items are exempt too: see [crayons and colouring books](/blog/gst-on-toys-games-shopify) and [khakhra](/blog/gst-on-packaged-food-snacks-shopify).
+
 ## FAQ
 
 ### Do nil rated products need an HSN code?

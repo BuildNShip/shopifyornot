@@ -107,6 +107,8 @@ Whichever way you list a bundle, decide the tax treatment first, then set up the
 
 Putting food in the hamper? Check [the FSSAI number rules for invoices](/blog/fssai-number-on-invoice).
 
+Worked gift-set examples: [a skincare box](/blog/gst-on-cosmetics-skincare-shopify) and [a festive sweet box](/blog/gst-on-packaged-food-snacks-shopify).
+
 ## FAQ
 
 ### What is the GST rate on a gift hamper?

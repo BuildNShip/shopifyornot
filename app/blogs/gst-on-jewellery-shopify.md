@@ -88,6 +88,8 @@ Her ₹799 earrings, prices including tax, now print as ₹775.73 plus ₹23.27 
 
 **Month-end.** Her bookkeeper reports the jewellery sales at 3% alongside her kurtas, by HSN.
 
+Selling decor alongside jewellery? See [GST on candles and home decor](/blog/gst-on-candles-home-decor-shopify).
+
 ## FAQ
 
 ### What is the GST rate on jewellery?

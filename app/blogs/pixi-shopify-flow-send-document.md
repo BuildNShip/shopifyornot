@@ -43,6 +43,16 @@ Flow also lets you combine conditions Pixi’s own automations don’t cover, su
 - **Same email for every order?** A plain [email automation](/blog/pixi-email-invoices-automatically) is simpler.
 - **A one-off resend?** Use [quick send](/blog/pixi-quick-send-invoice-shopify-admin).
 
+## Stop the same invoice going out twice
+
+If you already have a Pixi [email automation](https://pixi.rldocs.com/docs/pixi-email-automation-6c3991a7-102b-42c4-8499-025ffa4e43bf) set to **Send automatically on trigger event** for every order, your B2B buyers will get two emails: one from it and one from Flow. To let Flow decide who gets what:
+
+1. Open the automation in Pixi’s **Email** page.
+2. Change **When to send email?** to **I’ll send manually**, and save. You can still use it for [quick send](/blog/pixi-quick-send-invoice-shopify-admin).
+3. In Flow, send the B2B template to tagged orders. If other orders still need an email, give the condition’s other path a Send document action with your standard template.
+
+Test with one tagged and one untagged order before you rely on it.
+
 ## Plan requirements
 
 Sending from Pixi’s email address needs the **Plus** plan or above. Sending through your own SMTP server (the **Sent via SMTP** option) needs the **Pro** plan or above. Draft order templates need the **Plus** plan.

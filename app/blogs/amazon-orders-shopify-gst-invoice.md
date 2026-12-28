@@ -143,4 +143,6 @@ In Marketplace Connect, **Withhold tax** is the default, so orders import withou
 
 Its documentation doesn’t describe a channel filter for GSTR-1 reports. Use order tags in a custom report and remove the rows in Excel.
 
+Selling on Flipkart or Meesho as well? See [invoices and GSTR-1 across marketplaces](/blog/flipkart-meesho-sales-shopify-gst).
+
 **Related:** [TCS and TDS Under GST: What Online Sellers Should Know](/blog/tcs-tds-under-gst-sellers) · [Sell on Amazon From Shopify With Marketplace Connect](/blog/shopify-amazon-integration) · [Custom GST Reports From Shopify Orders](/blog/gst-pro-custom-reports) · [Skipped GST Invoice Numbers: Are Gaps a Problem?](/blog/skipped-gst-invoice-numbers)

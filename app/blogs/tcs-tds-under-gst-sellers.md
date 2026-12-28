@@ -127,4 +127,6 @@ Generally not. TCS applies when an operator collects payment for supplies by oth
 
 No. TDS under Section 51 is deducted by government buyers on contracts above ₹2,50,000, while TCS is collected by e-commerce operators.
 
-**Related:** [GST Portal Login: First Login, Username and Password](/blog/gst-portal-login-guide) · [How to Generate GSTR-1 from Shopify with GST Pro](/blog/gst-pro-gstr1-reports) · [GST Registration for Online Sellers: Documents and Fees](/blog/gst-registration-online-sellers) · [GST Invoice Format: What a Tax Invoice Must Show](/blog/gst-invoice-format).
+For how marketplace sales and TCS fit into one GSTR-1 alongside Shopify, see [selling on Flipkart or Meesho too](/blog/flipkart-meesho-sales-shopify-gst).
+
+**Related:** [GST Portal Login: First Login, Username and Password](/blog/gst-portal-login-guide) · [GSTR-1 Report from Shopify: Generate It with GST Pro](/blog/gst-pro-gstr1-reports) · [GST Registration for Online Sellers: Documents and Fees](/blog/gst-registration-online-sellers) · [GST Invoice Format: What a Tax Invoice Must Show](/blog/gst-invoice-format).

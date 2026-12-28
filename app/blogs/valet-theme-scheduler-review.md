@@ -55,7 +55,8 @@ Prices are in USD, and Shopify bills you in your store’s billing currency on y
 Two details are worth knowing on Free:
 
 - **A schedule counts in the month it’s set to publish,** not the month you create it. Published and unsuccessful schedules count too.
-- **The limit resets at the start of each calendar month.** Pro billing, on the other hand, runs in 30-day cycles.
+- **Pro billing runs in 30-day cycles,** not calendar months.
+- **Launching right at the start of a month?** Check the **Monthly Usage** card after you schedule, to see which month the schedule counted in.
 
 When this month’s schedule is used, **Schedule a Theme** is turned off. A duplicated schedule counts as a new one.
 

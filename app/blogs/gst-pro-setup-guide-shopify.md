@@ -174,4 +174,8 @@ Yes. Turn on “International / Export orders should have zero GST” under Sett
 
 On GST Pro 2.0 they take your default HSN and its rate, set under Products & HSN → Collection Rules, unless a collection rule covers them. Custom items added to orders do too. On V1, they take the Default GST Rate under Settings → Taxes.
 
+### Can GST Pro invoice orders placed before I installed it?
+
+Yes. Orders from the current financial year are counted from the first order placed in April, so an order from before you installed GST Pro already has an invoice number. If those orders were invoiced in another app, don’t issue GST Pro invoices for them; [start the numbering from a later order](https://docs.gstproindia.com/docs/start-invoice-numbers-from-a-specific-order-03b6252c-704a-4aa7-9a81-e39be30ed2ac) instead. Our guide to [switching GST invoice apps mid-year](/blog/switch-gst-invoice-app-shopify) covers the details.
+
 **Next:** [Add HSN codes and GST rates to products](/blog/gst-pro-hsn-codes-gst-rates).

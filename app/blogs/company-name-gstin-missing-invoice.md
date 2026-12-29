@@ -40,6 +40,7 @@ The first item in [Rule 46 of the CGST Rules](https://taxinformation.cbic.gov.in
 | A warehouse or shop name prints as the seller | **Settings → Addresses**, location settings |
 | GSTIN blank on orders from one location | That location’s **GST Number** |
 | Old address still printing | **Settings → Addresses** |
+| New GSTIN saved, but the old one still prints | Multiple locations switched on in **Settings → Addresses** |
 | Details saved, but a line doesn’t print | **Supplier Details** in the template |
 | Logo or signature missing | Upload it, then check the template switch |
 | IGST where you expect CGST and SGST | The **State** in your address |
@@ -64,7 +65,7 @@ On **Settings → Addresses**, look at **Override supplier address from Shopify*
 | **On** (default) | Your store details and the store address in GST Pro | **Settings → General** |
 | **Off** | Each Shopify location’s name and address | The **GST Number** set for that location |
 
-**One GSTIN and one address?** Leave it on. Every document then uses the details you saved in step 1.
+**One GSTIN and one address?** Leave it on. Every document then uses the details you saved in step 1. If you changed your GSTIN in **Settings → General** and invoices still show the old one, check this switch first: with it off, GST Pro reads the GSTIN saved on the location instead. On a one-location store, turn it back on. If you e-invoice, reconnect your IRP credentials for the new GSTIN too.
 
 **Registered in more than one state?** Turn it off and give each location its own number. Location addresses and GSTINs need the Business plan or above. See [two GSTINs on one store](/blog/multiple-gstin-shopify-store).
 

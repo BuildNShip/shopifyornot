@@ -60,6 +60,8 @@ Metafields let you print details Shopify does not have a field for, such as size
 5. Separate several metafields with commas: `Size | custom.size, Material | custom.material`.
 6. Click **Save**, then open an order to check.
 
+**Product weight** has its own switch, so it needs no metafield: in GST Pro 2.0, turn on **Show product weight** under **Line items**. It prints each item’s weight under it, on invoices and packing slips. The earlier version of GST Pro can’t show it, even with template code.
+
 ## Rename fields and translate the invoice
 
 In **Templates**, click **Customize** on the template, then open **Translate labels & content**. Type your own wording into any field, or click **Translate All** and pick a language. Column headings and totals lines aren’t in that list: rename them under **Line Items → Line Items Order** and **Order Totals → Totals Order**. Translations are set per template.

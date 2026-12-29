@@ -81,7 +81,7 @@ Select orders on Shopify’s Orders page, click the **⋯** (More actions) butto
 
 ### How many invoices can I print at once?
 
-You can select every order on the page with the header checkbox. To select more than 50 orders at a time, move up the Shopify order list.
+Shopify shows 50 orders per page. Tick the header checkbox, then click the **Select all** link that appears at the top of the list to include the rest of the filtered orders. GST Pro prints up to 250 orders at a time, so filter by date to keep each batch at 250 or fewer.
 
 ### Do I need to put a printed invoice in every parcel?
 

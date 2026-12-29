@@ -81,6 +81,8 @@ So Ananya can export the last few days of the month and compare **Created at** w
 
 To date invoices by dispatch in GST Pro 2.0, go to **Templates** → **Customize** and turn on **Show Invoice Date**. That field prints the order’s fulfilment date, so it stays blank until the order is fulfilled. GST Pro’s reports still use the order’s created date, so tell your CA which date your invoices carry. Test it on one order first: place it, fulfil it a day later, and check the printed date.
 
+**Order entered in Shopify after the sale?** If you add an order days after it happened, or change its date in Shopify later, GST Pro still uses the date the order was created in Shopify. For a single print, you can click the date in the preview on GST Pro’s print page and type the right one. That edit is for that print only: it isn’t saved, and reports and the Tally export keep the created date. So note those orders for your CA. The legal side is in [whether you can backdate a GST invoice](/blog/backdate-gst-invoice-shopify).
+
 ## How Ananya handles it on Shopify
 
 - **One rule for the team:** she invoices when the order is placed, so the invoice always exists before the parcel leaves and Section 31(1) is never missed.

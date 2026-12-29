@@ -46,6 +46,15 @@ It also frees the packer from the computer. Once it’s set up, you don’t need
 
 Pixi’s docs list POS printing and printing draft order estimates among the features that need the **Plus** plan.
 
+## No Star mC-Print3?
+
+The CloudPRNT setup below only works with that printer. For another receipt or label printer, there are two other routes:
+
+- **PrintNode.** In Pixi, open **Integration → PrintNode**. [PrintNode](https://www.printnode.com/) is a separate printing service (not ours) with its own account. Its small client runs on a computer that’s connected to the printer, so that computer has to stay on during packing hours. An iPad on its own can’t run it.
+- **Your printer maker’s cloud print email.** Some makers give each printer an email address through their cloud print service. Sign up there, get the printer’s address, and have Pixi email your order documents to it, so each order prints as it arrives.
+
+If your printer is on that one model list, CloudPRNT is the simplest of the three, because nothing else needs to stay switched on.
+
 ## Step 1: Add the printer in Pixi
 
 1. In Pixi, go to **Integrations**.
@@ -127,7 +136,7 @@ For collection orders, see [a slip that prints PICKUP or SHIP](/blog/local-picku
 
 ### How do I auto-print Shopify orders?
 
-With Pixi, connect a Star mC-Print3 through CloudPRNT under Integrations, choose a template and channels, and turn on Auto-print new orders.
+With Pixi, connect a Star mC-Print3 through CloudPRNT under Integrations, choose a template and channels, and turn on Auto-print new orders. For other printers, use Pixi’s PrintNode integration or your printer maker’s cloud print email address.
 
 ### Which Star printers work with Pixi?
 

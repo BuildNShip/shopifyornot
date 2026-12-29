@@ -79,7 +79,7 @@ E-way bills are generated from the **Orders** page, not from the B2B & E-Invoici
    - **Transport mode:** Road, Rail, Air or Ship.
    - **Vehicle number:** fill this in if you deliver with your own transport.
    - **Transporter ID:** fill this in if a courier is picking up. It is the courier’s 15-character GSTIN. Leave the vehicle number blank, as the courier adds vehicles at pickup. Quote the e-way bill number when you book.
-   - **Distance (km):** leave it empty to let the portal work it out from the pincodes, or enter a whole number.
+   - **Distance (km):** leave it empty to let the portal work it out from the pincodes, or enter a whole number. If the portal comes back with error 721, enter it yourself.
 4. Click **Generate e-Way Bill**.
 
 You must fill in either **Vehicle number** or **Transporter ID**. GST Pro fills everything else from the order and your invoice settings: document type (tax invoice), invoice number and date, dispatch and delivery addresses, buyer GSTIN (or URP for unregistered buyers), line items with HSN and tax rates, and totals.
@@ -119,6 +119,8 @@ GST Pro checks the order before anything reaches the portal. Fix the cause and t
 | Order already has an active e-way bill | Open the existing bill from the same menu. |
 
 Errors from the portal itself appear in plain language with the NIC error code, for example "(NIC 620)".
+
+**NIC 721: distance between the pincodes isn’t available.** The portal couldn’t work out the distance on its own. Check both pincodes, type the road distance in **Distance (km)** as a whole number (no “km”), and click **Generate e-Way Bill** again.
 
 ## What it doesn’t do
 

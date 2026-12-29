@@ -99,6 +99,12 @@ On a paid plan, open the **AI** tab in the editor and describe what you want:
 
 Check the preview, then click **Save**. AI changes aren’t saved on their own. See [editing your template with GST Pro AI](/blog/gst-pro-ai-invoice-template).
 
+## Gift card plus COD
+
+When a customer pays part of a COD order with a gift card, the invoice total is still the full order value. That’s correct: a gift card is a way of paying, not a discount, so GST is on the full value (see [GST on gift cards](/blog/gst-on-gift-cards-vouchers-shopify)). The trouble is the delivery agent, who sees the full total and asks for all of it.
+
+Turn on **Balance Amount** in the template’s **Customize** panel. It shows only what’s left to collect after the gift card, so a ₹1,200 order with ₹500 on a gift card shows ₹700 to collect. Check it on one such order in the preview, then click **Save**.
+
 ## Partial COD: check that Shopify knows about the advance
 
 GST Pro reads the balance from Shopify. If your checkout app takes ₹100 but doesn’t record it as a payment on the order, Shopify still shows ₹1,050 due, and so will the invoice.

@@ -111,6 +111,7 @@ If you only want customers to see the MRP, leave the tax setting off. In the tem
 ## Before you switch it on
 
 - **It applies to past orders too.** Tax settings affect documents you generate from then on, including reprints. A reprinted October invoice may look different from the one you sent.
+- **Reports use today’s compare-at price.** Shopify keeps the price each order was sold at, but not the compare-at price it had then. So a report for an old order shows the product’s current compare-at price. Generate and save the month’s reports before you change compare-at prices, for example before a sale.
 - **Tell your CA.** The tax doesn’t change, but the invoice will. GST Pro’s docs suggest the same.
 - **Test three orders:** one plain sale, one with a coupon, and one with a product that has no compare-at price. If you sell across State lines, include an IGST order.
 
@@ -140,7 +141,7 @@ Rule 46 doesn’t list MRP among the required details.
 
 ### Does showing MRP change my GSTR-1?
 
-The setting changes the rate and discount shown, not the tax or total, according to GST Pro’s docs. Compare one report before and after to be sure.
+The setting changes the rate and discount shown, not the tax or total, according to GST Pro’s docs. Compare one report before and after to be sure. Reports take the product’s current compare-at price, so if you’ve changed it since, an old order’s rate and discount can differ from the invoice you sent.
 
 ### Can I show MRP for only some products?
 

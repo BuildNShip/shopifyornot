@@ -132,6 +132,8 @@ Nothing has reached the portal yet. If something looks wrong, click **Discard**,
 
 ## Fixing problems
 
+- **“Failed to request OTP.”** The portal turned the request down. Sign in at gst.gov.in with the same username, open **My Profile → Manage API Access**, and check that API access is **Yes** and hasn’t run out. Then request the OTP once in GST Pro. Type your portal username, not the GSTIN or your email.
+- **“RET11402: Unauthorized User”** after the OTP worked. The username you connected isn’t authorised for that GSTIN. Check it on the portal, switch API access on again, then disconnect the GSTIN in GST Pro (the trash icon) and connect it again with the exact portal username. Upload the period once; don’t keep resubmitting.
 - **Upload failed, retry.** Usually the session lapsed. Reconnect with a new OTP and click **Upload to GST portal** again. No need to regenerate.
 - **Rejected.** Read the portal’s message from the History table, fix the cause, **Discard**, and generate again.
 - **Partially saved.** Correct the rejected records directly on gst.gov.in. Don’t re-upload the period, or you could duplicate records already saved.

@@ -60,7 +60,15 @@ For supplies of £250 or less, and if your customer agrees, you can issue a simp
 
 Shopify keeps the tax on each order: in the GraphQL Admin API, `Order.taxLines` lists the tax lines applied to line items, and `Order.taxesIncluded` says whether prices included tax. Pixi templates are built on a GraphQL query that can pull any order data Shopify exposes ([Welcome to Pixi](https://pixi.rldocs.com/docs/welcome-to-pixi-ea83d6f6-401e-440c-91d7-a67a4efeac44)).
 
-So the fix is in the template. With [Pixi AI](/blog/pixi-ai-template-editor), open the template, click **Customize**, then **Modify with AI** ([How to access the AI template editor](https://pixi.rldocs.com/docs/how-to-access-the-ai-template-editor-6032d4be-45d9-4287-be62-0c4ad962cc52)), and try a prompt like:
+**First try the Totals settings.** Renaming **Subtotal** to “excluding VAT” doesn’t take the VAT out of it, so the label ends up wrong. Instead, in the template’s **Customize** panel, open **Totals**:
+
+1. Turn on **Total Without Tax** and label it as your net amount, for example “Total excl. VAT”.
+2. Turn off **Subtotal**, or relabel it so it doesn’t claim to exclude VAT.
+3. Keep **Tax** (relabelled “VAT” if you like) and **Total** turned on.
+
+That gives you net, VAT and gross at the bottom of the invoice without touching code.
+
+For VAT per line or per rate, the fix is in the template code. With [Pixi AI](/blog/pixi-ai-template-editor), open the template, click **Customize**, then **Modify with AI** ([How to access the AI template editor](https://pixi.rldocs.com/docs/how-to-access-the-ai-template-editor-6032d4be-45d9-4287-be62-0c4ad962cc52)), and try a prompt like:
 
 > Show the VAT rate and VAT amount on each line item. Below the items, show the subtotal excluding VAT, the VAT total per rate, and the total including VAT.
 
@@ -119,7 +127,7 @@ Collect it with Shopify’s Company VAT number checkout field or a B2B company t
 
 ### Why is VAT not shown separately on my invoice?
 
-Your template shows totals only. Ask Pixi AI to show the VAT rate and amount per line and a VAT total per rate.
+Your template shows totals only, and a renamed Subtotal still includes VAT. Turn on **Total Without Tax** under **Totals** in the template’s Customize panel for net, VAT and gross. For the VAT rate and amount per line, ask Pixi AI.
 
 ### Does an EORI number have to be on an invoice?
 

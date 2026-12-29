@@ -91,7 +91,7 @@ If you send documents from Shopify Flow, the **Send document** action uses a **T
 
 ### What about undo or reset?
 
-The docs describe **Undo** in the Pixi AI panel, which reverts the last AI change. They don’t describe a way to reset a code-edited template back to its original design. If you’re not sure whether a template has code changes, the safest path is option 2: start from a fresh design and keep it no-code.
+To put a code-edited template back to its original design, open it in **Templates** → **Customize** and click **Reset to Base**. That removes your code changes, so the template prints again without Plus. Copy any code you want to keep first. **Undo** in the Pixi AI panel only reverts the last AI change.
 
 ## “I click save and nothing happens”, and other prompts
 

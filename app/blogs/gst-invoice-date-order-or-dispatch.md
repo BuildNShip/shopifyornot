@@ -79,7 +79,7 @@ So Ananya can export the last few days of the month and compare **Created at** w
 
 [GST Pro](https://apps.shopify.com/gst-invoice-pro) builds its invoices from the Shopify order: its [Liquid template reference](https://docs.gstproindia.com/docs/liquid-template-reference-f4546b07-4390-46e1-aa3e-1ea0402009fb) lists the Shopify order as the object every template uses. The docs’ [UPI QR code example](https://docs.gstproindia.com/docs/upi-qr-codes-in-gst-invoices-3a68e93e-b3dc-4cd0-9c2b-5db4ac7bd3ed) fills its invoice date field from the order’s created date, and the [invoice numbering guide](https://docs.gstproindia.com/docs/custom-invoice-number-set-up-per-order-03b6252c-704a-4aa7-9a81-e39be30ed2ac) says numbers count forward from the first order in April, in order sequence.
 
-GST Pro’s docs don’t say which date prints on the standard invoice, or whether you can date invoices by fulfilment instead. Check it on a test order: place one, fulfil it a day later, and see which date the invoice shows. If you need dispatch-date invoices, ask GST Pro support before changing your process.
+To date invoices by dispatch in GST Pro 2.0, go to **Templates** → **Customize** and turn on **Show Invoice Date**. That field prints the order’s fulfilment date, so it stays blank until the order is fulfilled. GST Pro’s reports still use the order’s created date, so tell your CA which date your invoices carry. Test it on one order first: place it, fulfil it a day later, and check the printed date.
 
 ## How Ananya handles it on Shopify
 
@@ -87,7 +87,7 @@ GST Pro’s docs don’t say which date prints on the standard invoice, or wheth
 - **Month-end check:** on the last working day she exports orders and compares **Created at** with **Fulfilled at**, so her CA knows which invoices fall in this month but ship next month.
 - **Cancellations:** an order cancelled after its invoice gets a credit note, never a deleted invoice. In GST Pro, cancelling alone doesn’t create one: the credit note appears once she refunds or voids the order in Shopify. Our [GST Pro credit notes guide](/blog/gst-pro-credit-notes-refunds) shows how.
 - **COD:** she doesn’t wait for the courier’s remittance; the invoice already exists.
-- **Test order:** she confirmed which date her GST Pro invoice prints before relying on it.
+- **Test order:** she turned on **Show Invoice Date**, fulfilled a test order a day after placing it, and checked the printed date before relying on it.
 
 If you’d rather invoice at dispatch, that works too, as long as every invoice is issued on or before the day the parcel leaves.
 

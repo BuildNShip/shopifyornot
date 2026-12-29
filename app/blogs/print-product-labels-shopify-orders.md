@@ -170,7 +170,7 @@ This part is for label rolls, where each label is its own page. Most problems co
 | Text is cut off | Shorter title, smaller font, or a bigger label |
 | A blank label at the very end | Add `.label:last-child { break-after: auto; }` |
 
-Pixi’s documentation doesn’t cover label paper sizes. The page size is standard CSS, but we can’t promise the PDF will follow it. If it comes out on A4, this method isn’t working with your setup. Use the free label app, a sticker sheet, or a dedicated label app.
+If the PDF still comes out on A4, set the size in Pixi instead: turn on **PDF size customization** in **Settings**, then set the template’s **Page size** to **Custom** in inches. See [custom paper sizes in Pixi](/blog/pixi-custom-paper-size-receipts-labels).
 
 ## What it won’t do
 

@@ -78,6 +78,7 @@ For matching payments, the docs also suggest **payment IDs**. Two things to know
 
 - **Company name comes from the address.** If the buyer left the company blank at checkout, the billing company column can be blank too. Our guide to [collecting GSTIN for B2B orders](/blog/gst-pro-collect-gstin-b2b) helps you get both details up front.
 - **Line item fields describe products, not orders.** When you add fields like SKU or HSN, check a multi-item order in the file before you sum an order-level column such as total price, so you don’t count the same order twice.
+- **Discount per line or per order.** For a discount column next to each item, use **Item Total Discount**. **Total Discount** is the whole order’s discount, so it repeats on every row of a multi-item order. If the figures look like the value before an order-wide code, see [order discount missing on your GST invoice or GSTR-1](/blog/gst-pro-order-discount-not-applied).
 
 ## Four custom reports worth saving
 

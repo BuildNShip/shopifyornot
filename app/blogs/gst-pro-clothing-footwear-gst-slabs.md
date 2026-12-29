@@ -98,7 +98,7 @@ V1 uses GST when the price is **equal to or above** the threshold, so enter 2501
 
 ## Things to watch
 
-- **“Sale value” is the price the item sells for.** GST Pro checks the price of one unit after discounts, so a discount that brings a ₹2,800 shirt to ₹2,400 moves it into the 5% slab. Check with your CA how your discounts and tax-inclusive prices should be treated, and test a discounted order.
+- **“Sale value” is the price the item sells for.** GST Pro checks the price of one unit after discounts, so a discount that brings a ₹2,800 shirt to ₹2,400 moves it into the 5% slab. If the discount is an order-wide code, turn on [split order discounts](/blog/gst-pro-order-discount-not-applied) in **Settings** → **Taxes** so it reaches each line. Check with your CA how your discounts and tax-inclusive prices should be treated, and test a discounted order.
 - **Per piece, not per order.** Three ₹1,200 shirts in one order each stay at 5%. The slab applies to each item’s value, not the order total.
 - **Shipping.** With automatic shipping GST, shipping takes the highest rate in the order. See [the tax settings guide](/blog/gst-pro-setup-guide-shopify).
 - **Shopify’s checkout tax.** GST Pro sets the rate on the invoice. Make sure Shopify’s tax setup charges customers consistently, or the tax collected and the invoice will differ.

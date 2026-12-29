@@ -72,6 +72,15 @@ Enter one fixed percentage in the **Shipping GST** field, such as 18. Every orde
 
 Use Manual only if your CA has advised a fixed rate, for example because you sell a single category.
 
+### Show shipping GST on the invoice
+
+If the shipping GST is calculated but missing from the invoice’s tax table, turn it on in the template:
+
+1. Go to **Templates** → **Customize**.
+2. Under **Tax Table**, turn on **Show shipping tax row**. The row uses your **Shipping HSN Code**.
+3. Under **Order Totals** → **Tax**, turn on **Include shipping tax in Total Tax**, so the total tax line adds it in.
+4. Save, and print one order with shipping to check.
+
 ## Check Shopify’s side too
 
 GST Pro decides how shipping tax appears on the invoice. Shopify decides how much tax the customer pays at checkout. Shopify’s [India GST guide](https://help.shopify.com/en/manual/taxes/india-gst) covers its tax settings, including whether shipping is taxed and whether prices include tax.

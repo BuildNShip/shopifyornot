@@ -60,6 +60,8 @@ Yes. GST Pro calculates GST on the price after discounts, not on the list price.
 
 Example: a ₹1,180 product, GST included at 18%, with 10% off. The customer pays ₹1,062. The invoice shows ₹900 taxable value and ₹162 GST, not ₹1,000 and ₹180.
 
+**Order-wide discount not showing?** A code that applies to the whole order is only spread across the lines when **Settings** → **Taxes** → **Split order discounts to individual line items** is on. If your invoices or GSTR-1 show values before the discount, see [order discount missing on your GST invoice](/blog/gst-pro-order-discount-not-applied).
+
 If the GST on a discounted order looks low, that’s usually why. For order-level discounts, buy-one-get-one offers and free gifts, see [GST on discounts and free gifts](/blog/gst-on-discounts-free-gifts-shopify).
 
 For clothing and footwear on conditional slabs, the discount can also change the rate. GST Pro compares the slab threshold with the selling price of one unit after discounts. See [clothing and footwear GST slabs](/blog/gst-pro-clothing-footwear-gst-slabs).

@@ -50,6 +50,8 @@ An order gets a credit note as soon as its payment status in Shopify is one of t
 
 One credit note covers all the refunds on an order.
 
+**Refunded by bank transfer or UPI?** If you paid the customer back outside Shopify, the order’s payment status hasn’t changed, so there’s no credit note yet. Record the refund on the order in Shopify first (see [how to refund a Shopify order](/blog/how-to-refund-shopify-order)); the credit note follows from that status.
+
 **Cancel and refund are different things.** Cancelling an order in Shopify doesn’t create a credit note by itself. The credit note depends on the refund. If you cancel without refunding, there is no credit note until the payment is refunded or voided.
 
 **Returns with no money going back.** On a COD order, items may come back without a refund. They appear on the credit note when **Show returned line items on invoice** is turned on in **Settings → Taxes**.

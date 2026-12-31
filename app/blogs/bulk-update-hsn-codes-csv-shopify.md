@@ -58,6 +58,8 @@ To avoid it:
 
 Since September 22, 2025, the main GST rates are 5% and 18%, with 40% for a short list of goods and special rates such as 3% for gold and jewellery. Enter the number only, such as `18`, not `18%`. The rate belongs to the HSN code, so use the same rate on every row with that code. For clothing and footwear, also fill `minGst` and `thresholdValue`; see [price-based GST for clothing](/blog/gst-pro-clothing-footwear-gst-slabs).
 
+The file also has `gstBeforeSep25`, `minGstBeforeSep25` and `thresholdValueSept25`. These hold the same values for orders placed before 22 September 2025, when the old rates applied. GST Pro picks the rate from each order’s date, so fill them in if you still print invoices or run reports for older orders ([GST Pro’s CSV guide](https://docs.gstproindia.com/docs/bulk-update-hsn-codes-with-a-csv-f1490f50-d76a-403e-8b6b-2bb43a32319e)). If all your orders are newer, you can leave them alone.
+
 ### Use the right length
 
 HSN codes need 6 digits on all invoices if your previous year’s turnover was above ₹5 crore, and 4 digits on B2B invoices up to ₹5 crore, per the [CBIC press release](https://cbic-gst.gov.in/pdf/press-release/Press-release-HSN-code-SAC-issue.pdf). Using 6 or 8 digits throughout is safest.

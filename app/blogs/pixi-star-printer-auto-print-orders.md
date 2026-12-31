@@ -50,8 +50,8 @@ Pixi’s docs list POS printing and printing draft order estimates among the fea
 
 The CloudPRNT setup below only works with that printer. For another receipt or label printer, there are two other routes:
 
-- **PrintNode.** In Pixi, open **Integration → PrintNode**. [PrintNode](https://www.printnode.com/) is a separate printing service (not ours) with its own account. Its small client runs on a computer that’s connected to the printer, so that computer has to stay on during packing hours. An iPad on its own can’t run it.
-- **Your printer maker’s cloud print email.** Some makers give each printer an email address through their cloud print service. Sign up there, get the printer’s address, and have Pixi email your order documents to it, so each order prints as it arrives.
+- **PrintNode.** In Pixi, open **Integrations**, then **PrintNode**. [PrintNode](https://www.printnode.com/) is a separate printing service (not ours) with its own account. Its small client runs on a computer that’s connected to the printer, so that computer has to stay on during packing hours. An iPad on its own can’t run it.
+- **Your printer maker’s cloud print email.** Some makers give each printer an email address through their cloud print service. Sign up there, get the printer’s address, and have Pixi email your order documents to it, so each order prints as it arrives. The printer needs the PDF itself, so use an automation that attaches it: **Send via Pixi** (Plus plan) or **Send via SMTP Configuration** (Pro plan), per Pixi’s [email guide](https://pixi.rldocs.com/docs/email-integration-c941ba38-5303-4747-99ea-b01470aac902). **Send via Shopify** only adds a link, so it won’t print anything.
 
 If your printer is on that one model list, CloudPRNT is the simplest of the three, because nothing else needs to stay switched on.
 

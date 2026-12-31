@@ -57,7 +57,7 @@ If you export with payment of IGST instead, leave this off and check with your C
 
 ## What to add to an export invoice
 
-Under the LUT route, export invoices typically carry a statement that the supply is meant for export under LUT without payment of IGST, with your LUT reference. You can add text like this with the custom note or footer note in [GST Pro’s template editor](/blog/gst-pro-customize-invoice-template). Your CA can give you the exact wording they want.
+Under the LUT route, export invoices typically carry a statement that the supply is meant for export under LUT without payment of IGST, with your LUT reference. You can add text like this with the custom note or footer note in [GST Pro’s template editor](/blog/gst-pro-customize-invoice-template). Your CA can give you the exact wording they want. For the other details a [Shopify export invoice under GST](/blog/export-invoice-format-iec-lut-ad-code) needs, such as the destination country, IEC and AD code, see our export invoice format guide.
 
 Also check:
 

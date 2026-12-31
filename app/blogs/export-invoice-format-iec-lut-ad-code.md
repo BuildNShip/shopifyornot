@@ -5,14 +5,14 @@ date: "2026-12-21"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["GST Pro", "Exports", "LUT", "IEC", "Shopify India"]
-keywords: ["export invoice format", "iec number on invoice", "ad code on export invoice", "lut number on invoice"]
+keywords: ["export invoice format", "iec number on invoice", "ad code on export invoice", "lut number on invoice", "shopify export invoice gst"]
 readingTime: "7 min read"
 cover:
     url: "/blog/export-invoice-format-iec-lut-ad-code.webp"
     alt: "Poster reading “Export invoice” beside a checklist: IEC – DGFT; LUT – no igst; ad code – your bank; country – destination"
 ---
 
-The GST export invoice format is a normal tax invoice plus four things: an export endorsement, the recipient’s name and address, the delivery address, and the destination country. Your IEC, LUT number and AD code aren’t in that GST list, but Customs, your bank or your courier may ask for them, so many exporters print them too.
+A Shopify export invoice under GST is a normal tax invoice plus four things: an export endorsement, the recipient’s name and address, the delivery address, and the destination country. Your IEC, LUT number and AD code aren’t in that GST list, but Customs, your bank or your courier may ask for them, so many exporters print them too.
 
 Below is what each one is, who asks for it, and how to add it to your Shopify invoices with [GST Pro](https://apps.shopify.com/gst-invoice-pro).
 

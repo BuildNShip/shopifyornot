@@ -6,14 +6,14 @@ updated: "2026-12-22"
 author: "Team ShopifyOrNot"
 category: "GST Pro Guides"
 tags: ["GST Pro", "HSN Codes", "GST", "Shopify Apps", "Tutorial"]
-keywords: ["GST Pro invoice HSN code", "Shopify HSN code", "Shopify GST rate for products", "HSN code on GST invoice"]
+keywords: ["GST Pro invoice HSN code", "Shopify HSN code", "Shopify GST rate for products", "HSN code on GST invoice", "hsn code invoice shopify"]
 readingTime: "6 min read"
 cover:
     url: "/blog/gst-pro-hsn-codes-gst-rates.webp"
     alt: "Poster-style cover: a table of items with HSN codes and GST rates set"
 ---
 
-Every line on a GST invoice needs an HSN code and a GST rate, and GST Pro takes both from the HSN assigned to the product. This guide shows the five ways to fill them in on GST Pro 2.0, from a single product to a catalogue of thousands, with short notes for the earlier version. We build GST Pro, so these are the routes we point merchants to most.
+Every line on a Shopify GST invoice needs an HSN code and a GST rate, and GST Pro takes both from the HSN assigned to the product. This guide shows the five ways to fill them in on GST Pro 2.0, from a single product to a catalogue of thousands, with short notes for the earlier version. We build GST Pro, so these are the routes we point merchants to most.
 
 We’re a Shopify agency running stores for Indian brands, and GST Pro is the GST invoice app we build and use across them. The steps below are the ones we follow on our clients’ stores.
 
@@ -120,6 +120,10 @@ Since May 2025, GSTR-1 Table 12 is split into B2B and B2C tabs and HSN codes mus
 - [Bulk update HSN codes with a CSV](/blog/bulk-update-hsn-codes-csv-shopify)
 
 ## FAQ
+
+### How do I show the HSN code on my Shopify invoice?
+
+Assign an HSN to the product with any of the five options above. GST Pro then prints that code and its GST rate on the product’s line of every invoice. For a custom line item, which has no product record, click **Edit HSN & GST** on the GST Pro print page and give it an HSN there.
 
 ### Can I bulk update HSN codes in GST Pro?
 

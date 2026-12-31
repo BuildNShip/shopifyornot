@@ -18,7 +18,7 @@ We’ll use [GST Pro](https://apps.shopify.com/gst-invoice-pro) for the report s
 
 **Steps checked against the [GST Pro documentation](https://docs.gstproindia.com/) and [Shopify’s order export help](https://help.shopify.com/en/manual/fulfillment/managing-orders/exporting-orders) on December 21, 2026.**
 
-If the report didn’t generate at all, start with [GST Pro report not generating](/blog/gst-pro-report-not-generating) instead.
+If the report didn’t generate at all, start with [GST Pro report not generating](/blog/gst-pro-report-not-generating) instead. To see which [GST report for your Shopify store](/blog/gst-pro-gstr1-reports) covers which orders, start with our GSTR-1 report guide.
 
 ## Ananya’s problem
 

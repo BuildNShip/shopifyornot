@@ -61,7 +61,7 @@ This changed in 2026. Shopify now has a WhatsApp marketing consent field alongsi
 
 You can also record WhatsApp consent outside checkout, per [Shopify’s WhatsApp setup guide](https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging/whatsapp/setup): through an “Accepts WhatsApp Marketing” column in a customer CSV import, by bulk editing, or on a customer’s profile under **Contact information → Edit marketing settings**.
 
-Use the import route with care. A column that says “yes” is only as good as the opt-in behind it. Import consent you actually collected, with a record of where and when.
+Use the import route with care. A column that says “yes” is only as good as the opt-in behind it. Import consent you actually collected, with a record of where and when. Selling in India? Don’t make an opt-in a condition of buying; see [forced sign-ups at checkout](/blog/forced-action-shopify-checkout-india).
 
 ## For app developers: reading consent through the API
 

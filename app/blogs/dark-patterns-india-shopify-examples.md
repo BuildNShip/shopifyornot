@@ -66,7 +66,7 @@ The 13 aren’t the only risk: the general definition covers any design meant to
 
 **The guideline:** making a shopper buy something extra, sign up for an unrelated service or share personal information to get the product they want. Forcing a newsletter sign-up to buy is one of the illustrations.
 
-**On a Shopify store:** a popup that can’t be closed without an email, or a checkout field for a birth date you don’t need.
+**On a Shopify store:** a popup that can’t be closed without an email, or a checkout field for a birth date you don’t need. See [forced sign-ups at checkout](/blog/forced-action-shopify-checkout-india).
 
 **The fix:** let people buy without subscribing, and only ask for what the order needs. The text doesn’t mention mandatory customer accounts by name.
 
@@ -90,7 +90,7 @@ The 13 aren’t the only risk: the general definition covers any design meant to
 
 **The guideline:** advertising one outcome and serving another, such as a cheap item being “no longer available” at payment while a pricier one is offered.
 
-**On a Shopify store:** an Instagram ad for a ₹499 starter kit that leads to a sold-out page pushing the ₹1,299 kit.
+**On a Shopify store:** an Instagram ad for a ₹499 starter kit that leads to a sold-out page pushing the ₹1,299 kit. More in [bait and switch on Shopify](/blog/bait-and-switch-out-of-stock-shopify).
 
 **The fix:** pause ads when the product sells out.
 
@@ -98,7 +98,7 @@ The 13 aren’t the only risk: the general definition covers any design meant to
 
 **The guideline:** price elements not shown upfront or revealed surreptitiously, charging more than the amount shown at checkout, or calling something free without saying it needs paid add-ons later.
 
-**On a Shopify store:** a ₹49 COD fee that appears only at the last step.
+**On a Shopify store:** a ₹49 COD fee that appears only at the last step. See [drip pricing on Shopify](/blog/drip-pricing-shopify-fees-india).
 
 **The fix:** show extra charges on the product page or cart before checkout. See how to [add a COD fee on Shopify](/blog/add-cod-fee-shopify). The text doesn’t define “upfront”, so earlier is safer.
 

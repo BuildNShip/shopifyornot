@@ -49,7 +49,7 @@ Start here so you can compare before and after ([Previewing search results](http
 
 ## Shopify product boosts: step by step
 
-A boost ties search terms to a product. When a shopper searches one of those terms, the product ranks higher. Shopify’s example is boosting a new decaf coffee for “decaf coffee” ([Customizing product boosts](https://help.shopify.com/en/manual/online-store/storefront-search/search-and-discovery-modify-search#product-boosts)).
+A boost ties search terms to a product. When a shopper searches one of those terms, the product ranks higher. If a brand pays you for that spot, India’s e-commerce rules ask for a clear label; see [sponsored listings and search results](/blog/sponsored-listings-search-ranking-shopify). Shopify’s example is boosting a new decaf coffee for “decaf coffee” ([Customizing product boosts](https://help.shopify.com/en/manual/online-store/storefront-search/search-and-discovery-modify-search#product-boosts)).
 
 ### Step 2: Create a product boost
 

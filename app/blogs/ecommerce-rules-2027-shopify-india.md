@@ -72,9 +72,9 @@ Walk through your store on a phone and check for:
 
 - **False urgency.** Timers that restart, or “only 2 left” when you have 200.
 - **Basket sneaking.** Paid gift wrap, insurance or a donation added without the shopper choosing it. See [pre-ticked add-ons and basket sneaking](/blog/basket-sneaking-shopify-add-ons).
-- **Drip pricing.** A charge that shows up late. If you add a [COD fee](/blog/add-cod-fee-shopify), say so before payment.
+- **Drip pricing.** A charge that shows up late. If you add a [COD fee](/blog/add-cod-fee-shopify), say so before payment. More in our [drip pricing guide](/blog/drip-pricing-shopify-fees-india).
 - **Confirm shaming.** A popup whose “no” button reads “No, I like paying more”. Our [popup guide](/blog/shopify-popups-dark-patterns-india) has before and after wording.
-- **Forced action.** A newsletter sign-up required to buy.
+- **Forced action.** A newsletter sign-up required to buy. See [forced sign-ups at checkout](/blog/forced-action-shopify-checkout-india).
 - **Subscription traps.** Cancelling that’s harder than joining. See [subscription traps on Shopify](/blog/subscription-trap-rules-india-shopify).
 - **Nagging.** The same popup on every page.
 
@@ -104,7 +104,7 @@ Your refund and shipping policies also need details such as the cost of return s
 
 **If you sell imported goods**, name the importer and show the full country of origin. Our guide to [MRP, origin and importer details](/blog/product-page-legal-metrology-shopify) covers the product page. Create a product [metafield](https://help.shopify.com/en/manual/custom-data/metafields/metafield-definitions/creating-custom-metafield-definitions) for each, then [connect it to a text block](https://help.shopify.com/en/manual/online-store/themes/theme-structure/sections-and-blocks) on the product template.
 
-**If you promote products for payment** in your own search or collections, label them clearly as sponsored.
+**If you promote products for payment** in your own search or collections, label them clearly as sponsored. Our guide to [sponsored listings and search results](/blog/sponsored-listings-search-ranking-shopify) goes through it.
 
 ## Printable checklist
 

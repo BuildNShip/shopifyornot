@@ -106,7 +106,7 @@ This isn’t only good manners. India’s [E-Commerce Rules, 2020](https://consu
 
 The [Dark Patterns Guidelines, 2023](https://ccpa.doca.gov.in/files/The%20Guidelines%20for%20Prevention%20and%20Regulation%20of%20Dark%20Patterns,%202023_1732707717.pdf) name “drip pricing” as a prohibited practice. It includes prices whose elements aren’t revealed upfront, and charging more than the amount shown at checkout.
 
-The government has also [announced amended rules](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2308759) from January 1, 2027. They require e-commerce entities to follow those guidelines, do a yearly self-audit and display a certificate of compliance. Ask a lawyer what applies to your store. Our guide to the [13 dark patterns banned in India](/blog/dark-patterns-india-shopify-examples) shows how each one looks on a Shopify store.
+The government has also [announced amended rules](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2308759) from January 1, 2027. They require e-commerce entities to follow those guidelines, do a yearly self-audit and display a certificate of compliance. Ask a lawyer what applies to your store. Our guide to the [13 dark patterns banned in India](/blog/dark-patterns-india-shopify-examples) shows how each one looks on a Shopify store, and [drip pricing on Shopify](/blog/drip-pricing-shopify-fees-india) covers fees in detail.
 
 In practice, state the fee in three places before payment:
 

@@ -131,7 +131,7 @@ If you used a CSV, re-import your undo file. Check it first: it also holds every
 
 In the US, the FTC’s [Guides Against Deceptive Pricing](https://www.govinfo.gov/content/pkg/CFR-2026-title16-vol1/xhtml/CFR-2026-title16-vol1-chapI-subchapB.html) (section 233.1) say a former price should be a genuine one: offered openly, in good faith, for a reasonably substantial period in the recent, regular course of business. Raising a price briefly so you can cross it out is the example they warn about.
 
-So use the price you were really charging, and keep a note of when. State laws and other countries have their own rules; ask a lawyer about large or permanent sales. If you sell in India, read about the [e-commerce rules from January 2027](/blog/ecommerce-rules-2027-shopify-india).
+So use the price you were really charging, and keep a note of when. State laws and other countries have their own rules; ask a lawyer about large or permanent sales. If you sell in India, read about the [e-commerce rules from January 2027](/blog/ecommerce-rules-2027-shopify-india) and the [30-day prior price rule](/blog/prior-price-rule-shopify-sale).
 
 ## How Dana handles it now
 

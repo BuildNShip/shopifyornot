@@ -68,7 +68,7 @@ A **Schedule to start later** option, for timers that should appear on a future 
 
 ## Using countdown timers honestly
 
-A timer should match a real deadline or offer. If you use a fixed-minutes or daily recurring timer, make sure the end of the countdown means something real: the price actually changes or the cutoff actually passes. Check the consumer-protection rules where you sell; this isn’t legal advice.
+A timer should match a real deadline or offer. If you use a fixed-minutes or daily recurring timer, make sure the end of the countdown means something real: the price actually changes or the cutoff actually passes. Check the consumer-protection rules where you sell; this isn’t legal advice. If you sell in India, see [whether countdown timers are legal in India](/blog/countdown-timer-legal-india).
 
 ## How to add a countdown timer to Shopify: the short path
 

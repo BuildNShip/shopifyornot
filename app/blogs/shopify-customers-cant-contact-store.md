@@ -58,7 +58,7 @@ Shopify’s [consumer protection page](https://help.shopify.com/en/manual/your-a
 
 With automation on, the policy updates when your settings change. It uses your **Store email**, not your sender email, so make sure that’s an address you want shoppers to see. If you turn automation off, the text freezes, and you have to update an old phone number yourself. Shopify’s [policies guide](https://help.shopify.com/en/manual/checkout-settings/refund-privacy-tos) has the details.
 
-**Working from home?** Policies are public. Shopify suggests a PO box or rented mailbox and a separate business number if you don’t want to publish your own. It also warns that some legal disclosures need a physical address, so check what applies to you.
+**Working from home?** Policies are public. Shopify suggests a PO box or rented mailbox and a separate business number if you don’t want to publish your own. It also warns that some legal disclosures need a physical address, so check what applies to you. Selling in India? Our [grievance officer guide](/blog/grievance-officer-shopify-store) lists the details the e-commerce rules ask you to publish.
 
 ## Create a contact page with a form
 

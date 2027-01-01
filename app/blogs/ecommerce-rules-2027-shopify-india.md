@@ -42,7 +42,7 @@ The rest of this guide is for the first row.
 
 ## Prior price: the rule that changes your sale banners
 
-From January 1, when you announce a price reduction you must show the **prior price** along with the reduced price. The press release describes the prior price as the lowest price offered during the 30 days before the announcement.
+From January 1, when you announce a price reduction you must show the **prior price** along with the reduced price. The press release describes the prior price as the lowest price offered during the 30 days before the announcement. For more worked examples and back-to-back sales, see [the 30-day prior price rule](/blog/prior-price-rule-shopify-sale).
 
 Here’s Ananya’s kurta:
 
@@ -66,7 +66,7 @@ For planning the sale itself, see our [January sale plan](/blog/shopify-january-
 
 ## Dark patterns: a yearly self-audit and a certificate
 
-The [2023 dark pattern guidelines](https://ccpa.doca.gov.in/files/The%20Guidelines%20for%20Prevention%20and%20Regulation%20of%20Dark%20Patterns,%202023_1732707717.pdf) already ban these designs. The new rule adds a yearly self-audit and says a certificate must be “displayed prominently”.
+The [2023 dark pattern guidelines](https://ccpa.doca.gov.in/files/The%20Guidelines%20for%20Prevention%20and%20Regulation%20of%20Dark%20Patterns,%202023_1732707717.pdf) already ban these designs. The new rule adds a yearly self-audit and says a certificate must be “displayed prominently”. Our [dark pattern self-audit guide](/blog/dark-pattern-self-audit-certificate) walks through the audit and sample certificate wording.
 
 Walk through your store on a phone and check for:
 
@@ -78,21 +78,21 @@ Walk through your store on a phone and check for:
 - **Subscription traps.** Cancelling that’s harder than joining.
 - **Nagging.** The same popup on every page.
 
-This is a sample, not the full list. Work from the annexure to the guidelines, and save dated screenshots of each step.
+This is a sample, not the full list. Work from the annexure to the guidelines, and save dated screenshots of each step. All 13 are in [dark patterns banned in India, with Shopify examples](/blog/dark-patterns-india-shopify-examples), and timers get their own guide: [are countdown timers legal in India](/blog/countdown-timer-legal-india).
 
 ## Complaints: a copy to the customer, and the helpline
 
 Three duties sit together here:
 
 - **Grievance officer.** You already had to show this person’s name, designation and contact details, acknowledge complaints within 48 hours and resolve them within a month.
-- **Copy of the complaint.** New from January 1: send the complainant the complaint as you recorded it. A saved email reply that repeats their complaint, the date and a ticket number is one simple way.
+- **Copy of the complaint.** New from January 1: send the complainant the complaint as you recorded it. A saved email reply that repeats their complaint, the date and a ticket number is one simple way. See our [complaint handling workflow](/blog/customer-complaints-48-hours-ecommerce-rules).
 - **National Consumer Helpline.** The 2020 rules asked for a “best effort” to become a convergence partner. The new text says you **shall** become one.
 
 To register, open the helpline’s [convergence registration page](https://consumerhelpline.gov.in/public/convergenc-step-one). It asks for an authorization letter and a company undertaking letter, and has both to download.
 
 ## Footer, contact page and imported goods
 
-Your legal name, head office and branch addresses, email, phone numbers and grievance officer must be easy to find. In Shopify:
+Your legal name, head office and branch addresses, email, phone numbers and grievance officer must be easy to find. Our [grievance officer guide](/blog/grievance-officer-shopify-store) has a details block you can adapt. In Shopify:
 
 1. Go to **Settings > Policies** and open your [contact information policy](https://help.shopify.com/en/manual/checkout-settings/refund-privacy-tos).
 2. Add the grievance officer’s name, designation, email and phone.

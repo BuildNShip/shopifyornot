@@ -32,7 +32,7 @@ You do. [Section 31](https://taxinformation.cbic.gov.in/content/html/tax_reposit
 
 [Rule 46](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter6/rule46_v1.00.html) says the invoice shows the supplier’s name, address and GSTIN. Its serial number can run “in one or multiple series”, unique for the financial year. So one GSTIN can keep a separate series for each channel, as long as no number repeats. For everything else an invoice must show, see [GST Invoice Format: What a Tax Invoice Must Show](/blog/gst-invoice-format).
 
-Whether your marketplace panel prints that invoice for you, or you upload your own, depends on the marketplace. Check your seller panel’s invoice and tax report settings, and use only one source per order.
+Whether your marketplace panel prints that invoice for you, or you upload your own, depends on the marketplace. Check your seller panel’s invoice and tax report settings, and use only one source per order. For consumer-protection duties, see [your duties as a marketplace seller](/blog/marketplace-seller-duties-ecommerce-rules).
 
 ## What the marketplace does: TCS and GSTR-8
 

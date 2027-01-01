@@ -56,7 +56,7 @@ For the setup itself, use the [self-serve returns setup guide](/blog/shopify-sel
 
 If you charge for returns, see [how to refund minus a return fee on Shopify](/blog/shopify-refund-minus-return-fee).
 
-For orders that haven’t shipped, see [letting customers cancel an order](/blog/shopify-customer-cancel-order). For broken items, see [sending a replacement](/blog/shopify-replacement-order-damaged-item).
+For orders that haven’t shipped, see [letting customers cancel an order](/blog/shopify-customer-cancel-order). For broken items, see [sending a replacement](/blog/shopify-replacement-order-damaged-item). Selling in India? See the [return and refund details the e-commerce rules want shown](/blog/return-refund-policy-ecommerce-rules-india).
 
 For the steps by hand, see [exchanging a wrong size](/blog/shopify-exchange-wrong-size).
 

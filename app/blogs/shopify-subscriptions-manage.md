@@ -71,7 +71,7 @@ If a first subscription order is flagged high risk, fulfill or cancel it. Renewa
 
 ## What customers can do themselves
 
-Signed-in customers open the **Subscriptions** tab in their customer account to edit payment details, change the address, skip upcoming orders, pause, resume or cancel, and view past orders ([customer experience](https://help.shopify.com/en/manual/products/purchase-options/subscriptions/shopify-subscriptions/customer-experience)). They sign in with a 6-digit email code. They also get a reminder email 3 days before each charge. On legacy customer accounts, share the subscription management URL instead.
+Signed-in customers open the **Subscriptions** tab in their customer account to edit payment details, change the address, skip upcoming orders, pause, resume or cancel, and view past orders ([customer experience](https://help.shopify.com/en/manual/products/purchase-options/subscriptions/shopify-subscriptions/customer-experience)). They sign in with a 6-digit email code. They also get a reminder email 3 days before each charge. On legacy customer accounts, share the subscription management URL instead. In India, a hard-to-find cancel option can be a dark pattern; see [subscription traps](/blog/subscription-trap-rules-india-shopify).
 
 ## Analytics
 

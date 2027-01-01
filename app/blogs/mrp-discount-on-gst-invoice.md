@@ -46,7 +46,7 @@ GST Pro reads the price from Shopify’s compare-at field.
 
 [Shopify’s sale price guide](https://help.shopify.com/en/manual/products/details/product-pricing/sale-pricing) says the compare-at price must be higher than the price for the sale to show, and that you can bulk edit it for many products.
 
-**From January 1, 2027, check this with a lawyer.** India’s amended e-commerce rules ask you to show the lowest price of the last 30 days when you announce a price cut, and they don’t say how a crossed-out MRP is treated. Our [e-commerce rules checklist](/blog/ecommerce-rules-2027-shopify-india) explains the open question.
+**From January 1, 2027, check this with a lawyer.** India’s amended e-commerce rules ask you to show the lowest price of the last 30 days when you announce a price cut, and they don’t say how a crossed-out MRP is treated. Our [e-commerce rules checklist](/blog/ecommerce-rules-2027-shopify-india) explains the open question, and our guide to [MRP, origin and importer details](/blog/product-page-legal-metrology-shopify) covers the product page.
 
 Shopify doesn’t know what an MRP is. It’s a “was” price field, so make sure the number you put there is the real MRP on the tag.
 

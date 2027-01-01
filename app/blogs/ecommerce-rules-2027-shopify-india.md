@@ -36,7 +36,7 @@ A D2C brand selling its own stock on its own site fits that description. The rul
 | --- | --- |
 | Your own Shopify store, your own stock | Inventory e-commerce entity |
 | A Shopify store where other sellers list products | Likely a marketplace e-commerce entity, with extra duties |
-| Only as a seller on someone else’s marketplace | A seller, not an e-commerce entity, with separate seller duties |
+| Only as a seller on someone else’s marketplace | A seller, not an e-commerce entity, with separate [seller duties](/blog/marketplace-seller-duties-ecommerce-rules) |
 
 The rest of this guide is for the first row.
 
@@ -71,11 +71,11 @@ The [2023 dark pattern guidelines](https://ccpa.doca.gov.in/files/The%20Guidelin
 Walk through your store on a phone and check for:
 
 - **False urgency.** Timers that restart, or “only 2 left” when you have 200.
-- **Basket sneaking.** Paid gift wrap, insurance or a donation added without the shopper choosing it.
+- **Basket sneaking.** Paid gift wrap, insurance or a donation added without the shopper choosing it. See [pre-ticked add-ons and basket sneaking](/blog/basket-sneaking-shopify-add-ons).
 - **Drip pricing.** A charge that shows up late. If you add a [COD fee](/blog/add-cod-fee-shopify), say so before payment.
-- **Confirm shaming.** A popup whose “no” button reads “No, I like paying more”.
+- **Confirm shaming.** A popup whose “no” button reads “No, I like paying more”. Our [popup guide](/blog/shopify-popups-dark-patterns-india) has before and after wording.
 - **Forced action.** A newsletter sign-up required to buy.
-- **Subscription traps.** Cancelling that’s harder than joining.
+- **Subscription traps.** Cancelling that’s harder than joining. See [subscription traps on Shopify](/blog/subscription-trap-rules-india-shopify).
 - **Nagging.** The same popup on every page.
 
 This is a sample, not the full list. Work from the annexure to the guidelines, and save dated screenshots of each step. All 13 are in [dark patterns banned in India, with Shopify examples](/blog/dark-patterns-india-shopify-examples), and timers get their own guide: [are countdown timers legal in India](/blog/countdown-timer-legal-india).
@@ -100,7 +100,9 @@ Your legal name, head office and branch addresses, email, phone numbers and grie
 
 Our guide to [fixing store contact information](/blog/shopify-customers-cant-contact-store) covers each setting.
 
-**If you sell imported goods**, name the importer and show the full country of origin. Create a product [metafield](https://help.shopify.com/en/manual/custom-data/metafields/metafield-definitions/creating-custom-metafield-definitions) for each, then [connect it to a text block](https://help.shopify.com/en/manual/online-store/themes/theme-structure/sections-and-blocks) on the product template.
+Your refund and shipping policies also need details such as the cost of return shipping; see [return and refund details the rules want shown](/blog/return-refund-policy-ecommerce-rules-india).
+
+**If you sell imported goods**, name the importer and show the full country of origin. Our guide to [MRP, origin and importer details](/blog/product-page-legal-metrology-shopify) covers the product page. Create a product [metafield](https://help.shopify.com/en/manual/custom-data/metafields/metafield-definitions/creating-custom-metafield-definitions) for each, then [connect it to a text block](https://help.shopify.com/en/manual/online-store/themes/theme-structure/sections-and-blocks) on the product template.
 
 **If you promote products for payment** in your own search or collections, label them clearly as sponsored.
 

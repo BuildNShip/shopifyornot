@@ -50,7 +50,7 @@ The 13 aren’t the only risk: the general definition covers any design meant to
 
 **The guideline:** adding products, services or donations at checkout without the shopper’s consent. Free samples, and necessary fees disclosed at the time of purchase (the text names delivery charges, gift wrapping and taxes), are not basket sneaking.
 
-**On a Shopify store:** paid shipping protection or a “care kit” add-on already ticked in the cart, or a donation on every order.
+**On a Shopify store:** paid shipping protection or a “care kit” add-on already ticked in the cart, or a donation on every order. More in [basket sneaking on Shopify](/blog/basket-sneaking-shopify-add-ons).
 
 **The fix:** make every paid add-on opt-in. If your [shipping protection in the cart drawer](/blog/shopify-shipping-protection-cart) is set to add itself automatically, switch that off.
 
@@ -58,7 +58,7 @@ The 13 aren’t the only risk: the general definition covers any design meant to
 
 **The guideline:** using fear, shame, ridicule or guilt to nudge a purchase or keep a subscription.
 
-**On a Shopify store:** a popup whose decline link reads “No thanks, I like dirty sneakers”.
+**On a Shopify store:** a popup whose decline link reads “No thanks, I like dirty sneakers”. See [Shopify popups and dark patterns](/blog/shopify-popups-dark-patterns-india).
 
 **The fix:** plain labels like “No thanks” or “Not now”.
 
@@ -74,7 +74,7 @@ The 13 aren’t the only risk: the general definition covers any design meant to
 
 **The guideline:** cancellation that’s impossible, hidden or confusing, or asking for payment details or auto-debit for a free subscription.
 
-**On a Shopify store:** a refill subscription that can only be cancelled by emailing support, or a free month that needs a UPI mandate.
+**On a Shopify store:** a refill subscription that can only be cancelled by emailing support, or a free month that needs a UPI mandate. See [subscription traps on Shopify](/blog/subscription-trap-rules-india-shopify).
 
 **The fix:** a visible cancel option in the customer account, as easy as signing up. See [managing Shopify subscriptions](/blog/shopify-subscriptions-manage).
 

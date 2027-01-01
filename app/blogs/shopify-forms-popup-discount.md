@@ -126,7 +126,7 @@ A duplicate copies all fields and settings except translations and inline placem
 - **Planning a multi-step or branching popup.** Multi-step forms and conditional logic aren’t supported.
 - **Testing in the same browser.** Once you dismiss your own popup, it stays hidden on that device. Use incognito mode to check it again.
 
-Maya ended up with an overlay popup on product and collection pages only, triggered on the second page view after a delay, with the teaser set to show if a visitor closes the form without subscribing.
+Maya ended up with an overlay popup on product and collection pages only, triggered on the second page view after a delay, with the teaser set to show if a visitor closes the form without subscribing. If you sell in India, check your decline wording and frequency against our guide to [popups and dark patterns](/blog/shopify-popups-dark-patterns-india).
 
 To keep regulars out of the offer, see [first-order discounts for new customers only](/blog/shopify-first-order-discount).
 

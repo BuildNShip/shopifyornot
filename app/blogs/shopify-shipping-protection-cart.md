@@ -51,7 +51,7 @@ If you want different fees, you can give the product variants. You pick one vari
 1. In the cart editor, open **Shipping protection** in the module list.
 2. Turn on its switch.
 3. Click **Pick product** and select your product. If it has variants, select the one to charge for.
-4. Turn on **On by default** if you want it added automatically.
+4. Turn on **On by default** if you want it added automatically. Selling in India? Read about [basket sneaking](/blog/basket-sneaking-shopify-add-ons) first.
 5. Change the text fields if you want. `{amount}` prints the price.
 6. Click **Save**.
 
